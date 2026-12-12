@@ -18,7 +18,7 @@
   },
   {
     "id": "pg-2",
-    "path": "/index",
+    "path": "/",
     "type": "page",
     "title": "Sydney Tile Roof Painting | Tile Roof Restoration Experts",
     "seoTitle": "Sydney Tile Roof Painting | Tile Roof Restoration Experts",
@@ -26,11 +26,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-12T04:14:27.244Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-12T04:14:27.244Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-12-12T04:16:01.980Z",
+    "updatedBy": "derek",
+    "isHome": true
   },
   {
     "id": "pg-3",
