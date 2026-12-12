@@ -113,5 +113,37 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-12T04:16:20.690Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-8",
+    "path": "/about-us",
+    "type": "page",
+    "title": "About Sydney Tile Roof Painting | Licensed Sydney Roofers",
+    "seoTitle": "About Sydney Tile Roof Painting | Licensed Sydney Roofers",
+    "seoDescription": "Meet the Sydney Tile Roof Painting team: who we are, our licences and insurance, how we work and the warranty that backs every roof we paint or repair.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-12T18:35:39.333Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-12T18:35:39.333Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-9",
+    "path": "/contact",
+    "type": "page",
+    "title": "Contact Us | Free Quote From Sydney Roofers",
+    "seoTitle": "Contact Us | Free Quote From Sydney Roofers",
+    "seoDescription": "Contact Sydney Tile Roof Painting on 0492 000 020 or send your details for a free roof inspection and quote anywhere in Sydney. Book a time that suits you.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-12T18:35:39.333Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-12T18:35:39.333Z",
+    "updatedBy": "derek"
   }
 ]
