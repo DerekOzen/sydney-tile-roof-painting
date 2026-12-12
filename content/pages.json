@@ -78,5 +78,21 @@
     "createdBy": "derek",
     "updatedAt": "2026-12-12T04:15:00.930Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-6",
+    "path": "/roof-colour-visualiser",
+    "type": "post",
+    "title": "Roof Colour Visualiser | Try Paint Colours on Real Roofs",
+    "seoTitle": "Roof Colour Visualiser | Try Paint Colours on Real Roofs",
+    "seoDescription": "Try roof paint colours on real Sydney homes and a commercial roof, then book a free colour consult. See how charcoal, red, grey and lighter shades look.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-12T04:15:25.867Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-12T04:15:25.867Z",
+    "updatedBy": "derek"
   }
 ]
