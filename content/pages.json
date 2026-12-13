@@ -14,5 +14,37 @@
     "updatedBy": "derek",
     "createdAt": "2026-12-13T07:03:38.801Z",
     "createdBy": "derek"
+  },
+  {
+    "id": "pg-2",
+    "path": "/index",
+    "type": "page",
+    "title": "Sydney Tile Roof Painting | Tile Roof Restoration Experts",
+    "seoTitle": "Sydney Tile Roof Painting | Tile Roof Restoration Experts",
+    "seoDescription": "Tile roof painting and restoration across Sydney for concrete and terracotta roofs. Licensed and insured team. Book a free roof inspection and quote today.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-13T07:04:08.843Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-13T07:04:08.843Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-3",
+    "path": "/which-roof-tile-colours-reflect-heat-the-best",
+    "type": "page",
+    "title": "Roof Colours That Reflect Heat | Cooler Sydney Homes",
+    "seoTitle": "Roof Colours That Reflect Heat | Cooler Sydney Homes",
+    "seoDescription": "Which roof colours reflect the most heat, how solar reflectance is measured and light colours that still suit Sydney homes.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-13T07:04:08.843Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-12-13T07:04:08.843Z",
+    "updatedBy": "derek"
   }
 ]
