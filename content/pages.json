@@ -1,22 +1,5 @@
 [
   {
-    "id": "pg-1",
-    "path": "/home",
-    "type": "page",
-    "title": "Home",
-    "seoTitle": "Sydney Tile Roof Painting | Tile Roof Restoration Experts",
-    "seoDescription": "Tile roof painting and restoration across Sydney for concrete and terracotta roofs. Licensed and insured team. Book a free roof inspection and quote today.",
-    "layout": "mockup",
-    "headerPartId": "header-2",
-    "footerPartId": "footer-2",
-    "status": "deleted",
-    "updatedAt": "2026-12-13T07:04:18.308Z",
-    "updatedBy": "derek",
-    "createdAt": "2026-12-13T07:03:38.801Z",
-    "createdBy": "derek",
-    "isHome": false
-  },
-  {
     "id": "pg-2",
     "path": "/",
     "type": "page",
