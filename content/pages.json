@@ -2643,7 +2643,7 @@
   },
   {
     "id": "pg-167",
-    "path": "/roof-colour-visualiser-2",
+    "path": "/roof-colour-visualiser",
     "type": "page",
     "title": "Roof Colour Visualiser | Try Paint Colours on Real Roofs",
     "seoTitle": "Roof Colour Visualiser | Try Paint Colours on Real Roofs",
@@ -2651,10 +2651,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-13T10:55:04.606Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-13T10:55:04.606Z",
+    "updatedAt": "2026-12-13T10:55:34.567Z",
     "updatedBy": "derek"
   }
 ]
