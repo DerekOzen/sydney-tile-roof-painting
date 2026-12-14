@@ -1,0 +1,14 @@
+[
+  {
+    "id": "js-mxmoofpm-xiolc",
+    "name": "Add Email field to all enquiry forms",
+    "enabled": true,
+    "type": "inline",
+    "code": "/* Sydney Tile Roof Painting: add a required Email field to every enquiry form.\n   Inserts it straight after the Name and Phone row. Safe to run more than once. */\n(function () {\n  function addEmail(form) {\n    if (form.querySelector('input[type=\"email\"], input[name=\"email\"]')) return;\n    var phone = form.querySelector('input[name=\"phone\"]');\n    if (!phone) return;\n    var label = document.createElement('label');\n    label.className = 'fld fld-email';\n    var span = document.createElement('span');\n    span.textContent = 'Email';\n    var input = document.createElement('input');\n    input.type = 'email';\n    input.name = 'email';\n    input.placeholder = 'you@example.com';\n    input.autocomplete = 'email';\n    input.required = true;\n    label.appendChild(span);\n    label.appendChild(input);\n    var phoneLabel = phone.closest('label') || phone;\n    var row = phoneLabel.parentElement;\n    var anchor = (row && row.classList && row.classList.contains('frow')) ? row : phoneLabel;\n    anchor.parentNode.insertBefore(label, anchor.nextSibling);\n  }\n  function run() {\n    var forms = document.querySelectorAll('form');\n    for (var i = 0; i < forms.length; i++) addEmail(forms[i]);\n  }\n  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();\n  new MutationObserver(function () { run(); }).observe(document.documentElement, { childList: true, subtree: true });\n})();",
+    "placement": "footer",
+    "scope": "all",
+    "pages": [],
+    "autoInject": true,
+    "updatedAt": "2026-12-14T02:59:11.155Z"
+  }
+]
