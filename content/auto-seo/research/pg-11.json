@@ -1549,7 +1549,10 @@
         "domain": "sydneyroofpainters.com.au",
         "note": "It has almost no content (20 words) but uses LocalBusiness schema with AggregateRating, Offer and Service, which shows how much schema helps here."
       }
-    ]
+    ],
+    "ket": {
+      "none": true
+    }
   },
   "aiUsd": 0.3956,
   "reportAt": "2026-12-21T08:29:37.566Z",
