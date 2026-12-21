@@ -240,16 +240,216 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 71158,
-    "output": 34259,
+    "input": 76183,
+    "output": 36556,
     "cacheRead": 90480,
     "cacheWrite": 50736,
-    "calls": 8,
-    "usd": 1.2416
+    "calls": 9,
+    "usd": 1.3076
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://sydneytileroofpainting.com.au/#organization",
+        "name": "Sydney Tile Roof Painting",
+        "legalName": "Sydney Tile Roof Painting",
+        "url": "https://sydneytileroofpainting.com.au/",
+        "telephone": "+61 492 000 020",
+        "email": "info@sydneytileroofpainting.com.au",
+        "sameAs": [
+          "https://www.facebook.com/sydneytileroofpaintingandrestoration/",
+          "https://www.instagram.com/sydneytileroofpainting/",
+          "https://www.linkedin.com/company/97207862/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "RoofingContractor",
+        "@id": "https://sydneytileroofpainting.com.au/#localbusiness",
+        "name": "Sydney Tile Roof Painting",
+        "url": "https://sydneytileroofpainting.com.au/",
+        "description": "Tile roof restoration experts for Sydney concrete and terracotta roofs. Repairs before paint and photos of every fault.",
+        "telephone": "+61 492 000 020",
+        "email": "info@sydneytileroofpainting.com.au",
+        "priceRange": "$-$$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "14 Jersey Rd",
+          "addressLocality": "Strathfield",
+          "addressRegion": "NSW",
+          "postalCode": "2135",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.8808,
+          "longitude": 151.08308
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "18:00"
+          }
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "parentOrganization": {
+          "@id": "https://sydneytileroofpainting.com.au/#organization"
+        },
+        "sameAs": [
+          "https://www.facebook.com/sydneytileroofpaintingandrestoration/",
+          "https://www.instagram.com/sydneytileroofpainting/",
+          "https://www.linkedin.com/company/97207862/"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Roofing Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tile Roof Painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Roof Restoration"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ridge Re-Pointing"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Leak Detection"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Cracked Tile Replacement"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "High-Pressure Roof Cleaning"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Metal Roof Painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gutter Cleaning"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Valley Iron Repairs"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Whirlybird Installation"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://sydneytileroofpainting.com.au/#service-tile-roof-painting",
+        "name": "Tile Roof Painting and Restoration",
+        "serviceType": "Tile Roof Painting",
+        "description": "Clean, repair, re-point and recoat process for concrete and terracotta tile roofs: a high-pressure clean, replacement of cracked tiles, re-bedding and re-pointing of the ridge capping, a primer sealer and two membrane topcoats in the colour you choose.",
+        "url": "https://sydneytileroofpainting.com.au/",
+        "provider": {
+          "@id": "https://sydneytileroofpainting.com.au/#localbusiness"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "AUD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 999,
+            "priceCurrency": "AUD"
+          },
+          "description": "Roof painting from $999 for tile and metal roofs. Terms and conditions apply."
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://sydneytileroofpainting.com.au/#service-leak-detection",
+        "name": "Roof Leak Detection",
+        "serviceType": "Roof Leak Detection",
+        "description": "Roof leak detection anywhere in Sydney. Source traced on the roof, photos of the leak source and a written repair quote with no obligation.",
+        "url": "https://sydneytileroofpainting.com.au/",
+        "provider": {
+          "@id": "https://sydneytileroofpainting.com.au/#localbusiness"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "AUD",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 98,
+            "priceCurrency": "AUD"
+          }
+        }
+      }
+    ],
+    "types": [
+      "Organization",
+      "RoofingContractor",
+      "Service",
+      "Service"
+    ]
   },
   "owns": "tile roof restoration experts"
 }
