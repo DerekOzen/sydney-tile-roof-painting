@@ -5,14 +5,16 @@
       "startedAt": "2026-12-21T22:10:49.589Z",
       "by": "derek",
       "total": 164,
-      "done": 0,
-      "audited": 0,
+      "done": 5,
+      "audited": 5,
       "skipped": 0,
       "errors": 0,
-      "status": "running",
-      "updatedAt": "2026-12-21T22:10:49.589Z",
+      "status": "cancelled",
+      "updatedAt": "2026-12-21T22:13:49.987Z",
       "resumes": 0,
-      "brainVersion": "v4.29"
+      "brainVersion": "v4.29",
+      "avgScore": 67,
+      "finishedAt": "2026-12-21T22:13:49.987Z"
     }
   ]
 }
