@@ -1,0 +1,1635 @@
+{
+  "pageId": "pg-6",
+  "path": "/our-services/asbestos-roof-removal",
+  "keyword": "asbestos roof removal sydney",
+  "createdAt": "2026-12-21T22:30:53.288Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585727",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofingcorp.net.au/services/asbestos-roof-removal-sydney",
+      "domain": "roofingcorp.net.au",
+      "title": "Asbestos Roof Replacement Sydney | Coordinated Removal",
+      "position": 1
+    },
+    {
+      "url": "https://austoplineroofing.com.au/asbestos-roof-removal-sydney/",
+      "domain": "austoplineroofing.com.au",
+      "title": "Asbestos Roof Removal & Replacement Sydney",
+      "position": 2
+    },
+    {
+      "url": "https://whatsthedamage.com.au/roofing-cost-sydney/asbestos-roof-removal/",
+      "domain": "whatsthedamage.com.au",
+      "title": "Asbestos roof removal cost in Sydney - What's The Damage?",
+      "position": 4
+    },
+    {
+      "url": "https://www.wascosolutions.com.au/service/asbestos-roof-removal-sydney/",
+      "domain": "wascosolutions.com.au",
+      "title": "Asbestos Roof Removal Sydney | Licensed & EPA-Compliant",
+      "position": 5
+    },
+    {
+      "url": "https://lidoran.com.au/commercial-re-roofing-and-asbestos-roof-removal-services-in-sydney/",
+      "domain": "lidoran.com.au",
+      "title": "Commercial Re-Roofing and Asbestos Roof Removal ...",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "asbestos removal cost",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "cost of asbestos removal",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal sydney",
+      "volume": 590,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "free asbestos removal nsw",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal free",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos roof removal",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove asbestos roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing asbestos removal",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removing asbestos roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "asbestos sydney",
+      "volume": 140,
+      "difficulty": 15,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal cost per m2",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal cost melbourne",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings asbestos removal price",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal cost nsw",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "cost of asbestos removal nsw",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal sydney cost",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos roof replacement",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replacing an asbestos roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "asbestos removal wagga",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal cost qld",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos roof removal sydney",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "asbestos removal cost australia",
+      "volume": 20,
+      "difficulty": 17,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "government asbestos removal grants nsw",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos sydney locations",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos removal cost forum",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos roof removal sydney cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "free asbestos roof removal sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos roof removal sydney reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "asbestos roof removal sydney price",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best asbestos roof removal sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheapest asbestos removal sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best asbestos removal sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings asbestos removal price near sydney nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0524,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585727",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:35:55.782Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofingcorp.net.au/services/asbestos-roof-removal-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Asbestos Roof Replacement Sydney | Coordinated Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://austoplineroofing.com.au/asbestos-roof-removal-sydney/",
+        "domain": "austoplineroofing.com.au",
+        "title": "Asbestos Roof Removal & Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.asbestos.nsw.gov.au/who-to-contact/find-a-licensed-asbestos-removalist",
+        "domain": "asbestos.nsw.gov.au",
+        "title": "Find a licensed asbestos removalist",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://whatsthedamage.com.au/roofing-cost-sydney/asbestos-roof-removal/",
+        "domain": "whatsthedamage.com.au",
+        "title": "Asbestos roof removal cost in Sydney - What's The Damage?",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.wascosolutions.com.au/service/asbestos-roof-removal-sydney/",
+        "domain": "wascosolutions.com.au",
+        "title": "Asbestos Roof Removal Sydney | Licensed & EPA-Compliant",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://lidoran.com.au/commercial-re-roofing-and-asbestos-roof-removal-services-in-sydney/",
+        "domain": "lidoran.com.au",
+        "title": "Commercial Re-Roofing and Asbestos Roof Removal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.sydneyasbestosremoval.com.au/",
+        "domain": "sydneyasbestosremoval.com.au",
+        "title": "Sydney Asbestos Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.facebook.com/fb-answers/asbestos-roof-removal-sydney/",
+        "domain": "facebook.com",
+        "title": "Asbestos Roof Removal Sydney: Costs, Licensed ...",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://thestripoutkingsasbestosremoval.com.au/",
+        "domain": "thestripoutkingsasbestosremoval.com.au",
+        "title": "The Stripout Kings Asbestos Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.ajdemolition.com.au/",
+        "domain": "ajdemolition.com.au",
+        "title": "Asbestos Removal & Demolition Sydney | AJ Demolition",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-2084/asbestos-removal?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "30 Best Local Asbestos Removal in Sydney, NSW 2084",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.sutherlandshireroofing.com.au/asbestos-roof-removal.html",
+        "domain": "sutherlandshireroofing.com.au",
+        "title": "Asbestos removal Sydney, cost",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://asbestosremovalsydneywide.com.au/",
+        "domain": "asbestosremovalsydneywide.com.au",
+        "title": "Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.hazardousremoval.com.au/service/asbestos-roof-removal-sydney/",
+        "domain": "hazardousremoval.com.au",
+        "title": "Asbestos Roof Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://allsaferoofing.com.au/remove-asbestos-from-roof/",
+        "domain": "allsaferoofing.com.au",
+        "title": "Asbestos Roof Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://bennysasbestosremoval.com.au/",
+        "domain": "bennysasbestosremoval.com.au",
+        "title": "Bennys Asbestos Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.asbestosawaysydney.com.au/",
+        "domain": "asbestosawaysydney.com.au",
+        "title": "Asbestos Away | Asbestos removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://jgroupindustries.com.au/asbestos-removal/",
+        "domain": "jgroupindustries.com.au",
+        "title": "Asbestos Removal Sydney | Licensed Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://sydneyroofingcontractors.com.au/asbestos-roofing-removal-sydney/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Asbestos Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://sydneyroofingcontractors.com.au/asbestos-roofing-removal-sydney/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Asbestos Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://hazwreck.com.au/asbestos-roof-removal-sydney/",
+        "domain": "hazwreck.com.au",
+        "title": "Asbestos Roof Removal, Sydney — Licensed Class B",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://1stchoiceasbestosremoval.com.au/ResidentialAsbestos",
+        "domain": "1stchoiceasbestosremoval.com.au",
+        "title": "Residential Asbestos Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.hazmatremoval.com.au/services/asbestos-roof-removal",
+        "domain": "hazmatremoval.com.au",
+        "title": "Asbestos Roof Removal Sydney & NSW | Hazmat Detection ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://rooftilerssydney.com.au/our_services/asbestos-roof-removal-sydney/",
+        "domain": "rooftilerssydney.com.au",
+        "title": "Asbestos Roof Removal Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://fbdemolition.com.au/asbestos-removal/",
+        "domain": "fbdemolition.com.au",
+        "title": "FB Demolition & Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.asbestosremovalsydney.com.au/asbestos-roof-removal.html",
+        "domain": "asbestosremovalsydney.com.au",
+        "title": "Asbestos Roof Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://missiondemolition.au/best-roof-asbestos-removal-sydney-2026/",
+        "domain": "missiondemolition.au",
+        "title": "Best Roof Asbestos Removal Sydney 2026 | Expert",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.thequoteyard.com.au/services/asbestos-roof-removal-nsw",
+        "domain": "thequoteyard.com.au",
+        "title": "Asbestos Roof Removal Services NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://sydneyroofsrepair.com.au/services/asbestos-roof-removal-and-replacement/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Asbestos Roof Removal & Replacement Sydney | Fibro Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://asbestosremovalsydneynsw.com/services/asbestos-roof-removal",
+        "domain": "asbestosremovalsydneynsw.com",
+        "title": "Super Six Roof Replacement - Asbestos Roof Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://lidoran.com.au/roofing/asbestos-roofing-removal/",
+        "domain": "lidoran.com.au",
+        "title": "Roof Asbestos Removal, Repairs & Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.ajdemolition.com.au/garage-asbestos-removal-sydney",
+        "domain": "ajdemolition.com.au",
+        "title": "Garage Asbestos Removal Sydney | AJ Demolition",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.democorp.com.au/asbestos-removal/",
+        "domain": "democorp.com.au",
+        "title": "Asbestos Removal Contractors in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.elementmetalroofing.com.au/sydney/asbestos-roof-replacement",
+        "domain": "elementmetalroofing.com.au",
+        "title": "Sydney Asbestos Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.allroofingservices.com.au/commercial-industrial-roofing/asbestos-removal/",
+        "domain": "allroofingservices.com.au",
+        "title": "Commercial & Industrial Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://maxdemolitions.com.au/services/asbestos-services/",
+        "domain": "maxdemolitions.com.au",
+        "title": "Asbestos Removal Sydney: Testing, Removal and Clearance",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.wascosolutions.com.au/asbestos-removal-sydney/",
+        "domain": "wascosolutions.com.au",
+        "title": "Asbestos Removal Sydney | Licensed, Insured, Local",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.superdemolition.com.au/services/asbestos-removal/",
+        "domain": "superdemolition.com.au",
+        "title": "Asbestos Removal Sydney | Licensed Removal and Disposal",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://asbestosremovalistsydney.com.au/",
+        "domain": "asbestosremovalistsydney.com.au",
+        "title": "Asbestos Removalist Sydney | Free Licensed Removal Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.myasbestosremoval.com.au/asbestos-removal/roof-removal/",
+        "domain": "myasbestosremoval.com.au",
+        "title": "Roof Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://asbestosremovalsydneywide.com.au/asbestos-removal-2/roofing/",
+        "domain": "asbestosremovalsydneywide.com.au",
+        "title": "Asbestos Roofing Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://allsaferoofing.com.au/asbestos-roof-removal-sydney/",
+        "domain": "allsaferoofing.com.au",
+        "title": "Asbestos Roof Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-2017/asbestos-removal",
+        "domain": "yellowpages.com.au",
+        "title": "30 Best Local Asbestos Removal in Sydney, NSW 2017",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://anesti.com.au/asbestos-removal/",
+        "domain": "anesti.com.au",
+        "title": "Asbestos Removal Sydney - ANESTI",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://alertforce.com.au/what-you-need-to-know-about-asbestos-decontamination-video-5/",
+        "domain": "alertforce.com.au",
+        "title": "What you need to know about Asbestos Decontamination",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://puremetalroofing.com.au/asbestos-roof-removal/",
+        "domain": "puremetalroofing.com.au",
+        "title": "Asbestos Roof Removal Sydney | Licensed, Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://activedemolition.com.au/asbestos-removal-sydney",
+        "domain": "activedemolition.com.au",
+        "title": "Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://commercialroofers.net.au/services/asbestos-roof-replacement-sydney/",
+        "domain": "commercialroofers.net.au",
+        "title": "Asbestos Roof Replacement Sydney - Commercial Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://pacificbuildingservices.com.au/asbestos-removal-sydney/",
+        "domain": "pacificbuildingservices.com.au",
+        "title": "Licensed Asbestos Removal Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/1us7agf/is_this_safe_presumed_roofing_removal_very_old/",
+        "domain": "reddit.com",
+        "title": "Is this safe presumed roofing removal? Very old neighbour ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.asbestos.nsw.gov.au/removal-and-disposal/how-to-safely-remove-asbestos/decontamination-after-asbestos-removal",
+        "domain": "asbestos.nsw.gov.au",
+        "title": "Decontamination after asbestos removal",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://chomp.com.au/services/asbestos-roof-removal/",
+        "domain": "chomp.com.au",
+        "title": "Chomp's Expert Asbestos Roof Removal in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.youtube.com/watch?v=HK0QRi-_elc",
+        "domain": "youtube.com",
+        "title": "Asbestos Walls and Eaves Removal",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://demolish-it.com.au/services/asbestos-removal",
+        "domain": "demolish-it.com.au",
+        "title": "Licensed Asbestos Removal Sydney NSW - Demolish It",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.aboveandbelowasbestosremoval.com/locations/asbestos-removal-sydney/",
+        "domain": "aboveandbelowasbestosremoval.com",
+        "title": "Asbestos Removal in Sydney | Above & Below",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.sydneycityasbestos.com/",
+        "domain": "sydneycityasbestos.com",
+        "title": "Sydney City Asbestos: Trusted Asbestos Removal Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://hazwreck.com.au/asbestos-removal-bondi/",
+        "domain": "hazwreck.com.au",
+        "title": "Asbestos Removal in Bondi — Licensed Class B",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.mrasbestos.info/services/residential-asbestos-removal",
+        "domain": "mrasbestos.info",
+        "title": "Residential Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.service.com.au/find/asbestos-removal/sydney-nsw",
+        "domain": "service.com.au",
+        "title": "Asbestos Removal in Sydney, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://razorcivil.com.au/asbestos-roof-removal-sydney/",
+        "domain": "razorcivil.com.au",
+        "title": "Asbestos Roof Removal Sydney | Licensed | Razor Civil",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://vertecroofing.com.au/services/asbestos-roof-removal-sydney/",
+        "domain": "vertecroofing.com.au",
+        "title": "Asbestos Roof Removal Sydney | Removal & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://sydneyroofingcontractors.com.au/blog/asbestos-roof-replacement-in-sydney-safe-removal-costs-and-modern-roofing-options/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Asbestos Roof Replacement Sydney: Costs & Safe Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://roofingsydney.wixsite.com/sydney-roofing/post/finding-the-right-asbestos-roof-removal-company-near-you",
+        "domain": "roofingsydney.wixsite.com",
+        "title": "Finding the Right Asbestos Roof Removal Company Near ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.facebook.com/NSWSafeWork/videos/asbestos-can-still-be-found-in-thousands-of-homes-buildings-and-workplaces-acros/982482034548032/",
+        "domain": "facebook.com",
+        "title": "Asbestos can still be found in thousands of homes, buildings ...",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://missiondemolition.au/asbestos-removal-sydney/",
+        "domain": "missiondemolition.au",
+        "title": "Asbestos Removal Sydney | Trusted Licensed Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://gabraelhousedemolition.com.au/services/asbestos-removal-sydney",
+        "domain": "gabraelhousedemolition.com.au",
+        "title": "Asbestos removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://thestripoutkingsasbestosremoval.com.au/our-services/asbestos-roofing-removal/",
+        "domain": "thestripoutkingsasbestosremoval.com.au",
+        "title": "Asbestos Roofing Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.asbestosremovalsydney.com.au/",
+        "domain": "asbestosremovalsydney.com.au",
+        "title": "Asbestos Removal Sydney | Experts in Commercial and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.youtube.com/watch?v=XkFNlL2TTkk",
+        "domain": "youtube.com",
+        "title": "Free asbestos disposal trial launched in Sydney | 7NEWS",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://licensedasbestosremovalist.com.au/",
+        "domain": "licensedasbestosremovalist.com.au",
+        "title": "Licensed Asbestos Removalist | Asbestos Removal Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.sydneyasbestosremoval.com.au/removal.html",
+        "domain": "sydneyasbestosremoval.com.au",
+        "title": "Sydney Asbestos Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://beasbestosremoval.com.au/",
+        "domain": "beasbestosremoval.com.au",
+        "title": "Asbestos Removal Sydney | Licensed Experts | BreathEasy",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.facebook.com/9NewsSydney/posts/nsw-households-will-have-two-years-to-have-asbestos-waste-picked-up-and-disposed/1434703072039745/",
+        "domain": "facebook.com",
+        "title": "NSW households will have two years to have asbestos waste ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-2000-nsw-2000-nsw-2000-nsw-2000-nsw-2000-nsw-2000-nsw-2000-nsw-2000-nsw-2000-nsw-2000/asbestos-removal",
+        "domain": "yellowpages.com.au",
+        "title": "Asbestos Removal in Sydney Nsw 2000 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://sydneyasbestos.com/",
+        "domain": "sydneyasbestos.com",
+        "title": "Sydney Asbestos: Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.wascosolutions.com.au/suburb/sydney/",
+        "domain": "wascosolutions.com.au",
+        "title": "Asbestos Removal & Demolition Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=9NOptBIvyP0",
+        "domain": "youtube.com",
+        "title": "How to Remove Asbestos. Owner Builder Series. Episode 5.",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.sydneydemo.com.au/asbestos-removal/",
+        "domain": "sydneydemo.com.au",
+        "title": "Asbestos Removal Sydney | Licensed & Safe Removal Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://allsaferoofing.com.au/asbestos-roof-sydney/",
+        "domain": "allsaferoofing.com.au",
+        "title": "Asbestos Roof Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://proasbestosclear.com.au/asbestos-roofing-removal-sydney/",
+        "domain": "proasbestosclear.com.au",
+        "title": "Asbestos Roofing Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://chomp.com.au/services/friable-asbestos-removal/",
+        "domain": "chomp.com.au",
+        "title": "Friable Asbestos Removal In Sydney | Licensed Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.facebook.com/9NewsSydney/videos/nsw-households-will-have-two-years-to-have-asbestos-waste-picked-up-and-disposed/26153126631052618/",
+        "domain": "facebook.com",
+        "title": "NSW households will have two years to have asbestos waste ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://sydneytileroofpainting.com.au/our-services/asbestos-roof-removal/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Asbestos Roof Removal and Replacement in Sydney",
+        "kind": "own"
+      },
+      {
+        "position": 87,
+        "url": "https://roofxpro.com.au/articles/asbestos-roof-replacement-sydney-guide/",
+        "domain": "roofxpro.com.au",
+        "title": "Asbestos Roof Replacement Sydney: Steps, Costs, Licences",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sydneyroofingcontractors.com.au/blog/understanding-asbestos-removal-the-big-picture-in-brief/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Asbestos Removal Guide Sydney | Safe & Effective Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://licensedasbestosremovalist.com.au/asbestos_removal_sydney/",
+        "domain": "licensedasbestosremovalist.com.au",
+        "title": "Asbestos Removal Sydney | Licensed Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://roofingsydney.wixsite.com/sydney-roofing/post/safe-and-reliable-asbestos-roof-removal-solutions-across-sydney",
+        "domain": "roofingsydney.wixsite.com",
+        "title": "Safe and Reliable Asbestos Roof Removal Solutions ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.yellowpages.com.au/sydney-south-western-suburbs-nsw-1405/asbestos-removal",
+        "domain": "yellowpages.com.au",
+        "title": "Asbestos Removal in Sydney South Western Suburbs ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=1rd1xB3J42E",
+        "domain": "youtube.com",
+        "title": "Removing an Asbestos Roof is More Complicated Than You ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://sydneyasbestosremovers.com.au/asbestos-removal-sydney/",
+        "domain": "sydneyasbestosremovers.com.au",
+        "title": "Asbestos Removal Sydney | Bonded and Friable, End to End",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.facebook.com/abcnews.au/videos/asbestos-has-been-found-across-at-least-22-sydney-sites-with-fears-the-issue-cou/1115332022827779/",
+        "domain": "facebook.com",
+        "title": "Asbestos has been found across at least 22 Sydney sites, with ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.instagram.com/p/DhFP5G0HRGD/",
+        "domain": "instagram.com",
+        "title": "Another roof brought back to life! A fresh roof clean makes ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.sydneycityasbestos.com/service/asbestos-removal-sydney/",
+        "domain": "sydneycityasbestos.com",
+        "title": "Asbestos Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=660rIFo01GY",
+        "domain": "youtube.com",
+        "title": "Asbestos Roof Removal & Roof Replacement Video",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://sydneydemolitiongroup.com.au/what-we-demolish/asbestos/",
+        "domain": "sydneydemolitiongroup.com.au",
+        "title": "Asbestos-Aware Demolition Sydney | Licensed Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://proasbestosclear.com.au/how-much-does-asbestos-roof-removal-cost-in-sydney/",
+        "domain": "proasbestosclear.com.au",
+        "title": "How Much Does Asbestos Roof Removal Cost in Sydney?",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.facebook.com/9News/videos/nsw-households-will-have-two-years-to-have-asbestos-waste-picked-up-and-disposed/1688375382434137/",
+        "domain": "facebook.com",
+        "title": "NSW households will have two years to have asbestos waste ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 86
+  },
+  "chosen": [
+    "https://roofingcorp.net.au/services/asbestos-roof-removal-sydney",
+    "https://austoplineroofing.com.au/asbestos-roof-removal-sydney/",
+    "https://whatsthedamage.com.au/roofing-cost-sydney/asbestos-roof-removal/",
+    "https://www.wascosolutions.com.au/service/asbestos-roof-removal-sydney/",
+    "https://lidoran.com.au/commercial-re-roofing-and-asbestos-roof-removal-services-in-sydney/"
+  ],
+  "chosenAt": "2026-12-21T22:35:56.162Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/asbestos-roof-removal",
+    "ok": true,
+    "title": "Asbestos Roof Removal Sydney | Licensed Removal and Re-Roof",
+    "meta": "Asbestos roof removal and replacement in Sydney by licensed removalists, with safe disposal and a new roof in tile or Colorbond. Book an assessment.",
+    "h1": "Asbestos Roof Removal and Replacement in Sydney",
+    "headings": [
+      "H1: Asbestos Roof Removal and Replacement in Sydney",
+      "H2: Is Your Roof Asbestos?",
+      "H3: Testing",
+      "H2: Why Asbestos Roofs Should Not Be Pressure Cleaned or Painted",
+      "H2: Licensed Removal Process",
+      "H3: Removal and Disposal",
+      "H3: Clearance Certificate",
+      "H2: Replacing the Roof After Removal",
+      "H2: Asbestos Roof Removal Costs",
+      "H2: Asbestos Roof FAQs",
+      "H3: How do I know if my roof is asbestos?",
+      "H3: Can I clean or paint my asbestos roof instead?",
+      "H3: Who is allowed to remove an asbestos roof?",
+      "H3: What warranty comes with asbestos roof removal?",
+      "H3: Which parts of Sydney do you cover for asbestos roof removal?",
+      "H3: What maintenance keeps the roof right after asbestos roof removal?"
+    ],
+    "words": 737,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://roofingcorp.net.au/services/asbestos-roof-removal-sydney",
+      "ok": true,
+      "title": "Asbestos Roof Replacement Sydney | Coordinated Removal | RoofingCorp",
+      "meta": "Old fibro or asbestos roof? We coordinate licensed asbestos removal and disposal, then fit your new Colorbond roof. Free inspection and one written quote.",
+      "h1": "Asbestos Roof Removal Sydney",
+      "headings": [
+        "H1: Asbestos Roof Removal Sydney",
+        "H3: Licensed removal, coordinated with the new roof",
+        "H2: Important: never disturb asbestos yourself",
+        "H2: Could your roof contain asbestos?",
+        "H2: Repair it, or have it removed?",
+        "H3: Repaired and painted.",
+        "H3: Licensed removal, then a new roof.",
+        "H2: How an asbestos roof is replaced",
+        "H3: A free inspection, then a quote",
+        "H3: Licensed removalists take the old roof away",
+        "H3: We fit your new Colorbond roof",
+        "H2: What customers say about RoofingCorp",
+        "H2: What an asbestos roof replacement costs",
+        "H3: Priced in your written quote",
+        "H2: Asbestos roof removal questions",
+        "H2: Asbestos roof removal across five parts of Sydney",
+        "H3: Based in Ermington",
+        "H2: Get an asbestos roof replacement quote",
+        "H3: Get a free quote"
+      ],
+      "words": 1504,
+      "faqs": 10,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://austoplineroofing.com.au/asbestos-roof-removal-sydney/",
+      "ok": true,
+      "title": "Asbestos Roof Removal & Replacement Sydney",
+      "meta": "Licensed asbestos roof removal &amp; replacement in Sydney. Safe, compliant disposal and new metal or Colorbond roofing. Free, no-obligation quote.",
+      "h1": "Asbestos Roof Removal in Sydney",
+      "headings": [
+        "H1: Asbestos Roof Removal in Sydney",
+        "H6: Our licensed team handles complete asbestos roof replacement in Sydney safely and efficiently. From inspection to di",
+        "H2: Is Your Old Asbestos Roof Trying To Tell You Something?",
+        "H2: Safe Asbestos Roof Removal Process Sydney",
+        "H3: Site Assessment & Quote",
+        "H3: Safe Asbestos Removal & Disposal",
+        "H3: New Roof Installation",
+        "H3: Final Inspection & Clean-up",
+        "H2: Common Asbestos Roof Problems We Fix",
+        "H3: Cracked or Crumbling Sheets",
+        "H3: Persistent Leaks",
+        "H3: Storm Damage",
+        "H3: Restoration & Sealing",
+        "H3: Gutter Issues",
+        "H3: Emergency Asbestos Roof Restoration in Sydney- Available 24/7",
+        "H2: Benefits of Hiring a Professional",
+        "H3: Complete Service",
+        "H3: Quality Results",
+        "H3: Proper Disposal",
+        "H3: Modern Upgrades",
+        "H3: Asbestos Roof Replacement and New Roof Installation Services in Sydney",
+        "H3: Why Choose Us",
+        "H3: Expert Team",
+        "H3: Fair Prices",
+        "H3: Licensed & Insured",
+        "H3: You Come First",
+        "H3: Quality Guaranteed",
+        "H3: Our Roofing Service Areas Across Sydney",
+        "H2: Don't Wait for Leaks",
+        "H3: FAQ's"
+      ],
+      "words": 1431,
+      "faqs": 7,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Service",
+        "Offer",
+        "SpeakableSpecification",
+        "FAQPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://whatsthedamage.com.au/roofing-cost-sydney/asbestos-roof-removal/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.wascosolutions.com.au/service/asbestos-roof-removal-sydney/",
+      "ok": true,
+      "title": "Asbestos Roof Removal Sydney | Ready for Your New Roof",
+      "meta": "Licensed asbestos roof removal across Sydney. Sheets lowered whole, wrapped and taken to an EPA facility, timed around your roofer. Call 0451 028 404.",
+      "h1": "Asbestos Roof Removal in Sydney",
+      "headings": [
+        "H1: Asbestos Roof Removal in Sydney",
+        "H2: Getting an asbestos roof off safely",
+        "H2: Asbestos roofing we remove",
+        "H2: Replacing an asbestos roof",
+        "H2: Recent roof jobs",
+        "H2: What affects the price of asbestos roof removal?",
+        "H2: How an asbestos roof job runs",
+        "H2: Sydney suburbs we cover",
+        "H2: Get a Free Asbestos Roof Removal Quote",
+        "H2: Asbestos roof removal: common questions",
+        "H5: Can I remove an asbestos roof myself?",
+        "H5: Who puts the new roof on?",
+        "H5: Can you take the roof off a garage or shed and leave the rest?",
+        "H5: What about the eaves?",
+        "H5: How much does asbestos roof removal cost?"
+      ],
+      "words": 1025,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "SearchAction",
+        "Person",
+        "PropertyValue",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "AdministrativeArea",
+        "City",
+        "Place",
+        "OfferCatalog"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://lidoran.com.au/commercial-re-roofing-and-asbestos-roof-removal-services-in-sydney/",
+      "ok": true,
+      "title": "Commercial Re-Roofing and Asbestos Roof Removal Services in Sydney - Lidoran Group",
+      "meta": "",
+      "h1": "Commercial Re-Roofing and Asbestos Roof Removal Services in Sydney",
+      "headings": [
+        "H1: Commercial Re-Roofing and Asbestos Roof Removal Services in Sydney",
+        "H3: Why Commercial Re-Roofing Matters",
+        "H3: Key Benefits of Commercial Re-Roofing:",
+        "H2: The Importance of Asbestos Roof Removal",
+        "H2: Businesses That Commonly Require Re-Roofing & Asbestos Removal",
+        "H2: Lidoran Roofing: Four Decades of Excellence",
+        "H2: Tips for Commercial Re-Roofing Projects",
+        "H2: FAQs: Commercial Re-Roofing & Asbestos Roof Removal",
+        "H2: Partner With the Commercial Roofing Experts",
+        "H3: More news",
+        "H4: Reroofing Commercial &#038; Industrial Buildings in NSW",
+        "H4: Lidoran Sponsors PCYC",
+        "H4: The Races",
+        "H4: Look what Lidoran has been up to&#8230;",
+        "H4: Merry Christmas &#038; a Happy New Year",
+        "H4: Asbestos Disease Foundation of Australia Race Day"
+      ],
+      "words": 1076,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page covers the core asbestos roof removal journey (identification, testing, the NSW pressure cleaning ban, licensed removal, clearance and the new roof) but at 737 words it is roughly half the length of RoofingCorp (1,504) and Austopline (1,431), and it carries no schema at all. It is weakest on cost keywords (asbestos removal cost, 880 searches a month), on-page reviews, a suburbs list, a removal scenario set and the types of asbestos roofing removed, all of which ranking competitors cover.",
+    "scoreNow": 56,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 7 of the main topics (identification, testing, no pressure cleaning, removal and disposal, clearance certificate, new roof, cost factors) but has no problem scenarios like Austopline's 5, no types of asbestos roofing removed like Wasco (garage, shed, eaves) and no suburbs section, wh"
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "Asbestos roof removal is in the title, H1 and copy, but asbestos removal sydney (590) appears only as a close variant, and the cost terms (asbestos removal cost 880, cost of asbestos removal 880, asbestos removal cost per m2 140, asbestos removal cost nsw 90) are not in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 10 on RoofingCorp and 7 on Austopline, and it does not answer the DIY removal, partial removal (garage or shed) or cost questions that Wasco's 5 H5 questions cover."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 737 words the page is well below the competitor range of 1,025 to 1,504 words (average about 1,259)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clean H2/H3 tree with 6 numbered sections and a Colorbond vs tile block, but it has 0 semantic tables, and the cost factors and roof choice comparison are not built as real tables."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while competitors carry Service, FAQPage, BreadcrumbList, RoofingContractor and Organization (Austopline has 12 types, RoofingCorp 12)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and explains the SafeWork NSW Class A and B licence rules, but it has no review excerpts (RoofingCorp has a customer section), no licence details for the business and no experience statement (Lidoran leads on four decades)."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Identifying an asbestos roof",
+        "evidence": "H2: Is Your Roof Asbestos? (homes built or renovated before 1990, corrugated or profiled sheets)"
+      },
+      {
+        "topic": "Laboratory testing",
+        "evidence": "H3: Testing (a competent person takes a sample, a laboratory confirms)"
+      },
+      {
+        "topic": "NSW ban on pressure cleaning asbestos",
+        "evidence": "H2: Why Asbestos Roofs Should Not Be Pressure Cleaned or Painted"
+      },
+      {
+        "topic": "Licensed removal and disposal",
+        "evidence": "H3: Removal and Disposal (wetted, removed whole, wrapped, taken to a licensed facility)"
+      },
+      {
+        "topic": "Clearance certificate",
+        "evidence": "H3: Clearance Certificate (independent licensed assessor or competent person for bonded asbestos)"
+      },
+      {
+        "topic": "NSW licence classes",
+        "evidence": "FAQ: Who is allowed to remove an asbestos roof? (Class B or A over 10 square metres non-friable, Class A for friable)"
+      },
+      {
+        "topic": "New roof after removal",
+        "evidence": "H2: Replacing the Roof After Removal (battens, sarking, tile or metal, flashings, gutters)"
+      },
+      {
+        "topic": "Cost factors",
+        "evidence": "H2: Asbestos Roof Removal Costs (roof area, access, disposal, new roof choice, frame repairs, gutters and flashings)"
+      },
+      {
+        "topic": "Sydney coverage",
+        "evidence": "FAQ: Which parts of Sydney do you cover for asbestos roof removal?"
+      },
+      {
+        "topic": "Google rating",
+        "evidence": "5.0, See our 17 Google reviews"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Asbestos removal cost questions answered in copy",
+        "why": "The cost cluster is the biggest demand on the list (880 + 880 + 140 + 90 + 70) and Wasco and RoofingCorp both run a cost section with a direct answer, while our page names no cost keyword in its copy.",
+        "keywords": [
+          "asbestos removal cost",
+          "cost of asbestos removal",
+          "asbestos removal cost per m2",
+          "asbestos removal cost nsw",
+          "asbestos removal sydney cost"
+        ],
+        "volume": 880,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Asbestos removal Sydney head term in copy",
+        "why": "At 590 searches it is the highest volume commercial term, and every competitor H1 or title carries removal plus Sydney together.",
+        "keywords": [
+          "asbestos removal sydney",
+          "roofing asbestos removal"
+        ],
+        "volume": 590,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Page schema (Service, FAQPage, BreadcrumbList)",
+        "why": "Our page has 0 schema types. Austopline carries Service, FAQPage and BreadcrumbList, and RoofingCorp carries RoofingContractor and Service.",
+        "keywords": [
+          "asbestos roof removal sydney"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Problem scenarios: signs an asbestos roof needs removing",
+        "why": "Austopline has 5 H3 problem blocks (cracked sheets, leaks, storm damage, gutters) and RoofingCorp has a repair or remove section. Our page has no scenario set.",
+        "keywords": [
+          "remove asbestos roof",
+          "removing asbestos roofing"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Types of asbestos roofing removed, including partial jobs",
+        "why": "Wasco covers asbestos roofing types, garage and shed roofs and eaves, which match real buyer questions.",
+        "keywords": [
+          "asbestos roof removal",
+          "roofing asbestos removal"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How the job runs from assessment to new roof",
+        "why": "RoofingCorp, Austopline and Wasco all set out a step by step job sequence. Our page explains the steps but not the order or the hand-offs.",
+        "keywords": [
+          "removing asbestos roofing"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Can I remove an asbestos roof myself",
+        "why": "Wasco answers it as an FAQ and RoofingCorp has an H2 warning against disturbing asbestos yourself. It is a decision question we can answer from the NSW licence rules already on our page.",
+        "keywords": [
+          "remove asbestos roof"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Customer reviews on the page",
+        "why": "RoofingCorp has an H2 for customer reviews. Our page only links to its 17 Google reviews.",
+        "keywords": [
+          "asbestos roof removal sydney reviews",
+          "best asbestos roof removal sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sydney areas covered for asbestos roof removal",
+        "why": "RoofingCorp, Austopline and Wasco each have a dedicated areas or suburbs section. We only have one FAQ line.",
+        "keywords": [
+          "asbestos removal sydney"
+        ],
+        "volume": 590,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Free asbestos removal and government grants in NSW",
+        "why": "These terms have 320 and 20 searches. No competitor answers them, so this is an information gain opportunity, but only if the client supplies verified facts.",
+        "keywords": [
+          "free asbestos removal nsw",
+          "government asbestos removal grants nsw"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "low"
+      },
+      {
+        "topic": "Commercial and larger building asbestos roofs",
+        "why": "Lidoran ranks with a commercial focus. Whether we cover commercial asbestos roofs needs client confirmation.",
+        "keywords": [
+          "roofing asbestos removal"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "asbestos roof removal sydney",
+        "volume": 20,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, intro sentence"
+      },
+      {
+        "keyword": "asbestos removal sydney",
+        "volume": 590,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "intro paragraph and areas section"
+      },
+      {
+        "keyword": "asbestos roof removal",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, removal process section"
+      },
+      {
+        "keyword": "remove asbestos roof",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "problem scenarios section"
+      },
+      {
+        "keyword": "roofing asbestos removal",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "types of asbestos roofing section"
+      },
+      {
+        "keyword": "removing asbestos roofing",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "how the job runs section"
+      },
+      {
+        "keyword": "asbestos removal cost",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost section H2 and table"
+      },
+      {
+        "keyword": "cost of asbestos removal",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost section answer-first paragraph"
+      },
+      {
+        "keyword": "asbestos removal cost per m2",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost factors table, roof area row"
+      },
+      {
+        "keyword": "asbestos removal cost nsw",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost FAQ"
+      },
+      {
+        "keyword": "asbestos removal sydney cost",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost section"
+      },
+      {
+        "keyword": "free asbestos removal nsw",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ, only with client-verified facts"
+      },
+      {
+        "keyword": "government asbestos removal grants nsw",
+        "volume": 20,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ, only with client-verified facts"
+      },
+      {
+        "keyword": "asbestos roof removal sydney price",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost section"
+      },
+      {
+        "keyword": "best asbestos roof removal sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "reviews section"
+      }
+    ],
+    "recommended": {
+      "title": "Asbestos Roof Removal Sydney | Sydney Tile Roof Painting",
+      "meta": "Asbestos roof removal in Sydney by licensed removalists: testing, safe disposal, a clearance certificate and a new tile or Colorbond roof. Book an assessment.",
+      "h1": "Asbestos Roof Removal in Sydney, Then a New Roof"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Asbestos Roof Removal and Replacement in Sydney (intro)",
+        "what": "Open with a one-sentence answer-first line that names asbestos roof removal in Sydney and the core offer. Work asbestos removal Sydney naturally into the same paragraph."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Asbestos Roof Needs Removing",
+        "what": "Add at least 4 scenarios in the customer's words, such as cracked or brittle sheets, a leak under old fibro sheeting, storm damage and selling or renovating. Each scenario gets a 2 to 4 sentence answer and a next step, with no DIY instructions."
+      },
+      {
+        "action": "add",
+        "section": "Asbestos Roofing We Remove",
+        "what": "List the roof types the client confirms they handle, such as corrugated and profiled house roofs, garages, sheds and eaves, and say whether partial removal is possible. Confirm the list with the client first."
+      },
+      {
+        "action": "improve",
+        "section": "Asbestos Roof Removal Costs",
+        "what": "Rename the heading to a question such as How much does asbestos removal cost in Sydney?, open with a 40 to 60 word answer, and turn the 6 cost factors into a real table. Add indicative ranges, including per m2, only if the client supplies them, with a guide only, not a quote note."
+      },
+      {
+        "action": "add",
+        "section": "How an Asbestos Roof Job Runs",
+        "what": "Set out the order of work: assessment and test, written quote, licensed removal, clearance certificate, new roof. Name who does each step and use list markup."
+      },
+      {
+        "action": "improve",
+        "section": "Replacing the Roof After Removal",
+        "what": "Convert the Colorbond vs tile block into a semantic table. Mention the new roof briefly and link to /our-services/roof-replacement and /our-services/colorbond-roof-replacement rather than expanding replacement content here, and link cost questions on the new roof to /roof-replacement-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "What Sydney Homeowners Say",
+        "what": "Show real excerpts from the 17 Google reviews, preferably ones that mention asbestos or re-roof jobs, and link to /reviews. Add the 25 years in business and the licence details only once the client confirms the wording and number."
+      },
+      {
+        "action": "add",
+        "section": "Sydney Areas We Cover for Asbestos Roof Removal",
+        "what": "Expand the FAQ line into a short section naming the regions served (the Hills, the west, the Inner West, the north and the south) and link to the areas page."
+      },
+      {
+        "action": "improve",
+        "section": "Asbestos Roof FAQs",
+        "what": "Add FAQs for Can I remove an asbestos roof myself?, How much does asbestos removal cost in NSW? and Is there free asbestos removal or a government grant in NSW? (the last only with verified facts). Keep the painting answer short and link to /why-is-painting-an-asbestos-roof-dangerous."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service (areaServed Sydney, no street address), BreadcrumbList and FAQPage schema mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who is allowed to remove an asbestos roof in NSW?",
+        "a": "In NSW, removing more than 10 square metres of non-friable asbestos needs a Class B or Class A asbestos removal licence, and any amount of friable asbestos needs a Class A licence. SafeWork NSW sets the rules for who is licensed and how removal must be done."
+      },
+      {
+        "q": "Can I remove an asbestos roof myself?",
+        "a": "For most house roofs, no. Removing more than 10 square metres of non-friable asbestos in NSW needs a Class B or Class A licence. Old sheets can be brittle and break underfoot, so do not walk on the roof, and never use high pressure water or compressed air on it."
+      },
+      {
+        "q": "How much does asbestos roof removal cost in Sydney?",
+        "a": "Every job is different, so we quote in writing after an assessment. The price depends on the roof area, site access and roof pitch, licensed disposal charged by weight and volume, your choice of new tile or metal roof, any rotten battens or rafters, and gutters and flashings, which are usually replaced at the same time."
+      },
+      {
+        "q": "How do I know if my roof is asbestos?",
+        "a": "Many Sydney homes built or renovated before 1990 have asbestos cement roofing, often corrugated or profiled sheets. You cannot confirm it by looking. A competent person takes a small sample, seals the spot afterwards, and a laboratory confirms whether it contains asbestos."
+      },
+      {
+        "q": "What happens after the asbestos sheets are removed?",
+        "a": "The area is inspected and a clearance certificate is issued before the new roof goes on. For bonded asbestos this is done by a licensed assessor or competent person independent of the removalist. We then install battens and sarking where needed, followed by tile or metal sheeting, flashings and gutters."
+      },
+      {
+        "q": "Can an asbestos roof be pressure cleaned or painted instead of removed?",
+        "a": "No. Pressure cleaning blasts fibres off the surface and spreads them across your property and your neighbours'. In NSW it is against the law to use high pressure water or compressed air on asbestos roofs. Sanding, drilling and cutting also release fibres, which is why we do not clean or paint asbestos roofs."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "Doubles our depth at 1,504 words, has 10 FAQs, a customer reviews section, a repair or remove decision section, an areas section and RoofingContractor plus Service schema with a credential."
+      },
+      {
+        "domain": "austoplineroofing.com.au",
+        "note": "Has 5 problem scenarios (cracked sheets, leaks, storm damage, gutters), a 4 step process and Service, FAQPage and BreadcrumbList schema."
+      },
+      {
+        "domain": "wascosolutions.com.au",
+        "note": "Covers the types of asbestos roofing removed, partial removal of garage and shed roofs and eaves, recent jobs and a dedicated price factors section."
+      },
+      {
+        "domain": "lidoran.com.au",
+        "note": "Leads on experience (four decades) and covers commercial buildings that commonly need asbestos roof removal."
+      }
+    ]
+  },
+  "aiUsd": 0.2379,
+  "reportAt": "2026-12-21T22:37:24.609Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
