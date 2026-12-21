@@ -129,5 +129,103 @@
       }
     ],
     "lastAppliedAt": "2026-12-21T08:23:59.256Z"
+  },
+  "pg-11": {
+    "pageId": "pg-11",
+    "path": "/our-services/roof-painting-sydney",
+    "score": 72,
+    "summary": "A deep, well-structured roof painting money page with a real table, schema and answer-first overview, held back by an unset primary keyword, unverified free quote and inspection claims, sections and FAQs that overlap sibling pages, and keyword-stuffed sentences.",
+    "suggestedMeta": "Roof painting in Sydney for concrete, terracotta and Colorbond roofs. Repairs, high-pressure clean, primer and two membrane top coats, with a written warranty.",
+    "schemaRecommendation": "Keep Service (serviceType roof painting, areaServed Sydney) with provider referencing the RoofingContractor entity by @id, plus BreadcrumbList (Home > Our Services > Roof Painting) and FAQPage. Regenerate FAQPage mainEntity verbatim from the eight visible FAQs. If the licensed-and-insured and timing FAQs are moved or trimmed to resolve cannibalisation, update FAQPage to match. Include AggregateRating only if it comes from the verified Google Business Profile, and omit any free quote or free inspection wording from schema until the client confirms it.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page has no primary keyword set in the KET (thisPageOwns is not set), so ownership of \"roof painting sydney\" against the home page, /our-services and the roof-type pages is not formally declared.",
+        "fix": "Record \"roof painting sydney\" as this page's primary keyword in the KET and confirm no sibling page lists it as a primary or supporting term.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta, hero CTA, mid-page banner (\"Lock in a free roof inspection now\", \"Book My Free Inspection\") and FAQ \"Is the quote free?\" claim a free quote and free inspection that are not in the confirmed client facts, and /roof-inspection-cost-sydney frames inspections as possibly paid.",
+        "fix": "Treat free quote and free inspection as to verify with the client and, until confirmed, use wording such as \"written quote\" or \"book an inspection\" across meta, CTAs, FAQ and schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 \"Roof Painting vs Roof Restoration vs Replacement\" covers the topic owned by /roof-restoration-vs-replacement-sydney (\"restoration vs replacement\").",
+        "fix": "Keep this as a short roof-painting decision table and add a contextual link to /roof-restoration-vs-replacement-sydney for the full restoration versus replacement comparison.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"How long does it take to paint a roof?\" overlaps /the-best-roof-paints-for-sydneys-climate-what-actually-lasts-in-australian-conditions (\"best paint for roofs\").",
+        "fix": "Keep the answer short and focused on job duration for this service, and link to the best roof paints guide for product and durability detail.",
+        "rule": "M32"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"What is the best time of year to paint a roof in Sydney?\" overlaps the best-roof-paints guide that owns \"best paint for roofs\".",
+        "fix": "Trim it to a brief scheduling answer for booking this service, or move the climate detail to the guide and link to it from here.",
+        "rule": "M32"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"Are your roofers licensed and insured for roof painting?\" is also answered on /metal-roof-painting, so the same question has two homes.",
+        "fix": "Keep the main answer on this roof painting page and reword or remove the duplicate on /metal-roof-painting so it links here.",
+        "rule": "M32"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 \"How Much Roof Painting Costs in Sydney\" is a full section on a topic owned by /roof-painting-cost-sydney.",
+        "fix": "Reduce it to a short cost-factors summary with a \"guide only, not a quote\" note and link to /roof-painting-cost-sydney with a descriptive in-sentence anchor.",
+        "rule": "M12"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sentences such as \"Our roof painting services are for residential roof painting on Sydney homes... House roof painting with us\" and \"roof respray... Roof spraying... roof spray painting\" exist mainly to hold keyword variants.",
+        "fix": "Rewrite these into natural sentences about who the service suits and the spray method, keeping at most one keyword variant per sentence.",
+        "rule": "M27"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Several paragraphs are link runs of blog titles (\"Still deciding? Read...\", \"Our guides cover...\"), which stuffs links into single sentences and points readers to DIY guides from a money page.",
+        "fix": "Keep only the KET-listed links, spread each into the section where its topic is discussed with a descriptive anchor, and drop DIY guide links that pull readers away from hiring.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The licensed-and-insured FAQ and the warranty section show no licence number or written warranty term, and the client record shows the licence as a placeholder.",
+        "fix": "Request the licence number and warranty term from the client and add them once supplied, without inventing either.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The \"5.0 See our 17 Google reviews\" badge and the named Dulux AcraTex system are claims that the confirmed facts do not support.",
+        "fix": "Verify the review count and rating against the connected Google Business Profile and confirm with the client that the AcraTex system is used before publishing.",
+        "rule": "M21"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "Commercial roofs are covered twice, as the H3 \"Commercial and Strata Roofs\" and the H2 \"Commercial Roof Painting\", and the Signs section opens with a list rather than a direct answer.",
+        "fix": "Merge the commercial content into one section, and open the Signs section with a 40 to 60 word answer before the list.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-21T08:25:21.377Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
   }
 }
