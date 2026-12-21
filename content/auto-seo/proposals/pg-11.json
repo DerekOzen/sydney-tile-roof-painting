@@ -149,7 +149,36 @@
       "exEnd": 35668,
       "label": "Areas of Sydney We Paint Roofs",
       "instructions": "Add a short answer-first section that uses 'sydney roof painting' once. It explains that the team paints roofs across Sydney and lists only the regions the client confirms. Where Penrith is named, link 'roofing penrith' to /suburbs/roofing-penrith. Do not use the phrase 'near me'. Do not add suburb claims that are not confirmed. Place all content inside the .wrap container.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds a short answer-first service area section that uses 'sydney roof painting' once, names only Sydney (the confirmed area) plus Penrith with its required link, and copies the example's section pattern inside the existing container.",
+      "changes": [
+        "New section copying the example's ss rv section, sn heading block and sv-answer paragraph pattern",
+        "Answer-first lead stating the team paints roofs across Sydney",
+        "Exact phrase 'sydney roof painting' used once in body copy",
+        "Penrith named once with 'roofing penrith' linked to /suburbs/roofing-penrith using class tl",
+        "No 'near me', no other suburbs or regions, no street address, no new icons or nifty-keep comments added"
+      ],
+      "checks": [
+        "Confirm the regions the client actually serves beyond 'Sydney' (client facts list only Sydney as areaServed); add others only once confirmed",
+        "Confirm Penrith is a serviced area (inferred from the existing /suburbs/roofing-penrith page) and that the link path should have no trailing slash",
+        "Confirm the section number '12' and id 'areas' suit the final position on the page and don't clash with existing ids",
+        "Confirm the KET for this page lists the outbound link 'roofing penrith' to /suburbs/roofing-penrith, otherwise it is an unauthorised link"
+      ],
+      "html": "<section class=\"ss rv\"><div class=\"sn\" id=\"areas\"><span class=\"sn-n\">12</span><div><p class=\"sn-k\">Service Area</p><h2>Where We Paint Roofs Across Sydney</h2></div></div>\n<p class=\"sv-answer\"><strong>We paint roofs across Sydney.</strong> Our team inspects, repairs, cleans, primes and applies two top coats to homes throughout the Sydney area, so the same full system and written quote apply wherever you live. Tell us your suburb when you book and we will confirm the inspection time.</p>\n<p>Every Sydney roof painting job follows the same order: repairs first, a high-pressure clean, then the primer or sealer and two membrane top coats. Out west, Penrith homeowners can read our page on <a class=\"tl\" href=\"/suburbs/roofing-penrith\">roofing penrith</a> for local detail. If you are unsure whether we cover your street, call us and we will tell you straight away.</p>\n</section>",
+      "issues": [
+        {
+          "level": "block",
+          "text": "The new section isn't built like the section above it (<section> instead of <article>), so it won't match the design. Try again."
+        },
+        {
+          "level": "check",
+          "text": "Heading \"Where We Paint Roofs Across Sydney\" covers /the-best-roof-paints-for-sydneys-climate-what-actually-lasts-in-australian-conditions (\"best paint for roofs\", from its title). Keep it short here and link to that page, or drop it."
+        },
+        {
+          "level": "check",
+          "text": "Adds link: /suburbs/roofing-penrith."
+        }
+      ]
     }
   ],
   "checks": [
@@ -173,12 +202,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 56732,
-    "output": 22812,
-    "cacheRead": 30160,
+    "input": 70575,
+    "output": 24400,
+    "cacheRead": 45240,
     "cacheWrite": 65528,
-    "calls": 5,
-    "usd": 1.0169
+    "calls": 6,
+    "usd": 1.107
   },
   "schema": {
     "status": "pending",
