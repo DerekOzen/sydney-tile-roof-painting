@@ -1,0 +1,168 @@
+{
+  "pageId": "pg-11",
+  "path": "/our-services/roof-painting-sydney",
+  "keyword": "roof painting sydney",
+  "createdAt": "2026-12-21T08:26:00.888Z",
+  "by": "derek",
+  "serpTaskId": "dfs-live:mxx0g09d",
+  "serpDone": false,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [],
+  "keywords": [
+    {
+      "keyword": "roof painting sydney",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof painting near me",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting bunnings",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting cost",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof painting reviews",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting cost per m2",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint price",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration and painting cost",
+      "volume": 40,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof painting and restoration",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "tile roof painting cost",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "colorbond roof painting sydney",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting sydney cost",
+      "volume": 10,
+      "difficulty": 22,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "tile roof painting near me",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof painting sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap roof painting sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof painting reviews complaints",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "best sydney roof painting reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof painting reviews 2021",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "australia roof painting reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof painting abn",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0145,
+  "engine": "dataforseo",
+  "market": "au",
+  "language": "en",
+  "device": "desktop"
+}
