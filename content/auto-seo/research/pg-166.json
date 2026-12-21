@@ -1835,5 +1835,420 @@
       ],
       "tables": 0
     }
-  ]
+  ],
+  "report": {
+    "summary": "The home page already outweighs every ranking competitor on depth (4,230 words against 786 to 1,120), roof-type coverage, the tile paint-suitability table and leak education. It loses ground because it has no schema, never uses its own phrase 'tile roof restoration experts' or provider terms like 'roof restorer' in the body, and skips the restore-versus-replace, storm damage and asbestos questions that 4 of 5 competitors answer.",
+    "scoreNow": 74,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 21,
+        "max": 25,
+        "reason": "The page covers painting, restoration, repairs, re-pointing, cleaning, gutters and leak detection, but it does not address restore versus re-roof, storm damage, asbestos roofs or roof ventilation, each covered by 4 of 5 competitors."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "'Tile roof restoration' and 'tiled roof restoration' (480 each) appear in the body, but 'tile roof restoration experts' sits only in the title, and 'roof restorer' (3,600), 'roof restorers' (590), 'roof tile restoration' (480) and 'roof restoration company' (170) are absent, while 4 of 5 competitors"
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 visible FAQs against a maximum of 6 FAQ headings per competitor, but it misses the 3 questions most competitors share: restore versus replace, storm damage and asbestos."
+      },
+      {
+        "area": "Depth and length",
+        "points": 10,
+        "max": 10,
+        "reason": "At 4,230 words the page is roughly 4 times longer than the deepest competitor (1,120 words), with specific detail on coating layers, tile types and leak points."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "The page has 10 H2s, 1 comparison table and a labelled leak diagram, while no competitor has a table, but it lacks a restore versus re-roof decision table under a question heading."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 2 of 5 competitors carry it (LocalBusiness on one, FAQPage and WebSite on another)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews, 'Licensed, Qualified and Insured' and photos of every fault, but it does not state the 25 years in business or a licence number, and 1 competitor leads with 'Licensed & Fully Insured' as a heading."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Full tile roof restoration process",
+        "evidence": "A typical job is a full tile roof restoration: a high-pressure clean, replacement of cracked tiles, re-bedding and re-pointing of the ridge capping, a primer sealer and two membrane topcoats"
+      },
+      {
+        "topic": "Roof type coverage",
+        "evidence": "H2: Tile Roof Painting for Concrete and Terracotta Roofs, with H3s for Concrete, Terracotta and Clay, Metal and Colorbond"
+      },
+      {
+        "topic": "Paint suitability comparison table",
+        "evidence": "Which tile roofs can be painted? table covering Concrete Tile, Unglazed Terracotta and Glazed Terracotta"
+      },
+      {
+        "topic": "Repairs before coating",
+        "evidence": "H2: Tile Roof Restoration, Repairs and Replacement: 'We find and fix the cause before any coating goes on'"
+      },
+      {
+        "topic": "Leak points explained",
+        "evidence": "Where Tile Roofs Let Water In diagram: ridge capping, valley iron, cracked tiles, flashings, vents, gutters, sarking"
+      },
+      {
+        "topic": "Coating layer system",
+        "evidence": "How We Build a Roof Coating, Layer by Layer: cleaned tile, repairs, primer sealer, two membrane topcoats"
+      },
+      {
+        "topic": "Job process",
+        "evidence": "H2: How a Tile Roof Job Runs, From Inspection to Final Coat"
+      },
+      {
+        "topic": "Colour selection",
+        "evidence": "Roof Colour Visualiser with real roofs and real colour samples brought to the free inspection"
+      },
+      {
+        "topic": "Reviews and licensing",
+        "evidence": "5.0 17 Google reviews; Licensed, Qualified and Insured, details supplied with your quote"
+      },
+      {
+        "topic": "FAQ section",
+        "evidence": "H2: Tile Roof Questions, Answered, with 7 H3 questions"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Primary phrase in H1 and opening paragraph",
+        "why": "This page owns 'tile roof restoration experts', but the phrase appears only in the title tag, not in the H1 or body copy",
+        "keywords": [
+          "tile roof restoration experts"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Provider wording: roof restorer and restorers",
+        "why": "The page never uses 'roof restorer' (3,600 a month) or 'roof restorers' (590), while 4 of 5 competitors put 'Roofing Restorers' in their title",
+        "keywords": [
+          "roof restorer",
+          "roof restorers"
+        ],
+        "volume": 3600,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness and FAQPage schema",
+        "why": "The page has no schema, while 2 of 5 competitors carry LocalBusiness or FAQPage markup",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Restore your tile roof or replace it",
+        "why": "4 of 5 competitors answer whether it is better to restore than re-roof, and this is a core decision question for this audience",
+        "keywords": [
+          "home roof restoration"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof tile restoration variant",
+        "why": "'Roof tile restoration' carries 480 searches a month at difficulty 0 and is not used on the page",
+        "keywords": [
+          "roof tile restoration"
+        ],
+        "volume": 480,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Company and specialist wording",
+        "why": "'Roof restoration company' (170), 'roof restoration companies' (170), 'roofing specialist' (210) and 'roof makeover specialist' (590) are all absent, while competitors describe themselves as the top roof restoration company",
+        "keywords": [
+          "roof restoration company",
+          "roof restoration companies",
+          "roofing specialist",
+          "roof makeover specialist"
+        ],
+        "volume": 590,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Asbestos roofs",
+        "why": "4 of 5 competitors ask 'Do you replace roofs with asbestos?', and the audience includes compliance-driven asbestos removal",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and licence proof",
+        "why": "The 25 years in business is not stated, and 1 competitor uses a 'Licensed & Fully Insured' heading",
+        "keywords": [
+          "certified roofing",
+          "roof professionals"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof ventilation during a restoration",
+        "why": "4 of 5 competitors list a Roof Ventilation Systems section, while the page only names whirlybird installation in a chip",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "low"
+      },
+      {
+        "topic": "Restoring roofs with solar panels",
+        "why": "1 competitor has a 'Roof Restoration with Solar Panels' section, a common Sydney situation",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "tile roof restoration experts",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H1 and the first sentence of the opening paragraph"
+      },
+      {
+        "keyword": "tile roof restoration",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Tile Roof Restoration, Repairs and Replacement section"
+      },
+      {
+        "keyword": "tiled roof restoration",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Tile Roof Restoration, Repairs and Replacement section"
+      },
+      {
+        "keyword": "roof tile restoration",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Sydney Tile Roof Painting Does section"
+      },
+      {
+        "keyword": "roof restorer",
+        "volume": 3600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why Sydney Homeowners Choose Us section"
+      },
+      {
+        "keyword": "roof restorers",
+        "volume": 590,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Opening paragraph under H1"
+      },
+      {
+        "keyword": "roof restoration company",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why Sydney Homeowners Choose Us section"
+      },
+      {
+        "keyword": "roof restoration companies",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ on choosing a restorer"
+      },
+      {
+        "keyword": "roof makeover specialist",
+        "volume": 590,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Make Your Roof Look New Again section"
+      },
+      {
+        "keyword": "roofing specialist",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why Sydney Homeowners Choose Us section"
+      },
+      {
+        "keyword": "roofing specialists",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Sydney Tile Roof Painting Does section"
+      },
+      {
+        "keyword": "roof professionals",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "How a Tile Roof Job Runs section"
+      },
+      {
+        "keyword": "home roof restoration",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New restore or replace section"
+      },
+      {
+        "keyword": "certified roofing",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Trust section next to licence details"
+      }
+    ],
+    "recommended": {
+      "title": "Tile Roof Restoration Experts | Sydney Tile Roof Painting",
+      "meta": "Sydney tile roof restoration experts with 25 years on concrete and terracotta roofs. Repairs before paint, two membrane topcoats. Book a free roof inspection.",
+      "h1": "Tile Roof Restoration Experts for Sydney Homes"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Tile Roof Painting and Restoration Across Sydney",
+        "what": "Rename the H1 to the recommended version. Open with an answer-first sentence: Sydney Tile Roof Painting are tile roof restoration experts and roof restorers who clean, repair and recoat concrete and terracotta roofs Sydney wide."
+      },
+      {
+        "action": "improve",
+        "section": "What Sydney Tile Roof Painting Does",
+        "what": "Add a one-sentence definition of roof tile restoration and state the 25 years in business as a plain fact. Use 'roofing specialists' naturally in the copy."
+      },
+      {
+        "action": "add",
+        "section": "Should You Restore Your Tile Roof or Replace It?",
+        "what": "Add a semantic table under this question heading comparing restoration and re-roofing by tile condition, scope and when each applies, with no invented prices. Mention re-roofing briefly and link to /our-services/roof-replacement, and link cost questions to /roof-restoration-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Why Sydney Homeowners Choose Us",
+        "what": "Describe the business as a roof restoration company and roof restorer with 25 years of experience. Show the 5.0 rating from 17 Google reviews and the licence number once the client supplies it."
+      },
+      {
+        "action": "improve",
+        "section": "Tile Roof Restoration, Repairs and Replacement",
+        "what": "Keep the leak diagram. Mention the full roof restoration service briefly and link to /our-services/roof-restoration, and link ridge work to /our-services/roof-repointing. Turn 'tile roof maintenance' into a brief mention linked to /roof-maintenance."
+      },
+      {
+        "action": "add",
+        "section": "Storm Damage and Asbestos Roofs",
+        "what": "Add two short decision-support paragraphs that answer whether you check roofs after storms and whether you handle asbestos roofs. Mention each briefly and link to /emergency-roof-repairs and /our-services/asbestos-roof-removal."
+      },
+      {
+        "action": "improve",
+        "section": "Make Your Roof Look New Again",
+        "what": "Use 'roof makeover specialist' in a natural sentence. Mention painting briefly and link to /our-services/roof-painting-sydney so the home page does not compete for 'roof painting'."
+      },
+      {
+        "action": "improve",
+        "section": "Every Roofing Service We Offer",
+        "what": "Add one line on ventilation during a restoration, since whirlybird installation is already offered, and only if the client confirms whirlybirds can be fitted during a restoration job."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add LocalBusiness or RoofingContractor schema with areaServed Sydney and no street address, plus Organization sameAs and an AggregateRating only if it is drawn from the connected Google profile. Add FAQPage schema that matches the visible FAQs word for word."
+      },
+      {
+        "action": "improve",
+        "section": "Tile Roof Questions, Answered",
+        "what": "Add a question on how to choose between roof restoration companies (licence, insurance, repairs before paint, photos of faults). Make sure every answer leads with a 40 to 60 word direct answer."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a tile roof restoration include?",
+        "a": "A typical tile roof restoration starts with a high-pressure clean to remove moss, lichen and loose coating. Cracked tiles are replaced with matching tiles and the ridge capping is re-bedded and re-pointed. A primer sealer and two membrane topcoats then go on in the colour you choose. Every job begins with a free roof inspection."
+      },
+      {
+        "q": "Can every tile roof be painted?",
+        "a": "No. Concrete tiles suit painting after a clean, repairs and a primer sealer. Unglazed terracotta can be painted with a clay-compatible primer, though many terracotta roofs only need cleaning, tile replacement and re-pointing. Glazed terracotta is not recommended because paint struggles to grip the glaze, so we clean and maintain it instead."
+      },
+      {
+        "q": "Do you fix leaks before painting the roof?",
+        "a": "Yes. We find and fix the cause of any leak before a coating goes on, so you are not paying to paint over a problem. Our roofers check tiles, ridge capping, valleys, flashings, vents and skylights, then show you photos of the leak source with a written quote before any repair starts."
+      },
+      {
+        "q": "How often does a concrete tile roof need recoating?",
+        "a": "With good preparation and a quality membrane, a concrete tile roof often goes 10 to 12 years between recoats. That interval depends on a thorough clean, the repairs done first, the primer sealer and two membrane topcoats. Every roof is assessed on inspection, so treat this figure as a guide only."
+      },
+      {
+        "q": "Why do you spray roof coatings instead of rolling them?",
+        "a": "We spray the coatings on because spraying reaches the gaps between tiles that a roller misses. Each roof gets a primer sealer that binds porous tile so the topcoats grip. Two membrane topcoats then build film thickness, add UV protection and give the final finish."
+      },
+      {
+        "q": "Can I see my roof colour before work starts?",
+        "a": "Yes. Our roof colour visualiser lets you try colours such as Charcoal, Slate Grey, Classic Red and Woodland Green on real roofs from our jobs. On-screen colours are a guide only, so we bring real colour samples to your free inspection and you can see them against your home in daylight."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "brisbaneroofrestorationexperts.com.au",
+        "note": "It carries LocalBusiness schema with opening hours and uses 'Restoration Experts' and 'Roofing Restorers' directly in its title, the exact provider wording this page lacks."
+      },
+      {
+        "domain": "roofrestorersmelbourne.com.au",
+        "note": "It answers the restore versus re-roof, storm damage and asbestos questions in a dedicated FAQ block that this page does not cover."
+      },
+      {
+        "domain": "centralcoastroofrestorationexperts.com.au",
+        "note": "It lists roof ventilation and re-roofing as named restoration services, so its offer looks broader at a glance."
+      },
+      {
+        "domain": "roofrestorationfremantle.com.au",
+        "note": "It repeats the full service list twice under clear H3s, which reinforces its one-stop restorer positioning."
+      },
+      {
+        "domain": "roofrestorationadelaide.com.au",
+        "note": "It runs FAQPage, WebSite and Person schema, leads with a 'Licensed & Fully Insured' heading and covers restoring roofs with solar panels."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Storm damage roof checks",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      }
+    ]
+  },
+  "aiUsd": 0.3913,
+  "reportAt": "2026-12-21T08:16:38.269Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
 }
