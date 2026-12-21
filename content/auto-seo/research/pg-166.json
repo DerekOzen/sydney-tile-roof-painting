@@ -5,12 +5,61 @@
   "createdAt": "2026-12-21T08:09:50.526Z",
   "by": "derek",
   "serpTaskId": "se:249572416",
-  "serpDone": false,
+  "serpDone": true,
   "location": {
     "code": 1000286,
     "name": "Sydney, NSW"
   },
-  "competitors": [],
+  "competitors": [
+    {
+      "url": "https://brisbaneroofrestorationexperts.com.au/",
+      "domain": "brisbaneroofrestorationexperts.com.au",
+      "title": "Brisbane Roof Restoration Experts | #1 Local Roofing Restorers",
+      "position": 1
+    },
+    {
+      "url": "https://roofrestorersmelbourne.com.au/",
+      "domain": "roofrestorersmelbourne.com.au",
+      "title": "Melbourne Roof Restoration & Repair | #1 Local Roofing ...",
+      "position": 2
+    },
+    {
+      "url": "https://centralcoastroofrestorationexperts.com.au/",
+      "domain": "centralcoastroofrestorationexperts.com.au",
+      "title": "Central Coast Roof Restoration Experts | #1 Local Roofing ...",
+      "position": 3
+    },
+    {
+      "url": "https://roofrestorationfremantle.com.au/",
+      "domain": "roofrestorationfremantle.com.au",
+      "title": "Fremantle Roof Restoration & Repair | #1 Local Roofing ...",
+      "position": 4
+    },
+    {
+      "url": "https://roofrestorationadelaide.com.au/",
+      "domain": "roofrestorationadelaide.com.au",
+      "title": "Roof Restoration Adelaide - Quality Roofing Services",
+      "position": 5
+    },
+    {
+      "url": "https://sydneyreroof.com.au/",
+      "domain": "sydneyreroof.com.au",
+      "title": "Roof Restoration Sydney, No 1 for roof restoration",
+      "position": 6
+    },
+    {
+      "url": "https://wollongongroofrestorationexperts.com.au/",
+      "domain": "wollongongroofrestorationexperts.com.au",
+      "title": "Wollongong Roof Restoration Experts | #1 Local Roofing ...",
+      "position": 7
+    },
+    {
+      "url": "https://sunshinecoastroofrestoration.com.au/",
+      "domain": "sunshinecoastroofrestoration.com.au",
+      "title": "Sunshine Coast Roof Restoration & Repair | #1 Local Roofing ...",
+      "position": 8
+    }
+  ],
   "keywords": [],
   "costUsd": 0.012,
   "engine": "seranking",
@@ -20,5 +69,704 @@
   "seTaskId": "249572416",
   "seDone": false,
   "seCityUsed": true,
-  "seCredits": 10
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T08:13:13.661Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://brisbaneroofrestorationexperts.com.au/",
+        "domain": "brisbaneroofrestorationexperts.com.au",
+        "title": "Brisbane Roof Restoration Experts | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://roofrestorersmelbourne.com.au/",
+        "domain": "roofrestorersmelbourne.com.au",
+        "title": "Melbourne Roof Restoration & Repair | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://centralcoastroofrestorationexperts.com.au/",
+        "domain": "centralcoastroofrestorationexperts.com.au",
+        "title": "Central Coast Roof Restoration Experts | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://roofrestorationfremantle.com.au/",
+        "domain": "roofrestorationfremantle.com.au",
+        "title": "Fremantle Roof Restoration & Repair | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://roofrestorationadelaide.com.au/",
+        "domain": "roofrestorationadelaide.com.au",
+        "title": "Roof Restoration Adelaide - Quality Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://sydneyreroof.com.au/",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof Restoration Sydney, No 1 for roof restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://wollongongroofrestorationexperts.com.au/",
+        "domain": "wollongongroofrestorationexperts.com.au",
+        "title": "Wollongong Roof Restoration Experts | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://sunshinecoastroofrestoration.com.au/",
+        "domain": "sunshinecoastroofrestoration.com.au",
+        "title": "Sunshine Coast Roof Restoration & Repair | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.localsearch.com.au/find/roof-restorations-repairs/wollongong-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roof Restorations & Repairs in Wollongong NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.youtube.com/watch?v=c6kwijJxJgo",
+        "domain": "youtube.com",
+        "title": "Tile Roof Restoration - What to look for on your tiled roof",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://canberraroofrestorationexperts.com.au/roofing-repairs/",
+        "domain": "canberraroofrestorationexperts.com.au",
+        "title": "Canberra Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.nevsroofrestoration.com.au/",
+        "domain": "nevsroofrestoration.com.au",
+        "title": "Roof Expert in Brisbane & Gold Coast | Nev's Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/wa/perth",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Restoration Experts in Perth WA (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://excelroofrestoration.com.au/",
+        "domain": "excelroofrestoration.com.au",
+        "title": "Excel Roof Restoration - Expert Roof Repairs & Restoration ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.renownedroofrestorations.com.au/",
+        "domain": "renownedroofrestorations.com.au",
+        "title": "Renowned Roof Restorations: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://perthroofingexperts.com.au/roofing-repairs/",
+        "domain": "perthroofingexperts.com.au",
+        "title": "Perth Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://enfieldroofrestorations.com.au/",
+        "domain": "enfieldroofrestorations.com.au",
+        "title": "Roof Restorations & Painting Concrete Tile Roof Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sutherlandshireroofingexperts.com.au/",
+        "domain": "sutherlandshireroofingexperts.com.au",
+        "title": "Sutherland Shire Roofing Experts | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.remarkableroofrestorations.com/",
+        "domain": "remarkableroofrestorations.com",
+        "title": "Remarkable Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://goldcoastroofrestorationsrepairs.com.au/",
+        "domain": "goldcoastroofrestorationsrepairs.com.au",
+        "title": "Gold Coast Roof Restoration & Repairs | Roof Repair Experts ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://brisbanetileroofrestorations.com.au/",
+        "domain": "brisbanetileroofrestorations.com.au",
+        "title": "Brisbane Tile Roof Restorations | 40+ Years Experience",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofrestorationscanberra.com.au/",
+        "domain": "roofrestorationscanberra.com.au",
+        "title": "Roof Restorations Canberra - Best Priced Roof Repairs In The ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.roofmakeoverspecialist.com/",
+        "domain": "roofmakeoverspecialist.com",
+        "title": "Roof Makeover Specialist | Melbourne Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://roofrestorationtownsville.com.au/",
+        "domain": "roofrestorationtownsville.com.au",
+        "title": "Townsville Roof Restoration Experts | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.facebook.com/100057264559082/posts/roof-leaking-storm-damage-old-tiles-losing-their-colour-top-shield-roof-restorat/1541594251092712/",
+        "domain": "facebook.com",
+        "title": "Roof leaking? Storm damage? Old tiles losing their colour? Top ...",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://restorearoof.com.au/",
+        "domain": "restorearoof.com.au",
+        "title": "Roof Restoration Geelong | Repairs & Restore A Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.australianrooftilers.com.au/roof-restoration",
+        "domain": "australianrooftilers.com.au",
+        "title": "Roof Restoration Services Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://newcastleroofrestorationexperts.com.au/",
+        "domain": "newcastleroofrestorationexperts.com.au",
+        "title": "Newcastle Roof Restoration Experts | #1 Local Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://perthroofrestorationswa.com.au/",
+        "domain": "perthroofrestorationswa.com.au",
+        "title": "Roof Restoration Perth | modern roof restoration| Call Today ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.roofspecialistsa.com.au/",
+        "domain": "roofspecialistsa.com.au",
+        "title": "Roof Specialist SA",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.ableroofrestoration.com.au/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Cleaning, Roof Painting & Roof Restoration Sydney Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://allsideroofing.com.au/roof-restoration-adelaide/",
+        "domain": "allsideroofing.com.au",
+        "title": "Roof Restoration Adelaide | Repairs, Painting & Repointing",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://roofrestorationbayside.com.au/",
+        "domain": "roofrestorationbayside.com.au",
+        "title": "Bayside Roof Restoration Pros | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.yellowpages.com.au/sydney-northern-suburbs-nsw/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Sydney Northern Suburbs, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://superiorroofprotection.com.au/service-locations/geelong-roof-restoration",
+        "domain": "superiorroofprotection.com.au",
+        "title": "Geelong Roof Restoration Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofrestorationseq.com.au/roofing-repairs/",
+        "domain": "roofrestorationseq.com.au",
+        "title": "Greater Brisbane Roof Repair | #1 Colorbond, Terracotta & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Sydney Roof Repairs and Restorations | Complete Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://www.roofrestorationssunshinecoast.com/",
+        "domain": "roofrestorationssunshinecoast.com",
+        "title": "Roof Restorations Sunshine Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.roofingrestorationperth.com.au/",
+        "domain": "roofingrestorationperth.com.au",
+        "title": "Perth Professional Roofing: Roof Restorations, Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://perthroofingexperts.com.au/services/riverton-wa-6148/",
+        "domain": "perthroofingexperts.com.au",
+        "title": "Riverton Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.amazingroofrestoration.com.au/",
+        "domain": "amazingroofrestoration.com.au",
+        "title": "Local Roof Restoration - Roof Painting Contractors Newcastle",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.roofdoctors.com.au/tiled-roof-repairs-adelaide/",
+        "domain": "roofdoctors.com.au",
+        "title": "Tiled Roof Repairs Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://brisbaneroofingsolutions.com.au/tile-roof-restoration-brisbane/",
+        "domain": "brisbaneroofingsolutions.com.au",
+        "title": "Tile Roof Restorations: Residential & Commercial",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://lookuproof.com.au/complete-roof-restoration-canberra-tile-metal-roof-experts/",
+        "domain": "lookuproof.com.au",
+        "title": "Complete Roof Restoration Canberra: Tile & Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "http://www.kalamundaroof.com.au/roof-restoration.html",
+        "domain": "kalamundaroof.com.au",
+        "title": "Roof Restoration Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://allroofrestorationadelaide.com.au/tile-roof-restoration/",
+        "domain": "allroofrestorationadelaide.com.au",
+        "title": "Tile Roof Restoration Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=xILcUzdn_iE",
+        "domain": "youtube.com",
+        "title": "The Roof Restoration Process",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.tradeheroes.com.au/directory/roof/restoration/brisbane",
+        "domain": "tradeheroes.com.au",
+        "title": "Best Roof Restoration Experts In Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://kiliandcousins.com.au/services/roof-restorations/",
+        "domain": "kiliandcousins.com.au",
+        "title": "Roof Restoration Perth | Tile & Metal | Kili & Cousins",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.airtasker.com/au/services/roof-repair/sydney/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://roofparamedics.com.au/tile-roof-restoration/",
+        "domain": "roofparamedics.com.au",
+        "title": "1 Tile Roof Restoration in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://newcastleroofrestorationexperts.com.au/roofing-repairs/",
+        "domain": "newcastleroofrestorationexperts.com.au",
+        "title": "Newcastle Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.jmz.net.au/tiled-roof-restoration-brisbane",
+        "domain": "jmz.net.au",
+        "title": "Tiled Roof Restoration Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://monolithroofing.com.au/services/roof-restoration/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.service.com.au/listing/roof-restoration-adelaide-5000-sa-local-roof-care",
+        "domain": "service.com.au",
+        "title": "Roof Restoration, Adelaide, 5000, SA, Local Roof Care",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://www.supertrades.com.au/roof-restoration/perth",
+        "domain": "supertrades.com.au",
+        "title": "Roof Restoration Perth | Installation & Service - Supertrades",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.nevsroofrestoration.com.au/tile-roof-repairs-brisbane/",
+        "domain": "nevsroofrestoration.com.au",
+        "title": "Tile Roof Repair Services | Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://adelaiderooftiles.com.au/roof-restoration-adelaide/",
+        "domain": "adelaiderooftiles.com.au",
+        "title": "Roof Restoration Adelaide | Licensed Tile Roof Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://roofrestorationgeelong.com.au/",
+        "domain": "roofrestorationgeelong.com.au",
+        "title": "Roof Restoration Geelong | Roof Repairs, Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.roofmakeoverspecialist.com/tile-roof-restoration-melbourne",
+        "domain": "roofmakeoverspecialist.com",
+        "title": "Tile Roof Restoration Melbourne | Concrete & Terracotta ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=best-roof-restoration-brisbane",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "Best Roof Restoration Brisbane Homeowners Can Trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.instagram.com/reel/DgrULtQCOaD/",
+        "domain": "instagram.com",
+        "title": "What do you actually get with a roof restoration? Broken tiles ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://roofrestorationtownsville.com/",
+        "domain": "roofrestorationtownsville.com",
+        "title": "Roof Restoration Townsville | Roofing, Roofers & Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://tileandmetalroofing.com.au/restoration-remediation/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Restoration & Remediation Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://roofingtoperfection.com.au/",
+        "domain": "roofingtoperfection.com.au",
+        "title": "Roofing Sunshine Coast | QBCC Licensed & Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.roofsolutionssa.com/roof-restoration",
+        "domain": "roofsolutionssa.com",
+        "title": "Roof Restoration Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.rooftilerepairdoctor.com/",
+        "domain": "rooftilerepairdoctor.com",
+        "title": "Roof Tile Repair Doctor",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://goldcoastbusinesses.com.au/roofing/roof-restoration-gold-coast-5/",
+        "domain": "goldcoastbusinesses.com.au",
+        "title": "Roof Restoration Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://masterroofingadelaide.com.au/tile-roofing-adelaide/",
+        "domain": "masterroofingadelaide.com.au",
+        "title": "Tile Roof Restoration Adelaide | Tile Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sutherlandshireroofingexperts.com.au/roofing-repairs/",
+        "domain": "sutherlandshireroofingexperts.com.au",
+        "title": "Sutherland Shire Roof Repair | #1 Colorbond, Terracotta & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://roofrestorationsperth.com.au/",
+        "domain": "roofrestorationsperth.com.au",
+        "title": "Perth Roof Restoration & Repair | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://sydneyroofrestorers.com.au/roofing-repairs/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Repair | #1 Colorbond, Terracotta & Tile Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.roofrestorationmasters.com.au/",
+        "domain": "roofrestorationmasters.com.au",
+        "title": "Roof Restoration Masters: Roofers in Newcastle",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://roofrestorationseq.com.au/services/toowoomba-qld-4350/",
+        "domain": "roofrestorationseq.com.au",
+        "title": "Toowoomba Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.sydneyroofers.net.au/residential-roofing-sydney/roof-restoration-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Restoration Sydney for Terracotta, Concrete and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.upbusinesses.com/35185/top-roof-restoration-adelaide",
+        "domain": "upbusinesses.com",
+        "title": "Top Roof Restoration Adelaide - Businesses",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrestorationballarat.com.au/",
+        "domain": "roofrestorationballarat.com.au",
+        "title": "Roof Restoration Ballarat | Tile Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/cardiff",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Cardiff NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.mrroofer.com.au/roof-repair-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Repair Sydney - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://brisbanetileroofrestorations.com.au/roof-repairs-brisbane/",
+        "domain": "brisbanetileroofrestorations.com.au",
+        "title": "Roof Repairs Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.roofdoctors.com.au/",
+        "domain": "roofdoctors.com.au",
+        "title": "Roof Doctors: Roof Restoration Adelaide | Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.roofmakeoverspecialist.com/roof-restoration-melbourne",
+        "domain": "roofmakeoverspecialist.com",
+        "title": "Roof Restoration Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.yellowpages.com.au/newcastle-nsw-2300/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Newcastle, NSW 2300",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://brisbaneroofrestorationexperts.com.au/services/cannon-hill-qld-4170/",
+        "domain": "brisbaneroofrestorationexperts.com.au",
+        "title": "Cannon Hill Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://perthroofingexperts.com.au/",
+        "domain": "perthroofingexperts.com.au",
+        "title": "Perth Roofing Experts | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.roofrestorationmasters.com.au/roof-restoration-lake-macquarie",
+        "domain": "roofrestorationmasters.com.au",
+        "title": "Roof Restoration in Lake Macquarie",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/cabramatta",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Cabramatta NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.facebook.com/61565055609010/videos/adelaide-roofs-getting-the-upgrade-they-deserve-from-worn-out-and-weathered-to-c/2175788856528970/",
+        "domain": "facebook.com",
+        "title": "Adelaide roofs getting the upgrade they deserve From ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.instagram.com/reel/DfTQCeLTbWl/",
+        "domain": "instagram.com",
+        "title": "YOUR ROOF MIGHT LOOK PERFECT FROM THE GROUND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=dxiaqI4uYJA",
+        "domain": "youtube.com",
+        "title": "Award-Winning Roof Restorations Since 1988 #threebestrated",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://www.roofdoctors.com.au/roof-restorations/",
+        "domain": "roofdoctors.com.au",
+        "title": "Tile Roof Restoration Adelaide - Roof Doctors",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.roofmakeoverspecialist.com/service-areas/epping",
+        "domain": "roofmakeoverspecialist.com",
+        "title": "Roof Repairs & Restoration Epping | Free Inspection",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://brisbanetileroofrestorations.com.au/roof-restoration-services-brisbane/",
+        "domain": "brisbanetileroofrestorations.com.au",
+        "title": "Roof Restoration Brisbane | 40+ Years Experience",
+        "kind": "competitor"
+      },
+      {
+        "position": 102,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  }
 }
