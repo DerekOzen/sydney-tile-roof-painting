@@ -40,28 +40,851 @@
       "domain": "roofrestorationadelaide.com.au",
       "title": "Roof Restoration Adelaide - Quality Roofing Services",
       "position": 5
-    },
-    {
-      "url": "https://sydneyreroof.com.au/",
-      "domain": "sydneyreroof.com.au",
-      "title": "Roof Restoration Sydney, No 1 for roof restoration",
-      "position": 6
-    },
-    {
-      "url": "https://wollongongroofrestorationexperts.com.au/",
-      "domain": "wollongongroofrestorationexperts.com.au",
-      "title": "Wollongong Roof Restoration Experts | #1 Local Roofing ...",
-      "position": 7
-    },
-    {
-      "url": "https://sunshinecoastroofrestoration.com.au/",
-      "domain": "sunshinecoastroofrestoration.com.au",
-      "title": "Sunshine Coast Roof Restoration & Repair | #1 Local Roofing ...",
-      "position": 8
     }
   ],
-  "keywords": [],
-  "costUsd": 0.012,
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair near me",
+      "volume": 5400,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and repair",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair",
+      "volume": 4400,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "restore roofing",
+      "volume": 3600,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration near me",
+      "volume": 3600,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorer",
+      "volume": 3600,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop restoration",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restored",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 2900,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorations near me",
+      "volume": 2900,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers melbourne",
+      "volume": 2900,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing melbourne",
+      "volume": 2900,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers brisbane",
+      "volume": 1600,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing brisbane",
+      "volume": 1600,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repairs",
+      "volume": 1300,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne roof restoration",
+      "volume": 1000,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration melbourne",
+      "volume": 1000,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration melbourne",
+      "volume": 1000,
+      "difficulty": 37,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane roof repairs",
+      "volume": 720,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane roof replacement",
+      "volume": 720,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs brisbane",
+      "volume": 720,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement brisbane",
+      "volume": 720,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements",
+      "volume": 720,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "changing roofs",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne roof plumbing",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne roof repair",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne roof tiling services pty ltd",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replace roof",
+      "volume": 720,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumber melbourne",
+      "volume": 720,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair melbourne",
+      "volume": 720,
+      "difficulty": 37,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair melbourne",
+      "volume": 720,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement near me",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers",
+      "volume": 590,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restorations",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "flat roof roofing",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof makeover specialist",
+      "volume": 590,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane roofing company",
+      "volume": 480,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane roofing supplies",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof installers brisbane",
+      "volume": 480,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorations",
+      "volume": 480,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing companies brisbane",
+      "volume": 480,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company brisbane",
+      "volume": 480,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors brisbane",
+      "volume": 480,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof restoration",
+      "volume": 480,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "weatherproof restorations",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "apartment roofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile restoration",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement melbourne",
+      "volume": 480,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof restoration",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central coast roofers",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central coast roofing",
+      "volume": 480,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing central coast",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contractor for roof repair",
+      "volume": 390,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs contractors",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof maintenance",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "zinc roofers",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dynamic roofing brisbane",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair contractor",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair contractors",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration services",
+      "volume": 320,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair contractors",
+      "volume": 320,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof repairs near me",
+      "volume": 320,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roofing",
+      "volume": 320,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "iron roof repairs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne roofers",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fix",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixing",
+      "volume": 320,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiling melbourne",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing fix",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in melbourne",
+      "volume": 320,
+      "difficulty": 38,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof repair",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof repairs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central coast roof repair",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs central coast",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs central coast nsw",
+      "volume": 320,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs central coast nsw",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "abc roof restoration brisbane",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "re roofing near me",
+      "volume": 260,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "re-roofing near me",
+      "volume": 260,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painters",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialists",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof professionals",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "asbestos roof replacement brisbane",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane tile roof repairs",
+      "volume": 170,
+      "difficulty": 31,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "certified roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "platinum roofers",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumber brisbane",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumbers brisbane",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration companies",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration company",
+      "volume": 170,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof servicing",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile repair brisbane",
+      "volume": 170,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiling repairs brisbane",
+      "volume": 170,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration company",
+      "volume": 170,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repairs brisbane",
+      "volume": 170,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof repairs brisbane",
+      "volume": 170,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "a one roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisco roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home roof restoration",
+      "volume": 140,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home roof restorations",
+      "volume": 140,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration central coast",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central roofing",
+      "volume": 110,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central coast roof painting",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central coast roofing supplies",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing central coast",
+      "volume": 90,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting central coast",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies central coast",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "central coast roof restoration",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement central coast",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "norwest roof restorations",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0647,
   "engine": "seranking",
   "market": "au",
   "language": "en",
@@ -768,5 +1591,249 @@
       }
     ],
     "ownPosition": null
-  }
+  },
+  "chosen": [
+    "https://brisbaneroofrestorationexperts.com.au/",
+    "https://roofrestorersmelbourne.com.au/",
+    "https://centralcoastroofrestorationexperts.com.au/",
+    "https://roofrestorationfremantle.com.au/",
+    "https://roofrestorationadelaide.com.au/"
+  ],
+  "chosenAt": "2026-12-21T08:14:56.714Z",
+  "chosenBy": "derek",
+  "ours": {
+    "url": "/",
+    "ok": true,
+    "title": "Sydney Tile Roof Painting | Tile Roof Restoration Experts",
+    "meta": "Tile roof painting and restoration across Sydney for concrete and terracotta roofs. Licensed and insured team. Book a free roof inspection and quote today.",
+    "h1": "Tile Roof Painting and Restoration Across Sydney",
+    "headings": [
+      "H1: Tile Roof Painting and Restoration Across Sydney",
+      "H2: What Sydney Tile Roof Painting Does",
+      "H2: Tile Roof Painting for Concrete and Terracotta Roofs",
+      "H3: Concrete Tile Roofs",
+      "H3: Terracotta and Clay Tile Roofs",
+      "H3: Metal and Colorbond Roofs",
+      "H2: Tile Roof Restoration, Repairs and Replacement",
+      "H2: Every Roofing Service We Offer",
+      "H3: Roof Painting",
+      "H3: Roof Restoration",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Cleaning",
+      "H3: Gutters and Roof Protection",
+      "H2: How a Tile Roof Job Runs, From Inspection to Final Coat",
+      "H2: Why Sydney Homeowners Choose Us",
+      "H2: Recent Roofs We Have Completed",
+      "H2: Areas We Cover Across Sydney",
+      "H2: Tile Roof Questions, Answered",
+      "H3: Can every tile roof be painted?",
+      "H3: How long does a tile roof restoration take?",
+      "H3: Will a tile roof restoration add value to my home?",
+      "H3: Do you replace broken or cracked roof tiles?",
+      "H3: Do I need to be home for the roof inspection?",
+      "H3: What warranty comes with your tile roof work?",
+      "H3: Which areas of Sydney do you service?",
+      "H2: Book a Free Roof Inspection and Quote"
+    ],
+    "words": 4230,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://brisbaneroofrestorationexperts.com.au/",
+      "ok": true,
+      "title": "Brisbane Roof Restoration Experts | #1 Local Roofing Restorers",
+      "meta": "Brisbane Roof Restoration Experts provides Brisbane&#039;s best quality roof restoration services. We restore roofs of all types to their former glory. For a FREE Quote, Call (07) 3132 1605 today!",
+      "h1": "Brisbane Roof Restoration Specialists",
+      "headings": [
+        "H1: Brisbane Roof Restoration Specialists",
+        "H3: We restore roofs of all types in Brisbane. Contact Brisbane Roof Restoration Experts today!",
+        "H2: The Best Roof Restoration Contractor In Brisbane and Surrounding Areas Of South-East Queensland",
+        "H3: We are the top roof restoration company covering all suburbs of Brisbane",
+        "H2: We are a one-stop-shop Brisbane-based roofing company and our expertise includes all aspects of roof restoration :",
+        "H3: Roof Repair",
+        "H3: Roof Painting and Sealing",
+        "H3: Re-Roofing (brand new roof)",
+        "H3: Roof Ventilation Systems",
+        "H3: Roof Re-pointing",
+        "H3: Gutter Repair and Replacement",
+        "H2: About Our Roofing Service",
+        "H2: Our Roof Remodelling Process in Brisbane",
+        "H3: Frequently Asked Questions About Roof Restoration",
+        "H4: What type of roof do you restore?",
+        "H4: Is roof restoration focused on traditional roofs?",
+        "H4: Is it preferable to restore a roof than replace it with a brand new one?",
+        "H4: Do you post-storm roof assessment and repairs?",
+        "H4: Do you replace roofs with asbestos?"
+      ],
+      "words": 861,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofrestorersmelbourne.com.au/",
+      "ok": true,
+      "title": "Melbourne Roof Restoration & Repair | #1 Local Roofing Restorers",
+      "meta": "Melbourne Roof Restoration &amp; Repair provides Melbourne&#039;s best quality roof restoration services. We restore roofs of all types to their former glory. For a FREE Quote, Call (03) 8338 4006 today!",
+      "h1": "Melbourne Roof Restoration Specialists",
+      "headings": [
+        "H1: Melbourne Roof Restoration Specialists",
+        "H3: We restore roofs of all types in Melbourne. Call Melbourne Roof Restoration & Repair today!",
+        "H2: The Best Roof Restoration Contractor In Melbourne and Surrounding Greater Melbourne",
+        "H3: We are the leading roof restoration company covering all suburbs of Melbourne",
+        "H2: We are a one-stop-solution Melbourne-based roofing company and our services include all facets of roof restoration :",
+        "H3: Roof Repair",
+        "H3: Roof Painting and Sealing",
+        "H3: Re-Roofing (brand new roof)",
+        "H3: Roof Ventilation Systems",
+        "H3: Roof Re-pointing",
+        "H3: Gutter Repair and Replacement",
+        "H2: About Our Roofing Service",
+        "H2: Our Approach to Roof Remodelling work in Melbourne",
+        "H2: Roof Services That We Provide:",
+        "H3: Roof repairs",
+        "H3: Roof painting & sealing",
+        "H3: Re-Roofing",
+        "H3: Roof ventilation systems",
+        "H3: Roof repointing",
+        "H3: Gutter repairs",
+        "H3: Frequently Asked Questions About Roof Restoration",
+        "H4: What type of roof do you restore?",
+        "H4: Is roof restoration just for traditional roofs?",
+        "H4: Is it better to restore a roof than re-roof?",
+        "H4: Do you do storm damage roof inspection and repairs?",
+        "H4: Do you replace roofs that contain asbestos?",
+        "H4: Do you offer other home improvement services?"
+      ],
+      "words": 877,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://centralcoastroofrestorationexperts.com.au/",
+      "ok": true,
+      "title": "Central Coast Roof Restoration Experts | #1 Local Roofing Restorers",
+      "meta": "Central Coast Roof Restoration Experts provides Central Coast&#039;s best quality roof restoration services. We restore roofs of all types to their former glory. For a FREE Quote, Call (02) 4307 6200 today!",
+      "h1": "Central Coast Roof Restoration Specialists",
+      "headings": [
+        "H1: Central Coast Roof Restoration Specialists",
+        "H3: Professional roof restoration in Central Coast and surrounds. Call Central Coast Roof Restoration Experts today!",
+        "H2: The Best Roof Restoration Contractor On The Central Coast and Surrounding Areas Of Coastal NSW",
+        "H3: We are the top roof restoration company covering all suburbs of Central Coast",
+        "H2: We are a one-stop-shop Central Coast-based roofing company and our expertise includes all aspects of roof restoratio",
+        "H3: Roof Repair",
+        "H3: Roof Painting and Sealing",
+        "H3: Re-Roofing (brand new roof)",
+        "H3: Roof Ventilation Systems",
+        "H3: Roof Re-pointing",
+        "H3: Gutter Repair and Replacement",
+        "H2: About Our Roofing Service",
+        "H2: Our Approach to Roofing Works on the Central Coast",
+        "H3: Frequently Asked Questions About Roof Restoration",
+        "H4: What kind of roof do you restore?",
+        "H4: Is roof restoration focused on traditional roofs?",
+        "H4: Is it better to restore a roof than replace it with a brand new one?",
+        "H4: Do you do storm damage roof inspection and repairs?",
+        "H4: Do you replace roofs that contain asbestos?"
+      ],
+      "words": 786,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://roofrestorationfremantle.com.au/",
+      "ok": true,
+      "title": "Fremantle Roof Restoration & Repair | #1 Local Roofing Restorers",
+      "meta": "Fremantle Roof Restoration &amp; Repair provides Fremantle&#039;s best quality roof restoration services. We restore roofs of all types to their former glory. For a FREE Quote, Call (08) 9515 3082 today!",
+      "h1": "Fremantle Roof Restoration Specialists",
+      "headings": [
+        "H1: Fremantle Roof Restoration Specialists",
+        "H3: We restore roofs of all types in Fremantle. Call Fremantle Roof Restoration & Repair today!",
+        "H2: The Best Roof Restoration Contractor In Fremantle and Surrounding Greater Perth",
+        "H3: We are the leading roof restoration company covering all suburbs of Fremantle",
+        "H2: We are a one-stop-shop Fremantle-based roofing company and our services include all facets of roof restoration :",
+        "H3: Roof Repair",
+        "H3: Roof Painting and Sealing",
+        "H3: Re-Roofing (brand new roof)",
+        "H3: Roof Ventilation Systems",
+        "H3: Roof Re-pointing",
+        "H3: Gutter Repair and Replacement",
+        "H2: About Our Roofing Service",
+        "H2: Our Roof Remodelling Process in Fremantle",
+        "H2: Roof Services That We Provide:",
+        "H3: Roof repairs",
+        "H3: Roof painting & sealing",
+        "H3: Re-Roofing",
+        "H3: Roof ventilation systems",
+        "H3: Roof repointing",
+        "H3: Gutter repairs",
+        "H3: Frequently Asked Questions About Roof Restoration",
+        "H4: What type of roof do you restore?",
+        "H4: Is roof restoration just for traditional roofs?",
+        "H4: Is it better to restore a roof than re-roof?",
+        "H4: Do you do storm damage roof inspection and repairs?",
+        "H4: Do you replace roofs that contain asbestos?"
+      ],
+      "words": 801,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://roofrestorationadelaide.com.au/",
+      "ok": true,
+      "title": "Roof Restoration Adelaide - Quality Roofing Services",
+      "meta": "Adelaide&#039;s best roof restorations! Get your roof in top condition with our superior quality Adelaide-based services. Get a FREE quote today!",
+      "h1": "Roof Restoration Adelaide",
+      "headings": [
+        "H1: Roof Restoration Adelaide",
+        "H2: We offer top quality and great value roof restoration in Adelaide",
+        "H2: Get An Estimate",
+        "H3: We will inspect your roof via our aerial imagery software and come back to you quickly with a quote.",
+        "H3: We are Adelaide's Expert Roof Restorers - Licensed & Fully Insured",
+        "H2: Tiled Roof Restoration",
+        "H2: ROOF RESTORATION",
+        "H3: Roof Pressure Cleaning",
+        "H3: Replacement Roof Tiles",
+        "H3: Roof Repointing",
+        "H3: Roof Coating",
+        "H3: Roof Restoration with Solar Panels",
+        "H2: Why Roof Restoration Adelaide",
+        "H3: A small, local business!",
+        "H3: No sales tactics",
+        "H3: $100 Deposit",
+        "H3: Online Quotes",
+        "H3: Quality products",
+        "H2: FAQs",
+        "H2: Contact Us",
+        "H3: Top quality and great value expert roof restoration for Adelaide homes."
+      ],
+      "words": 1120,
+      "faqs": 1,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Person",
+        "Article",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    }
+  ]
 }
