@@ -1,0 +1,2141 @@
+{
+  "pageId": "pg-8",
+  "path": "/our-services/gutter-cleaning",
+  "keyword": "gutter cleaning sydney",
+  "createdAt": "2026-12-21T22:30:53.405Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585730",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://gutterclean.com.au/",
+      "domain": "gutterclean.com.au",
+      "title": "Gutter Cleaning Sydney - Sydney GutterClean",
+      "position": 1
+    },
+    {
+      "url": "https://gutterboyguttercleaningsydney.com.au/",
+      "domain": "gutterboyguttercleaningsydney.com.au",
+      "title": "Gutterboy - Gutter Cleaning Sydney Is What We Do",
+      "position": 2
+    },
+    {
+      "url": "https://www.sydneyguttercleaning.com.au/",
+      "domain": "sydneyguttercleaning.com.au",
+      "title": "Sydney Gutter Cleaning - SGC",
+      "position": 3
+    },
+    {
+      "url": "https://marioguttercleaning.com.au/",
+      "domain": "marioguttercleaning.com.au",
+      "title": "Mario's Gutter Cleaning: Gutter Cleaning Services Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://www.guttercleaners.com.au/",
+      "domain": "guttercleaners.com.au",
+      "title": "Gutter Snipe Gutter Cleaner: Gutter Cleaning Sydney (02 ...",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cleans gutters",
+      "volume": 8100,
+      "difficulty": 19,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters clean",
+      "volume": 8100,
+      "difficulty": 31,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters cleaner",
+      "volume": 8100,
+      "difficulty": 19,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning near me",
+      "volume": 5400,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning services",
+      "volume": 2900,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters cleaning service",
+      "volume": 2900,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "adelaide gutter cleaning",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning sydney",
+      "volume": 880,
+      "difficulty": 31,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof gutter cleaning",
+      "volume": 880,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "clean gutters sydney",
+      "volume": 880,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clean roof gutter",
+      "volume": 880,
+      "difficulty": 19,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter cleaners",
+      "volume": 880,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter cleaners",
+      "volume": 880,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning tools bunnings",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaners",
+      "volume": 590,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters cleaning",
+      "volume": 590,
+      "difficulty": 31,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jim's gutter cleaning",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter cleaning",
+      "volume": 390,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter cleaning melbourne",
+      "volume": 320,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaners sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter clean",
+      "volume": 320,
+      "difficulty": 31,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repair sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repairs sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pure gutters",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter repair",
+      "volume": 260,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "window cleaning northern beaches",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning northern beaches",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning inner west",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all sydney gutter vacuum",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clean gutters company",
+      "volume": 170,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter clean company",
+      "volume": 170,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter sydney",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutters",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering sydney",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney guttering",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning near me prices",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "magic gutter",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "the gutter",
+      "volume": 140,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "the gutter guy",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter & roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house gutter cleaning",
+      "volume": 110,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter boys",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning penrith",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning penrith nsw",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "vacuum gutter cleaning near me",
+      "volume": 90,
+      "difficulty": 12,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter guy",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutterboy",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing and gutters",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "best gutter cleaning near me",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roof cleaner",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roof cleaning",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter clean quote",
+      "volume": 70,
+      "difficulty": 10,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaners from the ground",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning quote",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning roof",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter clinic",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roof cleaning",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters cleaned",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mario gutter cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mario's gutter cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter cleaners",
+      "volume": 70,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter sydney",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof guttering cleaning",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutters cleaning",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roofing",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "el toro window & gutter cleaning",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning campbelltown",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof groomers",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutters and roofing",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and gutter",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and guttering",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and gutters",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning parramatta",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning service sydney",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning services sydney",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters cleaning services sydney",
+      "volume": 50,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home gutter cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home gutter cleaning",
+      "volume": 50,
+      "difficulty": 32,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house gutter cleaning near me",
+      "volume": 50,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter cleaning services",
+      "volume": 50,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "the gutter clean company",
+      "volume": 50,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter cleaning reviews",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "house gutter cleaners",
+      "volume": 40,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning sydney prices",
+      "volume": 30,
+      "difficulty": 36,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning eastern suburbs",
+      "volume": 30,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning modbury",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning ryde",
+      "volume": 20,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning morley",
+      "volume": 20,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning mona vale",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "residential gutter cleaners",
+      "volume": 20,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "residential gutter cleaning",
+      "volume": 20,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cheapest gutter cleaning sydney",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best gutter cleaning sydney",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning western sydney",
+      "volume": 10,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "free gutter cleaning sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter cleaning reviews complaints",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter cleaning reviews consumer reports",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter cleaning northern beaches prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "free gutter cleaning northern beaches",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best gutter cleaning northern beaches",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "beaches gutter clean",
+      "volume": null,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0664,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585730",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:35:55.783Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://gutterclean.com.au/",
+        "domain": "gutterclean.com.au",
+        "title": "Gutter Cleaning Sydney - Sydney GutterClean",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://gutterboyguttercleaningsydney.com.au/",
+        "domain": "gutterboyguttercleaningsydney.com.au",
+        "title": "Gutterboy - Gutter Cleaning Sydney Is What We Do",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.sydneyguttercleaning.com.au/",
+        "domain": "sydneyguttercleaning.com.au",
+        "title": "Sydney Gutter Cleaning - SGC",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://marioguttercleaning.com.au/",
+        "domain": "marioguttercleaning.com.au",
+        "title": "Mario's Gutter Cleaning: Gutter Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.airtasker.com/au/services/gutter-cleaning/sydney/",
+        "domain": "airtasker.com",
+        "title": "Find 56 Expert Gutter Cleaners in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.guttercleaners.com.au/",
+        "domain": "guttercleaners.com.au",
+        "title": "Gutter Snipe Gutter Cleaner: Gutter Cleaning Sydney (02 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://magicgutter.com.au/",
+        "domain": "magicgutter.com.au",
+        "title": "Magic Gutter | Roof & Gutter Solutions for Sydney Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://hipages.com.au/find/gutter_cleaning/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Gutter Cleaning Services in Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.verocleaning.com.au/",
+        "domain": "verocleaning.com.au",
+        "title": "Vero Cleaning: Sydney Exterior Cleaning | Gutter & Windows",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.asgv.com.au/",
+        "domain": "asgv.com.au",
+        "title": "All Sydney Gutter Vacuum | Reliable Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.forevercleaning.com.au/gutter-cleaning/",
+        "domain": "forevercleaning.com.au",
+        "title": "Gutter Cleaners Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.guttervac.com.au/locations/sydney-city/",
+        "domain": "guttervac.com.au",
+        "title": "Gutter-Vac Sydney City",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.gutterrelief.com.au/",
+        "domain": "gutterrelief.com.au",
+        "title": "Gutter Cleaning Sydney | Mess-Free Professional Service ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.jkguttercleaning.com.au/",
+        "domain": "jkguttercleaning.com.au",
+        "title": "JK Gutter Cleaning - Professional Roof and Gutter Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://lonewolfgutters.com.au/gutter-cleaning-sydney/",
+        "domain": "lonewolfgutters.com.au",
+        "title": "Gutter Cleaning — North Shore, Northern Beaches, Hills ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://puregutters.com.au/",
+        "domain": "puregutters.com.au",
+        "title": "Pure Gutters: Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://bigdealexteriorcleaning.com.au/services/gutter-cleaning",
+        "domain": "bigdealexteriorcleaning.com.au",
+        "title": "Gutter & Downpipe Clearing | Big Deal",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://pristinewindowandguttercleaning.com.au/",
+        "domain": "pristinewindowandguttercleaning.com.au",
+        "title": "Professional Window and Gutter Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.bloommaintenance.com.au/gutter-cleaning-sydney/",
+        "domain": "bloommaintenance.com.au",
+        "title": "Gutter Cleaning Sydney 2026: Proven Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://sydneygardeners.com.au/sydney-gutter-cleaning/",
+        "domain": "sydneygardeners.com.au",
+        "title": "Sydney Gutter Cleaning, Gutter Services and maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-gutters",
+        "domain": "bunnings.com.au",
+        "title": "How To Clean Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://awesomeguttercleaners.com.au/",
+        "domain": "awesomeguttercleaners.com.au",
+        "title": "Awesome Gutter Cleaners: Roof & Gutter Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://sydneyguttercleaners.com.au/",
+        "domain": "sydneyguttercleaners.com.au",
+        "title": "Sydney Gutter Cleaners | Professional Gutter & Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.yellowpages.com.au/sydney-cbd-nsw-2000/gutter-cleaning",
+        "domain": "yellowpages.com.au",
+        "title": "Gutter Cleaning in Sydney Cbd, NSW 2000",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://aceabseiling.com.au/gutter-cleaning-sydney/",
+        "domain": "aceabseiling.com.au",
+        "title": "Gutter Cleaning Sydney | Strata & Box Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://roofranger.com.au/gutter-cleaning/",
+        "domain": "roofranger.com.au",
+        "title": "Gutter Cleaning Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.gutterprosydney.com/",
+        "domain": "gutterprosydney.com",
+        "title": "Gutter Pro Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.gutterguyssydney.com/",
+        "domain": "gutterguyssydney.com",
+        "title": "Gutter Guys: Gutter Cleaning & Gutter Guard Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://premiumguttercleaningsydney.com.au/gutter-cleaning-sydney/",
+        "domain": "premiumguttercleaningsydney.com.au",
+        "title": "Gutter Cleaning Sydney | Premium Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.facebook.com/aptroofing/videos/out-of-sight-out-of-mind-not-when-it-comes-to-your-gutters-cleaning-your-gutters/944490625314711/",
+        "domain": "facebook.com",
+        "title": "Out of sight, out of mind? Not when it comes to your gutters! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://jimsmowing.com.au/locations/gutter-cleaning/nsw/sydney/",
+        "domain": "jimsmowing.com.au",
+        "title": "Gutter Cleaning in - Sydney, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://nimblecleaning.com.au/roof-gutter-cleaning-sydney/",
+        "domain": "nimblecleaning.com.au",
+        "title": "Gutter Cleaning Sydney | Insured Local Gutter Cleaners",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.wordofmouth.com.au/nsw/sydney/gutter-cleaning",
+        "domain": "wordofmouth.com.au",
+        "title": "Find gutter cleaners in Sydney, NSW - Word of Mouth",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.verocleaning.com.au/gutter-cleaning/",
+        "domain": "verocleaning.com.au",
+        "title": "Gutter Cleaning Sydney | Fast & Affordable - Vero Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.sydneysparkles.com.au/gutter-cleaning-north-sydney/",
+        "domain": "sydneysparkles.com.au",
+        "title": "Roof Gutter Cleaners | Down Pipes Cleaning North Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.mraoutdoorliving.com.au/roof-gutter-cleaning-sydney",
+        "domain": "mraoutdoorliving.com.au",
+        "title": "Roof and Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.clearwash.com.au/gutter-roof-cleaning-sydney/",
+        "domain": "clearwash.com.au",
+        "title": "Gutter & Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.geeslandscaping.com.au/gutter-cleaning-sydney",
+        "domain": "geeslandscaping.com.au",
+        "title": "gutter cleaning services sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://tsrd.com.au/gutter-cleaning-sydney/",
+        "domain": "tsrd.com.au",
+        "title": "Gutter Cleaning Sydney | Commercial & Residential",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://thegutterguys.com.au/services/gutter-cleaning/",
+        "domain": "thegutterguys.com.au",
+        "title": "Gutter Cleaning Services Sydney | The Gutter Guys",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.clearviewservicesau.com/gutter-cleaning/",
+        "domain": "clearviewservicesau.com",
+        "title": "Gutter Cleaning Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://sydneygutterclear.com.au/gutter-cleaning-sydney/",
+        "domain": "sydneygutterclear.com.au",
+        "title": "Professional Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.youtube.com/watch?v=Bi20ufLxRK0",
+        "domain": "youtube.com",
+        "title": "How To Clean Gutters - Bunnings Warehouse",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://www.facebook.com/australianguttercleaningco/posts/how-do-we-get-your-gutters-so-clean-check-this-out/304597078175342/",
+        "domain": "facebook.com",
+        "title": "How do we get your gutters so clean? Check this out www. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://www.sydneyguttercleaning.com.au/sydney/",
+        "domain": "sydneyguttercleaning.com.au",
+        "title": "SGC Sydney Gutter Cleaning & Roof Maintenance Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://yardservices.com.au/gutter-cleaning-sydney/",
+        "domain": "yardservices.com.au",
+        "title": "Gutter Cleaning Sydney - Jake's Yard Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://theprestigestandard.com.au/services/house-washing/gutter-cleaning/",
+        "domain": "theprestigestandard.com.au",
+        "title": "Gutter Cleaning Sydney | The Prestige Standard",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://theguyservicegroup.com/sydney-gutter-cleaning-guide/",
+        "domain": "theguyservicegroup.com",
+        "title": "Gutter Cleaning Sydney: How Often, What's Involved, Cost",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://pureflowservices.com.au/services/gutter-cleaning",
+        "domain": "pureflowservices.com.au",
+        "title": "Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://guttercleaningsydney.net.au/",
+        "domain": "guttercleaningsydney.net.au",
+        "title": "GutterCleaningSydney – Best Gutter Cleaning Services in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://gutterclean.com.au/local/sydney-eastern-suburbs-gutter-cleaning/",
+        "domain": "gutterclean.com.au",
+        "title": "Gutter Cleaning Eastern Suburbs | Sydney GutterClean",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.everydayclean.com.au/gutter-cleaning",
+        "domain": "everydayclean.com.au",
+        "title": "Gutter Cleaning Service in Sydney - Everyday Clean",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.firstchoicegutterservices.com.au/blog/top-10-gutter-cleaning-companies-in-sydney/",
+        "domain": "firstchoicegutterservices.com.au",
+        "title": "Top 10 Gutter Cleaning Companies in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://pressure-washing.com.au/residential/gutter-cleaning/sydney/",
+        "domain": "pressure-washing.com.au",
+        "title": "Gutter Cleaning Services Sydney - Pressure Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://schruber.com/services/sydney-gutter-cleaning",
+        "domain": "schruber.com",
+        "title": "Gutter Cleaning Experts in Sydney - Schruber Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://matrixcleaning.com.au/services/gutter-cleaning/",
+        "domain": "matrixcleaning.com.au",
+        "title": "Gutter Cleaning Sydney | Matrix Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://actionroofing.com.au/gutter-cleaning/",
+        "domain": "actionroofing.com.au",
+        "title": "Gutter Cleaning Sydney | Trusted Roof Cleaning Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://highqualitycleaning.com.au/residential-gutter-cleaning-service-in-sydney/",
+        "domain": "highqualitycleaning.com.au",
+        "title": "Residential gutter cleaning service in Sydney | High Quality ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.youtube.com/watch?v=SPhkI6h5yyo",
+        "domain": "youtube.com",
+        "title": "How We Clean Gutters in Australia. Hand and Bucket Method ft ...",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://westlinkservices.com.au/services/gutter-cleaning-sydney/",
+        "domain": "westlinkservices.com.au",
+        "title": "Gutter Cleaning Sydney | Trusted Since 2014 | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://aussieservices.com.au/roofing/gutter-cleaning/",
+        "domain": "aussieservices.com.au",
+        "title": "Gutter Cleaning Sydney | Licensed Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://m.yelp.com/search?find_desc=Gutter+Services&find_loc=North+Sydney%2C+NSW",
+        "domain": "m.yelp.com",
+        "title": "TOP 10 BEST Gutter Services near North Sydney ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://guttergorilla.com.au/blog/trusted-gutter-cleaning-services-near-me-in-sydney/",
+        "domain": "guttergorilla.com.au",
+        "title": "Trusted Gutter Cleaning Services Near Me in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://perfectservices.com.au/sydney/gutter-cleaning-sydney/",
+        "domain": "perfectservices.com.au",
+        "title": "Gutter Cleaning in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.asgv.com.au/services/",
+        "domain": "asgv.com.au",
+        "title": "Gutter Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://awesomeguttercleaners.com.au/service-areas/",
+        "domain": "awesomeguttercleaners.com.au",
+        "title": "Service Areas Across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.facebook.com/groups/1591344537789320/posts/4177813149142433/",
+        "domain": "facebook.com",
+        "title": "I'm Kenny, the proud owner and operator of The Gurney Squad",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.nine.com.au/tv-shows/the-block/how-to-clean-gutters-at-home-everything-to-know-explainer-20211115-p5r808.html",
+        "domain": "nine.com.au",
+        "title": "Cleaning gutters at home: Here's everything you need to know ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.nine.com.au/tv-shows/the-block/how-to-clean-gutters-at-home-everything-to-know-explainer-20211115-p5r808.html",
+        "domain": "nine.com.au",
+        "title": "Cleaning gutters at home: Here's everything you need to know ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://sydneygutterclear.com.au/gutter-cleaning-sydney-cbd/",
+        "domain": "sydneygutterclear.com.au",
+        "title": "Gutter Cleaning Sydney CBD for Every Property",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.airtasker.com/au/services/gutter-cleaning/sydney-city-cbd-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find 5 Expert Gutter Cleaners in Sydney City CBD",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://puregutters.com.au/professional-gutter-cleaning-leichhardt-sydney/",
+        "domain": "puregutters.com.au",
+        "title": "Gutter Cleaning Leichhardt | Inner West | Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.elevate-exteriors.com.au/gutter-cleaning-sydney",
+        "domain": "elevate-exteriors.com.au",
+        "title": "Gutter Cleaning Sydney | Blocked Gutter Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://hipages.com.au/find/cleaning_roof_gutters/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Best Gutter Cleaning Experts in Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://gutterclean.com.au/local/gutter-cleaning-blacktown/",
+        "domain": "gutterclean.com.au",
+        "title": "Gutter Cleaning Blacktown District | Sydney GutterClean",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/shorts/0aOH3OLH7wI",
+        "domain": "youtube.com",
+        "title": "Blocked gutters? Here's what's really happening up there",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://sydneyroofingandgutters.com.au/gutter-cleaning/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.paulscleaningsydney.com.au/gutter-cleaning/",
+        "domain": "paulscleaningsydney.com.au",
+        "title": "Gutter Cleaning and Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://limitlessolutions.com.au/services/gutter-cleaning/sydney/",
+        "domain": "limitlessolutions.com.au",
+        "title": "Gutter Cleaning Sydney | Commercial & Strata",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://goodhandsplumbing.com.au/services/gutter-cleaning/",
+        "domain": "goodhandsplumbing.com.au",
+        "title": "Gutter Cleaning Sydney - Good Hands Plumbing & Drains",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://proguttercleaning.com.au/sydney/",
+        "domain": "proguttercleaning.com.au",
+        "title": "Fast & Reliable Gutter Cleaners Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=pP7knUuyLMc",
+        "domain": "youtube.com",
+        "title": "How to Clean Your Gutters | Gutter Maintenance Tutorial",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.gutterkingssydney.com.au/gutter-cleaning/",
+        "domain": "gutterkingssydney.com.au",
+        "title": "1 Best Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://roofxpro.com.au/services/gutter-cleaning-sydney/",
+        "domain": "roofxpro.com.au",
+        "title": "Gutter Cleaning Sydney [From $99] | Fast & Reliable Team",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://puregutters.com.au/gutter-cleaning-sydney/",
+        "domain": "puregutters.com.au",
+        "title": "Sydney Professional Gutter Maintenance Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://certifiedpressurecleaning.com.au/services/gutter-cleaning-sydney/",
+        "domain": "certifiedpressurecleaning.com.au",
+        "title": "Gutter Cleaning Sydney | Certified Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://gutterclean.com.au/local/",
+        "domain": "gutterclean.com.au",
+        "title": "Find Local Gutter Cleaning Services Near You",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.sydneycleanpro.com.au/services/gutter-cleaning/",
+        "domain": "sydneycleanpro.com.au",
+        "title": "Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://sydneyguttercleaners.com.au/gutter-cleaning-hills-district-sydney/",
+        "domain": "sydneyguttercleaners.com.au",
+        "title": "Hills District Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://mytradecrew.com.au/roofing/gutter-cleaning/sydney/",
+        "domain": "mytradecrew.com.au",
+        "title": "Gutter cleaning in Sydney | Free Quotes - MyTradeCrew",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://immaculateservices.com.au/services/gutter-cleaning-sydney/",
+        "domain": "immaculateservices.com.au",
+        "title": "Gutter Cleaning Sydney - Immaculate Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://vacdup.com.au/services/gutter-cleaning/",
+        "domain": "vacdup.com.au",
+        "title": "Sydney Gutter Cleaning: Vac'd Up Experts - Get a Quote!",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=SobHymgOfsk",
+        "domain": "youtube.com",
+        "title": "How To Clean Your Gutters | Home Tips with RACV's Handy ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://hullolocal.com.au/gutter-cleaning/",
+        "domain": "hullolocal.com.au",
+        "title": "Gutter Cleaning Sydney | Compare Free Quotes - HulloLocal",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://dacleaninggroup.com.au/services/gutter-cleaning/",
+        "domain": "dacleaninggroup.com.au",
+        "title": "Roof Gutter Cleaning Sydney - Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://washdown.com.au/services/gutter-cleaning",
+        "domain": "washdown.com.au",
+        "title": "Gutter cleaning starting prices - Washdown Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://gutterclean.com.au/",
+    "https://gutterboyguttercleaningsydney.com.au/",
+    "https://www.sydneyguttercleaning.com.au/",
+    "https://marioguttercleaning.com.au/",
+    "https://www.guttercleaners.com.au/"
+  ],
+  "chosenAt": "2026-12-21T22:35:56.196Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/gutter-cleaning",
+    "ok": true,
+    "title": "Gutter Cleaning Sydney | Gutters and Downpipes Cleared",
+    "meta": "Gutter cleaning in Sydney for single and double storey homes. Gutters and downpipes cleared, debris removed and a quick roof check included. Book today.",
+    "h1": "Gutter Cleaning in Sydney",
+    "headings": [
+      "H1: Gutter Cleaning in Sydney",
+      "H2: What Our Gutter Clean Includes",
+      "H2: Signs Your Gutters Need Cleaning",
+      "H2: Blocked Downpipes and Overflowing Gutters",
+      "H2: How Often to Clean Gutters in Sydney",
+      "H2: Gutter Guards to Cut Future Cleans",
+      "H2: Gutter Cleaning Costs",
+      "H2: Gutter Cleaning FAQs",
+      "H3: How often should gutters be cleaned?",
+      "H3: Do you clear blocked downpipes?",
+      "H3: Do you take the debris away?",
+      "H3: Do you clean gutters on two storey homes?",
+      "H3: Can you install gutter guard after cleaning?",
+      "H3: How much does gutter cleaning cost?",
+      "H3: What warranty comes with gutter cleaning?",
+      "H3: Are your roofers licensed and insured for gutter cleaning?",
+      "H3: Repair or replace: when is gutter cleaning not the right fix?",
+      "H3: Which roof types and materials do you work on for gutter cleaning?"
+    ],
+    "words": 1075,
+    "faqs": 10,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://gutterclean.com.au/",
+      "ok": true,
+      "title": "Gutter Cleaning Sydney - Sydney GutterClean",
+      "meta": "Your Local Gutter Cleaning Sydney Experts: Sydney GutterClean. 5-Star service. No-mess guarantee. Call Matt today on 0414 363 865 for a free quote!",
+      "h1": "The #1 SYDNEY GUTTER CLEANING COMPANY",
+      "headings": [
+        "H1: The #1 SYDNEY GUTTER CLEANING COMPANY",
+        "H2: Professional Gutter Cleaning in Sydney",
+        "H2: OUR GUTTER CLEANING SERVICES",
+        "H4: Domestic Gutter Cleaning",
+        "H4: Commercial Gutter Cleaning",
+        "H4: Property Management Gutter Cleaning",
+        "H4: Asbestos Gutter Cleaning",
+        "H4: Anchor Points",
+        "H4: Solar Panel Cleaning",
+        "H4: Solar Panel Bird Proofing",
+        "H4: Premium Powder Coated Aluminum Gutter Guard",
+        "H2: WHY CHOOSE SYDNEY GUTTER CLEAN?",
+        "H4: We Offer Free Quotes",
+        "H4: Customer Focused",
+        "H4: Clear Communication Is Our Priority",
+        "H4: Safety Conscious & WHS-Compliant",
+        "H4: Before & After Digital Photos",
+        "H4: Hassle-Free Regular Gutter Cleaning Service",
+        "H3: GUTTER CLEANING SPECIAL OFFERS",
+        "H4: Quote & Do Discount &#8211; First-Time Domestic Customers ONLY",
+        "H4: Early Bird Discount",
+        "H4: Returning Customer – Scheduled Clean Discount",
+        "H4: Multiple Service Discount",
+        "H4: Safe Roof Access System Discount",
+        "H4: Anchor Point Annual Recertification Discount",
+        "H3: FREE GUTTER & ROOF ASSESSMENT & QUOTE",
+        "H2: Get a Free Quote",
+        "H2: WHY YOU CAN TRUST SYDNEY GUTTERCLEAN",
+        "H2: Areas We Service Across Sydney",
+        "H2: Give us a call on 0414 363 865 for a free Sydney gutter cleaning QUOTE today!"
+      ],
+      "words": 1324,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "PropertyValue",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "OpeningHoursSpecification",
+        "City",
+        "Place"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://gutterboyguttercleaningsydney.com.au/",
+      "ok": true,
+      "title": "Gutterboy - Gutter Cleaning Sydney Is What We Do",
+      "meta": "Protect your residential home or business with professional gutter cleaning solutions tailored across Sydney using experienced specialists from Gutterboy Gutter Cleaning Sydney",
+      "h1": "WELCOME TO GUTTERBOY GUTTER CLEANING SYDNEY",
+      "headings": [
+        "H1: WELCOME TO GUTTERBOY GUTTER CLEANING SYDNEY",
+        "H2: Get a Free Quote",
+        "H2: LOOKING FOR QUALITY & AFFORDABLE SERVICE ?",
+        "H4: GUTTER GUARD INSTALLATION",
+        "H4: GUTTER CLEANING",
+        "H4: GUTTER REPAIRS",
+        "H4: GUTTER REPLACEMENT",
+        "H4: WINDOW CLEANING",
+        "H4: ROOF REPAIRS",
+        "H4: TREE TRIMMING",
+        "H4: SOLAR PANEL CLEANING",
+        "H2: LOOKING FOR QUALITY & AFFORDABLE SERVICE ?",
+        "H4: GUTTER GUARD INSTALLATION",
+        "H4: GUTTER CLEANING",
+        "H4: GUTTER REPAIRS",
+        "H4: GUTTER REPLACEMENT",
+        "H4: WINDOW CLEANING",
+        "H4: ROOF REPAIRS",
+        "H4: TREE TRIMMING",
+        "H4: SOLAR PANEL CLEANING",
+        "H2: OUR MISSION",
+        "H2: WHAT ARE CUSTOMERS SAYING?"
+      ],
+      "words": 1015,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "ContactPoint",
+        "LocalBusiness",
+        "PostalAddress",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneyguttercleaning.com.au/",
+      "ok": true,
+      "title": "Sydney Gutter Cleaning - SGC",
+      "meta": "Sydney Gutter Cleaning (SGC) offers professional range of trustworthy &amp; most dependable roof &amp; gutter services fit for the needs of clients Sydney wide.",
+      "h1": "Sydney Gutter Cleaning",
+      "headings": [
+        "H5: Welcome to",
+        "H1: Sydney Gutter Cleaning",
+        "H3: Totally Qualified",
+        "H3: Fully Insured",
+        "H3: Super Reliable",
+        "H5: REAL ESTATE AND STRATA",
+        "H2: Maintenance that's effective and affordable.",
+        "H5: About US",
+        "H2: We’re SGC. We’ll keep your roof clean & safe.",
+        "H5: Services We Offer",
+        "H2: All our special offers in one place.",
+        "H3: Anchor Points",
+        "H3: Gutter Cleaning",
+        "H3: Gutter Guard",
+        "H3: Gutter Repairs",
+        "H3: Roof Repairs",
+        "H3: Solar Panel Cleaning",
+        "H2: Contact us now!",
+        "H5: Testimonials",
+        "H2: Here’s what some of our customers' say:"
+      ],
+      "words": 426,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "SearchAction",
+        "AboutPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://marioguttercleaning.com.au/",
+      "ok": true,
+      "title": "Gutter Cleaning Services Sydney - Mario&#039;s Gutter Cleaning",
+      "meta": "Mario’s Gutter Cleaning is dedicated to providing fast and affordable gutter installations all over Sydney for the last 20 years. CALL US 0428 800 900",
+      "h1": "",
+      "headings": [
+        "H4: GET A QUICK QUOTE",
+        "H6: Mario&#8217;s Gutter Cleaning has more than 20 years of experience in Gutter Cleaning Services in Sydney – Our Main ",
+        "H6: GUTTER CLEANING SYDNEY",
+        "H6: GUTTER INSTALLATION",
+        "H6: GUTTER GUARDS SYDNEY",
+        "H6: GUTTER REPAIRS & REPLACEMENT",
+        "H4: We&#8217;re here to help!",
+        "H4: Contact Information",
+        "H4: QUICK LINKS"
+      ],
+      "words": 528,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.guttercleaners.com.au/",
+      "ok": true,
+      "title": "Gutter Cleaning Sydney (02) 9477 5943 | Gutter Snipe Gutter Cleaner",
+      "meta": "",
+      "h1": "Why Choose Us?",
+      "headings": [
+        "H2: Gutter Guard Installation",
+        "H2: Same Day Gutter Cleaning",
+        "H2: Thousands of happy customers over 30 years",
+        "H3: Request a FREE Quote",
+        "H1: Why Choose Us?",
+        "H3: Need the Job done fast?",
+        "H1: Our Services",
+        "H4: Gutter-Snipe Gutter cleaners is a leading gutter cleaning service provider to residential homes, multi-storey apartm",
+        "H1: Areas We Service",
+        "H1: FAQ's",
+        "H4: What if some one falls off the roof?",
+        "H4: Can I get an estimate?",
+        "H4: Do you clean up my yard after cleaning the gutters?",
+        "H4: Do I have to be home at the time of service?",
+        "H4: How do I pay?",
+        "H4: Can you clean my skylight?",
+        "H4: Can you report on any roof problems?",
+        "H4: How often do my gutters need cleaning?",
+        "H4: Can we schedule a reminder call?"
+      ],
+      "words": 1117,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is one of the most complete in this set for homeowners. It has 1,075 words, 10 FAQs and a frequency table, while none of the 5 ranking competitors carries a table or marked-up FAQs. It falls behind on schema (none against Organization or LocalBusiness on 4 of 5 competitors), on visible trust and experience proof, on Sydney area coverage, and on several high-volume variants such as gutter cleaners, roof gutter cleaning and clean gutters sydney.",
+    "scoreNow": 66,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers 7 topics: inclusions, signs, downpipes, frequency, gutter guard, cost factors and FAQs. It lacks the Sydney service areas shown by 2 of 5 competitors, the strata and property manager angle covered by 3 of 5, and the safety and roof access detail covered by 3 of 5."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "Gutter cleaning sydney is in the title, with a close variant in the H1, and gutter cleaning services (2,900) appears in the body. Gutter cleaners (590), roof gutter cleaning (880), clean gutters sydney (880), sydney gutter cleaners (880) and gutter cleaning quote (70) are not in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page answers 10 commercial FAQs, against 0 marked-up FAQs on all 5 competitors. Only guttercleaners.com.au lists 9 H4 questions, and it covers home access, yard clean-up and payment, which this page does not."
+      },
+      {
+        "area": "Depth and length",
+        "points": 8,
+        "max": 10,
+        "reason": "At 1,075 words the page sits above the competitor average of about 882 (range 426 to 1,324), but below gutterclean.com.au at 1,324."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "There is 1 semantic H1, 7 H2s, 10 H3 FAQs and 1 frequency table, against 0 tables on all 5 competitors. There is no cost factors or clean versus repair decision table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors carry Organization schema and gutterboyguttercleaningsydney.com.au adds LocalBusiness, BreadcrumbList and AggregateRating."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, but it gives no years in business (the team note says 25) and no licence statement beyond 'details on the quote'. Competitors show 30 years, 20+ years, WHS compliance and insurance."
+      }
+    ],
+    "have": [
+      {
+        "topic": "What the service includes",
+        "evidence": "H2: What Our Gutter Clean Includes, with gutters cleared by hand, downpipes flushed, debris bagged and removed, and valleys cleared"
+      },
+      {
+        "topic": "Warning signs of full gutters",
+        "evidence": "H2: Signs Your Gutters Need Cleaning, with 6 signs including overflow, plants in gutters and damp ceilings"
+      },
+      {
+        "topic": "Blocked downpipes and overflow",
+        "evidence": "H2: Blocked Downpipes and Overflowing Gutters, covering box gutters and stormwater blockages"
+      },
+      {
+        "topic": "Cleaning frequency table",
+        "evidence": "H2: How Often to Clean Gutters in Sydney, with a table by property type including bushfire prone areas"
+      },
+      {
+        "topic": "Gutter guard after cleaning",
+        "evidence": "H2: Gutter Guards to Cut Future Cleans"
+      },
+      {
+        "topic": "Cost factors with link to cost guide",
+        "evidence": "H2: Gutter Cleaning Costs, with 6 factors and a link to the gutter cleaning cost page"
+      },
+      {
+        "topic": "Roof check with photos",
+        "evidence": "Quick roof check with photos, loose tiles or rusted gutters flagged"
+      },
+      {
+        "topic": "Single and double storey homes",
+        "evidence": "Our gutter cleaning services cover single and double storey homes across Sydney"
+      },
+      {
+        "topic": "Clean versus repair or replace",
+        "evidence": "H3: Repair or replace: when is gutter cleaning not the right fix?"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "5.0 See our 17 Google reviews"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Sydney areas we clean gutters in",
+        "why": "2 of 5 competitors have an Areas We Service section. Clean gutters sydney has 880 searches and sydney gutter cleaners 880, and gutter cleaning near me (5,400) is served by area coverage.",
+        "keywords": [
+          "clean gutters sydney",
+          "sydney gutter cleaners",
+          "gutter cleaning near me"
+        ],
+        "volume": 880,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Organization, LocalBusiness and Service schema with FAQPage",
+        "why": "4 of 5 competitors carry Organization schema, and 1 carries LocalBusiness plus AggregateRating. This page has none.",
+        "keywords": [
+          "gutter cleaning sydney"
+        ],
+        "volume": 880,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Experience and licence proof on the page",
+        "why": "3 of 5 competitors state years in business or qualifications (30 years, 20+ years, fully insured and qualified). The client has 25 years and a licence, but neither shows on the page.",
+        "keywords": [
+          "gutter cleaners",
+          "sydney gutter cleaning"
+        ],
+        "volume": 590,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof gutter cleaning wording and roof access safety",
+        "why": "Roof gutter cleaning has 880 searches, and 3 of 5 competitors highlight WHS-compliant safety or anchor points. The page only mentions ladders and roof access gear in one FAQ.",
+        "keywords": [
+          "roof gutter cleaning",
+          "clean roof gutter",
+          "roof gutter cleaners"
+        ],
+        "volume": 880,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "House and residential gutter cleaning angle",
+        "why": "House gutter cleaning has 110 searches and residential gutter cleaning 20. Competitors frame domestic cleaning as a named service.",
+        "keywords": [
+          "house gutter cleaning",
+          "residential gutter cleaning",
+          "home gutter cleaning"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Quote process: what happens when you book",
+        "why": "Gutter cleaning quote has 70 searches and 4 of 5 competitors push a free quote block. The page says it quotes in writing but gives no steps.",
+        "keywords": [
+          "gutter cleaning quote",
+          "gutter clean quote"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Before and after photos of real gutter cleans",
+        "why": "gutterclean.com.au lists before and after digital photos as a reason to choose them. The page mentions photos but shows no real job examples.",
+        "keywords": [
+          "gutter cleaners"
+        ],
+        "volume": 590,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Strata, real estate and property manager cleans",
+        "why": "3 of 5 competitors name strata, property management or multi-storey work. Only add this if the client confirms they take on this work.",
+        "keywords": [
+          "gutter cleaning service sydney"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Practical booking questions: home access, yard clean-up, payment",
+        "why": "guttercleaners.com.au answers whether you need to be home, yard clean-up and payment. These are common decision questions missing here.",
+        "keywords": [
+          "gutter cleaning services sydney"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Customer reviews section on the page",
+        "why": "2 of 5 competitors carry a testimonials block. The page only shows a rating badge, and real reviews must come from the connected Google Business Profile.",
+        "keywords": [
+          "sydney gutter cleaning reviews"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "gutter cleaning sydney",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Title, H1 (keep), and once verbatim in the opening paragraph"
+      },
+      {
+        "keyword": "gutter cleaning services",
+        "volume": 2900,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "What Our Gutter Clean Includes section"
+      },
+      {
+        "keyword": "gutters cleaning service",
+        "volume": 2900,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Close variant in the opening paragraph"
+      },
+      {
+        "keyword": "roof gutter cleaning",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New safety and roof access section"
+      },
+      {
+        "keyword": "clean gutters sydney",
+        "volume": 880,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New Sydney areas section"
+      },
+      {
+        "keyword": "sydney gutter cleaners",
+        "volume": 880,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Experience and licence section"
+      },
+      {
+        "keyword": "gutter cleaners",
+        "volume": 590,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why book us section and FAQ"
+      },
+      {
+        "keyword": "sydney gutter cleaning",
+        "volume": 390,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Areas section"
+      },
+      {
+        "keyword": "house gutter cleaning",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Our Gutter Clean Includes section"
+      },
+      {
+        "keyword": "gutter cleaning quote",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New quote process section and final CTA"
+      },
+      {
+        "keyword": "roof gutter cleaners",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ on licensing and insurance"
+      },
+      {
+        "keyword": "gutter cleaning service sydney",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Meta description or opening paragraph"
+      },
+      {
+        "keyword": "home gutter cleaning",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Signs Your Gutters Need Cleaning section"
+      },
+      {
+        "keyword": "residential gutter cleaning",
+        "volume": 20,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "What Our Gutter Clean Includes section"
+      },
+      {
+        "keyword": "gutter cleaning near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage and the Business Profile, never written as 'near me'"
+      }
+    ],
+    "recommended": {
+      "title": "Gutter Cleaning Sydney | Sydney Tile Roof Painting",
+      "meta": "Gutter cleaning in Sydney for single and double storey homes. Every gutter cleared by hand, downpipes flushed, debris taken away and a roof check with photos.",
+      "h1": "Gutter Cleaning in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Gutter Cleaning in Sydney (opening)",
+        "what": "Open with the exact phrase gutter cleaning sydney in an answer-first sentence that defines the service. Add one line stating 25 years in business, using the licence wording the client approves, with no licence number until the client supplies it."
+      },
+      {
+        "action": "add",
+        "section": "Where We Clean Gutters Across Sydney",
+        "what": "Name the areas actually served, using clean gutters sydney and sydney gutter cleaning naturally. Mention briefly and link to /suburbs for the full list, and do not target Hornsby or Marrickville terms owned by the suburb pages."
+      },
+      {
+        "action": "add",
+        "section": "Safe Roof Access for Roof Gutter Cleaning",
+        "what": "Explain how the team works safely on single and double storey roofs and in box gutters, using roof gutter cleaning once. Only state anchor points or WHS systems if the client confirms them."
+      },
+      {
+        "action": "improve",
+        "section": "What Our Gutter Clean Includes",
+        "what": "Work in house gutter cleaning and residential gutter cleaning in the sentence about homes served. If the roof needs washing, mention briefly and link to /our-services/roof-cleaning, and do the same for skylights with /skylight-cleaning."
+      },
+      {
+        "action": "add",
+        "section": "How a Gutter Cleaning Quote Works",
+        "what": "Set out the booking steps from the page facts: tell us your suburb and storeys, we take a quick look, and we quote in writing before starting. Use gutter cleaning quote once."
+      },
+      {
+        "action": "improve",
+        "section": "Blocked Downpipes and Overflowing Gutters",
+        "what": "Add a semantic table titled 'Clean, repair or replace your gutters?' that maps each symptom to the right fix. Mention briefly and link to /our-services/roof-repair for rusted or sagging gutters, rather than targeting gutter repair here."
+      },
+      {
+        "action": "improve",
+        "section": "Gutter Cleaning Costs",
+        "what": "Keep the factor list only, with no prices. Mention briefly and link to /gutter-cleaning-cost-sydney for guide ranges so this page does not compete for cost terms."
+      },
+      {
+        "action": "add",
+        "section": "Why Sydney Homeowners Book Our Gutter Cleaners",
+        "what": "Show 25 years of experience, the 5.0 rating from 17 Google reviews, photos of findings and the written quote. Add real reviews pulled from the connected Business Profile only."
+      },
+      {
+        "action": "improve",
+        "section": "Gutter Cleaning FAQs",
+        "what": "Add the booking questions competitors answer, such as whether you need to be home and when to clean gutters before winter. Only add these once the client confirms the answers."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service and LocalBusiness schema with areaServed Sydney and no street address, plus BreadcrumbList and FAQPage. FAQPage must mirror the visible FAQs word for word, and AggregateRating should only be added if it is sourced from the Business Profile."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you check the roof while cleaning the gutters?",
+        "a": "Yes. Every gutter clean includes a quick look over the roof while we are up there. We photograph anything we find, such as loose tiles, loose brackets, rust or leaks, so you know about problems before they turn into a leak through the ceiling."
+      },
+      {
+        "q": "Do you clean box gutters and valleys?",
+        "a": "Yes. We clean gutters on tile, metal and slate roofs, including box gutters behind parapets and the valleys that feed into them. Box gutters matter most, because a blocked one can send water straight through the ceiling, so they are cleared as part of the job."
+      },
+      {
+        "q": "What if my downpipe is blocked below ground?",
+        "a": "We flush every downpipe and clear what we can reach from the roof or the outlet. If the blockage sits further down in the stormwater line, we tell you, because that part of the drain is a job for a plumber rather than a gutter clean."
+      },
+      {
+        "q": "Why do my gutters still overflow after cleaning?",
+        "a": "Gutters that overflow when they are clean may be undersized, sagging or rusted. In that case we photograph the problem and talk you through the repair options, because cleaning alone will not stop the water spilling over or running back into the eaves."
+      },
+      {
+        "q": "Should I book roof cleaning at the same time?",
+        "a": "If your roof is grimy or mossy, it makes sense to book roof cleaning with the gutter clean. That way the gutters are cleared after the roof comes clean, and the debris washed off the tiles does not end up sitting in freshly cleaned gutters."
+      },
+      {
+        "q": "How do I get a gutter cleaning quote?",
+        "a": "Tell us your suburb and whether the home is one or two storeys. We take a quick look and quote in writing before any work starts. The price depends on gutter length, storeys, how full the gutters are, downpipe blockages, access and any box gutters."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "gutterclean.com.au",
+        "note": "It runs the deepest page at 1,324 words, with named service lines, WHS safety, before and after photos, an areas serviced section and full Organization schema."
+      },
+      {
+        "domain": "gutterboyguttercleaningsydney.com.au",
+        "note": "It carries LocalBusiness, BreadcrumbList and AggregateRating schema plus a customer testimonials section."
+      },
+      {
+        "domain": "sydneyguttercleaning.com.au",
+        "note": "It leads with qualified, insured and reliable trust blocks and a dedicated real estate and strata section, despite only 426 words."
+      },
+      {
+        "domain": "marioguttercleaning.com.au",
+        "note": "It states 20+ years of experience up front, which this page does not do with the client's 25 years."
+      },
+      {
+        "domain": "guttercleaners.com.au",
+        "note": "It answers practical booking questions such as home access, yard clean-up, payment and reminder calls, and lists the areas it services."
+      }
+    ]
+  },
+  "aiUsd": 0.2171,
+  "reportAt": "2026-12-21T22:37:11.886Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
