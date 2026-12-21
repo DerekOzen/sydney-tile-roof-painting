@@ -18,6 +18,13 @@
     ],
     "pg-11": [
       {
+        "kind": "research",
+        "by": "Autopilot",
+        "at": "2026-12-21T22:47:14.252Z",
+        "label": "Competitor research: \"roof painting sydney\" (coverage 71/100)",
+        "detail": "SE Ranking, searched from Sydney, NSW. Competitors: roofpaintingsydney.com, sydneyroofpainting.com.au, aussieroofrepairs.com.au, australianroofers.com, roofranger.com.au."
+      },
+      {
         "kind": "rewrite",
         "by": "derek",
         "label": "Rewrite approved: 3 sections rewritten, 0 added, new SEO title and meta, new schema",
