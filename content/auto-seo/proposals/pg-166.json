@@ -41,7 +41,27 @@
       "label": "What Sydney Tile Roof Painting Does",
       "instructions": "Keep the H2 and the fact grid. Open with one plain definition: 'Roof tile restoration is the clean, repair, re-point and recoat process that returns a worn tile roof to a sound, watertight finish.' Add the fact that the team has 25 years in business. Use 'roofing specialists' and 'roof makeover specialist' each once, in natural sentences. Keep the layer-by-layer coating steps.",
       "before": "<section class=\"sec sec-what\" id=\"what-we-do\">\n<div class=\"wrap g-what\">\n<div class=\"what-copy rv\">\n<p class=\"eyebrow\">What We Do</p><h2 class=\"h2\">What Sydney Tile Roof Painting Does</h2>\n<p class=\"answer\"><strong>Sydney Tile Roof Painting is a Sydney roofing team that paints, restores, repairs and cleans concrete, terracotta and metal roofs.</strong> A typical job is a full tile roof restoration: a high-pressure clean, replacement of cracked tiles, re-bedding and re-pointing of the ridge capping, a primer sealer and two membrane topcoats in the colour you choose.</p>\n<dl class=\"facts\">\n<div><dt>Roof Types</dt><dd>Concrete tile, terracotta and clay tile, metal and Colorbond</dd></div>\n<div><dt>Core Services</dt><dd>Roof painting, restoration, repairs, leak detection, cleaning and gutters</dd></div>\n<div><dt>Service Area</dt><dd>Sydney wide</dd></div>\n<div><dt>First Step</dt><dd>A free roof inspection and quote, with photos of what we find</dd></div>\n</dl>\n</div>\n<figure class=\"what-viz rv\">\n<p class=\"viz-k\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 2 10 5-10 5L2 7z\"></path><path d=\"m2 17 10 5 10-5M2 12l10 5 10-5\"></path></svg> How We Build a Roof Coating, Layer by Layer</p>\n<div class=\"viz-g\"><div class=\"stack3d\" aria-hidden=\"true\"><div class=\"st-scene\"><div class=\"sl l1\"><span class=\"sl-tx\"></span><b class=\"sl-n\">1</b></div><div class=\"sl l2\"><span class=\"sl-tx\"></span><b class=\"sl-n\">2</b></div><div class=\"sl l3\"><span class=\"sl-tx\"></span><b class=\"sl-n\">3</b></div><div class=\"sl l4\"><span class=\"sl-tx\"></span><b class=\"sl-n\">4</b></div><div class=\"sl l5\"><span class=\"sl-tx\"></span><b class=\"sl-n\">5</b></div></div><span class=\"st-shadow\"></span><span class=\"st-tag tg1\" style=\"top:calc(50% + 60px)\"><b>1</b><i></i></span><span class=\"st-tag tg2\" style=\"top:calc(50% + 32px)\"><b>2</b><i></i></span><span class=\"st-tag tg3\" style=\"top:calc(50% + 3px)\"><b>3</b><i></i></span><span class=\"st-tag tg4\" style=\"top:calc(50% + -26px)\"><b>4</b><i></i></span><span class=\"st-tag tg5\" style=\"top:calc(50% + -55px)\"><b>5</b><i></i></span></div><ol class=\"stack-legend\"><li class=\"sg1\"><b>1</b><span><strong>Cleaned Tile</strong> Moss, lichen and loose coating removed</span></li><li class=\"sg2\"><b>2</b><span><strong>Repairs and Re-Pointing</strong> Broken tiles and ridges fixed first</span></li><li class=\"sg3\"><b>3</b><span><strong>Primer Sealer</strong> Binds porous tile so the topcoats grip</span></li><li class=\"sg4\"><b>4</b><span><strong>First Membrane Topcoat</strong> Builds film thickness so the coating lasts</span></li><li class=\"sg5\"><b>5</b><span><strong>Second Membrane Topcoat</strong> Colour, UV protection and the final finish</span></li></ol></div>\n<figcaption>Each layer is added in order, 1 to 5. Illustration only.</figcaption>\n</figure>\n</div>\n\n</section>",
-      "status": "pending"
+      "status": "done",
+      "why": "The section now opens answer-first with a plain definition of roof tile restoration, adds the confirmed 25 years in business and works in both requested phrases while keeping the H2, fact grid and layer-by-layer coating steps intact.",
+      "changes": [
+        "Opened the answer paragraph with the requested one-sentence definition of roof tile restoration (bolded as the lead answer)",
+        "Reworded the business description to use 'roofing specialists' once and add '25 years in business'",
+        "Linked the typical job description to the five-layer diagram",
+        "Added one sentence using 'roof makeover specialist' once, explaining why the layer order matters",
+        "H2, eyebrow, fact grid, figure, layer legend and nifty-keep-0 comment left unchanged"
+      ],
+      "checks": [
+        "Confirm '25 years in business' is current and verified for the Client Fact Register (client notes state 25)",
+        "The existing fact grid says 'A free roof inspection and quote'; confirm inspections and quotes are genuinely free before publishing",
+        "Client notes say services not offered are anything outside tile roof painting and roof repair, yet the existing copy and fact grid mention metal roofs, gutters and leak detection; confirm these services are offered"
+      ],
+      "after": "<section class=\"sec sec-what\" id=\"what-we-do\">\n<div class=\"wrap g-what\">\n<div class=\"what-copy rv\">\n<p class=\"eyebrow\">What We Do</p><h2 class=\"h2\">What Sydney Tile Roof Painting Does</h2>\n<p class=\"answer\"><strong>Roof tile restoration is the clean, repair, re-point and recoat process that returns a worn tile roof to a sound, watertight finish.</strong> Sydney Tile Roof Painting is a team of Sydney roofing specialists with 25 years in business, painting, restoring, repairing and cleaning concrete, terracotta and metal roofs. A typical job follows the five layers shown here: a high-pressure clean, replacement of cracked tiles, re-bedding and re-pointing of the ridge capping, a primer sealer and two membrane topcoats in the colour you choose. If you are looking for a roof makeover specialist, this is the order we work in, so every coat goes onto a clean, repaired surface it can bond to.</p>\n<dl class=\"facts\">\n<div><dt>Roof Types</dt><dd>Concrete tile, terracotta and clay tile, metal and Colorbond</dd></div>\n<div><dt>Core Services</dt><dd>Roof painting, restoration, repairs, leak detection, cleaning and gutters</dd></div>\n<div><dt>Service Area</dt><dd>Sydney wide</dd></div>\n<div><dt>First Step</dt><dd>A free roof inspection and quote, with photos of what we find</dd></div>\n</dl>\n</div>\n<figure class=\"what-viz rv\">\n<p class=\"viz-k\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 2 10 5-10 5L2 7z\"></path><path d=\"m2 17 10 5 10-5M2 12l10 5 10-5\"></path></svg> How We Build a Roof Coating, Layer by Layer</p>\n<div class=\"viz-g\"><div class=\"stack3d\" aria-hidden=\"true\"><div class=\"st-scene\"><div class=\"sl l1\"><span class=\"sl-tx\"></span><b class=\"sl-n\">1</b></div><div class=\"sl l2\"><span class=\"sl-tx\"></span><b class=\"sl-n\">2</b></div><div class=\"sl l3\"><span class=\"sl-tx\"></span><b class=\"sl-n\">3</b></div><div class=\"sl l4\"><span class=\"sl-tx\"></span><b class=\"sl-n\">4</b></div><div class=\"sl l5\"><span class=\"sl-tx\"></span><b class=\"sl-n\">5</b></div></div><span class=\"st-shadow\"></span><span class=\"st-tag tg1\" style=\"top:calc(50% + 60px)\"><b>1</b><i></i></span><span class=\"st-tag tg2\" style=\"top:calc(50% + 32px)\"><b>2</b><i></i></span><span class=\"st-tag tg3\" style=\"top:calc(50% + 3px)\"><b>3</b><i></i></span><span class=\"st-tag tg4\" style=\"top:calc(50% + -26px)\"><b>4</b><i></i></span><span class=\"st-tag tg5\" style=\"top:calc(50% + -55px)\"><b>5</b><i></i></span></div><ol class=\"stack-legend\"><li class=\"sg1\"><b>1</b><span><strong>Cleaned Tile</strong> Moss, lichen and loose coating removed</span></li><li class=\"sg2\"><b>2</b><span><strong>Repairs and Re-Pointing</strong> Broken tiles and ridges fixed first</span></li><li class=\"sg3\"><b>3</b><span><strong>Primer Sealer</strong> Binds porous tile so the topcoats grip</span></li><li class=\"sg4\"><b>4</b><span><strong>First Membrane Topcoat</strong> Builds film thickness so the coating lasts</span></li><li class=\"sg5\"><b>5</b><span><strong>Second Membrane Topcoat</strong> Colour, UV protection and the final finish</span></li></ol></div>\n<figcaption>Each layer is added in order, 1 to 5. Illustration only.</figcaption>\n</figure>\n</div>\n\n</section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "New figures or claims to verify: 25 years."
+        }
+      ]
     },
     {
       "index": 0,
@@ -114,12 +134,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 23001,
-    "output": 7364,
-    "cacheRead": 0,
+    "input": 28329,
+    "output": 9954,
+    "cacheRead": 15080,
     "cacheWrite": 50736,
-    "calls": 2,
-    "usd": 0.4929
+    "calls": 3,
+    "usd": 0.569
   },
   "schema": {
     "status": "pending",
