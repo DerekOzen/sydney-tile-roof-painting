@@ -202,16 +202,178 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 70575,
-    "output": 24400,
+    "input": 75598,
+    "output": 26223,
     "cacheRead": 45240,
     "cacheWrite": 65528,
-    "calls": 6,
-    "usd": 1.107
+    "calls": 7,
+    "usd": 1.1636
   },
   "schema": {
-    "status": "pending",
-    "oldTypes": []
+    "status": "done",
+    "oldTypes": [],
+    "items": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://sydneytileroofpainting.com.au/#business",
+        "name": "Sydney Tile Roof Painting",
+        "legalName": "Sydney Tile Roof Painting",
+        "url": "https://sydneytileroofpainting.com.au/",
+        "telephone": "+61 492 000 020",
+        "email": "info@sydneytileroofpainting.com.au",
+        "priceRange": "$-$$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "14 Jersey Rd",
+          "addressLocality": "Strathfield",
+          "addressRegion": "NSW",
+          "postalCode": "2135",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.8808,
+          "longitude": 151.08308
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "18:00"
+          }
+        ],
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "sameAs": [
+          "https://www.facebook.com/sydneytileroofpaintingandrestoration/",
+          "https://www.instagram.com/sydneytileroofpainting/",
+          "https://www.linkedin.com/company/97207862/"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney#service",
+        "name": "Roof Painting Sydney",
+        "serviceType": "Roof Painting",
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney",
+        "description": "Roof painting in Sydney by specialist roof tile painters. Prep, primer and two membrane top coats on tile and metal roofs. Request a written quote.",
+        "provider": {
+          "@id": "https://sydneytileroofpainting.com.au/#business"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Sydney"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Roof Painting by Roof Type",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Concrete Tile Roof Painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Terracotta Tile Roof Painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Colorbond and Metal Roof Painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Commercial and Strata Roof Painting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sydneytileroofpainting.com.au/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Our Services",
+            "item": "https://sydneytileroofpainting.com.au/our-services/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Roof Painting",
+            "item": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney#faq",
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does roof paint last in Sydney?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A properly prepared roof with a quality membrane coating often lasts around 10 to 12 years. Sun, salt air near the coast and how well the roof was cleaned and sealed all change that."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can painting a roof stop it leaking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Paint alone does not fix a leak. Leaks come from cracked tiles, failed ridge pointing, rusted valleys or lifted flashings, so we fix those first and then coat the roof."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to paint a roof?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most homes take a few working days on the roof: the clean, repairs, a primer or sealer and two top coats, with drying time in between. Rain and dew add time. We give you a timeline with your quote."
+            }
+          }
+        ]
+      }
+    ],
+    "types": [
+      "LocalBusiness",
+      "Service",
+      "BreadcrumbList",
+      "FAQPage"
+    ]
   },
   "owns": "roof painting sydney"
 }
