@@ -238,5 +238,510 @@
       }
     ],
     "lastAppliedAt": "2026-12-21T11:56:22.348Z"
+  },
+  "pg-3": {
+    "pageId": "pg-3",
+    "path": "/which-roof-tile-colours-reflect-heat-the-best",
+    "score": 74,
+    "summary": "A solid answer-first informational guide on roof colours and heat, let down by a chart used in place of a real data table, a future-dated update stamp, an unverified price claim, an FAQ that duplicates another page and missing links to closely related heat guides.",
+    "suggestedMeta": "Which roof colours reflect heat best? Solar absorptance figures by colour, the NSW BASIX light and dark bands, and light shades that still suit Sydney homes.",
+    "schemaRecommendation": "Keep Article plus BreadcrumbList plus FAQPage, with RoofingContractor referenced by @id. Give Article a Person author with sameAs and a credential, a real datePublished and a real dateModified. Rebuild FAQPage mainEntity verbatim from the visible FAQs, and remove the approval question from both the page and the schema if it moves to /roof-colour-visualiser.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The colour comparison is a bar chart (hasTable false), so there is no semantic table for answer engines to lift, which breaks the comparison-table rule for a comparison-led guide.",
+        "fix": "Add a semantic <table> under a question heading such as 'Which roof colours absorb the least heat?' with columns for colour, solar absorptance and BASIX band, and keep the chart as a supporting visual.",
+        "rule": "M14"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The byline shows 'Updated 13 December 2026', which may be a future or invented date and does not reconcile with the 20 April 2025 publish date.",
+        "fix": "Replace it with the real last-edited date and match dateModified in the schema to it.",
+        "rule": "M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The claim 'Roof painting starts from $999*' is not in the confirmed client facts, and the 'terms and conditions apply' note does not make it a verified price.",
+        "fix": "Verify the price and its terms with the client before publishing, or remove it and point readers to a written quote.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ 'Do I need approval to change my roof colour?' is also answered on /roof-colour-visualiser, so two pages compete for the same question.",
+        "fix": "Choose one owner for the approval question, then replace the other answer with a one-line summary that links to it, and update the FAQPage schema to match.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ 'Does roof colour matter if my ceiling is insulated?' overlaps the indoor comfort topic owned by /does-roof-cooling-paint-improve-indoor-comfort.",
+        "fix": "Keep a short answer here focused on colour only, and link 'roof cooling paint' to /does-roof-cooling-paint-improve-indoor-comfort for the comfort detail.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The Night Sky and dark-colour discussion never links to /does-black-roof-tile-paint-improve-home-energy-efficiency, which owns 'black roof paint and heat'.",
+        "fix": "In the paragraph about Night Sky absorbing almost all heat, add a contextual link with anchor 'black roof paint and heat' to that page.",
+        "rule": "M9"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 124 characters, short of the 150-160 target, and has no compelling hook.",
+        "fix": "Use the suggested meta of about 155 characters that names solar absorptance, the BASIX bands and Sydney homes.",
+        "rule": "M7"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The named author has no credential byline, and the licence is not shown as a real number.",
+        "fix": "Add a short author credential line, for example the role and 25 years in business, plus the licence number once the client supplies it, and mark it up as Person with sameAs.",
+        "rule": "M16"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The five FAQ H3s sit under the H2 'When to Call a Professional Roofer' rather than under their own FAQ heading, and that H2 is a generic template heading.",
+        "fix": "Add a dedicated FAQ H2 for the questions, and rename the roofer section to something specific such as 'What a Roof Colour Change Involves'.",
+        "rule": "M10"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The BlueScope solar absorptance figures and BASIX thresholds are presented without a dated source citation.",
+        "fix": "Check each value against the current BlueScope and BASIX documents, then cite the source and date checked beneath the table.",
+        "rule": "M21"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The roofer section leans into roof painting service selling on an informational page, where the money page should own that intent.",
+        "fix": "Trim the section to a short summary and make sure 'roof painting team' links to /our-services/roof-painting-sydney as the hand-off.",
+        "rule": "M48"
+      }
+    ],
+    "auditedAt": "2026-12-21T22:11:31.140Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "colours that reflect heat",
+      "from": "title"
+    }
+  },
+  "pg-4": {
+    "pageId": "pg-4",
+    "path": "/suburbs/roof-repairs-blacktown",
+    "score": 64,
+    "summary": "A well-researched Blacktown location page with strong local angles, a real table and correct schema types, held back by unverified free-inspection and price claims, visible placeholder job cards, a name-swapped H1, a short meta and weak in-body link anchors.",
+    "suggestedTitle": "Roof Repairs Blacktown | Seven Hills to Riverstone Roofers",
+    "suggestedMeta": "Roof repairs in Blacktown for established tile and newer estate roofs, from Seven Hills to Schofields. Cracked tiles, ridge capping and leaks, quoted in writing.",
+    "schemaRecommendation": "Keep Service (serviceType roof repairs, areaServed Blacktown City and its listed suburbs), RoofingContractor by @id with the confirmed Strathfield address, phone and Mon-Fri 8am to 6pm hours, BreadcrumbList (Home > Areas > Blacktown) and FAQPage. Regenerate FAQPage verbatim from all 7 visible FAQs once the free-inspection and price answers are confirmed or reworded. Add no AggregateRating unless it is sourced from the connected Google Business Profile.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The hero says quotes are free, the reviews block says 'book your free inspection' and an FAQ asks 'Do you offer free roof inspections in Blacktown?', but free inspections are not in the confirmed client facts.",
+        "fix": "Confirm with the client whether inspections and quotes are free, and if not, change the wording to 'book an inspection' and 'written quote' in the copy, the FAQ and the FAQPage schema.",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The prices 'Leak detection from $98' and 'Roof painting from $999*', with a vague 'Terms and conditions apply' note, appear in the hero, the price tiles and the cost FAQ but are not in the confirmed facts.",
+        "fix": "Confirm both figures and their terms with the client, or replace them with cost factors and a 'guide only, not a quote' note that links to the roof repair costs page.",
+        "rule": "M21/2.11"
+      },
+      {
+        "category": "eeat",
+        "severity": "high",
+        "issue": "The Recent Jobs section shows four 'Job details to add: suburb, problem and fix' placeholders, so the page has no real local proof.",
+        "fix": "Replace the placeholders with real Blacktown jobs (suburb, problem, fix, photo) supplied by the client, or remove the section until they are supplied.",
+        "rule": "M16/M18"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H1 'Roof Repairs and Roofing in Blacktown' is the Campbelltown H1 'Roof Repairs and Roofing in Campbelltown' with only the place name swapped.",
+        "fix": "Write a Blacktown-specific H1 that keeps 'Roof Repairs in Blacktown' and adds the page's own angle, for example 'Roof Repairs in Blacktown, From Seven Hills to The Ponds'.",
+        "rule": "M12/2.27"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta description is about 135 characters, omits the owned phrase 'roof repairs Blacktown' and leads with 'Roofers' rather than the page's service.",
+        "fix": "Use the suggested meta of about 156 characters, which leads with roof repairs in Blacktown and the local coverage.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The service links use generic anchors such as 'Our roof painting service', 'Local roof repair team' and 'Local roof restoration team' inside service cards, not exact-match anchors woven into prose.",
+        "fix": "Move each link into a body sentence and use the KET anchors (for example 'roof repairs' to /our-services/roof-repair, 'roof restoration' to /our-services/roof-restoration), making sure none is nested inside a card link.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The cost FAQ gives price answers that /roof-repairs-cost-sydney owns, and it does not link to that page.",
+        "fix": "Keep the cost FAQ to a short Blacktown-specific summary and link to /roof-repairs-cost-sydney with its exact anchor 'roof repair costs'.",
+        "rule": "M12/M32"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No licence number, insurance or 25 years in business is shown, and the 'Reviews From Local Customers' section quotes no reviews and refers to customers across Sydney rather than Blacktown.",
+        "fix": "Add the client's licence number and insurance once supplied, state the confirmed 25 years, and quote real Google Business Profile reviews word for word, ideally from Blacktown customers.",
+        "rule": "M16"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "The title second half 'Roofers for Concrete Tile Roofs' leans on the concrete tile term owned by /our-services/concrete-tile-roof-painting and follows the sibling 'Roof Repairs {Place} | ...' formula.",
+        "fix": "Use a Blacktown-specific second half such as 'Seven Hills to Riverstone Roofers' so the title stays on 'roof repairs Blacktown'.",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The inspection-timing FAQ implies faster attendance when water is coming in, which edges toward an emergency capability that is not confirmed.",
+        "fix": "Verify urgent attendance with the client, keep the wording within the confirmed Mon-Fri hours, and link to /emergency-roof-repairs instead of implying it here.",
+        "rule": "2.12"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The comparison table sits under 'What We Check' rather than a question-style heading.",
+        "fix": "Retitle the table heading as a question, for example 'What usually needs fixing on a Blacktown tile roof?'.",
+        "rule": "M14"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page frames itself as general roofing (painting, restoration, cleaning) more than roof repairs, which dilutes the owned 'roof repairs Blacktown' term.",
+        "fix": "Strengthen the repair-specific content (cracked tiles, ridge capping, leaks, repair versus restore) and keep the other services as short linked summaries.",
+        "rule": "M15/M12"
+      }
+    ],
+    "auditedAt": "2026-12-21T22:12:04.797Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "repairs blacktown",
+      "from": "title"
+    }
+  },
+  "pg-5": {
+    "pageId": "pg-5",
+    "path": "/our-services/roof-leak-detection",
+    "score": 72,
+    "summary": "A strong, specific roof leak detection money page with a real decision table, correct schema types and contextual links, held back by cost and FAQ overlap with sibling pages, unverified price and review claims, a duplicated link target and no visible licence number.",
+    "suggestedMeta": "Roof leak detection and repairs across Sydney. We trace the real source with water testing, show you photos of it, then fix the cause properly. Book a leak check.",
+    "schemaRecommendation": "Keep the Service + RoofingContractor + BreadcrumbList + FAQPage graph, with Service areaServed Sydney and the confirmed Strathfield address on RoofingContractor. Regenerate FAQPage from the final visible FAQs verbatim once the cost, heavy rain and maintenance FAQs are trimmed or rewritten. Leave any AggregateRating out unless it is sourced from the connected Google Business Profile.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The H2 \"Roof Leak Repair Costs\" is a full cost section that overlaps /roof-repairs-cost-sydney (owns \"repair costs\") and /how-does-roof-leak-repair-cost-vary-by-roof-type (owns \"leak repair cost\").",
+        "fix": "Cut this to a short answer-first summary of what drives the cost of a leak check, and link to /how-does-roof-leak-repair-cost-vary-by-roof-type with its own anchor, leaving full pricing to that page.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "\"Leak detection from $98\", repeated in the hero and trust strip, is a fixed price that is not in the confirmed client facts.",
+        "fix": "Verify the $98 starting price with the client before publishing, or replace it with cost factors plus a \"guide only, not a quote\" note.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"How much does it cost to fix a roof leak?\" is also answered on /roof-repairs-cost-sydney.",
+        "fix": "Remove it, or reduce it to a one-line answer that links to the cost page, and update FAQPage schema to match.",
+        "rule": "M32"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"Why does my roof only leak in heavy rain?\" duplicates the causes topic owned by /what-are-the-causes-of-a-roof-leak.",
+        "fix": "Reword it around detection (how we trace a leak that only shows in heavy rain) and link to the causes guide for the full explanation.",
+        "rule": "M32"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"What maintenance keeps the roof right after roof leak repair?\" is also answered on /our-services/roof-repair, and it is maintenance education on a money page.",
+        "fix": "Remove it, or shorten it to a summary that links to /roof-maintenance, then update FAQPage schema.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 \"Temporary vs Permanent Leak Repairs\" covers the topic owned by the blog /temporary-fixes-vs-proper-roof-leak-repair-in-2026-why-quick-patches-often-fail-in-sydneys-climate.",
+        "fix": "Keep a brief, service-focused paragraph on the tarp-now, fix-later approach and link to that guide with its own anchor, rather than running a full comparison here.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The \"Free Quote\" navigation label conflicts with the \"written repair quote, no obligation\" wording, and free quotes are not a confirmed fact.",
+        "fix": "Verify with the client whether quotes are free, and until then use \"Book a Leak Check\" or \"Get a Quote\".",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "\"5.0 See our 17 Google reviews\" and the thermal imaging capability are not backed by confirmed facts.",
+        "fix": "Verify the rating, review count and thermal imaging equipment with the client, and pull the rating live from the connected Google Business Profile.",
+        "rule": "M16"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible licence number or insurance is shown, and the client record holds only a placeholder \"Licence\" entry, even though 25 years in business is confirmed.",
+        "fix": "Request the NSW licence number and insurance details from the client, then show them in the trust strip alongside the confirmed 25 years in business.",
+        "rule": "M16"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Both \"roof repairs\" and \"roof repair work\" appear to point to /our-services/roof-repair, which links the same target twice with varied anchors.",
+        "fix": "Keep the single KET anchor to /our-services/roof-repair, and rewrite the skylight sentence without a second link or point it to the KET-listed target.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The FAQ \"How do you find a roof leak?\" and the DIY guide link lean toward informational how-to content on a money page.",
+        "fix": "Keep the answer focused on how our technicians trace leaks and booking a check, and leave the DIY steps to the linked guide.",
+        "rule": "M48"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The page never defines roof leak detection in one plain sentence near the top.",
+        "fix": "Add a single sentence under the H1 defining roof leak detection as tracing where water enters the roof using water testing and inspection, before the repair is quoted.",
+        "rule": "M15"
+      }
+    ],
+    "auditedAt": "2026-12-21T22:12:34.060Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "leak detection and repairs",
+      "from": "title"
+    }
+  },
+  "pg-6": {
+    "pageId": "pg-6",
+    "path": "/our-services/asbestos-roof-removal",
+    "score": 62,
+    "summary": "A focused, honest asbestos removal money page with correct NSW compliance detail. It lacks a real comparison table, visible licence evidence and depth, and it repeats a safety section and FAQ that the painting-an-asbestos-roof guide already owns.",
+    "suggestedTitle": "Asbestos Roof Removal Sydney | Licensed, Safe Disposal",
+    "suggestedMeta": "Licensed asbestos roof removal in Sydney: testing, SafeWork NSW compliant removal, clearance certificate and a new tile or Colorbond roof. Book an assessment.",
+    "schemaRecommendation": "Keep Service (serviceType asbestos roof removal, areaServed Sydney, provider referenced by @id), RoofingContractor, BreadcrumbList (Home > Our Services > Asbestos Roof Removal) and FAQPage. Regenerate FAQPage mainEntity verbatim from the final visible FAQs after the identification and painting FAQs are reworked. Omit AggregateRating unless it is fed from the verified Google Business Profile.",
+    "findings": [
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "The page has no semantic table: the Colorbond vs tile choice is shown as cards and the six cost factors are shown as a numbered list.",
+        "fix": "Add a real table under a question heading such as \"How much does asbestos roof removal cost?\" that lists each cost factor with what drives it, carries a guide-only note, and uses no fabricated figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"How do I know if my roof is asbestos?\" is also answered on /why-is-painting-an-asbestos-roof-dangerous, so one question has two homes.",
+        "fix": "Choose one owner for the identification answer. Either keep a short assessment-led answer here and remove the repeat from the guide, or reframe this FAQ commercially, for example \"Can you test my roof before quoting?\", and link to the guide for the detail.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The full H2 section \"Why Asbestos Roofs Should Not Be Pressure Cleaned or Painted\" and the FAQ \"Can I clean or paint my asbestos roof instead?\" cover the topic owned by /why-is-painting-an-asbestos-roof-dangerous.",
+        "fix": "Cut this down to a two-sentence summary that links once to the guide, and replace the FAQ with a commercial question this page owns, such as how long removal takes.",
+        "rule": "M12"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The anchor \"why painting an asbestos roof is dangerous\" links to the same guide twice, once in the safety section and once in the FAQ.",
+        "fix": "Keep a single contextual link to /why-is-painting-an-asbestos-roof-dangerous, using the KET anchor verbatim, and remove the duplicate.",
+        "rule": "M9"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The page implies the business arranges licensed Class A or B removal, but the client services list says nothing outside tile roof painting and repair is offered.",
+        "fix": "Confirm with the client who holds the asbestos removal licence and the licence class (in-house or a subcontractor), then state it accurately.",
+        "rule": "M21"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "Licences are claimed throughout, but no asbestos removal licence number, roofing licence number, insurance details or real job detail is shown.",
+        "fix": "Add the verified licence numbers and class, insurance details and genuine project details from the client to the Client Fact Register, then display them on the page.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "At 763 words, the page misses required money-page questions on timing (how long removal and re-roof take), what happens on removal day, neighbour notification and the replacement scope.",
+        "fix": "Add answer-first sections or FAQs on timeframe, site preparation, notification requirements and what is disturbed, each opening with a 40 to 60 word direct answer.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The in-page navigation says \"Free Quote\" while the body says the business quotes in writing after an assessment, so a free quote or inspection claim is unconfirmed.",
+        "fix": "Verify with the client whether quotes and assessments are free. Until then, change the label to \"Book an Assessment\".",
+        "rule": "M21"
+      },
+      {
+        "category": "title",
+        "severity": "low",
+        "issue": "\"Re-Roof\" in the title and \"Replacement\" in the H1 lean toward the keyword owned by /our-services/roof-replacement.",
+        "fix": "Keep the title on asbestos roof removal, for example \"Asbestos Roof Removal Sydney | Licensed, Safe Disposal\", and mention replacement only in the body with a link to roof replacement.",
+        "rule": "M7"
+      },
+      {
+        "category": "eeat",
+        "severity": "low",
+        "issue": "The hero shows \"5.0 See our 17 Google reviews\" without confirmation that the rating and count come from the connected Google Business Profile.",
+        "fix": "Verify the rating and review count against the Google Business Profile and feed them live, or remove them.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The warranty FAQ answer (\"It depends on the work\") and the maintenance FAQ give no specific answer and add no information gain.",
+        "fix": "Get the actual workmanship warranty term from the client for the warranty answer, and replace the maintenance FAQ with a commercial question this page owns.",
+        "rule": "M15"
+      },
+      {
+        "category": "headings",
+        "severity": "low",
+        "issue": "The H3 \"Testing\" is generic and is the only subheading under its H2.",
+        "fix": "Rewrite it as a specific heading, such as \"How an Asbestos Roof Sample Is Tested\", or merge it into the H2 section.",
+        "rule": "M10"
+      }
+    ],
+    "auditedAt": "2026-12-21T22:13:08.218Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "asbestos removal",
+      "from": "title"
+    }
+  },
+  "pg-7": {
+    "pageId": "pg-7",
+    "path": "/our-services/flat-metal-roofing",
+    "score": 62,
+    "summary": "A focused flat metal roofing page with one H1, a real table, matching schema types and contextual links, held back by a service-scope question, an unverified free quote claim, sections that drift into replacement and leak repair topics owned by other pages, thin answer-first FAQs and missing on-page credentials.",
+    "suggestedMeta": "Flat metal roofing in Sydney for low pitch homes, extensions and apartment blocks. Klip-Lok and Trimdek profiles, correct falls and box gutters. Book a quote.",
+    "schemaRecommendation": "Carry Service (serviceType flat metal roofing, areaServed Sydney, provider referenced by @id to the single RoofingContractor entity), RoofingContractor with sameAs to the confirmed Facebook, Instagram and LinkedIn profiles, BreadcrumbList (Home > Our Services > Flat Metal Roofing) and FAQPage whose six questions and answers match the visible FAQ text verbatim. Regenerate FAQPage whenever FAQ answers are expanded. Add no AggregateRating unless it is fed from the verified Google Business Profile.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The client notes say services not related to tile roof painting and roof repair are not offered, yet this page sells flat metal roof installation and full re-sheeting, so the whole service needs confirming.",
+        "fix": "To verify with the client that flat metal roof installation is a service they offer, and hold or noindex the page until they confirm it in writing.",
+        "rule": "2.12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta description says \"Free quote\" and the CTA says \"Get a Free Quote\", but a free quote or inspection is not in the confirmed client facts.",
+        "fix": "To verify with the client. Until it is confirmed, use \"Book a quote\" or \"Get a written quote\" in the meta, the hero and the closing CTA.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The H2 \"Flat Roof Replacement Process\" carries the keyword \"replacement\", which /our-services/roof-replacement owns, and a full re-roof process section overlaps that page and /our-services/colorbond-roof-replacement.",
+        "fix": "Retitle it as an install-focused heading such as \"How We Install a Flat Metal Roof\" and keep the existing short link to roof replacement for full re-roofs.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The section \"Fixing Ponding and Leaks on Flat Roofs\" and the FAQ \"Can you fix a leaking flat roof without replacing it?\" answer leak repair questions that /colorbond-roof-repair (metal repairs) and /our-services/roof-leak-detection own.",
+        "fix": "Keep this section on ponding caused by falls and profile choice, and route leak repair in a short sentence that links to /colorbond-roof-repair and /our-services/roof-leak-detection using their own keywords.",
+        "rule": "M12"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page shows no licence number, no insurance, no relevant standard such as the metal roofing code, and not the confirmed 25 years in business.",
+        "fix": "Add a short trust block showing the confirmed 25 years and the relevant roofing standard, and list the licence number as an open client input rather than inventing it.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "The hero shows \"5.0 See our 17 Google reviews\", and this rating and count are not in the confirmed facts.",
+        "fix": "To verify the rating and count against the connected Google Business Profile, quote only real reviews word for word, and keep rating markup out of schema.",
+        "rule": "2.11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The FAQ answers are mostly under 40 words and open with \"It depends\", so they do not give a direct self-contained answer.",
+        "fix": "Rewrite each FAQ answer to lead with a direct 40 to 60 word answer, for example naming the cost factors and the written quote in the first sentence, then expand.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "At about 750 words, the page lacks money-page coverage of timing, the warranty term, materials and colours, strata or apartment access and after-care.",
+        "fix": "Add answer-first sections on install timing, Colorbond colour and coating choices for low pitches, apartment and strata access, and after-care, benchmarked against the live top 3.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The pitch table sits under a non-question heading and uses vague bands (\"Very low\", \"Low\") rather than real minimum pitches for each profile.",
+        "fix": "Put the table under a question heading such as \"Which metal profile suits my roof pitch?\" and add the manufacturer minimum pitch in degrees for each profile, keeping the guide-only note.",
+        "rule": "M14"
+      },
+      {
+        "category": "links",
+        "severity": "low",
+        "issue": "The area FAQ links with the generic anchor \"See all the areas we cover\" instead of the /suburbs page's own descriptive keyword.",
+        "fix": "Rewrite the sentence so the anchor reads \"areas we service\" linking to /suburbs, inside the answer prose.",
+        "rule": "M9"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The core entity is not defined in one plain sentence near the top, because the lead starts with \"Flat roofs are never truly flat\" under the Scope H2.",
+        "fix": "Open the hero lead with a one-sentence definition of flat metal roofing in Sydney (low pitch metal sheeting with engineered falls and box gutters), then add the differentiating angle.",
+        "rule": "M15"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The warranty FAQ gives no term, which is honest but leaves the guarantee question unanswered.",
+        "fix": "Ask the client for the confirmed workmanship warranty term and manufacturer warranty wording, then state them in the FAQ and keep the schema FAQ in sync.",
+        "rule": "M21"
+      }
+    ],
+    "auditedAt": "2026-12-21T22:13:39.176Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29",
+    "owns": {
+      "keyword": "flat metal roofing",
+      "from": "title"
+    }
   }
 }
