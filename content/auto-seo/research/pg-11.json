@@ -5,12 +5,61 @@
   "createdAt": "2026-12-21T08:26:00.888Z",
   "by": "derek",
   "serpTaskId": "dfs-live:mxx0g09d",
-  "serpDone": false,
+  "serpDone": true,
   "location": {
     "code": 1000286,
     "name": "Sydney, NSW"
   },
-  "competitors": [],
+  "competitors": [
+    {
+      "url": "https://www.roofpaintingsydney.com/",
+      "domain": "roofpaintingsydney.com",
+      "title": "Sydney Roof Painting: Tile Repair Sydney | Tile Replacement ...",
+      "position": 1
+    },
+    {
+      "url": "https://www.sydneyroofpainting.com.au/",
+      "domain": "sydneyroofpainting.com.au",
+      "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+      "position": 3
+    },
+    {
+      "url": "https://roofranger.com.au/roof-painting/",
+      "domain": "roofranger.com.au",
+      "title": "Roof Painting Sydney | 15-Year Paint Warranty",
+      "position": 4
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/roof-painting-sydney/",
+      "domain": "aussieroofrepairs.com.au",
+      "title": "Roof Painting Sydney | Prep, Repairs & 2–3 Coat Membrane",
+      "position": 7
+    },
+    {
+      "url": "https://www.australianroofers.com/sydney/roof-painting/",
+      "domain": "australianroofers.com",
+      "title": "Roof Painting Sydney 2026: 10 Best Companies Compared",
+      "position": 8
+    },
+    {
+      "url": "https://roofingcorp.net.au/services/roof-painting-sydney",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Painting Sydney | 7-Year Warranty",
+      "position": 9
+    },
+    {
+      "url": "https://www.sydneyroofpainters.com.au/",
+      "domain": "sydneyroofpainters.com.au",
+      "title": "Roof Painting Sydney | Sydney Roof Painters | 35% OFF This ...",
+      "position": 10
+    },
+    {
+      "url": "https://sydneyreroof.com.au/",
+      "domain": "sydneyreroof.com.au",
+      "title": "Roof Restoration Sydney, No 1 for roof restoration",
+      "position": 11
+    }
+  ],
   "keywords": [
     {
       "keyword": "roof painting sydney",
@@ -160,9 +209,165 @@
       "source": "related"
     }
   ],
-  "costUsd": 0.0145,
+  "costUsd": 0.0205,
   "engine": "dataforseo",
   "market": "au",
   "language": "en",
-  "device": "desktop"
+  "device": "desktop",
+  "liveCalls": 1,
+  "serp": {
+    "at": "2026-12-21T08:27:16.516Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.roofpaintingsydney.com/",
+        "domain": "roofpaintingsydney.com",
+        "title": "Sydney Roof Painting: Tile Repair Sydney | Tile Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.productreview.com.au/listings/sydney-roof-painting",
+        "domain": "productreview.com.au",
+        "title": "Sydney Roof Painting reviews",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.sydneyroofpainting.com.au/",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://roofranger.com.au/roof-painting/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Painting Sydney | 15-Year Paint Warranty",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.facebook.com/sydneyroofpainting2023/",
+        "domain": "facebook.com",
+        "title": "Sydney Roof Painting | North Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.instagram.com/sydneyroofpainting/?hl=en",
+        "domain": "instagram.com",
+        "title": "Sydney Roof Painting (@sydneyroofpainting)",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://aussieroofrepairs.com.au/roof-painting-sydney/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof Painting Sydney | Prep, Repairs & 2–3 Coat Membrane",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.australianroofers.com/sydney/roof-painting/",
+        "domain": "australianroofers.com",
+        "title": "Roof Painting Sydney 2026: 10 Best Companies Compared",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://roofingcorp.net.au/services/roof-painting-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Painting Sydney | 7-Year Warranty",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.sydneyroofpainters.com.au/",
+        "domain": "sydneyroofpainters.com.au",
+        "title": "Roof Painting Sydney | Sydney Roof Painters | 35% OFF This ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://sydneyreroof.com.au/",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof Restoration Sydney, No 1 for roof restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://empireroofing.com.au/services/roof-painting-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Painting Sydney | Preparation, Colour and Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.facebook.com/SydneyRoofPainting/",
+        "domain": "facebook.com",
+        "title": "Sydney Roof Painting",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.tripadvisor.com.au/Attraction_Review-g552102-d23970926-Reviews-Roof_Painting_And_Restoration_Sydney-Lidcombe_Auburn_Greater_Sydney_New_South_Wa.html",
+        "domain": "tripadvisor.com.au",
+        "title": "Roof Painting And Restoration Sydney (Lidcombe, Australia)",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://aupacificconstructions.com.au/service/roof-painting/",
+        "domain": "aupacificconstructions.com.au",
+        "title": "Roof Painting Sydney | Roof Restoration & Cleaning Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://sydneyroofrestorers.com.au/painting-sealing/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Painting & Sealing | Colorbond, Terracotta & Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.localsearch.com.au/find/roof-painting/sydney-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roof Painting in Sydney NSW | Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.sydneymetropainting.com.au/residential-painters/roof-painters/",
+        "domain": "sydneymetropainting.com.au",
+        "title": "Roof Painting Sydney | Roof Restoration, Repairs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://ghroofpainting.com.au/",
+        "domain": "ghroofpainting.com.au",
+        "title": "GH roof painting: Professional Roof Painting Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://localpainter.com.au/roof-painting-sydney/",
+        "domain": "localpainter.com.au",
+        "title": "Roof Painting Sydney | Tile, Metal & Colorbond Roof Restoration",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null,
+    "itemTypes": [
+      "ai_overview",
+      "organic",
+      "people_also_ask",
+      "related_searches",
+      "google_reviews",
+      "knowledge_graph"
+    ],
+    "checkUrl": "https://www.google.com.au/search?q=roof%20painting%20sydney&hl=en&gl=AU&ie=UTF-8&uule=w+CAIQIFISCT-Yix5ArhJrEcDMMhZofQEF"
+  }
 }
