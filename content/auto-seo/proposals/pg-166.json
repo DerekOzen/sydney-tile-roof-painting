@@ -192,7 +192,30 @@
       "exEnd": 54881,
       "label": "Restore or Replace Table",
       "instructions": "Use the H2 'Should You Restore Your Tile Roof or Replace It?' Open with a 40 to 60 word answer covering home roof restoration and when restoring a sound tile roof is the right choice. Add a semantic table with a thead. Columns: Roof condition, Restore, Replace. Rows: tile condition, battens and structure, leaks, scope of work. Use no prices. Add one sentence linking 'roof replacement' to /our-services/roof-replacement and one linking 'roof restoration cost' to /roof-restoration-cost-sydney. Place everything inside the existing .wrap container.",
-      "status": "pending"
+      "status": "done",
+      "why": "Adds an answer-first restore versus replace section with a semantic comparison table built from the site's table component, and the two planned links woven into prose inside .wrap.",
+      "changes": [
+        "New section copying the example's sec sec-dark sec-tex, wrap and sec-head structure",
+        "H2 'Should You Restore Your Tile Roof or Replace It?' with a 56-word answer-first lead including 'home roof restoration'",
+        "Sentence linking 'roof replacement' to /our-services/roof-replacement",
+        "Sentence linking 'roof restoration cost' to /roof-restoration-cost-sydney",
+        "Comparison table using the site cmp/tbl-wrap/tbl component with thead, columns Roof Condition, Restore, Replace and the four requested rows, no prices",
+        "Icon keep markers from the component were not duplicated, as they belong to other sections",
+        "Uses the site's table design from /"
+      ],
+      "checks": [
+        "Confirm the link paths without trailing slashes match the live URLs (the page elsewhere links /our-services/roof-restoration/ with a trailing slash)",
+        "Confirm the client re-roofs in Colorbond as well as tile, as implied by the roof replacement page title",
+        "Confirm the 'Guide only. Every roof is assessed on inspection.' note suits this table",
+        "Check the H2 wording does not compete with /our-services/roof-restoration or /our-services/roof-replacement for their head terms"
+      ],
+      "html": "<section class=\"sec sec-dark sec-tex\" id=\"restore-or-replace\">\n<div class=\"wrap\">\n<div class=\"sec-head rv\"><p class=\"eyebrow\">Restore or Replace</p><h2 class=\"h2 on-d\">Should You Restore Your Tile Roof <span class=\"br\">or Replace It?</span></h2>\n<p class=\"lead\">Restore a tile roof when the tiles, battens and structure are still sound and the problems are surface wear, a few cracked tiles or tired ridge pointing. Home roof restoration cleans, repairs, re-points and recoats the existing roof, so you keep good tiles instead of paying to strip them. Replace it when faults run right through.</p><p>When cracking, rotten battens or repeated leaks are spread across the whole roof, <a class=\"tl tl-d\" href=\"/our-services/roof-replacement\">roof replacement</a> is usually the better long-term choice than another round of repairs. If you are weighing up the budget for a restoration, our guide to <a class=\"tl tl-d\" href=\"/roof-restoration-cost-sydney\">roof restoration cost</a> explains what affects the price of the job.</p></div>\n\n<div class=\"cmp rv\">\n<div class=\"cmp-h\"><p class=\"cmp-t\">Restore or replace: what your roof's condition tells you</p><p class=\"cmp-s\">Guide only. Every roof is assessed on inspection.</p></div>\n<div class=\"tbl-wrap\"><table class=\"tbl\">\n<thead><tr><th scope=\"col\">Roof Condition</th><th scope=\"col\">Restore</th><th scope=\"col\">Replace</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Tile condition</th><td>Tiles are faded, porous or mossy, with only a few cracked or slipped tiles that can be matched and replaced</td><td>Cracking or crumbling is widespread across the roof</td></tr>\n<tr><th scope=\"row\">Battens and structure</th><td>Battens and sarking are sound and the roof line sits straight</td><td>Battens are sagging or rotten, or the sarking has failed across large areas</td></tr>\n<tr><th scope=\"row\">Leaks</th><td>Leaks are isolated and traced to a fixable cause such as ridge pointing, flashings or a broken tile</td><td>Leaks keep coming back after repairs</td></tr>\n<tr><th scope=\"row\">Scope of work</th><td>Clean, replace damaged tiles, re-point, seal and recoat the existing roof in one job</td><td>Strip the old roof and re-roof in new tiles or Colorbond, which costs more upfront but stops the cycle of repairs</td></tr>\n</tbody></table></div>\n</div>\n</div>\n</section>",
+      "issues": [
+        {
+          "level": "check",
+          "text": "Adds links: /our-services/roof-replacement, /roof-restoration-cost-sydney."
+        }
+      ]
     }
   ],
   "checks": [
@@ -217,12 +240,12 @@
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29",
   "usage": {
-    "input": 56840,
-    "output": 31160,
-    "cacheRead": 75400,
+    "input": 71158,
+    "output": 34259,
+    "cacheRead": 90480,
     "cacheWrite": 50736,
-    "calls": 7,
-    "usd": 1.1193
+    "calls": 8,
+    "usd": 1.2416
   },
   "schema": {
     "status": "pending",
