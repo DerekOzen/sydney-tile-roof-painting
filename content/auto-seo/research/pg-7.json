@@ -1,0 +1,2264 @@
+{
+  "pageId": "pg-7",
+  "path": "/our-services/flat-metal-roofing",
+  "keyword": "flat metal roofing sydney",
+  "createdAt": "2026-12-21T22:30:53.006Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249585733",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://metalroofingnsw.com.au/",
+      "domain": "metalroofingnsw.com.au",
+      "title": "Metal Roofing Sydney – Expert Roof Contractors",
+      "position": 1
+    },
+    {
+      "url": "https://onestoproofing.com.au/metal-roofing/",
+      "domain": "onestoproofing.com.au",
+      "title": "Metal Roofing Supplies Sydney",
+      "position": 2
+    },
+    {
+      "url": "https://www.allmetalroofing.com.au/",
+      "domain": "allmetalroofing.com.au",
+      "title": "Metal Roofing Supplier Sydney & Newcastle | All Metal Roofing",
+      "position": 3
+    },
+    {
+      "url": "https://sydneyprestigemetalroofing.com.au/",
+      "domain": "sydneyprestigemetalroofing.com.au",
+      "title": "Sydney Prestige Metal Roofing | Roofing Built To Last",
+      "position": 4
+    },
+    {
+      "url": "https://metalroofingaustralia.com.au/",
+      "domain": "metalroofingaustralia.com.au",
+      "title": "Metal Roofing Sydney – Expert Roof Contractors",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofing",
+      "volume": 6600,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sheet metals",
+      "volume": 3600,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sheeting metal",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofers",
+      "volume": 1900,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing",
+      "volume": 1900,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing roof",
+      "volume": 1900,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing with metal",
+      "volume": 1900,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof metal",
+      "volume": 1900,
+      "difficulty": 15,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof roofing",
+      "volume": 1900,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "klip lok",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sheet metal roofing",
+      "volume": 1600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing sheeting",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal sheet roofing",
+      "volume": 1600,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tin roofs",
+      "volume": 1300,
+      "difficulty": 10,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "awf sheet metal",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hancock speedway",
+      "volume": 1300,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof supplier",
+      "volume": 1000,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof suppliers",
+      "volume": 1000,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing supply centre",
+      "volume": 1000,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofs",
+      "volume": 880,
+      "difficulty": 27,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel metal roofing",
+      "volume": 880,
+      "difficulty": 26,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing materials",
+      "volume": 880,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal mates",
+      "volume": 880,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof online",
+      "volume": 880,
+      "difficulty": 26,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof steel",
+      "volume": 880,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing online",
+      "volume": 880,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "queensland sheet metal & roofing supplies pty ltd",
+      "volume": 880,
+      "difficulty": 10,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel for roof",
+      "volume": 880,
+      "difficulty": 15,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel for roofing",
+      "volume": 880,
+      "difficulty": 10,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof",
+      "volume": 880,
+      "difficulty": 17,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing",
+      "volume": 880,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cladding roof",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "queensland sheet metal",
+      "volume": 720,
+      "difficulty": 18,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "corrugated metal roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "zammit metal",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "academy sheetmetal",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal mate cessnock",
+      "volume": 590,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal mates cessnock",
+      "volume": 590,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing suppliers",
+      "volume": 590,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal tin sheets",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing metal suppliers",
+      "volume": 590,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metal padstow",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metal roofing",
+      "volume": 480,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metal roofing padstow",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "galvanized metal roofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "galvanized steel roofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing suppliers",
+      "volume": 480,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing supply",
+      "volume": 480,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "academy sheet metal",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metal",
+      "volume": 480,
+      "difficulty": 17,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metal solutions",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metals",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aussie sheet metal",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brunswick roofing supplies",
+      "volume": 480,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof supplies",
+      "volume": 480,
+      "difficulty": 22,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing and building supplies",
+      "volume": 480,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metroll newcastle",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing supplies",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing near me",
+      "volume": 390,
+      "difficulty": 24,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted steel roofing",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies sydney",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing supplies",
+      "volume": 390,
+      "difficulty": 22,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing australia",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "iron sheets",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal deck roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal deck roofing",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof for deck",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing deck",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing for deck",
+      "volume": 320,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "a j sheet metal",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "a-j sheet metal",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aj sheet metal",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aj sheetmetal & roofing supplies",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all metal industries",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofers sydney",
+      "volume": 260,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing sydney",
+      "volume": 260,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "galvanized sheet metal roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "standing seam metal roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "grafton sheet metal",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal clad roofing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof cladding",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel tile roofing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "galvanised roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof profiles",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal sheets cladding",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sheeting profiles australia",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing nsw",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "iron sheet roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tin for roofs",
+      "volume": 140,
+      "difficulty": 10,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof installation company",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing contractor",
+      "volume": 110,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing installation companies",
+      "volume": 110,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof installers",
+      "volume": 110,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing contractors",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "discount metal roofing australia",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal shingle roof",
+      "volume": 110,
+      "difficulty": 14,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal shingles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "span deck roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof co",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof companies",
+      "volume": 90,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof company",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof manufacturers",
+      "volume": 90,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof near me",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing companies",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing manufacturer",
+      "volume": 90,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing manufacturers",
+      "volume": 90,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof manufacturer",
+      "volume": 90,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof manufacturers",
+      "volume": 90,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing companies",
+      "volume": 90,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing manufacturers",
+      "volume": 90,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "discount metal roofing",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tin roofing",
+      "volume": 90,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing companies sydney",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing contractors sydney",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "architectural roofing",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "axis metal roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "durable roofing material",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof profiles australia",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing cost",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home metal roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof installers sydney",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof repair sydney",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0665,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249585733",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-21T22:35:55.808Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://metalroofingnsw.com.au/",
+        "domain": "metalroofingnsw.com.au",
+        "title": "Metal Roofing Sydney – Expert Roof Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://onestoproofing.com.au/metal-roofing/",
+        "domain": "onestoproofing.com.au",
+        "title": "Metal Roofing Supplies Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.allmetalroofing.com.au/",
+        "domain": "allmetalroofing.com.au",
+        "title": "Metal Roofing Supplier Sydney & Newcastle | All Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://sydneyprestigemetalroofing.com.au/",
+        "domain": "sydneyprestigemetalroofing.com.au",
+        "title": "Sydney Prestige Metal Roofing | Roofing Built To Last",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://metalroofingaustralia.com.au/",
+        "domain": "metalroofingaustralia.com.au",
+        "title": "Metal Roofing Sydney – Expert Roof Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.localsearch.com.au/find/metal-roofing/sydney-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Metal Roofing in Sydney NSW | Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://straightupmetalroofing.com.au/services/metal-roofing/",
+        "domain": "straightupmetalroofing.com.au",
+        "title": "Metal Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://zammitroofing.com.au/",
+        "domain": "zammitroofing.com.au",
+        "title": "Zammit Metal Roofing | Your Complete Metal Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.ozroof.com.au/index.php/metal-roofing-sydney.html",
+        "domain": "ozroof.com.au",
+        "title": "Metal Roof Installers | Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.airtasker.com/au/services/flat-roofing/sydney/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Flat Roofers in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.steelroofing.com.au/",
+        "domain": "steelroofing.com.au",
+        "title": "Steel Roofing Supply Centre: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://blacktownbuildingsupplies.com.au/shop/building-supplies/roofing/metal-corrugated-roofing/",
+        "domain": "blacktownbuildingsupplies.com.au",
+        "title": "Metal Corrugated Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://everythingmetalroofing.com.au/",
+        "domain": "everythingmetalroofing.com.au",
+        "title": "Metal Roofing Sydney | Tile to Metal Re-Roof Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://tomkatroofing.com.au/metal-roofing-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Metal Roofing Sydney - Colorbond Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.euro-master.com.au/metal-roof-replacement.html",
+        "domain": "euro-master.com.au",
+        "title": "Metal Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.youtube.com/watch?v=0rBIgQYYAh0",
+        "domain": "youtube.com",
+        "title": "Where did this Sydney roofer go wrong with this colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://www.topviewroofing.com.au/sydney-metal-roofs/",
+        "domain": "topviewroofing.com.au",
+        "title": "Sydney's Open Secret: Why Smart Homeowners Are Going ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sterlingroofsolutions.com.au/metal-roofing-sydney/",
+        "domain": "sterlingroofsolutions.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.no1roofing.com.au/metal-roofing/",
+        "domain": "no1roofing.com.au",
+        "title": "Metal Roofing Supplies, Colorbond Steel Roofing Products ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.metaldeck.com.au/home-page/australia/",
+        "domain": "metaldeck.com.au",
+        "title": "Australia - Metal Deck Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://cladroofingsupplies.com.au/",
+        "domain": "cladroofingsupplies.com.au",
+        "title": "Clad Roofing Supplies: Roofing Supplies & Cladding Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://onestoproofing.com.au/",
+        "domain": "onestoproofing.com.au",
+        "title": "One Stop Roofing Shop: No.1 Roofing Suppliers Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://goroofing.com.au/services/metal-roofing-sydney",
+        "domain": "goroofing.com.au",
+        "title": "Metal Roofing Sydney | Steel Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://dbzcontracting.com.au/services/flat-roof-replacement",
+        "domain": "dbzcontracting.com.au",
+        "title": "Flat Roof Replacement Sydney | Metal Deck & Membrane",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.kimickholdings.com.au/commercial-metal-roofing/sydney",
+        "domain": "kimickholdings.com.au",
+        "title": "Commercial Metal Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.idealroofing.com.au/",
+        "domain": "idealroofing.com.au",
+        "title": "Ideal Roofing | Multi-Award Winning Metal Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.atomicprojects.com.au/roof-repairs-replacement/metal-roof-replacement",
+        "domain": "atomicprojects.com.au",
+        "title": "Metal & Steel Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://hookysroofing.sydney/service/metal-roofing/",
+        "domain": "hookysroofing.sydney",
+        "title": "Metal Roofing and KLIP-LOK roofing for Sydney Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://roofingcorp.net.au/services/metal-roofing-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Metal Roofing Sydney | Colorbond & BlueScope",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.a2zmetalroofing.com.au/",
+        "domain": "a2zmetalroofing.com.au",
+        "title": "A2Z Metal Roofing: Metal Roofing Sydney | Colorbond Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.abcseamless.com.au/metal-roofing",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Roof Restoration in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://puremetalroofing.com.au/",
+        "domain": "puremetalroofing.com.au",
+        "title": "Pure Metal Roofing | Sydney Colorbond Reroofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://rooftek.com.au/",
+        "domain": "rooftek.com.au",
+        "title": "Roof Tek: Sydney Roofing Company - Quality Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.peakmanufacturing.com.au/",
+        "domain": "peakmanufacturing.com.au",
+        "title": "Roofing Supplies & Suppliers | Building Supplies Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.sydneyroofers.net.au/projects/flat-metal-roof-replacement-and-insulation",
+        "domain": "sydneyroofers.net.au",
+        "title": "FLAT METAL ROOF REPLACEMENT AND INSULATION",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.yelp.com/search?find_desc=Metal+Roof+Installation&find_loc=Sydney+New+South+Wales",
+        "domain": "yelp.com",
+        "title": "TOP 10 BEST Metal Roof Installation in Sydney New South ...",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://masterlineroofing.com.au/services/metal-roofing/",
+        "domain": "masterlineroofing.com.au",
+        "title": "Metal Roofing Sydney | Installation, Replacement & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://alcoroofing.com.au/services/metal-re-roofs/",
+        "domain": "alcoroofing.com.au",
+        "title": "Colorbond Metal Re-Roofing in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.skylinemetalroofing.com.au/",
+        "domain": "skylinemetalroofing.com.au",
+        "title": "Skyline Metal Roofing – Metal Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://windmillmetalroofing.com.au/",
+        "domain": "windmillmetalroofing.com.au",
+        "title": "Windmill Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://sterlandroofing.com/",
+        "domain": "sterlandroofing.com",
+        "title": "Sydney's best Roofing & Wall Cladding Contractors in Copper ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://fivestarroofing.com.au/sydney/service/metal-roof-replacement/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Metal Roof Replacement Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://nswslateroofing.com.au/metal-roofing-sydney/",
+        "domain": "nswslateroofing.com.au",
+        "title": "METAL ROOFING SYDNEY - NSW Slate Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.roofingsolutions.com.au/metal-roofing/",
+        "domain": "roofingsolutions.com.au",
+        "title": "Metal Roofing Sydney — Re-Roofs, Replacements & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.localsearch.com.au/find/metal-roofing/sydney-cbd-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Metal Roofing in Sydney CBD NSW | Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://www.youtube.com/watch?v=_X91yGhHQ_Y",
+        "domain": "youtube.com",
+        "title": "roof repair sydney inner west upstream corner of flat colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://vmroofing.com.au/",
+        "domain": "vmroofing.com.au",
+        "title": "Vlattas Metal Roofing | Metal Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://xpatios.com.au/services/metal-roofing-sydney",
+        "domain": "xpatios.com.au",
+        "title": "Metal Roofing & Re-Roofing Specialists in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.metroll.com.au/map_location/sydney-branch/",
+        "domain": "metroll.com.au",
+        "title": "Metroll Steel Building Products - Sydney Branch - NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.quikdeck.com.au/files/metal-roofing-services.php",
+        "domain": "quikdeck.com.au",
+        "title": "Residential, Commercial, Industrial Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://ontra.com.au/services/metal-roofing",
+        "domain": "ontra.com.au",
+        "title": "Metal Roofing Sydney — ONTRA Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.aptroofing.com.au/roofing-sydney-metal-or-tile-a-guide-for-local-homeowners/apt-86/",
+        "domain": "aptroofing.com.au",
+        "title": "Metal Roofing Options for Sydney Residential Properties",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://metalroofingnsw.com.au/services/metal-roofing-sydney",
+        "domain": "metalroofingnsw.com.au",
+        "title": "Sydney Metal Roofing | Colorbond Installation & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://www.rosteelroofing.com.au/",
+        "domain": "rosteelroofing.com.au",
+        "title": "R.O. Steel Roofing: Commercial Roofing & Asbestos Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.benchmarkskylights.com.au/roofing",
+        "domain": "benchmarkskylights.com.au",
+        "title": "COLORBOND® Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://city2surfroofing.com.au/metal-roofing-sydney/",
+        "domain": "city2surfroofing.com.au",
+        "title": "Metal Roofing Sydney | Residential & Commercial Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://cmroofingservices.com.au/metal-roofing/",
+        "domain": "cmroofingservices.com.au",
+        "title": "Metal Roofing Excellence | 100% Free Site Assessments and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.tandemtrades.com.au/residential-metal-roofing-carpentry-services-sydney.html",
+        "domain": "tandemtrades.com.au",
+        "title": "Professional Carpenter/Metal Roofing Specialist Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://industrymetalroofing.com.au/metal-roofing-services-sydney-2/",
+        "domain": "industrymetalroofing.com.au",
+        "title": "Metal Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.metaldeck.com.au/",
+        "domain": "metaldeck.com.au",
+        "title": "Roofing installation | Roofing material supplies | Metal Deck ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.instagram.com/reel/DZt9RpwPGzs/",
+        "domain": "instagram.com",
+        "title": "Located in Sydney, this home brings together a considered mix ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://kingg.com.au/metal-roofing-contractor-sydney/",
+        "domain": "kingg.com.au",
+        "title": "Metal Roofing Contractor Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://sydneyroofingcontractors.com.au/metal-roofers-sydney/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Metal Roofers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.roofconstruction.com.au/services/metal-roofing/",
+        "domain": "roofconstruction.com.au",
+        "title": "Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.topviewroofing.com.au/metal-roofing-sydney/",
+        "domain": "topviewroofing.com.au",
+        "title": "Metal Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://straightupmetalroofing.com.au/local-roofing/",
+        "domain": "straightupmetalroofing.com.au",
+        "title": "Re-Roofing Service Sydney | Roof Replacement Contractor",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://makeitmetalroofing.com.au/services/metal-roof-repairs/sydney/",
+        "domain": "makeitmetalroofing.com.au",
+        "title": "Metal Roof Repairs Sydney | Colorbond and Tin Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://vsmetalroofing.com.au/commercial/strata",
+        "domain": "vsmetalroofing.com.au",
+        "title": "VS Metal Roofing | Sydney's Trusted Metal Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://corrugationcreations.com.au/metal-roofing-sydney/",
+        "domain": "corrugationcreations.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Re-Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.youtube.com/watch?v=Rq2Jn3DgTbU",
+        "domain": "youtube.com",
+        "title": "Is a colorbond metal roof better than roof tiles?",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.mainworx.com.au/sydney/north-shore",
+        "domain": "mainworx.com.au",
+        "title": "Metal Roofing North Shore Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.abcseamless.com.au/lower-north-shore/north-sydney",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in North Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.rigbyjones.com.au/steel-building-rural-products/",
+        "domain": "rigbyjones.com.au",
+        "title": "Building & Rural Steel Products Sydney NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.facebook.com/colorbond/videos/a-roof-replacement-has-given-this-lake-macquarie-residence-a-fresh-contemporary/2065129190732970/",
+        "domain": "facebook.com",
+        "title": "A roof replacement has given this Lake Macquarie residence ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=MKJ-cmNfINM",
+        "domain": "youtube.com",
+        "title": "How to Install a flat roof Colorbond®",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://roofinggoats.com.au/metal-roof-replacement-sydney",
+        "domain": "roofinggoats.com.au",
+        "title": "Metal Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://leichhardtlocalroofers.com.au/metal-roofing/",
+        "domain": "leichhardtlocalroofers.com.au",
+        "title": "Metal Roofing Leichhardt | Steel Roof Installation Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.allmetalroofing.com.au/roofing/",
+        "domain": "allmetalroofing.com.au",
+        "title": "Metal Roofing Supplies Sydney & Newcastle",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://m.yelp.com/search?find_desc=Flat+Roof+Services&find_loc=Sydney%2C+NSW",
+        "domain": "m.yelp.com",
+        "title": "TOP 10 BEST Flat Roof Services in Sydney New South ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.naturalmetals.com.au/aluminium",
+        "domain": "naturalmetals.com.au",
+        "title": "Aluminium Roofing & Cladding Sydney | Natural Metals",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://puremetalroofing.com.au/roof-repairs-lilyfield/",
+        "domain": "puremetalroofing.com.au",
+        "title": "Roof Repairs Lilyfield | Pure Metal Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://mzrooflogic.com.au/locations/sydney/",
+        "domain": "mzrooflogic.com.au",
+        "title": "Metal Roofers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://city2surfroofing.com.au/best-metal-roof-designs-for-sydney-homes/",
+        "domain": "city2surfroofing.com.au",
+        "title": "Best Metal Roof Designs for Sydney Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sydneytileroofpainting.com.au/our-services/flat-metal-roofing/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Flat Metal Roofing Sydney | Low Pitch and Apartment Roofs",
+        "kind": "own"
+      },
+      {
+        "position": 89,
+        "url": "https://rooftek.com.au/metal-roofing-sydney/",
+        "domain": "rooftek.com.au",
+        "title": "Metal Roofing Online Sydney | Metal Roofers - Roof Tek",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.tandemtrades.com.au/residential-commercial-industrial-new-metal-roofs-installation-sydney.html",
+        "domain": "tandemtrades.com.au",
+        "title": "New Metal Roofing Installation Services Specialists Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://makeitmetalroofing.com.au/services/metal-roof-replacement/sydney/",
+        "domain": "makeitmetalroofing.com.au",
+        "title": "Colorbond Roofing Sydney | Metal Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.instagram.com/reel/C385Jy3hcUa/",
+        "domain": "instagram.com",
+        "title": "We have a short video this week following the images from last ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/colorbond/posts/every-angle-every-line-this-homes-roof-made-from-colorbond-steel-in-shale-grey-p/1100623725439310/",
+        "domain": "facebook.com",
+        "title": "Colorbond Steel Shale Grey Roof: Shadow and Light Design in ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://innovateroofing.com.au/services/metal-roofing-sydney",
+        "domain": "innovateroofing.com.au",
+        "title": "Premium Colorbond & Metal Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://blroofingsolutions.com.au/services/metal-roofing-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Roofers",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 88
+  },
+  "chosen": [
+    "https://metalroofingnsw.com.au/",
+    "https://onestoproofing.com.au/metal-roofing/",
+    "https://www.allmetalroofing.com.au/",
+    "https://sydneyprestigemetalroofing.com.au/",
+    "https://metalroofingaustralia.com.au/"
+  ],
+  "chosenAt": "2026-12-21T22:35:56.279Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/flat-metal-roofing",
+    "ok": true,
+    "title": "Flat Metal Roofing Sydney | Low Pitch and Apartment Roofs",
+    "meta": "Flat and low pitch metal roofing in Sydney for homes, extensions and apartment buildings. Ponding fixed with the right profile and falls. Free quote.",
+    "h1": "Flat Metal Roofing in Sydney",
+    "headings": [
+      "H1: Flat Metal Roofing in Sydney",
+      "H2: Flat and Low Pitch Roofs We Install",
+      "H2: Profiles That Work on Low Pitches",
+      "H3: Klip-Lok and Trimdek",
+      "H3: Box Gutters on Flat Roofs",
+      "H2: Fixing Ponding and Leaks on Flat Roofs",
+      "H2: Flat Roof Replacement Process",
+      "H2: Flat Roof FAQs",
+      "H3: What is the lowest pitch a metal roof can have?",
+      "H3: How much does flat metal roofing cost in Sydney?",
+      "H3: What warranty comes with flat metal roofing?",
+      "H3: Which parts of Sydney do you cover for flat metal roofing?",
+      "H3: Why does water pond on my flat roof?",
+      "H3: Can you fix a leaking flat roof without replacing it?"
+    ],
+    "words": 727,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://metalroofingnsw.com.au/",
+      "ok": true,
+      "title": "Metal Roofing Sydney – Expert Roof Contractors",
+      "meta": "Sydney",
+      "h1": "Metal Roofing Specialists in NSW — Sydney, Newcastle, Wollongong & Canberra",
+      "headings": [
+        "H1: Metal Roofing Specialists in NSW — Sydney, Newcastle, Wollongong & Canberra",
+        "H2: Our Core Metal Roofing Services",
+        "H2: Metal Roofing Service Locations",
+        "H2: Roofing Guides & Articles",
+        "H2: Sydney Metal Roofing Experience",
+        "H2: Canberra Government & Institutional Excellence",
+        "H2: Colorbond Colour Guide: Best Roof Colours for Sydney Homes in 2026",
+        "H3: How Many Colorbond Colours Are There?",
+        "H3: Best Colorbond Roof Colours for Sydney's Climate",
+        "H3: Top Colorbond Roof Colours by Sydney Home Style",
+        "H3: How to Choose the Right Colorbond Colour",
+        "H3: Colorbond Warranty and Durability",
+        "H3: Frequently Asked Questions",
+        "H2: Why Choose Metal Roofing NSW?",
+        "H2: Frequently Asked Questions — Sydney Metal Roofing (Real Data, May 2026)",
+        "H2: Frequently Asked Questions — Canberra Metal Roofing (Government & ACT Compliance)",
+        "H2: Frequently Asked Questions — Newcastle & Hunter Coastal Roofing",
+        "H2: Frequently Asked Questions — Wollongong & Illawarra Storm Resilience",
+        "H2: Frequently Asked Questions — Western Sydney Thermal Performance (Parramatta, Penrith, Blacktown)",
+        "H2: Contact Metal Roofing NSW"
+      ],
+      "words": 3533,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "ImageObject",
+        "City",
+        "State",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "QuantitativeValue",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "AggregateRating",
+        "Review"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://onestoproofing.com.au/metal-roofing/",
+      "ok": true,
+      "title": "Metal Roofing Supplies Sydney | One Stop Roofing Shop",
+      "meta": "One stop roofing shop is the leading metal roofing supplies in Sydney. View our complete range of metal and tile roofing products online or visit our showroom in the Sutherland Shire today. For expert assistance and advice, talk to our experienced team today at☎️02 9072 0716.",
+      "h1": "Metal Roofing Supplies",
+      "headings": [
+        "H1: Metal Roofing Supplies",
+        "H2: Metal Roofing Supplies & Choices",
+        "H3: Metal Roof Products",
+        "H4: ZINCALUME® STEEL",
+        "H4: LYSAGHT FLATDEK®",
+        "H4: LYSAGHT CUSTOM ORB®",
+        "H4: CUSTOM ORB 21 & 35",
+        "H4: LYSAGHT KLIP-LOK 700 HI-STRENGTH®",
+        "H4: LYSAGHT KLIP-LOK® 406",
+        "H4: LYSAGHT SPANDEK®",
+        "H4: LYSAGHT TRIMDEK®",
+        "H5: ZENITH™ RANGE",
+        "H5: LYSAGHT LONGLINE 305®",
+        "H5: LYSAGHT BAROQUE®",
+        "H5: LYSAGHT ENSEAM®",
+        "H5: LYSAGHT SNAPSEAM®",
+        "H5: LYSAGHT DOMINION®",
+        "H5: LYSAGHT IMPERIAL™",
+        "H6: PERMALITE LT7",
+        "H6: PERMALITE V-RIB",
+        "H6: STRAMIT MONOCLAD®",
+        "H6: STRAMIT SPEED DECK ULTRA®",
+        "H6: STRAMIT LONGSPAN®",
+        "H6: Stramit® Corrugated Iron",
+        "H2: Our Metal Roofing Products",
+        "H2: Colorbond Roofing",
+        "H2: Metal Roofing Sheets",
+        "H2: Sheet Metal Roofing Material",
+        "H2: Metal Roofing Online",
+        "H2: Frequently Asked Questions About Metal Roofing",
+        "H3: Request a call back"
+      ],
+      "words": 2165,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.allmetalroofing.com.au/",
+      "ok": true,
+      "title": "Metal Roofing Supplier Sydney & Newcastle | All Metal Roofing",
+      "meta": "",
+      "h1": "All Metal Roofing Leading Roofing Suppliers & Manufacturers in Sydney, Newcastle, Central Coast & Wollongong",
+      "headings": [
+        "H1: All Metal Roofing Leading Roofing Suppliers & Manufacturers in Sydney, Newcastle, Central Coast & Wollongong",
+        "H3: Our Product Range",
+        "H3: THE BEST CHOICE FOR THE BUILDING PROFESSIONAL",
+        "H2: Our Partners",
+        "H3: Memberships & distribution status",
+        "H3: Resources",
+        "H3: Connect with us",
+        "H4: Get a Quote",
+        "H6: Wetherill Park",
+        "H6: Padstow",
+        "H6: Northern Beaches",
+        "H6: Mt Kuring-Gai",
+        "H6: Tuggerah",
+        "H6: Newcastle",
+        "H6: Wollongong"
+      ],
+      "words": 464,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://sydneyprestigemetalroofing.com.au/",
+      "ok": true,
+      "title": "Sydney Prestige Metal Roofing | Roofing Built To Last",
+      "meta": "",
+      "h1": "ROOFING BUILT TO LAST.",
+      "headings": [
+        "H1: ROOFING BUILT TO LAST.",
+        "H3: Your Local HBCF Approved Company",
+        "H1: Get Your Free Quote Below!",
+        "H2: 20+",
+        "H2: 1,000+",
+        "H2: 100%",
+        "H2: FREE",
+        "H1: Local Award Winners",
+        "H2: Our SERVICES",
+        "H3: Colorbond Metal Roofing",
+        "H3: Gutters & Downpipes",
+        "H3: Skylights",
+        "H3: Carports",
+        "H3: Awnings",
+        "H3: Wall Cladding",
+        "H2: THE PRESTIGE DIFFERENCE",
+        "H4: Over 20 Years Experience",
+        "H4: Fully Licensed & Insured",
+        "H4: Family-Run Business",
+        "H4: On Time, Every Time",
+        "H2: GET YOUR FREE QUOTE TODAY",
+        "H3: Request a Free Quote"
+      ],
+      "words": 390,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://metalroofingaustralia.com.au/",
+      "ok": true,
+      "title": "Metal Roofing Sydney &#8211; Expert Roof Contractors",
+      "meta": "Sydney roofing contractor for metal and tile roofs, re-roofing, insurance roof replacements, gutters and fascia across NSW. Book a free roof inspection today.",
+      "h1": "",
+      "headings": [
+        "H2: Residential and Commercial Roofers in NSW for over 10 years.",
+        "H5: Yeshvi Patel",
+        "H6: \"Excellent service and quality! The team was professional, reliable, and finished our new metal roof on time.\"",
+        "H4: Get Free Inspection",
+        "H6: Metal Roofing Australia",
+        "H2: We build metal roofs that looks good and lasts long",
+        "H6: ROOFING SERVICES",
+        "H2: Our Team Delivers Reliable Roofing Solutions",
+        "H4: Residential",
+        "H4: Re-Roofing",
+        "H4: Insurance Repairs",
+        "H4: Multi-residentials",
+        "H4: Metal Roofing",
+        "H4: Tile Roofing",
+        "H3: Need Roofing Help?",
+        "H2: Our Team Delivers Reliable Roofing Solutions",
+        "H2: Here are some of the major metal roofing projects we have completed in Sydney",
+        "H3: Coleman Street, Merrylands",
+        "H3: Blackett",
+        "H3: Oran Park",
+        "H3: Girraween",
+        "H3: Quaker Hill",
+        "H3: Denham Court",
+        "H6: CLIENT FEEDBACK",
+        "H2: Feedback From Our Roofing Clients",
+        "H6: HELP CENTER",
+        "H2: Frequently Asked Roofing Questions",
+        "H2: Ready to Protect Your Home with a Roof That Lasts?",
+        "H6: Blog",
+        "H2: Roofing Tips, Guides, & Industry Insights",
+        "H3: How Metal Roofing Adds Value to Homes in Sydney’s Eastern Suburbs",
+        "H3: How to expedite an Insurance Claim for Re-Roofing After a Cyclone in Northern NSW",
+        "H3: How Can Roofing Contractors Help with Re-Roofing on Insurance Claims?",
+        "H4: Metal Roofing Australia",
+        "H4: Services",
+        "H4: Services",
+        "H4: Contact us",
+        "H6: Address",
+        "H6: Phone",
+        "H6: Email"
+      ],
+      "words": 1485,
+      "faqs": 5,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "City",
+        "Place",
+        "State",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "WebSite",
+        "WebPage"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets flat metal roofing in Sydney more directly than any ranking competitor, with a profile and pitch table, six real FAQs and clear ponding and box gutter content, but at 727 words it is thinner than the 1,485 to 3,533 word pages that rank, and it has no schema. It also does not show trust signals like years in business, a licence or project proof, and it misses the metal deck, standing seam and cost-factor topics that competitors and the keyword data point to. The notes say the business offers only tile roof painting and roof repair, so the team should confirm with the client that flat metal roof installation is a service they sell before this page is expanded.",
+    "scoreNow": 52,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 4 scope areas (homes, extensions, apartments, garages), profiles, box gutters, ponding and the replacement process, but it skips metal deck and Flatdek style profiles (listed by onestoproofing.com.au), materials and colour choice (covered by 2 of 5 competitors) and local project exam"
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "The page uses flat metal roofing, metal roofing, Klip-Lok and metal roofing cost, but none of metal deck roofing (320), metal roofers sydney (260), standing seam metal roofing (260), metal roof profiles (170) or metal roofing contractors sydney (70)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 commercial FAQs against a maximum of 5 among competitors, but the answers on cost and warranty are short and do not cover profile choice or apartment and strata roofs."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 727 words, the page is shorter than three of the five competitors (3,533, 2,165 and 1,485 words), although it is longer than the two thin home pages (464 and 390)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 11,
+        "max": 15,
+        "reason": "The page has a clean H2 and H3 tree, a jump menu and 1 pitch versus profile table where no competitor has a table, but there is no cost-factors or repair-versus-replace table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema at all, while 4 of the 5 competitors use schema such as RoofingContractor, LocalBusiness, Service, AggregateRating or BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and promises photos at each stage, but it does not show the 25 years in business, a licence number or insured status, while sydneyprestigemetalroofing.com.au shows 20+ years, licensed and insured, and HBCF approval."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Flat and low pitch roof types served",
+        "evidence": "H2: Flat and Low Pitch Roofs We Install (homes and extensions, apartment buildings, garages and carports)"
+      },
+      {
+        "topic": "Low pitch profiles",
+        "evidence": "H2: Profiles That Work on Low Pitches, H3: Klip-Lok and Trimdek"
+      },
+      {
+        "topic": "Box gutters behind parapets",
+        "evidence": "H3: Box Gutters on Flat Roofs"
+      },
+      {
+        "topic": "Pitch versus profile comparison table",
+        "evidence": "Table: Roof pitch, Typical profile choice, Watch out for (Guide only)"
+      },
+      {
+        "topic": "Ponding and leak symptoms",
+        "evidence": "H2: Fixing Ponding and Leaks on Flat Roofs (water sitting after rain, rust spots, parapet leaks, overflowing outlets)"
+      },
+      {
+        "topic": "Replacement process",
+        "evidence": "H2: Flat Roof Replacement Process (5 steps from measuring falls to clean up and photos)"
+      },
+      {
+        "topic": "Cost question",
+        "evidence": "H3: How much does flat metal roofing cost in Sydney?"
+      },
+      {
+        "topic": "Minimum pitch question",
+        "evidence": "H3: What is the lowest pitch a metal roof can have?"
+      },
+      {
+        "topic": "Repair versus replace for leaks",
+        "evidence": "H3: Can you fix a leaking flat roof without replacing it?"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "5.0 See our 17 Google reviews"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Metal deck and Flatdek style profiles for flat roofs",
+        "why": "Metal deck roofing has 320 searches a month and onestoproofing.com.au lists Flatdek, Spandek, Klip-Lok 406 and Speed Deck; the page names only Klip-Lok and Trimdek.",
+        "keywords": [
+          "metal deck roofing",
+          "metal deck roof",
+          "span deck roofing"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Structured data for the service",
+        "why": "4 of 5 competitors carry schema and this page has none, so there is no Service, BreadcrumbList or FAQPage markup to describe the visible content.",
+        "keywords": [
+          "flat metal roofing"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Trust and experience block",
+        "why": "sydneyprestigemetalroofing.com.au and metalroofingaustralia.com.au lead with years of experience and licensing; the client has 25 years in business, which the page never states.",
+        "keywords": [
+          "metal roofers sydney",
+          "metal roofing contractors sydney"
+        ],
+        "volume": 260,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Cost factors table for flat metal roofs",
+        "why": "Metal roofing cost has 70 searches a month and the current cost FAQ is two sentences; no competitor has a cost table, which is an information gain opportunity.",
+        "keywords": [
+          "metal roofing cost"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Profile selection for low pitches",
+        "why": "Metal roof profiles (170) and roof sheeting profiles australia (170) are commercial searches; onestoproofing.com.au builds its whole page around profiles.",
+        "keywords": [
+          "metal roof profiles",
+          "roof sheeting profiles australia"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Standing seam option for very low pitches",
+        "why": "Standing seam metal roofing has 260 searches a month, and onestoproofing.com.au covers seam profiles such as Enseam and Snapseam.",
+        "keywords": [
+          "standing seam metal roofing"
+        ],
+        "volume": 260,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Local flat roof project examples",
+        "why": "metalroofingaustralia.com.au lists 6 named Sydney suburb projects; the page has none. Use real client jobs only.",
+        "keywords": [
+          "metal roofing companies sydney"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Steel and Zincalume versus Colorbond sheet choice",
+        "why": "Steel roofing sydney has 260 searches a month, and 2 competitors cover Zincalume and Colorbond options.",
+        "keywords": [
+          "steel roofing sydney",
+          "galvanized metal roofing"
+        ],
+        "volume": 260,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Apartment and strata flat roofs",
+        "why": "The page lists apartment buildings in one line only, while metalroofingaustralia.com.au has a multi-residential service.",
+        "keywords": [
+          "metal roof installation company"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Heat and roof colour on flat roofs",
+        "why": "metalroofingnsw.com.au covers Western Sydney thermal performance and colour. This should be mentioned briefly and linked, because colour topics are owned by other pages.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "flat metal roofing",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "metal roofing",
+        "volume": 1900,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "opening paragraph"
+      },
+      {
+        "keyword": "metal deck roofing",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under Profiles That Work on Low Pitches"
+      },
+      {
+        "keyword": "metal deck roof",
+        "volume": 320,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Profiles section body"
+      },
+      {
+        "keyword": "klip lok",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H3: Klip-Lok and Trimdek"
+      },
+      {
+        "keyword": "metal roofers sydney",
+        "volume": 260,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new trust section H2"
+      },
+      {
+        "keyword": "standing seam metal roofing",
+        "volume": 260,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Profiles section and pitch table"
+      },
+      {
+        "keyword": "steel roofing sydney",
+        "volume": 260,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new sheet material section"
+      },
+      {
+        "keyword": "metal roof profiles",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Profiles H2 intro"
+      },
+      {
+        "keyword": "roof sheeting profiles australia",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Profiles section body"
+      },
+      {
+        "keyword": "span deck roofing",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "pitch table row"
+      },
+      {
+        "keyword": "metal roof installation company",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "trust section"
+      },
+      {
+        "keyword": "metal roofing contractors sydney",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "trust section or closing CTA"
+      },
+      {
+        "keyword": "metal roofing companies sydney",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "projects section"
+      },
+      {
+        "keyword": "metal roofing cost",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "cost factors table H2 and FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Flat Metal Roofing Sydney | Sydney Tile Roof Painting",
+      "meta": "Flat and low pitch metal roofing across Sydney for homes, extensions and apartments. Klip-Lok and metal deck profiles, correct falls, box gutters. Free quote.",
+      "h1": "Flat Metal Roofing in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Flat Metal Roofing in Sydney (opening)",
+        "what": "Open with a one-sentence definition: flat metal roofing is low pitch metal sheeting laid with enough fall to drain. Then state the 25 years in business and that the work is done by metal roofers in Sydney who photograph each stage."
+      },
+      {
+        "action": "improve",
+        "section": "Profiles That Work on Low Pitches",
+        "what": "Explain how metal roof profiles are chosen for low pitches. Add an H3 on metal deck roofing (metal deck and span deck style profiles) and one on standing seam metal roofing, and keep the manufacturer minimum pitch caveat."
+      },
+      {
+        "action": "improve",
+        "section": "Pitch and profile table",
+        "what": "Add rows for metal deck and standing seam profiles, and add a column for typical use (extension, apartment, carport). Keep the visible Guide only note."
+      },
+      {
+        "action": "add",
+        "section": "What Drives Flat Metal Roofing Cost in Sydney?",
+        "what": "Add a semantic table of cost factors already named on the page (roof area, profile, frame correction, box gutters, access), with a note that the quote is given in writing. Do not add invented dollar figures unless the client supplies real ranges."
+      },
+      {
+        "action": "add",
+        "section": "Zincalume, Colorbond and Steel Sheet Choices",
+        "what": "Write a short answer-first comparison of steel roofing options for Sydney flat roofs. Mention colour briefly and link to /what-are-the-most-popular-roof-colours-in-2024 and /which-roof-tile-colours-reflect-heat-the-best instead of covering colour here."
+      },
+      {
+        "action": "add",
+        "section": "Flat Roofs on Apartments and Strata Buildings",
+        "what": "Cover parapets, box gutter overflows, access and the written scope for owners corporations, using only facts the client confirms."
+      },
+      {
+        "action": "add",
+        "section": "Why Sydney Owners Choose Us as Their Metal Roofing Contractor",
+        "what": "Show 25 years in business, the licence number once the client supplies it, the 17 Google reviews and the stage photos. List the licence as a client input and do not invent it."
+      },
+      {
+        "action": "add",
+        "section": "Recent Flat Roof Jobs",
+        "what": "Add 2 to 4 real client flat roof projects with suburb, profile used and the problem fixed, with photos. Hold this section until the client supplies the jobs."
+      },
+      {
+        "action": "improve",
+        "section": "Fixing Ponding and Leaks on Flat Roofs",
+        "what": "Keep the symptoms list. Mention leak finding briefly and link to /our-services/roof-leak-detection, and mention patch repairs briefly and link to /colorbond-roof-repair, rather than covering repairs or detection in depth here."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema with areaServed Sydney and no street address, plus BreadcrumbList and FAQPage that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the lowest pitch a metal roof can have?",
+        "a": "It depends on the profile. Some deep rib profiles, such as Klip-Lok, are made for very low pitches, while corrugated sheet needs more fall. Deep rib pans carry more water along each sheet. We follow the manufacturer's minimum pitch for the profile we install, so the roof drains properly."
+      },
+      {
+        "q": "How much does flat metal roofing cost in Sydney?",
+        "a": "The cost depends on the roof area, the profile chosen, how much of the frame needs correcting, the box gutters and the access to the roof. Because these vary so much between flat roofs, we measure the roof, check the falls and give you a written quote before any work starts."
+      },
+      {
+        "q": "Why does water pond on my flat metal roof?",
+        "a": "Ponding usually happens because the fall is too shallow for the profile, the frame has sagged, or a box gutter or outlet is too small or blocked. Water that sits on the sheets can cause rust spots. Where the falls are wrong, the lasting fix is to correct the frame and re-sheet the roof."
+      },
+      {
+        "q": "Can you fix a leaking flat roof without replacing it?",
+        "a": "Often, yes. Resealing laps, fixing flashings and clearing outlets can stop many flat roof leaks. Where the sheets are rusted through or the falls are wrong, replacement is the lasting fix. We inspect the roof, photograph what we find and explain which option suits your roof in writing."
+      },
+      {
+        "q": "Do you install flat metal roofs on apartment buildings?",
+        "a": "Yes. We work on low pitch roofs on unit blocks, which are often hidden behind parapets and drain into box gutters. These gutters need enough size, fall and overflow to cope with a Sydney downpour, so we check them as part of measuring the roof and planning the profile."
+      },
+      {
+        "q": "What warranty comes with flat metal roofing?",
+        "a": "The warranty depends on the work being done. The warranty that applies to your flat metal roof is set out in writing with your quote, before anything starts. This means you know exactly what is covered for your profile, flashings and box gutters before you agree to go ahead with the job."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "metalroofingnsw.com.au",
+        "note": "It runs 3,533 words with region-specific FAQ blocks, including Western Sydney thermal performance, and has rich LocalBusiness, AggregateRating, Review and credential schema."
+      },
+      {
+        "domain": "onestoproofing.com.au",
+        "note": "It names more than 20 specific roof profiles, including Flatdek, Klip-Lok 406, Spandek and Speed Deck, so it covers profile searches far more widely."
+      },
+      {
+        "domain": "allmetalroofing.com.au",
+        "note": "It shows memberships and distribution status, multiple Sydney branch locations, and Organization and WebSite schema, despite a thin 464-word page."
+      },
+      {
+        "domain": "sydneyprestigemetalroofing.com.au",
+        "note": "It leads with trust stats such as 20+ years, 1,000+ jobs, HBCF approved, and licensed and insured, giving its trust signals clear prominence."
+      },
+      {
+        "domain": "metalroofingaustralia.com.au",
+        "note": "It shows 6 named Sydney suburb projects, customer feedback, a multi-residential service and RoofingContractor schema with Service and Offer markup."
+      }
+    ]
+  },
+  "aiUsd": 0.2118,
+  "reportAt": "2026-12-21T22:37:09.901Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
