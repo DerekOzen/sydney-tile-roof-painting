@@ -1,0 +1,122 @@
+{
+  "pg-166": {
+    "pageId": "pg-166",
+    "path": "/",
+    "score": 62,
+    "summary": "A deep, well-structured home page with a real table and solid schema, but its title, H1 and body drift onto terms owned by money pages, it is the measured cannibal for several head terms, and the free inspection, price and review claims need client confirmation.",
+    "suggestedTitle": "Tile Roof Painting Sydney | Sydney Tile Roof Painting",
+    "suggestedMeta": "Tile roof painting across Sydney for concrete and terracotta roofs. Repairs fixed before any paint, photos of every fault and a written quote. Call 0492 000 020.",
+    "schemaRecommendation": "Keep RoofingContractor (with the confirmed Strathfield address, Mon-Fri 8am to 6pm hours and areaServed Sydney), WebSite, WebPage and BreadcrumbList. Add Facebook, Instagram and LinkedIn sameAs, and omit AggregateRating unless it comes from the connected Google Business Profile. Rebuild FAQPage from the final visible FAQs verbatim, dropping the restoration-duration and service-area questions if those move to /our-services/roof-restoration and /suburbs.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Google ranks the home page and four suburb pages for \"tile roof respray\", and the home body repeats respray and spraying language, so five URLs compete for one service term.",
+        "fix": "Assign \"tile roof respray\" to /our-services/roof-painting-sydney, cut the home mention to one short sentence linking there with that anchor, and strip the phrase from suburb page titles and headings.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Five pages, including the home page, rank for \"roof tile spraying\", and the home's \"roof tile spraying reaches the gaps\" sentence feeds the split.",
+        "fix": "Make /our-services/roof-painting-sydney the owner of \"roof tile spraying\", reword the home sentence to a brief mention linking there, and remove the term from the suburb pages' targeting.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The home page and /terracotta-roof-tile-cleaning both rank for \"roof tile cleaning sydney\".",
+        "fix": "Give \"roof tile cleaning sydney\" to /our-services/roof-cleaning, keep the home's cleaning mention to a one-line summary with a link to that page, and keep the terracotta page on its narrower terracotta cleaning term.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "high",
+        "issue": "The title \"Tile Roof Restoration Experts\" carries the \"roof restoration\" term owned by /our-services/roof-restoration, and thisPageOwns is not set for the home page.",
+        "fix": "Set the home's owned keyword to \"tile roof painting sydney\" plus the brand, and use a title like \"Tile Roof Painting Sydney | Sydney Tile Roof Painting\".",
+        "rule": "M7"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "\"Free roof inspection\" appears in the meta, hero, trust strip, offer cards and the closing H2, but it is not in the confirmed client facts.",
+        "fix": "Confirm with the client that inspections and quotes are free, and if they are not, replace every instance, including the meta and the H2, with \"book a roof inspection and written quote\".",
+        "rule": "M21"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The prices \"Leak detection from $98\" and \"Roof painting from $999*\" and the \"5.0, 17 Google reviews\" badge are not backed by the confirmed facts.",
+        "fix": "Verify both prices, their terms and the review count against the client and the connected Google Business Profile, and remove any figure that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Google ranks 5 of this site's pages for \"roof tile spraying\" (/suburbs/roof-repairs-auburn/, /, /suburbs/roofing-strathfield/, /suburbs/roofing-hurstville/, /suburbs/roof-painter-baulkham-hills/). They're competing: make one page the clear owner.",
+        "fix": "Decide which page owns it (the KET says who, when it lists it) and change the other one; link to the owner instead of competing with /suburbs/roof-repairs-auburn/.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Google ranks 2 of this site's pages for \"roof tile cleaning sydney\" (/terracotta-roof-tile-cleaning/, /). They're competing: make one page the clear owner.",
+        "fix": "Decide which page owns it (the KET says who, when it lists it) and change the other one; link to the owner instead of competing with /terracotta-roof-tile-cleaning/.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Google ranks 5 of this site's pages for \"tile roof respray\" (/, /suburbs/roofing-blacktown/, /suburbs/roof-repairs-campbelltown/, /suburbs/roofing-liverpool/, /suburbs/roofing-strathfield/). They're competing: make one page the clear owner.",
+        "fix": "Decide which page owns it (the KET says who, when it lists it) and change the other one; link to the owner instead of competing with /suburbs/roofing-blacktown/.",
+        "rule": "M12"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The H1 \"Tile Roof Painting and Restoration Across Sydney\" and the H2 \"Tile Roof Restoration, Repairs and Replacement\" pull the home toward the restoration, repair and replacement money pages.",
+        "fix": "Rewrite the H1 around tile roof painting in Sydney only, and turn the restoration, repair and replacement H2 into a short summary with in-prose links to each owning page.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The \"Every Roofing Service We Offer\" section, with an H3 per service, duplicates the service hub at /our-services, which owns \"roofing services\".",
+        "fix": "Cut each H3 to one or two sentences with a descriptive in-prose link to its money page, and link to /our-services for the full list.",
+        "rule": "M12"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "medium",
+        "issue": "The FAQ \"How long does a tile roof restoration take?\" is also answered on /our-services/roof-restoration, and \"Which areas of Sydney do you service?\" overlaps /suburbs.",
+        "fix": "Answer both questions fully on their owning pages, and replace them here with home-specific questions or one-line answers that link to those pages.",
+        "rule": "M32"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "\"Licensed, Qualified and Insured\" is claimed with details deferred to the quote, and the client notes give no licence number, even though the 25 years of experience is confirmed.",
+        "fix": "Get the licence number and insurer details from the client and show them on the page, and add the confirmed 25 years in business to the \"Why Sydney Homeowners Choose Us\" section.",
+        "rule": "M16"
+      },
+      {
+        "category": "content",
+        "severity": "low",
+        "issue": "The service ticker lists the same ten services twice in the body text, which reads as duplicated copy to crawlers and screen readers.",
+        "fix": "Render the ticker list once in the HTML and hide the visual duplicate with aria-hidden, or remove the duplicate.",
+        "rule": "M24"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "About 50 images on one page risks layout shift and slow loading if width, height and lazy loading are not set.",
+        "fix": "Make sure every image has explicit width and height, lazy-load all images below the fold, and drop decorative duplicates.",
+        "rule": "M17"
+      }
+    ],
+    "auditedAt": "2026-12-21T08:07:36.367Z",
+    "auditedBy": "derek",
+    "model": "claude-opus-5-5",
+    "brainVersion": "v4.29"
+  }
+}
