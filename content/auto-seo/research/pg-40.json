@@ -1,0 +1,2111 @@
+{
+  "pageId": "pg-40",
+  "path": "/terracotta-roof-tile-cleaning",
+  "keyword": "terracotta roof tile cleaning sydney",
+  "createdAt": "2026-12-28T05:05:53.432Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594817",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://rhinopressurecleaning.com.au/services/terracotta-roof-restoration/",
+      "domain": "rhinopressurecleaning.com.au",
+      "title": "Terracotta Roof Restoration Sydney | Clean, Repoint & Seal",
+      "position": 1
+    },
+    {
+      "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+      "position": 2
+    },
+    {
+      "url": "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/terracotta-roof-cleaning-sydney/",
+      "domain": "leafladder.com.au",
+      "title": "Terracotta Roof Cleaning Sydney | Leaf & Ladder",
+      "position": 3
+    },
+    {
+      "url": "https://actionroofing.com.au/tile-roof-cleaning/",
+      "domain": "actionroofing.com.au",
+      "title": "Tile Roof Cleaning Services in Sydney | Action Roofing",
+      "position": 4
+    },
+    {
+      "url": "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+      "domain": "pressurecleaningsutherlandshire.com.au",
+      "title": "Colorbond, Terracotta & Tile Roof Washing",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cleaning roof",
+      "volume": 1600,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop cleaning",
+      "volume": 1600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning near me",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaners near me",
+      "volume": 1000,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaner",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaners",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaner bunnings",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning bunnings",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restorations",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "clean tile roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tile roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tiled roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean service",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning service",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning services",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile washing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles cleaning",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing service",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop cleaning services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaning",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "moss removal from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss removal from roofs",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss roof treatment",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss treatment for roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure clean roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure roof cleaner",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss removal",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss remover",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure clean",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof treatment for moss",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to wash roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning prices",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning pricing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "chemical roof cleaning",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof cleaner",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof wash",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning chemical",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning chemicals",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tile cleaner bunnings",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cavity cleaning cost",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "clean terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaner",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tiles cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical cleaning roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss treatment bunnings",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high pressure cleaning roofs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high pressure roof cleaner",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high pressure roof cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss cleaner for roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss cleaner for roofs",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss cleaning roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss killer for roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss killer for roofs",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss killer roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning cost calculator",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning near me prices",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning melbourne price",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "spray on roof cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "pressure cleaning sutherland shire",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "wet and forget roof cleaner bunnings",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof vacuuming near me",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning sydney cost",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning sutherland shire",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning blacktown",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean roof tiles without pressure washer",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof vac reviews",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning price list",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof vacuuming sydney",
+      "volume": 20,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning cost per square metre",
+      "volume": 20,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "terracotta roof tile cleaning sydney",
+      "volume": 10,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof cleaning price list near me",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "chemical cleaning terracotta roof tiles",
+      "volume": 10,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "can you clean roof tiles",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "residential roof cleaning near me",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof cleaning near me",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap roof cleaning near me",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "able roof maintenance",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cleaning terracotta roof tiles bunnings",
+      "volume": null,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "cleaning terracotta roof tiles australia",
+      "volume": null,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "how do you clean a clay tile roof",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof cleaner bunnings",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "diy roof cleaner bunnings",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "concrete roof cleaner bunnings",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof cleaner bunnings",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof vacuuming newcastle",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sutherland shire roofing reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.042,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594817",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:10:52.435Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://rhinopressurecleaning.com.au/services/terracotta-roof-restoration/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Terracotta Roof Restoration Sydney | Clean, Repoint & Seal",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/terracotta-roof-cleaning-sydney/",
+        "domain": "leafladder.com.au",
+        "title": "Terracotta Roof Cleaning Sydney | Leaf & Ladder",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://actionroofing.com.au/tile-roof-cleaning/",
+        "domain": "actionroofing.com.au",
+        "title": "Tile Roof Cleaning Services in Sydney | Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+        "domain": "pressurecleaningsutherlandshire.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.spotlesspressurekleen.com.au/roof-cleaning-sydney",
+        "domain": "spotlesspressurekleen.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.facebook.com/fb-answers/roof-tile-cleaning-sydney/",
+        "domain": "facebook.com",
+        "title": "Roof Tile Cleaning Sydney: Recommendations, Methods & ...",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.ozroof.com.au/index.php/roof-cleaning-sydney.html",
+        "domain": "ozroof.com.au",
+        "title": "Roof Tile Cleaning | OZROOF Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://thejetco.com.au/roof-cleaning-sydney/",
+        "domain": "thejetco.com.au",
+        "title": "Biocide Roof Cleaning Sydney | 200+ 5 Star Reviews",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.tiktok.com/@prowashsydney/video/7570588880215362837",
+        "domain": "tiktok.com",
+        "title": "How to Clean Terracotta Roof Tiles: Moss Removal Guide",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://roofranger.com.au/roof-restoration/terracotta/",
+        "domain": "roofranger.com.au",
+        "title": "Terracotta Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.solarpanelservices.com.au/roof-tile-cleaning-sydney",
+        "domain": "solarpanelservices.com.au",
+        "title": "Roof Tile Cleaning Sydney | Professional Roof Cleaning Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.sydneyroofers.net.au/service/roof-cleaning-sydney-",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://southwestroofing.com.au/products-services/Terracotta-Roofs.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Terracotta Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://bigdealexteriorcleaning.com.au/services/roof-cleaning",
+        "domain": "bigdealexteriorcleaning.com.au",
+        "title": "Tile & Colorbond Roof Wash | Big Deal",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://unitedroofrestorations.com.au/professional-whirly-birds-installations-in-eastwood-sydney/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "High-Pressure Roof Cleaning Can Help You Prolong Its ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-cleaning/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Cleaning Sydney | Roof Washing & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+        "domain": "bunnings.com.au",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://monolithroofing.com.au/services/roof-cleaning/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Cleaning Sydney | Tile, Terracotta & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.ableroofrestoration.com.au/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Cleaning, Roof Painting & Roof Restoration Sydney Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://sydneynorthernbeaches.pressurecleaning.com.au/roof-cleaning/0/191",
+        "domain": "sydneynorthernbeaches.pressurecleaning.com.au",
+        "title": "Roof Tile Cleaning Sydney Northern Beaches CALL US.",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.crystalservicesgroup.com.au/services/roof/",
+        "domain": "crystalservicesgroup.com.au",
+        "title": "Roof Cleaning | Crystal Services Group | Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://pureflowservices.com.au/services/roof-cleaning",
+        "domain": "pureflowservices.com.au",
+        "title": "Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://localpressurecleaningsydney.com.au/services/terracotta-tile-cleaning-and-restoration",
+        "domain": "localpressurecleaningsydney.com.au",
+        "title": "Terracotta Tile Cleaning & Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://northshorepressurecleaningpros.com.au/roof-cleaning/",
+        "domain": "northshorepressurecleaningpros.com.au",
+        "title": "Roof Cleaning North Shore | Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/",
+        "domain": "leafladder.com.au",
+        "title": "Roof Pressure Cleaning Sydney | Terracotta, Colorbond & Shale",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.youtube.com/watch?v=PzJTpwMihM4",
+        "domain": "youtube.com",
+        "title": "How To Clean Roof Tiles - DIY At Bunnings",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://pressurecleaninghillsdistrict.com.au/roof-cleaning/",
+        "domain": "pressurecleaninghillsdistrict.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://pressurecleaningsydneyeasternsuburbs.com.au/roof-cleaning/",
+        "domain": "pressurecleaningsydneyeasternsuburbs.com.au",
+        "title": "Roof Cleaning Sydney Eastern Suburbs | Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://dbzcontracting.com.au/services/roof-restorations",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Restoration Sydney | Tile, Terracotta & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.facebook.com/Roofparamedics/videos/terracotta-roof-tiles-are-typically-cleaned-to-have-the-visible-moss-and-lichen/572454263267428/",
+        "domain": "facebook.com",
+        "title": "Terracotta roof tiles are typically cleaned to have the visible ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://firstchoicesol.com.au/roof-cleaning",
+        "domain": "firstchoicesol.com.au",
+        "title": "professional roof cleaning in sydney nsw",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://pristinesydney.com/roof-cleaning-sydney",
+        "domain": "pristinesydney.com",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal | Pristine",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.pressurecleaning-sydney.com.au/roof-restoration/",
+        "domain": "pressurecleaning-sydney.com.au",
+        "title": "Roof Restoration - Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/terracotta-roof-restoration/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Terracotta Roof Restoration Sydney - Blox Maintenance Worx",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://tqnconstruct.com/services/roof-cleaning/nsw/blacktown/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Cleaning Blacktown | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.roofconstruction.com.au/services/roof-cleaning/",
+        "domain": "roofconstruction.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.sydneyroofpainting.com.au/services/roof-cleaning",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Roof Cleaning Sydney | Cleaning and Painting Prep",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.rapidroofservices.com.au/roof-cleaning-sydney",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Cleaning Sydney | Roof Cleaners In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://unitedroofrestorations.com.au/expert-roof-repair-painting-and-replacement-services-in-kellyville-ridge-sydney-can-ensure-seamless-and-long-lasting-results/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Kellyville Terracotta Roof Tile Replacement Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://westlinkservices.com.au/services/pressure-cleaning/roof/",
+        "domain": "westlinkservices.com.au",
+        "title": "Roof Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.ozroof.com.au/index.php/roof-restoration-sydney/19.html",
+        "domain": "ozroof.com.au",
+        "title": "Terracotta Tile Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://pressurecleaningwesternsydney.com.au/roof-cleaning/",
+        "domain": "pressurecleaningwesternsydney.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://roofcleaningnorthshore.com.au/services/tile/",
+        "domain": "roofcleaningnorthshore.com.au",
+        "title": "Professional Tile Roof Cleaning in Sydney North Shore, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://empireroofing.com.au/services/roof-cleaning-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Cleaning Sydney | Moss, Algae and Dirt Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://pressurecleaningbondi.com.au/roof-cleaning/",
+        "domain": "pressurecleaningbondi.com.au",
+        "title": "Roof Cleaning Bondi | Colorbond, Terracotta & Tile Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.washrite.com.au/wahroonga-roof-cleaning",
+        "domain": "washrite.com.au",
+        "title": "Roof Cleaning Wahroonga, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.highcalibreroofing.com.au/roof-cleaning-and-repair/",
+        "domain": "highcalibreroofing.com.au",
+        "title": "Roof Cleaning and Repair - Sydney Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://aabacusroofing.com.au/roof-cleaning-sydney/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://localpressurecleaningsydney.com.au/services/roof-cleaning",
+        "domain": "localpressurecleaningsydney.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Treatment, Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://roofingcorp.net.au/roof-cleaning/north-shore",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://roofrestoration.com.au/roofing-services/roof-cleaning/",
+        "domain": "roofrestoration.com.au",
+        "title": "Cleaning - Alans Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roofing-services/terracotta-tiles/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Terracotta Tiling",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://sydneytileroofpainting.com.au/terracotta-roof-tile-cleaning/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Terracotta Roof Tile Cleaning Sydney | Clean and Seal",
+        "kind": "own"
+      },
+      {
+        "position": 58,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://commercialroofers.net.au/services/terracotta-roof-restoration-sydney/",
+        "domain": "commercialroofers.net.au",
+        "title": "Terracotta Roof Restoration Sydney - Commercial Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.elevate-exteriors.com.au/roof-cleaning-sydney",
+        "domain": "elevate-exteriors.com.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://unitedtradelinks.com.au/roof-cleaning/",
+        "domain": "unitedtradelinks.com.au",
+        "title": "Roof Cleaning NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://actionroofing.com.au/roof-cleaning/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Cleaning Services Sydney | Tile & Colorbond Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://tileandmetalroofing.com.au/terracotta-roof-cleaning/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Terracotta Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://sydneysouthwest.pressurecleaning.com.au/roof-cleaning/0/335",
+        "domain": "sydneysouthwest.pressurecleaning.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.sydneyroofcleaningpros.com.au/services/tile-roof-cleaning/",
+        "domain": "sydneyroofcleaningpros.com.au",
+        "title": "Tile Roof Cleaning Sydney | Professional Soft Washing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://parramattapressurecleaning.com.au/roof-cleaning/",
+        "domain": "parramattapressurecleaning.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://powerwashing.com.au/roof-cleaning-sydney/",
+        "domain": "powerwashing.com.au",
+        "title": "Roof Cleaning Sydney NSW | Moss & Algae Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.mrroofer.com.au/mona-vale-roof-cleaning/",
+        "domain": "mrroofer.com.au",
+        "title": "Mona Vale Roof Cleaning - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-restoration/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Restoration Sydney | Tile Roof Cleaning, Repairs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.sydneytilesolutions.com.au/products/terracotta/Western-Sydney/Rookwood",
+        "domain": "sydneytilesolutions.com.au",
+        "title": "Terracotta Cleaning & Care Rookwood",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://unitedroofrestorations.com.au/terracotta-roof-restorations-projects/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Terracotta Glazed Roof Tiles NSW & Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://aquaflowexteriorcleaning.com.au/roof-restoration/",
+        "domain": "aquaflowexteriorcleaning.com.au",
+        "title": "Roof restoration Central Coast and Sydney | Aqua Flow",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/posts/were-your-true-one-stop-shop-for-everything-tile-roofing-with-direct-access-to-o/1379052017762059/",
+        "domain": "facebook.com",
+        "title": "We're your true one-stop shop for everything tile roofing. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://sydneypressurecleaningexperts.com.au/roof-cleaning/",
+        "domain": "sydneypressurecleaningexperts.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.sydneyroofers.net.au/projects/terracotta-roof-cleaning-and-valley-replacement",
+        "domain": "sydneyroofers.net.au",
+        "title": "TERRACOTTA ROOF CLEANING AND VALLEY ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://tileandstonecleaners.com.au/",
+        "domain": "tileandstonecleaners.com.au",
+        "title": "Tile & Stone Cleaners: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://certifiedpressurecleaning.com.au/services/roof-cleaning-sydney/",
+        "domain": "certifiedpressurecleaning.com.au",
+        "title": "Roof Cleaning Sydney | Certified Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://sydneynorthshore.pressurecleaning.com.au/roof-cleaning/0/235",
+        "domain": "sydneynorthshore.pressurecleaning.com.au",
+        "title": "Roof Cleaning Sydney North Shore Call Glen Free Quotes.",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=TiIxeYpzm_g",
+        "domain": "youtube.com",
+        "title": "Terracotta Tiles: Roof Soft Washing and Moss Treatment",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://roofingguyssydney.com.au/residential/roof-cleaning-sydney/",
+        "domain": "roofingguyssydney.com.au",
+        "title": "Roof Cleaning Western Sydney | Tile and Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://southsydneyroofing.com.au/terracotta-roof-cleaning/",
+        "domain": "southsydneyroofing.com.au",
+        "title": "Terracotta Roof Cleaning South Sydney | Remove Moss & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.mrroofer.com.au/oran-park-roof-cleaning/",
+        "domain": "mrroofer.com.au",
+        "title": "Oran Park Roof Cleaning - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://elitepropertynorthernbeaches.com.au/roof-cleaning-sydney/",
+        "domain": "elitepropertynorthernbeaches.com.au",
+        "title": "Roof Cleaning Sydney | No Blasting",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.facebook.com/thedirthunter.com.au/videos/colorbond-roof-cleaning/490309416434280/",
+        "domain": "facebook.com",
+        "title": "Would you like to restore your Colorbond Roof ? Our ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://commercialandstrataroofinggroup.com.au/terracotta-roof-restoration/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Terracotta Roof Restoration Sydney | Tile Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://pressurewashingnearme.au/services/roof-cleaning-sydney/",
+        "domain": "pressurewashingnearme.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Roof Soft Wash",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sshousewashing.com.au/roof-cleaning-sydney/",
+        "domain": "sshousewashing.com.au",
+        "title": "Roof Cleaning Sydney | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.instagram.com/reel/C3hda4FRHRl/",
+        "domain": "instagram.com",
+        "title": "This Terracotta roof was in very poor ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://exteriorcare.com.au/services/roof-cleaning",
+        "domain": "exteriorcare.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash for Tiles & Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=AZ7CveljP-0",
+        "domain": "youtube.com",
+        "title": "sydney roof repairs - fretting terracotta roof tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://tileandmetalroofing.com.au/roof-cleaning-pressure-washing/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Cleaning & Pressure Washing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://pressurewashingguys.com.au/roof-cleaning/",
+        "domain": "pressurewashingguys.com.au",
+        "title": "Roof Cleaning Northern Beaches and North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.sydneyroofers.net.au/residential-roofing-sydney/roof-restoration-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Restoration Sydney for Terracotta, Concrete and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.sydneytilesolutions.com.au/products/terracotta",
+        "domain": "sydneytilesolutions.com.au",
+        "title": "Terracotta Cleaning & Care Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://unitedroofrestorations.com.au/terracotta-roof-restoration-process/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Terracotta Roof Restorations Sydney | Tile Roof Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=W3JBTOT6Wk4",
+        "domain": "youtube.com",
+        "title": "Concrete Tiled Roof Cleaning",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-cleaning/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Tile and Metal Roofs Cleaned Safely",
+        "kind": "own"
+      },
+      {
+        "position": 99,
+        "url": "https://www.rooflines.com.au/service/tile-roof-cleaning-sydney",
+        "domain": "rooflines.com.au",
+        "title": "Roof Tile Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://delicatesurfacecleaners.com.au/services/roof-cleaning/",
+        "domain": "delicatesurfacecleaners.com.au",
+        "title": "Roof cleaning Eastern Suburbs - Delicate Surface Cleaners",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 57
+  },
+  "chosen": [
+    "https://rhinopressurecleaning.com.au/services/terracotta-roof-restoration/",
+    "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+    "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/terracotta-roof-cleaning-sydney/",
+    "https://actionroofing.com.au/tile-roof-cleaning/",
+    "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/"
+  ],
+  "chosenAt": "2026-12-28T05:10:52.531Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/terracotta-roof-tile-cleaning",
+    "ok": true,
+    "title": "Terracotta Roof Tile Cleaning Sydney | Clean and Seal",
+    "meta": "Terracotta roof tile cleaning in Sydney that lifts moss and black staining without harming glazed or unglazed tiles. Optional sealing. Free quote.",
+    "h1": "Terracotta Roof Tile Cleaning in Sydney",
+    "headings": [
+      "H1: Terracotta Roof Tile Cleaning in Sydney",
+      "H2: Cleaning Terracotta Without Damaging the Glaze",
+      "H2: Moss, Lichen and Black Staining on Terracotta",
+      "H2: Cleaning and Sealing Terracotta",
+      "H2: Terracotta Cleaning FAQs",
+      "H3: How much does terracotta roof tile cleaning cost in Sydney?",
+      "H3: How long does terracotta roof tile cleaning take, and how soon can you start?",
+      "H3: What warranty comes with terracotta roof tile cleaning?",
+      "H3: Are your roofers licensed and insured for terracotta roof tile cleaning?",
+      "H3: What happens on the day of a terracotta roof tile cleaning job?",
+      "H3: Which parts of Sydney do you cover for terracotta roof tile cleaning?",
+      "H3: Will pressure cleaning damage old terracotta tiles?"
+    ],
+    "words": 634,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://rhinopressurecleaning.com.au/services/terracotta-roof-restoration/",
+      "ok": true,
+      "title": "Terracotta Roof Restoration Sydney | Clean, Repoint & Seal",
+      "meta": "Terracotta roof restoration in Sydney: lichen treated and pressure cleaned off, ridges repointed and an optional clear sealer applied. Free quotes.",
+      "h1": "Terracotta Roof Restoration Sydney",
+      "headings": [
+        "H1: Terracotta Roof Restoration Sydney",
+        "H2: Terracotta holds its colour. The lichen is what hides it.",
+        "H2: Why is terracotta worth restoring?",
+        "H2: How we restore a terracotta roof",
+        "H2: Cleaning terracotta roof tiles the right way",
+        "H2: Ridge capping: where terracotta roofs usually let water in",
+        "H2: Should you paint or seal a terracotta roof?",
+        "H2: Before and After",
+        "H3: Bring your terracotta roof back",
+        "H2: What Our Customers Say",
+        "H2: Frequently Asked Questions",
+        "H3: Will a pressure clean damage old terracotta tiles?",
+        "H3: How is a terracotta restoration different from a cement tile one?",
+        "H3: Will the lichen come back after cleaning?",
+        "H3: Do you clean up after a terracotta restoration?",
+        "H3: Do coastal terracotta roofs need different care?",
+        "H3: We&#8217;re ready to take your call",
+        "H2: Restore Your Property’s Appearance Without Hassle."
+      ],
+      "words": 2083,
+      "faqs": 1,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+      "ok": true,
+      "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal | RoofingCorp",
+      "meta": "Roof cleaning in Sydney, usually $400 to $1,500. Controlled pressure cleaning or Spray &amp; Wait for moss, lichen and algae, gutters cleared. Written quote first.",
+      "h1": "Roof Cleaning Sydney",
+      "headings": [
+        "H1: Roof Cleaning Sydney",
+        "H3: Usually $400 to $1,500 a roof.",
+        "H2: What’s that on your roof?",
+        "H3: Green moss",
+        "H3: Grey or orange crusty spots",
+        "H3: Black streaks",
+        "H3: Faded colour",
+        "H2: What a clean does, and what it can’t",
+        "H3: Cleaned only",
+        "H3: Cleaned, then painted",
+        "H2: Choose the right cleaning method for the roof",
+        "H3: Usually a controlled pressure clean.",
+        "H3: A pressure clean, or Spray & Wait for older terracotta.",
+        "H3: A controlled pressure clean for sound metal.",
+        "H3: Never pressure cleaned.",
+        "H2: Spray & Wait, our own roof treatment",
+        "H2: What roof cleaning costs in Sydney",
+        "H3: With every roof clean",
+        "H2: What customers say about RoofingCorp",
+        "H2: Roof cleaning questions",
+        "H3: Worth a read first",
+        "H2: Roof cleaning across five parts of Sydney",
+        "H3: Based in Ermington",
+        "H2: Get a roof cleaning quote",
+        "H3: Get a free quote"
+      ],
+      "words": 1968,
+      "faqs": 13,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/terracotta-roof-cleaning-sydney/",
+      "ok": true,
+      "title": "Terracotta Roof Cleaning Sydney | Leaf & Ladder",
+      "meta": "High-pressure cleaning frits terracotta&#039;s fired skin — causing permanent water ingress. Leaf &amp; Ladder&#039;s soft-wash method preserves the surface. $10M insured. Fixed quote in 60 minutes.",
+      "h1": "Terracotta roof cleaning Sydney. Fretting-safe. Always.",
+      "headings": [
+        "H1: Terracotta roof cleaning Sydney. Fretting-safe. Always.",
+        "H3: Get a Free Terracotta Quote",
+        "H2: High pressure on terracotta causes damage that cannot be undone.",
+        "H3: What high pressure does to terracotta",
+        "H3: What soft-wash does differently",
+        "H2: Older terracotta demands a stricter protocol than modern tiles.",
+        "H2: Not all terracotta is the same. Each type requires its own assessment.",
+        "H3: Federation & Edwardian Terracotta",
+        "H3: Mid-Century Terracotta (1940s–1970s)",
+        "H3: Marseilles Pattern Terracotta",
+        "H3: Glazed & Decorative Terracotta",
+        "H2: The most common hidden cost of incorrect terracotta cleaning.",
+        "H2: What we put in writing on every terracotta job.",
+        "H3: Tile Condition Assessed Before We Quote",
+        "H3: No High Pressure on Terracotta. Ever.",
+        "H3: No Damage to Tiles or Pointing",
+        "H3: Written 12-Month Guarantee",
+        "H2: What terracotta homeowners say.",
+        "H2: Terracotta roof cleaning — questions answered.",
+        "H2: Five roof materials. A specialist method for each.",
+        "H3: All Roof Cleaning Sydney",
+        "H3: Colorbond Roof Cleaning",
+        "H3: Concrete Tile Roof Cleaning",
+        "H3: Heritage Roof Cleaning",
+        "H3: Slate Roof Cleaning",
+        "H2: Technical guides on terracotta and Sydney roof cleaning.",
+        "H3: How Can Our Professional Team Help You Today?"
+      ],
+      "words": 3091,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "Service",
+        "HomeAndConstructionBusiness",
+        "City",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://actionroofing.com.au/tile-roof-cleaning/",
+      "ok": true,
+      "title": "Tile Roof Cleaning Services in Sydney | Action Roofing",
+      "meta": "Looking for expert tile roof cleaning in Sydney? Trust Action Roofing for eco-friendly cleaning that protects your roof. Book your service today!",
+      "h1": "Tile Roof Cleaning Sydney",
+      "headings": [
+        "H1: Tile Roof Cleaning Sydney",
+        "H2: Our Tiled Roof Cleaning Services",
+        "H3: High-Pressure Roof Cleaning",
+        "H3: Terracotta Roof Tile Cleaning",
+        "H3: Debris and Gutter Cleaning",
+        "H3: Post-Clean Protective Treatments",
+        "H2: Success Stories: What Our Clients Say",
+        "H2: Signs That You Need Tile Roof Cleaning",
+        "H3: Dull or Faded Appearance",
+        "H3: Dull or Faded Appearance",
+        "H3: Clogged Gutters",
+        "H3: Clogged Gutters",
+        "H3: Visible Dirt and Debris",
+        "H3: Visible Dirt and Debris",
+        "H3: Moss, Algae, or Lichen Growth",
+        "H3: Moss, Algae, or Lichen Growth",
+        "H2: Planning to repair or renovate your roof?",
+        "H2: Benefits of Tiled Roof Cleaningh",
+        "H2: Benefits of Tiled Roof Cleaning",
+        "H3: Prolongs Roof Lifespan",
+        "H3: Improves Aesthetic Appeal",
+        "H3: Prevents Damage",
+        "H3: Cost-Effective Maintenance",
+        "H2: Our Four-Step Process for Tile Roof Cleaning",
+        "H3: Roof Inspection and Assessment",
+        "H3: Gentle and Effective Cleaning",
+        "H3: Moss and Algae Treatment",
+        "H3: Post-Clean Protection and Final Check",
+        "H2: Our Four-Step Process for Tile Roof Cleaning​",
+        "H2: Our Other Roofing Services",
+        "H3: Tile Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Gutter Cleaning and Maintenance",
+        "H3: Roof Ventilator Installation",
+        "H2: Our Service Areas",
+        "H2: Our Service Areas",
+        "H3: Inner West Sydney",
+        "H3: Northern Beaches",
+        "H3: Eastern Suburbs",
+        "H3: Western Sydney"
+      ],
+      "words": 3673,
+      "faqs": 14,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+      "ok": false,
+      "error": "The site answered 403"
+    }
+  ],
+  "report": {
+    "summary": "The page targets terracotta roof tile cleaning in Sydney with the right H1, a glazed vs unglazed comparison and 7 commercial FAQs, but at 634 words it is about a quarter of the length of the ranking pages (1,968 to 3,673 words). It has no schema, no reviews section, no before and after proof and no real comparison table, while all four competitors carry schema and three show testimonials.",
+    "scoreNow": 48,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers 3 topics (glaze protection, moss and lichen, sealing). Competitors add terracotta tile eras and types, the soft wash vs high pressure method, what a clean can and cannot fix, ridge capping checks and coastal care."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The primary term appears in the title, H1 and 7 FAQ questions, but 'clean terracotta roof tiles' (90), 'terracotta roof tiles cleaning' (90) and 'chemical cleaning terracotta roof tiles' (10) are not on the page as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 7 FAQs against 13 on RoofingCorp and 14 on Action Roofing, and it misses regrowth, coastal roofs, clean up and fretting questions that Rhino and Leaf & Ladder answer."
+      },
+      {
+        "area": "Depth and length",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 634 words against a competitor range of 1,968 to 3,673 words (average about 2,700), and most sections are 2 to 3 sentences."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 4 H2s and a visual glazed vs unglazed block but 0 semantic tables, while competitors use 7 to 14 H2s with H3 subsections for tile types, signs and methods."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema is detected on the page, while all 4 competitors carry it (Service, FAQPage, BreadcrumbList, Organization or RoofingContractor)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page has a 5.0 rating from 17 Google reviews and a licence-on-quote line, but no review quotes, no years of experience and no project photos, while 3 competitors show testimonials and Leaf & Ladder lists a written guarantee."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "H1: Terracotta Roof Tile Cleaning in Sydney"
+      },
+      {
+        "topic": "Glazed vs unglazed terracotta care",
+        "evidence": "H2: Cleaning Terracotta Without Damaging the Glaze, with a Glazed terracotta VS Unglazed terracotta block"
+      },
+      {
+        "topic": "Moss, lichen and black staining",
+        "evidence": "H2: Moss, Lichen and Black Staining on Terracotta"
+      },
+      {
+        "topic": "Sealing after cleaning",
+        "evidence": "H2: Cleaning and Sealing Terracotta"
+      },
+      {
+        "topic": "Pressure set to tile age, soft wash for fragile surfaces",
+        "evidence": "FAQ: Will pressure cleaning damage old terracotta tiles?"
+      },
+      {
+        "topic": "Cost drivers",
+        "evidence": "FAQ: How much does terracotta roof tile cleaning cost in Sydney?"
+      },
+      {
+        "topic": "On the day process",
+        "evidence": "FAQ: What happens on the day of a terracotta roof tile cleaning job?"
+      },
+      {
+        "topic": "Sydney coverage",
+        "evidence": "FAQ: Which parts of Sydney do you cover for terracotta roof tile cleaning?"
+      },
+      {
+        "topic": "Google rating",
+        "evidence": "5.0 See our 17 Google reviews"
+      },
+      {
+        "topic": "Gutters cleared and broken tiles flagged",
+        "evidence": "broken tiles are flagged, and the gutters are cleared once the roof comes clean"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Soft wash vs controlled pressure clean on terracotta, as a decision table",
+        "why": "3 of 4 competitors (Leaf & Ladder, RoofingCorp, Rhino) explain the method choice; this targets the chemical cleaning terracotta search",
+        "keywords": [
+          "chemical cleaning terracotta roof tiles",
+          "clean terracotta roof tiles"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Terracotta tile types and ages (older, Marseilles pattern, glazed)",
+        "why": "Leaf & Ladder builds 4 H3s on tile eras and Rhino compares terracotta with cement tile restorations; strong information gain for a terracotta-specific page",
+        "keywords": [
+          "terracotta roof tiles cleaning",
+          "cleaning terracotta roof tiles"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "What a clean fixes and what it cannot (clean only vs clean then paint)",
+        "why": "RoofingCorp and Rhino both separate clean-only from recoat; helps the buyer decide before quoting",
+        "keywords": [
+          "terracotta roof tile cleaning"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Customer reviews section",
+        "why": "3 of 4 competitors carry a testimonials H2; the page only shows a rating line",
+        "keywords": [
+          "terracotta roof tile cleaning sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Signs your terracotta roof needs cleaning",
+        "why": "RoofingCorp (What's that on your roof?) and Action Roofing (Signs That You Need Tile Roof Cleaning) both lead with symptoms; feeds the scenario set",
+        "keywords": [
+          "terracotta roof tile cleaning sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Ridge capping and pointing checked during the clean",
+        "why": "Rhino has an H2 on ridge capping as the main leak point; mention briefly and link to /our-services/roof-repointing",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Damage from wrong cleaning (fretting, cracked tiles, washed out pointing)",
+        "why": "Leaf & Ladder has 2 H2s on high pressure damage and the hidden cost of incorrect cleaning",
+        "keywords": [
+          "clean terracotta roof tiles"
+        ],
+        "volume": 90,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Will moss and lichen come back, and how often to clean",
+        "why": "Rhino answers regrowth in its FAQ; keep the answer short and link to /our-services/roof-moss-treatment for treatment detail",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Coastal terracotta roofs",
+        "why": "Rhino has a coastal care FAQ; the page hero already shows a roof above the ocean",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "What we put in writing on every job",
+        "why": "Leaf & Ladder lists 4 written commitments; the page already says warranty, licence and insurance are given in writing",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Service, FAQPage and BreadcrumbList schema",
+        "why": "All 4 competitors carry schema; the page has none",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "terracotta roof tile cleaning sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, opening paragraph, title"
+      },
+      {
+        "keyword": "terracotta roof tile cleaning",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, opening sentence, FAQ"
+      },
+      {
+        "keyword": "terracotta roof tiles cleaning",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new section on terracotta tile types"
+      },
+      {
+        "keyword": "clean terracotta roof tiles",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "method comparison section and call to action"
+      },
+      {
+        "keyword": "cleaning terracotta roof tiles",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 on soft wash vs pressure clean"
+      },
+      {
+        "keyword": "terracotta roof tile cleaner",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "intro sentence framing the business as the cleaner, not a product"
+      },
+      {
+        "keyword": "chemical cleaning terracotta roof tiles",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "method comparison table row, linking to the chemical safety article"
+      },
+      {
+        "keyword": "cleaning terracotta roof tiles australia",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "FAQ on Sydney climate and coastal roofs"
+      }
+    ],
+    "recommended": {
+      "title": "Terracotta Roof Tile Cleaning | Sydney Tile Roof Painting",
+      "meta": "Terracotta roof tile cleaning in Sydney with pressure set to each tile's age, soft wash for fragile glaze, moss and lichen treated, gutters cleared. Free quote.",
+      "h1": "Terracotta Roof Tile Cleaning in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Terracotta Roof Tile Cleaning in Sydney (opening)",
+        "what": "Open with a one sentence answer-first lead on terracotta roof tile cleaning in Sydney, then state that the business works as a specialist terracotta roof tile cleaner, not a product seller. Add the 25 years in business line if the client confirms it for the page."
+      },
+      {
+        "action": "add",
+        "section": "Is Your Terracotta Roof Due for a Clean?",
+        "what": "Write 4 or more short scenarios in the customer's words (green moss on the laps, orange lichen, black streaks, moss lifting ridge caps), each with a direct answer and the fix. Keep it terracotta specific and different from the roof cleaning page."
+      },
+      {
+        "action": "add",
+        "section": "Soft Wash or Pressure Clean for Terracotta?",
+        "what": "Add a real HTML table comparing soft wash, controlled pressure clean and chemical treatment by tile condition, glaze and risk, using only the business's stated method. Mention briefly and link to /is-chemical-roof-cleaning-safe-for-all-roof-tile-types and /which-roof-cleaning-method-is-safest-for-tiles instead of repeating them."
+      },
+      {
+        "action": "add",
+        "section": "Older, Patterned and Glazed Terracotta Tiles",
+        "what": "Explain how older porous tiles, patterned profiles and glazed tiles each change the cleaning approach. Work 'terracotta roof tiles cleaning' into this section naturally."
+      },
+      {
+        "action": "improve",
+        "section": "Cleaning Terracotta Without Damaging the Glaze",
+        "what": "Expand the glazed vs unglazed block into prose plus a semantic table. Add what too much pressure does (pitting, stripped glaze, washed out pointing) and how the crew avoids it."
+      },
+      {
+        "action": "improve",
+        "section": "Moss, Lichen and Black Staining on Terracotta",
+        "what": "Add why lichen roots into terracotta and whether it returns after cleaning. Mention briefly and link to /our-services/roof-moss-treatment for ongoing treatment, and keep the existing link to the staining article."
+      },
+      {
+        "action": "add",
+        "section": "What a Clean Fixes, and When Terracotta Needs More",
+        "what": "Add a clean only vs clean and seal vs recoat decision table. Mention briefly and link to /terracotta-roof-painting and /our-services/roof-sealing, and note that ridge caps are checked with a brief link to /our-services/roof-repointing."
+      },
+      {
+        "action": "add",
+        "section": "Recent Terracotta Cleans and Customer Reviews",
+        "what": "Show real before and after photos from completed terracotta jobs and quote real Google reviews from the connected profile only. Link to /portfolio and /reviews."
+      },
+      {
+        "action": "improve",
+        "section": "Terracotta Cleaning FAQs",
+        "what": "Add FAQs on regrowth, coastal roofs, clean up after the job and older tiles. For price, keep the cost drivers answer and mention briefly and link to /roof-cleaning-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema with areaServed Sydney and no street address, a BreadcrumbList matching Home, Our Services, Terracotta Roof Tile Cleaning, and a FAQPage that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Will pressure cleaning damage old terracotta tiles?",
+        "a": "It can if the pressure is too high. Terracotta is fired clay and its surface is what keeps water out, so too much pressure or the wrong chemical can strip a glaze or pit an older tile. We set the pressure to the age and condition of the tiles and use a soft wash where the surface is fragile."
+      },
+      {
+        "q": "How much does terracotta roof tile cleaning cost in Sydney?",
+        "a": "The price depends on the roof size, pitch and height, how much moss and lichen has built up, and whether you add sealing after the clean. We inspect the roof, photograph what we find and give you a written quote, so you know exactly what is included before any work starts."
+      },
+      {
+        "q": "Is cleaning different for glazed and unglazed terracotta?",
+        "a": "Yes. Glazed tiles have a smooth fired coating, so low pressure is enough and abrasive cleaning is avoided. Unglazed tiles have a matte, porous surface that holds more moss and lichen, so the pressure is set to the tile age. Either way, the method is chosen to protect the surface that keeps water out."
+      },
+      {
+        "q": "Should I seal my terracotta roof after cleaning?",
+        "a": "Sealing is optional. Once the roof is clean and dry, a clear sealer can be applied to help slow regrowth and keep the natural colour of the terracotta. On older, porous tiles that have lost their surface, or where you want a new colour, a full recoat may be the better option."
+      },
+      {
+        "q": "What happens on the day of a terracotta roof tile cleaning job?",
+        "a": "We set up safe access, protect gardens and paths, then clean the roof section by section at a pressure that suits the tiles. Broken tiles are replaced or flagged, the gutters are cleared once the roof comes clean, and we send you photos of the finished roof. Most homes take a day."
+      },
+      {
+        "q": "Are your roofers licensed and insured for terracotta roof tile cleaning?",
+        "a": "Yes, we provide our licence and insurance details in writing with every quote, so you can check them before any work starts. The warranty that applies to your terracotta roof tile cleaning is also set out in writing with your quote, so you know what is covered before the job is booked."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "leafladder.com.au",
+        "note": "At 3,091 words it builds the strongest terracotta-specific case, with tile eras, high pressure damage explained and 4 written commitments including a 12 month guarantee."
+      },
+      {
+        "domain": "rhinopressurecleaning.com.au",
+        "note": "It covers ridge capping, paint vs seal, before and after photos, reviews and coastal roof care, backed by FAQPage and BreadcrumbList schema."
+      },
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "It leads with symptoms, shows a cost range, matches each roof type to a cleaning method and answers 13 FAQs with RoofingContractor and Service schema."
+      },
+      {
+        "domain": "actionroofing.com.au",
+        "note": "It is the longest page at 3,673 words, with 14 FAQs, a four step process, signs of need and a named Person author in Article schema."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Before and after proof",
+        "path": "/portfolio",
+        "owner": "before and after"
+      }
+    ]
+  },
+  "aiUsd": 0.2076,
+  "reportAt": "2026-12-28T05:12:02.073Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
