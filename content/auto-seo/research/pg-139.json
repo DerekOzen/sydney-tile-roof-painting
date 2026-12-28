@@ -1,0 +1,2408 @@
+{
+  "pageId": "pg-139",
+  "path": "/what-are-the-consequences-of-not-fixing-a-leaking-roof",
+  "keyword": "not fixing a leaking roof here is what happens next",
+  "createdAt": "2026-12-28T08:07:59.120Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595132",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.youi.com.au/home-insurance/articles/i-have-a-leaking-roof-what-do-i-do",
+      "domain": "youi.com.au",
+      "title": "Here's What to Do When You Discover a Leaking Roof",
+      "position": 1
+    },
+    {
+      "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+      "domain": "racv.com.au",
+      "title": "Guide to house roof leaks, repairs, maintenance and ...",
+      "position": 2
+    },
+    {
+      "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+      "domain": "rac.com.au",
+      "title": "How to Find and Fix Leaks in Your Roof",
+      "position": 3
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/blog/how-to-fix-a-leaking-roof/",
+      "domain": "aussieroofrepairs.com.au",
+      "title": "How to Fix a Leaking Roof (And When You Shouldn't Try)",
+      "position": 4
+    },
+    {
+      "url": "https://theroofingprofessionalswestside.com.au/what-to-do-if-the-ceiling-is-leaking/",
+      "domain": "theroofingprofessionalswestside.com.au",
+      "title": "Here is what to do if your ceiling suddenly develops a leak ...",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix a leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leak",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leaking",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing leaky roof",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair leak in roof",
+      "volume": 3600,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repairing a leaky roof",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leakage repair",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking fix",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repairs",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair leak",
+      "volume": 3600,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs leak",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak from roof",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs leaking",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking",
+      "volume": 1600,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rebuild relief",
+      "volume": 880,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tarping",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix a roof",
+      "volume": 320,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "raking roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leakage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leaks",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for repairing roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for roof leak repair",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of fixing a leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of fixing roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof leak repair",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof repair leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix roof leaks",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cover roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leak cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak in roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak on the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage in ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage on ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair roof leak cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof coverage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leakage repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair cost leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair costs for leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing coverage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage in the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking from ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking in the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaks from ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leak water",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leakage",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i fix a leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leaking water",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leaking",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leaks",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing a leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix a leaking roof",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix roof leak",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in a roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in the roof",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak on a roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak on roof",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leaking roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leaky roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a roof leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaking roof",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaking roofs",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaks in roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leak",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leakage",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leaks",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leak in roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leaking roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leaky roof",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a roof leak",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leak in roof",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leak roof",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leaking roof",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair roof leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance for leaking roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance leaking roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance roof leak",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof insurance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof insurance coverage",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof insurance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak insurance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak insurance coverage",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking insurance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks and insurance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks insurance",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hot water system leaking from the top",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof water leak",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water leakage in roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water leaking from top of hot water system",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak heavy rain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak in heavy rain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking heavy rain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking in heavy rain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks heavy rain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "do home insurance cover roof leaks",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "does home insurance cover a leaking roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "does home insurance cover leaking roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "does home insurance cover leaky roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "does home insurance cover roof leaks",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "does homeowners insurance cover leaking roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles leakage",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles leaking",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will home insurance cover leaking roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will home insurance cover roof leak",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will homeowner insurance cover roof leaking",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will homeowners insurance cover a leaking roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will homeowners insurance cover leaking roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will homeowners insurance cover roof leak",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will homeowners insurance cover roof leaks",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof water damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage in roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage on roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damaged roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water in roof damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance claim for leaking roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance claim for roof leak",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance claim leaking roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance claim roof leak",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance claims for roof leaks",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "insurance roof leak claim",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak in roof insurance claim",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof claim on insurance",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof insurance claim",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak insurance claim",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking will insurance cover",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will insurance cover a leaking roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "will insurance cover leaking roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0312,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595132",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T08:11:02.049Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.youi.com.au/home-insurance/articles/i-have-a-leaking-roof-what-do-i-do",
+        "domain": "youi.com.au",
+        "title": "Here's What to Do When You Discover a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+        "domain": "racv.com.au",
+        "title": "Guide to house roof leaks, repairs, maintenance and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+        "domain": "rac.com.au",
+        "title": "How to Find and Fix Leaks in Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://aussieroofrepairs.com.au/blog/how-to-fix-a-leaking-roof/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "How to Fix a Leaking Roof (And When You Shouldn't Try)",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://theroofingprofessionalswestside.com.au/what-to-do-if-the-ceiling-is-leaking/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Here is what to do if your ceiling suddenly develops a leak ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/1fje6hc/what_can_go_wrong_if_you_dont_look_after_roof/",
+        "domain": "reddit.com",
+        "title": "What can go wrong if you don't look after roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://ecorise.com.au/who-fixes-leaking-roofs-heres-what-you-need-to-know/",
+        "domain": "ecorise.com.au",
+        "title": "Who Fixes Leaking Roofs? Here's What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.idealroofing.com.au/blog/category/roof-leak",
+        "domain": "idealroofing.com.au",
+        "title": "From The Rooftop - Ideal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.youtube.com/watch?v=jMI1QlwAZlY&vl=en",
+        "domain": "youtube.com",
+        "title": "FIX a Leaking Flat Roof for Under £40",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://aboveroofing.com/blog/7-key-things-to-do-if-your-roof-is-leaking",
+        "domain": "aboveroofing.com",
+        "title": "7 Key Things to Do If Your Roof Is Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://roofrestorersperth.com.au/posts/what-happens-ignore-small-roof-leak/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "What Happens If You Ignore a Small Roof Leak?",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://sevenroofing.com.au/blog/what-to-do-when-roof-leaks/",
+        "domain": "sevenroofing.com.au",
+        "title": "Leaking Roof? What to Do Right Now (Melbourne Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.quora.com/What-are-the-consequences-of-not-fixing-a-leaking-roof",
+        "domain": "quora.com",
+        "title": "What are the consequences of not fixing a leaking roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.idealassetmaintenance.com.au/blog/fixing-a-leaking-roof-common-roof-leak-problems",
+        "domain": "idealassetmaintenance.com.au",
+        "title": "Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.facebook.com/groups/849099069585011/posts/1896194581542116/",
+        "domain": "facebook.com",
+        "title": "Roofing issues often require simple repairs to fix leaks",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://www.allianz.com.au/home-insurance/articles/roof-maintenance-guide.html",
+        "domain": "allianz.com.au",
+        "title": "Roof Maintenance Guide | Allianz Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/watch?v=mWKjPfswvx4",
+        "domain": "youtube.com",
+        "title": "Emergency Roof Leak Repair in the Rain | DIY Step-by- ...",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://actionroofing.com.au/8-reasons-for-your-roof-leaking/",
+        "domain": "actionroofing.com.au",
+        "title": "Top 8 Reasons Your Roof Leaking | Common Causes & Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.colourmepainting.com.au/fix-roof-a-leak-with-these-professional-tips",
+        "domain": "colourmepainting.com.au",
+        "title": "Fix Roof a Leak with These Professional Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.ozroofworks.com.au/major-problems-caused-leaky-roof/",
+        "domain": "ozroofworks.com.au",
+        "title": "Leaky Roof? Here Are 7 Major Problems It Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.roofdoctors.com.au/top-5-reasons-roof-is-leaking-and-how-to-fix-it/",
+        "domain": "roofdoctors.com.au",
+        "title": "Top 5 Reasons The Roof Is Leaking And How To Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.mrplumbers.com.au/the-consequences-of-ignoring-a-roof-leak",
+        "domain": "mrplumbers.com.au",
+        "title": "The Consequences Of Ignoring A Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://brewsterroofing.com/roof-leak-emergency-what-to-do-while-you-wait-for-repairs/",
+        "domain": "brewsterroofing.com",
+        "title": "Roof Leak Emergency? Here's What to Do While You Wait ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.tacticalroofing.com.au/blog/-what-happens-if-you-do-not-attend-to-a-leaking-roof-asap",
+        "domain": "tacticalroofing.com.au",
+        "title": "What happens if you do not attend to a leaking roof asap?",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.youtube.com/watch?v=IogQo6q5u1s",
+        "domain": "youtube.com",
+        "title": "How to fix leaky roof ($10 or less)",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://assureroofingact.com.au/what-happens-when-you-ignore-a-small-roof-leak",
+        "domain": "assureroofingact.com.au",
+        "title": "Small Roof Leak: What Happens If You Ignore It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.reddit.com/r/Roofing/comments/18rcazl/roofer_did_not_fix_leak_and_refuses_to_cover/",
+        "domain": "reddit.com",
+        "title": "Roofer did not fix leak and refuses to cover damages",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.allroofingservices.com.au/Leak_Repair_Manual-2020.pdf",
+        "domain": "allroofingservices.com.au",
+        "title": "SOME COMMON ROOF LEAKS & HOW TO FIX THEM",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://ivyroofing.com.au/when-is-the-right-time-to-call-a-roofing-company-to-fix-my-leaking-roof/",
+        "domain": "ivyroofing.com.au",
+        "title": "When to Call a Roofing Company for a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://coasttocoastplumbingmp.com.au/roof-leak-what-to-do/",
+        "domain": "coasttocoastplumbingmp.com.au",
+        "title": "Roof Leak Emergency? What To Do In The First Hour",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://royceroofing.com.au/what-to-do-when-your-roof-leaks/",
+        "domain": "royceroofing.com.au",
+        "title": "Roof Leak? What to Do and Who to Call",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.youtube.com/watch?v=vpdBRB71Y2Y",
+        "domain": "youtube.com",
+        "title": "3 ways to fix leaking roof and gutters - DIY",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://gutterandroofrepairs.com.au/what-to-do-if-your-roof-is-leaking/",
+        "domain": "gutterandroofrepairs.com.au",
+        "title": "What To Do If Your Roof Is Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.leakyroof.com.au/blog/stop-roof-leaks-before-they-damage-your-home-what-you-need-to-know",
+        "domain": "leakyroof.com.au",
+        "title": "Stop Roof Leaks Before They Damage Your Home - Leaky Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://remedyroofing.com/what-happens-when-you-ignore-a-roof-leak/",
+        "domain": "remedyroofing.com",
+        "title": "What Happens When You Ignore A Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.watermasterroofing.com.au/leaking-roof-gutter-problems-you-need-roof-repairs/",
+        "domain": "watermasterroofing.com.au",
+        "title": "Do you need roof repairs for leaks and gutter problems?",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://blog.rooroofing.com.au/what-to-do-when-you-have-leak-in-your-roof",
+        "domain": "blog.rooroofing.com.au",
+        "title": "What to Do with a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://roofresto.com.au/how-to-find-and-fix-a-leaky-roof-roof-resto-melbourne/",
+        "domain": "roofresto.com.au",
+        "title": "How to Find and Fix a Leaky Roof | Roof Resto Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://theroofman.com.au/how-to-deal-with-a-roof-leak-know-your-options/",
+        "domain": "theroofman.com.au",
+        "title": "How to Deal With A Roof Leak | Know Your Options",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://scootsroofing.com.au/top-5-reasons-the-roof-is-leaking-and-how-to-fix-it/",
+        "domain": "scootsroofing.com.au",
+        "title": "Top 5 Reasons The Roof Is Leaking And How To Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.stormguard.com.au/how-to-fix-a-leaking-roof-from-the-inside-and-when-to-call-a-roofer",
+        "domain": "stormguard.com.au",
+        "title": "How To Fix A Leaking Roof From The Inside (And When ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.watermarkplumbing.com.au/leaky-roof-repair/",
+        "domain": "watermarkplumbing.com.au",
+        "title": "Leaky Roof Repair: What You Need To Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://hamiltonroofing.com.au/guides/roof-leaking-what-to-do/",
+        "domain": "hamiltonroofing.com.au",
+        "title": "Roof Leaking? What to Do First, and How It Gets Fixed",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://perthroofquotes.com/guides/what-to-do-when-your-roof-leaks/",
+        "domain": "perthroofquotes.com",
+        "title": "What to do when your roof leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.ronaldgrahamroofing.com/guides/roof-leaks-what-to-do",
+        "domain": "ronaldgrahamroofing.com",
+        "title": "My roof is leaking — what to do right now",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.youtube.com/watch?v=Z4nctqVod-g",
+        "domain": "youtube.com",
+        "title": "How To Fix A Roof Leak | THE HANDYMAN",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://www.oatesroofing.com.au/should-you-fix-a-roof-leak-yourself/",
+        "domain": "oatesroofing.com.au",
+        "title": "Should You Fix A Roof Leak Yourself?",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.quora.com/If-a-roofer-tells-me-he-can-t-fix-a-small-leak-and-I-need-to-replace-the-entire-roof-instead-what-should-I-do",
+        "domain": "quora.com",
+        "title": "If a roofer tells me he can't fix a small leak and I need to ...",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://prolineroofrestorations.com.au/how-to-fix-a-leaking-roof/",
+        "domain": "prolineroofrestorations.com.au",
+        "title": "How to Fix A Leaking Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://oboylesroofing.com.au/what-to-do-when-my-roof-starts-leaking/",
+        "domain": "oboylesroofing.com.au",
+        "title": "Answered: What to do When My Roof Starts Leaking?",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://roofingnorthernbeaches.com.au/guides/roof-leaking-what-to-do/",
+        "domain": "roofingnorthernbeaches.com.au",
+        "title": "Roof leaking? What to do first - Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://home-run.co/guides/leaking-roof-repair",
+        "domain": "home-run.co",
+        "title": "Leaking Roof Repair: Find the Cause and Fix It Step by Step",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://roofpruf.com/services/emergency-leak-repair/",
+        "domain": "roofpruf.com",
+        "title": "Active Roof Leak — What To Do First | RoofPruf",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://tomkatroofing.com.au/roof-leak-warning-signs/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Leak Warning Signs to Catch Before They Spread",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.findmyroofer.com.au/guides/emergency-roof-leak/",
+        "domain": "findmyroofer.com.au",
+        "title": "Roof leaking right now? What to do in the first hour",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.checkatrade.com/blog/expert-advice/leaking-roof-repair/",
+        "domain": "checkatrade.com",
+        "title": "What To Do If You Have A Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://oncallemergencyplumbers.com.au/services/roof-leaks/",
+        "domain": "oncallemergencyplumbers.com.au",
+        "title": "Roof Leak Repairs Melbourne | Call for 24/7 Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://maintenx.com/this-is-what-happens-when-you-dont-fix-a-leak-in-your-roofing/",
+        "domain": "maintenx.com",
+        "title": "This Is What Happens When You Don't Fix A Leak In Your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://pjsroofing.com/what-can-happen-if-you-put-off-roof-repair/",
+        "domain": "pjsroofing.com",
+        "title": "What Can Happen If You Put Off Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://guardianroofing.com.au/the-most-common-reasons-for-roof-leaks-and-how-to-repair-them/",
+        "domain": "guardianroofing.com.au",
+        "title": "The Most Common Reasons for Roof Leaks and How to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://maitlandroofrepairs.com.au/guides/what-to-do-when-your-roof-is-leaking/",
+        "domain": "maitlandroofrepairs.com.au",
+        "title": "What To Do When Your Roof Is Leaking in Maitland",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=xI8vJNQTQ6Y",
+        "domain": "youtube.com",
+        "title": "90% of roof leaks are caused by this one problem DIY Fix for ...",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.vivifyroofing.com.au/roof-restoration/leaking-roofs-melbourne/",
+        "domain": "vivifyroofing.com.au",
+        "title": "Leaking Roofs in Melbourne: Causes, Risks, and Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://duravex.com.au/7-essential-steps-to-take-when-your-roof-is-leaking/",
+        "domain": "duravex.com.au",
+        "title": "Roof Is Leaking: 7 Steps to Manage and Minimize Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://aptroofing.com.au/common-roofing-problems-and-how-to-fix-them/",
+        "domain": "aptroofing.com.au",
+        "title": "Common Roofing Problems and How to Fix Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.waceilingfixers.com.au/what-steps-to-take-immediately-if-your-roof-starts-leaking",
+        "domain": "waceilingfixers.com.au",
+        "title": "What Steps to Take Immediately if Your Roof Starts Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://metropolitanplumbing.com.au/blog/how-can-you-fix-a-leaking-roof/",
+        "domain": "metropolitanplumbing.com.au",
+        "title": "How Can You Fix a Leaking Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.airtasker.com/au/guides/roof-leak-repair/",
+        "domain": "airtasker.com",
+        "title": "How to Fix a Leaking Roof, Steps and Tips",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://legacyrestorationllc.com/blog/what-happens-if-you-dont-fix-a-roof-leak/",
+        "domain": "legacyrestorationllc.com",
+        "title": "What Happens if You Don't Fix a Roof Leak?",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://frankstonpeninsularoofing.com.au/blog/roof-leak-risks-home-damage",
+        "domain": "frankstonpeninsularoofing.com.au",
+        "title": "8 Risks of Ignoring a Roof Leak | Frankston & Peninsula",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://theroofingprofessionalswestside.com.au/how-to-repair-a-leaking-roof-in-sydney/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "How to repair a leaking roof in Sydney?",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofranger.com.au/blog/what-to-do-if-your-roof-is-leaking-during-heavy-storm/",
+        "domain": "roofranger.com.au",
+        "title": "What to Do If Your Roof is Leaking During Heavy Storm",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://brisbaneroofandpaint.com.au/blog/what-to-do-if-your-roof-is-leaking-a-step-by-step-brisbane-homeowner-guide/",
+        "domain": "brisbaneroofandpaint.com.au",
+        "title": "What to Do If Your Roof Is Leaking: A Step-by- ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.danielroofingandguttering.com/post/leaky-roof-emergency-roof-repair-guide",
+        "domain": "danielroofingandguttering.com",
+        "title": "What To Do When Your Roof Starts Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=QaIx7d_x--0",
+        "domain": "youtube.com",
+        "title": "How To Fix a Roof Leak. Any Type of Roofing. Shingles, Vents ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://www.ameriproroofing.com/blog/what-to-do-immediately-after-discovering-a-roof-leak/",
+        "domain": "ameriproroofing.com",
+        "title": "What to Do Immediately After Discovering a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://sydneytileroofpainting.com.au/what-are-the-consequences-of-not-fixing-a-leaking-roof/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "What Happens If You Do Not Fix a Leaking Roof?",
+        "kind": "own"
+      },
+      {
+        "position": 79,
+        "url": "https://cornettroofing.com/repair-a-leaking-roof/",
+        "domain": "cornettroofing.com",
+        "title": "What Happens if You Don't Repair a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://homesteadsupplier.com/blogs/news/roof-repairs-near-me-what-to-do-when-your-roof-starts-leaking",
+        "domain": "homesteadsupplier.com",
+        "title": "Roof Repairs Near Me: What to Do When Your Roof Starts ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.industrialsupplies.com.au/blog/fix-prevent-leaking-roof",
+        "domain": "industrialsupplies.com.au",
+        "title": "How to Fix and Prevent a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.watermasterroofing.com.au/ask-roof-plumber-how-to-fix-leaking-roof/",
+        "domain": "watermasterroofing.com.au",
+        "title": "Our roof plumber shares how to fix a leaking roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.reddit.com/r/HomeImprovement/comments/kk433r/roof_leaking_what_to_do_in_short_term_when/",
+        "domain": "reddit.com",
+        "title": "Roof leaking - what to do in short term when everywhere is ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://rdwroofing.com.au/blog/fixing-repairing-leaking-roof/",
+        "domain": "rdwroofing.com.au",
+        "title": "Fixing & Repairing a Leaking Roof Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://ivyroofing.com.au/5-signs-you-need-a-roof-repair-and-when-to-call-a-professional/",
+        "domain": "ivyroofing.com.au",
+        "title": "5 Signs You Need a Roof Repair & When to Call ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://tomkatroofing.com.au/why-is-my-roof-still-leaking-after-repair/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Why Is My Roof Still Leaking After a Repair? Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.melbournequalityroofing.com.au/blog/post/what-do-you-do-if-your-roof-springs-a-leak/",
+        "domain": "melbournequalityroofing.com.au",
+        "title": "What do you do if your roof springs a leak?",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://brisbaneroofingco.com.au/what-to-do-when-your-roof-is-leaking-brisbane/",
+        "domain": "brisbaneroofingco.com.au",
+        "title": "What to Do When Your Roof Is Leaking in Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://empireroofllc.com/blogs/consequences-of-not-fixing-a-leaking-roof/",
+        "domain": "empireroofllc.com",
+        "title": "What Are The Consequences Of Not Fixing A Leaking Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://theroofingprofessionalswestside.com.au/what-to-do-if-you-have-a-lemon-roof/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Is it better to repair or replace a roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://metropolitanroofrepair.com.au/leaking-roof-repairs-tips/",
+        "domain": "metropolitanroofrepair.com.au",
+        "title": "7 Roof Leak Repair Tips – Stop Damage & Keep Your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://roofsure.com.au/services/roof-leak-repairs",
+        "domain": "roofsure.com.au",
+        "title": "Roof Leak Repairs | Causes, Costs and What to Do First",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.leakyroof.com.au/blog/identifying-and-fixing-common-roof-leaks",
+        "domain": "leakyroof.com.au",
+        "title": "Identifying and Fixing Roof Leaks - Canberra Repair Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.fixmeplumbing.com.au/blog/how-to-fix-a-leaking-roof-and-prevent-further-leaks-from-developing/",
+        "domain": "fixmeplumbing.com.au",
+        "title": "How to Fix a Leaking Roof and Prevent Further Leaks ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.homeone.com.au/articles/plumbing/fixing_a_leaking_roof_common_roof_leak_problems",
+        "domain": "homeone.com.au",
+        "title": "Fixing A Leaking Roof: Common Roof Leak Problems",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://roofrepairsperthwa.com.au/2020/05/19/leaky-roof-what-to-do-consequences-if-you-dont/",
+        "domain": "roofrepairsperthwa.com.au",
+        "title": "Leaky Roof? What To Do & Consequences if You Don't!",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=MqmCRcwlxxQ",
+        "domain": "youtube.com",
+        "title": "How To Fix Leaking Roof Yourself Cheap And Quick I Clear ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 78
+  },
+  "chosen": [
+    "https://www.youi.com.au/home-insurance/articles/i-have-a-leaking-roof-what-do-i-do",
+    "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+    "https://rac.com.au/horizons/lifestyle/roof-leaks",
+    "https://aussieroofrepairs.com.au/blog/how-to-fix-a-leaking-roof/",
+    "https://theroofingprofessionalswestside.com.au/what-to-do-if-the-ceiling-is-leaking/"
+  ],
+  "chosenAt": "2026-12-28T08:11:02.541Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/what-are-the-consequences-of-not-fixing-a-leaking-roof",
+    "ok": true,
+    "title": "Not Fixing a Leaking Roof? Here Is What Happens Next",
+    "meta": "What happens when a roof leak is left: timber, ceiling and mould damage, rising repair costs and when it becomes an emergency.",
+    "h1": "What Happens If You Do Not Fix a Leaking Roof?",
+    "headings": [
+      "H1: What Happens If You Do Not Fix a Leaking Roof?",
+      "H2: Damage in the First Weeks",
+      "H2: Mould, Timber and Ceiling Damage",
+      "H2: Why Early Repairs Cost Less",
+      "H2: When It Becomes an Emergency",
+      "H2: When to Call a Professional Roofer",
+      "H3: Is a small roof leak urgent?",
+      "H3: Can a roof leak cause mould?",
+      "H3: What should I do if water is near a light fitting?"
+    ],
+    "words": 340,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.youi.com.au/home-insurance/articles/i-have-a-leaking-roof-what-do-i-do",
+      "ok": true,
+      "title": "Here&#x2019;s What to Do When You Discover a Leaking Roof | Youi",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: In this post",
+        "H3: Looking for award-winning home insurance?",
+        "H2: What causes a leaking roof?",
+        "H2: What does a leaking roof look like?",
+        "H2: Do I have to fix a roof leak?",
+        "H3: What if I&rsquo;m a tenant?",
+        "H2: How to fix a leaking roof",
+        "H2: Will my home insurance cover a leaking roof?",
+        "H2: Preventing roof leaks",
+        "H2: Storm emergency",
+        "H3: Looking for award-winning home insurance?",
+        "H2: KEEP READING",
+        "H3: What Does Home Insurance Cover?",
+        "H3: Contractor vs Subcontractor: What Should I Know About the Working Arrangement?",
+        "H3: What Are Business Assets? A Guide to Asset Types and Insurance"
+      ],
+      "words": 1541,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "InsuranceAgency",
+        "Article",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+      "ok": true,
+      "title": "Guide to house roof leaks, repairs, maintenance and reroofing | RACV",
+      "meta": "A roof protects your home against the elements, but it needs to be kept in good condition to help protect your asset. Here’s a guide to roofing materials, common roof issues, dealing with solar panels, and maintenance tips.",
+      "h1": "Guide to house roof leaks, repairs, maintenance and reroofing",
+      "headings": [
+        "H1: Guide to house roof leaks, repairs, maintenance and reroofing",
+        "H5: RACV",
+        "H4: Roofing and guttering both protect your home from water damage",
+        "H2: Roofing repairs and maintenance guide",
+        "H3: Common causes of roof leaks in Victorian homes",
+        "H4: Cracked or dislodged roof tiles",
+        "H4: Rusted corrugated iron or Colorbond sheets",
+        "H4: Blocked gutters and downpipes",
+        "H4: Damaged flashings and valleys",
+        "H4: Poor installation or workmanship",
+        "H4: Moss and lichen growing on the roof",
+        "H3: Signs your roof may be leaking",
+        "H3: What to do if your roof is leaking",
+        "H4: Contain the water",
+        "H4: Call a roofing professional",
+        "H4: Contact your insurer",
+        "H3: Reroofing: when repairs aren&#39;t enough",
+        "H4: Signs you may need to reroof",
+        "H4: What&#39;s involved in reroofing?",
+        "H4: What factors do I need to consider if I need a new roof?",
+        "H3: Best roofing materials for Victorian homes",
+        "H4: Colorbond steel",
+        "H4: Terracotta tiles",
+        "H4: Concrete tiles",
+        "H4: Slate roofs",
+        "H4: Galvanised iron",
+        "H4: Zincalume",
+        "H3: Choosing a reputable roofing contractor in Victoria",
+        "H3: Insurance and roof work in Victoria",
+        "H4: What may be covered",
+        "H4: What&#39;s not covered",
+        "H3: How do I check if my roof is ready for solar panels?",
+        "H3: Preventative roof maintenance for Victorian homes",
+        "H4: Clean gutters twice annually",
+        "H4: Book an annual roof inspection",
+        "H4: Trim overhanging trees",
+        "H4: Monitor interior signs",
+        "H4: RACV Trades can help you get your home in order",
+        "H2: Related reading",
+        "H4: The most common home emergencies for calls to tradies"
+      ],
+      "words": 2444,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "Organization",
+        "VideoObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+      "ok": true,
+      "title": "How to Find and Fix Leaks in Your Roof | RAC WA",
+      "meta": "Even new homes are susceptible to roof leaks. Here are just some of the reasons why a perfectly sound-looking roof may not be that watertight and what you need to do about it.",
+      "h1": "",
+      "headings": [
+        "H2: Related articles",
+        "H2: What causes a leaky roof?",
+        "H2: Why you shouldn&#x27;t ignore even minor leaks",
+        "H2: If you need to claim...",
+        "H3: 10 winter home maintenance tips",
+        "H3: How to get rid of and prevent mould and mildew in your bathroom",
+        "H3: 5 signs your house may have termites"
+      ],
+      "words": 1222,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/blog/how-to-fix-a-leaking-roof/",
+      "ok": true,
+      "title": "How to Fix a Leaking Roof (And When Not To) | Aussie Roof Repairs",
+      "meta": "What to do when your roof leaks, how roofers find the real entry point, what you can safely fix and where to stop. A real Sydney leak and gutter repair.",
+      "h1": "How to fix a leaking roof (and when you shouldn’t try)",
+      "headings": [
+        "H1: How to fix a leaking roof (and when you shouldn’t try)",
+        "H2: First, deal with the water inside",
+        "H2: Why the leak is almost never where the stain is",
+        "H2: How a roof leak actually gets found",
+        "H2: What we found on this roof",
+        "H2: Why it was never going to work",
+        "H2: What it had cost",
+        "H2: What a real leak repair looks like",
+        "H3: The decision",
+        "H3: The repair",
+        "H3: What it looks like while it is happening",
+        "H3: The gutters, while we were there",
+        "H2: What roof leak repairs cost in Sydney",
+        "H2: Does home insurance cover a roof leak?",
+        "H2: Do plumbers fix roof leaks?",
+        "H2: Common questions",
+        "H3: Related",
+        "H2: Book your free roof inspection today"
+      ],
+      "words": 2841,
+      "faqs": 5,
+      "schemaTypes": [
+        "Article",
+        "Person",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://theroofingprofessionalswestside.com.au/what-to-do-if-the-ceiling-is-leaking/",
+      "ok": true,
+      "title": "Here is what to do if your ceiling suddenly develops a leak from the roof",
+      "meta": "If there is a water leak from your ceiling during a storm, this is the best way to minimise the potential water damage...",
+      "h1": "What to do if the ceiling is leaking?",
+      "headings": [
+        "H1: What to do if the ceiling is leaking?",
+        "H1: It is raining heavily and suddenly you hear water drips above your ceiling&#8230;then you see water dropping from th",
+        "H2: This probably means your roof has sprung a leak. And even though you have absolutely no chance of getting your roof ",
+        "H3: Take a deep breath and here is what you should do&#8230;",
+        "H2: Comments",
+        "H3: 5 responses to &#8220;What to do if the ceiling is leaking?&#8221;",
+        "H3: Leave a Reply Cancel reply",
+        "H2: More posts",
+        "H3: Why replace a tile roof with a colorbond roof?",
+        "H3: Roof Repairs Sydney 2024",
+        "H3: Roof Repairs Sydney &#8211; Don&#8217;t Let Leaks Dampen Your Life",
+        "H3: Protecting Your Home &#8211; A Guide to Leaking Roof Repairs in Sydney",
+        "H3: Latest Sydney roof repair news the roofing professionals westside"
+      ],
+      "words": 858,
+      "faqs": 0,
+      "schemaTypes": [
+        "VideoObject",
+        "Person",
+        "ImageObject",
+        "SiteNavigationElement"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question with the right informational intent, but at 340 words, 5 H2s, 3 FAQs, no table and no schema, it is far thinner than the ranking set, which averages about 1,780 words. It misses the insurance angle that 4 of 5 competitors cover, immediate damage-control steps, a damage timeline, and the ceiling and heavy-rain leak terms people search.",
+    "scoreNow": 37,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 11,
+        "max": 25,
+        "reason": "The page covers 5 consequence topics (early damage, mould/timber, cost escalation, emergency, calling a pro) but lacks insurance (covered by 4 of 5 competitors), what to do right now (3 of 5) and tenant or landlord responsibility (1 of 5)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "It uses roof leak and leaking roof phrasing but none of the ceiling leak cluster (260/mo each), heavy rain terms (110), cost of fixing a leaking roof (260) or insurance terms (90 to 170)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "It has 3 FAQs with one-line answers, compared with 5 on aussieroofrepairs.com.au and 0 on the other 4 competitors, and none of the answers reach 40 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 340 words, the page is less than half the shortest competitor (858) and about one fifth of the average across the 5 competitors (about 1,780; the longest is 2,841)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "It has 5 H2s and 3 H3s with a jump-link contents list, against RACV's 30+ headings; no competitor has a table, so a damage timeline table would be a clear gap to win."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors carry Article, Person, BreadcrumbList or Organization markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "It shows a named author, an updated date, a $98 leak detection start price and a free written quote, but no licence, no mention of the 25 years in business and no real job example like the case study on aussieroofrepairs.com.au."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Answer-first summary of consequences",
+        "evidence": "A small leak does not stay small. Water soaks insulation, stains ceilings, rots timber and feeds mould, and the repair bill grows every time it rains."
+      },
+      {
+        "topic": "Early damage to insulation and ceiling",
+        "evidence": "H2: Damage in the First Weeks"
+      },
+      {
+        "topic": "Mould, timber rot, rust and electrical hazards",
+        "evidence": "H2: Mould, Timber and Ceiling Damage"
+      },
+      {
+        "topic": "Cost escalation when repairs are delayed",
+        "evidence": "H2: Why Early Repairs Cost Less"
+      },
+      {
+        "topic": "Emergency triggers and power safety",
+        "evidence": "H2: When It Becomes an Emergency"
+      },
+      {
+        "topic": "When to call a professional, with a leak detection start price",
+        "evidence": "H2: When to Call a Professional Roofer, Leak detection starts from $98"
+      },
+      {
+        "topic": "Inspection with photos and a free written quote",
+        "evidence": "we inspect, photograph what we find and quote in writing, free"
+      },
+      {
+        "topic": "Short FAQ block",
+        "evidence": "H3: Is a small roof leak urgent? / Can a roof leak cause mould? / What should I do if water is near a light fitting?"
+      },
+      {
+        "topic": "Named author and freshness date",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Home insurance and leaks left unfixed",
+        "why": "4 of 5 competitors cover insurance (Youi, RACV, RAC WA, Aussie Roof Repairs), and a delayed repair is the core risk for a claim. Insurance terms total up to 170/mo.",
+        "keywords": [
+          "does home insurance cover a leaking roof",
+          "roof leak insurance",
+          "leaking roof insurance coverage"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Leaking ceiling: what the water is doing above you",
+        "why": "The ceiling leak cluster carries several 260/mo terms and matches the page's damage story, but the page never uses this wording.",
+        "keywords": [
+          "leaking ceiling",
+          "leak on the ceiling",
+          "ceiling water leak",
+          "leaking from ceiling"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Damage timeline table (days, weeks, months, next wet season)",
+        "why": "No competitor has a table. A stage-by-stage table under a question heading is the most extractable answer to what happens next.",
+        "keywords": [
+          "roof leak",
+          "roof leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Why repair costs grow the longer a leak is left",
+        "why": "The cost of fixing a leaking roof cluster is 260/mo. The current section is 2 sentences and has no cost factors.",
+        "keywords": [
+          "cost of fixing a leaking roof",
+          "roof leak repair cost"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "What to do right now to limit damage",
+        "why": "3 of 5 competitors (Youi, RACV, Westside) lead with containing water and making the area safe.",
+        "keywords": [
+          "roof leaks",
+          "leak from roof"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Leaks that only show in heavy rain",
+        "why": "The heavy rain terms are 110/mo each. Searchers wrongly assume an intermittent leak can wait.",
+        "keywords": [
+          "roof leaking in heavy rain",
+          "roof leak heavy rain"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why the stain is rarely where the leak is",
+        "why": "Aussie Roof Repairs uses this to explain hidden spreading damage, which supports the consequences angle.",
+        "keywords": [
+          "water leakage in roof",
+          "roof water leak"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Tenant and landlord responsibility",
+        "why": "Youi answers do I have to fix a roof leak and what if I'm a tenant, which is a natural follow-up to not fixing it.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "When ignored leaks lead to bigger roof work",
+        "why": "RACV covers reroofing when repairs are not enough. Mention briefly and link to the owner page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "not fixing a leaking roof here is what happens next",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "title and opening paragraph (Not Fixing a Leaking Roof)"
+      },
+      {
+        "keyword": "roof leak",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "intro and the timeline table heading"
+      },
+      {
+        "keyword": "roof leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 on damage in the first weeks"
+      },
+      {
+        "keyword": "roof leaks",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "what to do right now section"
+      },
+      {
+        "keyword": "leak from roof",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "emergency section"
+      },
+      {
+        "keyword": "leaking ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on ceiling damage"
+      },
+      {
+        "keyword": "leak on the ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "ceiling damage section"
+      },
+      {
+        "keyword": "leaking from ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "cost of fixing a leaking roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Why Early Repairs Cost Less section"
+      },
+      {
+        "keyword": "ceiling water leak",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "ceiling damage section"
+      },
+      {
+        "keyword": "insurance roof leak",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new insurance H2"
+      },
+      {
+        "keyword": "water leakage in roof",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "hidden damage section"
+      },
+      {
+        "keyword": "roof leaking in heavy rain",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 or FAQ"
+      },
+      {
+        "keyword": "does home insurance cover a leaking roof",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "insurance H2 and FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Not Fixing a Leaking Roof? | Sydney Tile Roof Painting",
+      "meta": "Left a roof leak too long? See what happens next in Sydney: wet insulation, ceiling damage, mould, rotting battens, insurance issues and rising repair costs.",
+      "h1": "What Happens If You Do Not Fix a Leaking Roof?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Damage in the First Weeks",
+        "what": "Lead with a 40 to 60 word answer, then explain how a roof leaking into wet insulation holds moisture against plaster and causes sagging. Explain why the stain is often a long way from the entry point."
+      },
+      {
+        "action": "add",
+        "section": "What Does a Roof Leak Do Over Time?",
+        "what": "Add a semantic table with stages (first days, first weeks, months, next wet season) and the damage to insulation, ceiling, timber and wiring at each stage, using only qualitative facts and no invented figures."
+      },
+      {
+        "action": "add",
+        "section": "A Leaking Ceiling Is the Last Thing You See",
+        "what": "Use the ceiling leak cluster (leaking ceiling, leak on the ceiling, ceiling water leak) to explain sagging plaster and hidden water in the roof space. Mention the warning signs briefly and link to /signs-your-roof-is-leaking-sydney for the full list."
+      },
+      {
+        "action": "improve",
+        "section": "Mould, Timber and Ceiling Damage",
+        "what": "Expand the bullets into short answer-first paragraphs on mould, rotting battens and rafters, rusting fixings and electrical risk. Mention pest attraction briefly and link to /why-may-a-damaged-roof-attract-termites-or-other-insects, and mention sagging structure briefly and link to /why-is-your-roof-sagging-in-the-middle."
+      },
+      {
+        "action": "improve",
+        "section": "Why Early Repairs Cost Less",
+        "what": "Work in cost of fixing a leaking roof and compare a cracked tile or ridge repair with replacing ceiling, insulation and timber, using cost factors only and no invented prices. Keep the $98 leak detection start price, which comes from the page."
+      },
+      {
+        "action": "add",
+        "section": "Does Home Insurance Cover a Leaking Roof Left Unfixed?",
+        "what": "Explain that policies treat sudden storm damage and gradual damage from a known leak differently, and tell readers to check their own policy wording. Mention documenting damage briefly and link to /what-to-document-after-storm-damage-roof."
+      },
+      {
+        "action": "add",
+        "section": "Why Does My Roof Only Leak in Heavy Rain?",
+        "what": "Explain that a leak that appears only in heavy rain is still causing damage each storm and should not be left. Keep it informational and link to the roof leak detection service for the fix."
+      },
+      {
+        "action": "add",
+        "section": "What to Do Today If Water Is Coming In",
+        "what": "Give safe first steps (contain the water, keep clear of wet light fittings, turn off power to the area if safe) without DIY roof repair. Mention repair methods briefly and link to /whats-the-best-roof-leak-repair-method-for-homes."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the 25 years in business from the client notes and the licence number once the client supplies it (client input, do not invent). Keep the inspect, photograph and free written quote process."
+      },
+      {
+        "action": "add",
+        "section": "Schema and FAQ",
+        "what": "Add Article, Person (author), BreadcrumbList and FAQPage schema, with FAQPage mirroring the expanded visible FAQs verbatim, and show dateModified."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a small roof leak urgent?",
+        "a": "Yes, fix it soon. A small leak does not stay small. Water soaks insulation, stains ceilings, rots timber and feeds mould, and the repair bill grows every time it rains. Fixing a cracked tile or a short run of ridge is a small job compared with replacing a ceiling, insulation and timber."
+      },
+      {
+        "q": "Can a roof leak cause mould?",
+        "a": "Yes. Ongoing moisture in ceilings and the roof space feeds mould. Wet insulation stops working and holds moisture against the ceiling, so mould can grow out of sight. Leaving the leak also rots battens and rafters and rusts nails and brackets, which adds more work to the eventual repair."
+      },
+      {
+        "q": "What should I do if water is near a light fitting?",
+        "a": "Keep clear of the area, turn off power to that part of the house if it is safe to do so, and call for an urgent repair. Water dripping near lights or switches, a sagging ceiling or water pouring in during a storm all need urgent attention rather than waiting."
+      },
+      {
+        "q": "Why does a roof leak cost more the longer I leave it?",
+        "a": "Because the damage spreads past the roof. Fixing a cracked tile or a short run of ridge is a small job. Once water reaches the ceiling, insulation and timber, you pay to replace those as well as repair the roof, and the bill grows every time it rains."
+      },
+      {
+        "q": "How much does roof leak detection cost?",
+        "a": "Leak detection with Sydney Tile Roof Painting starts from $98. We inspect the roof, photograph what we find and give you a written quote, free. Calling a professional makes sense when the roof is steep, high, fragile or wet, or when you want the job done once and done properly."
+      },
+      {
+        "q": "What happens to a leaking ceiling in the first weeks?",
+        "a": "In the first weeks, water soaks the insulation and ceiling, leaving stains and sagging plaster. Wet insulation stops working and holds moisture against the ceiling. A sagging ceiling, or water dripping near lights or switches, means the leak has become urgent and needs attention straight away."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "youi.com.au",
+        "note": "Covers insurance cover, the obligation to fix and tenant rights across 1,541 words with Article and Person schema."
+      },
+      {
+        "domain": "racv.com.au",
+        "note": "Gives 2,444 words in a deep 30+ heading structure covering causes, signs, what to do, insurance, reroofing and prevention."
+      },
+      {
+        "domain": "rac.com.au",
+        "note": "Has a dedicated why you shouldn't ignore even minor leaks section tied to making an insurance claim."
+      },
+      {
+        "domain": "aussieroofrepairs.com.au",
+        "note": "Uses a real Sydney job case study, a cost section, 5 FAQs and full Article, Person and BreadcrumbList schema over 2,841 words."
+      },
+      {
+        "domain": "theroofingprofessionalswestside.com.au",
+        "note": "Opens with a step-by-step what to do when the ceiling starts dripping, backed by video and ImageObject schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2221,
+  "reportAt": "2026-12-28T08:12:16.379Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
