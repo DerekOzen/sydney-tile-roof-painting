@@ -1,0 +1,1940 @@
+{
+  "pageId": "pg-62",
+  "path": "/suburbs/roofing-north-shore",
+  "keyword": "roof repairs north shore",
+  "createdAt": "2026-12-28T05:45:52.925Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594877",
+  "serpDone": true,
+  "location": {
+    "code": 9056928,
+    "name": "North Shore, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.northshoreroofs.com.au/",
+      "domain": "northshoreroofs.com.au",
+      "title": "North Shore Roofs: Roof Repairs North Shore Sydney",
+      "position": 1
+    },
+    {
+      "url": "https://northshoreroofinggutters.com.au/",
+      "domain": "northshoreroofinggutters.com.au",
+      "title": "North Shore Roofing & Gutters: Roofer Sydney North Shore",
+      "position": 2
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/north-sydney/roof-repairs",
+      "domain": "crownroofers.com.au",
+      "title": "Roof Repairs North Sydney — From $300, Licensed",
+      "position": 3
+    },
+    {
+      "url": "https://www.northshoreroofingsolutions.com/",
+      "domain": "northshoreroofingsolutions.com",
+      "title": "North Shore Roofing Solutions: New Roof Installation and ...",
+      "position": 4
+    },
+    {
+      "url": "https://www.donnellyroofrepairs.com.au/roof-repairs-north-shore",
+      "domain": "donnellyroofrepairs.com.au",
+      "title": "Roof Repairs | North Shore, NSW",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "repair roof near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing & gutters",
+      "volume": 1600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs gutters",
+      "volume": 1600,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roof repair",
+      "volume": 720,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters and roof repair",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter repairs",
+      "volume": 720,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing & guttering repairs",
+      "volume": 720,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "iron roof repairs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roof repair",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roof repairs",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roofing repair",
+      "volume": 320,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters and roofing",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutters",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer and gutter repair",
+      "volume": 320,
+      "difficulty": 38,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and gutter repair",
+      "volume": 320,
+      "difficulty": 20,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and guttering",
+      "volume": 320,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repair sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repairs sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jsj roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter repair near me",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter repair",
+      "volume": 260,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements sydney",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me roof repair sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter replacement sydney",
+      "volume": 170,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter sydney",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering in sydney",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering installers near me",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering replacement sydney",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering sydney",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and guttering near me",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutters near me",
+      "volume": 170,
+      "difficulty": 27,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and guttering near me",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney guttering",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutters",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair service",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers sydney",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter roof restoration",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing gutter near me",
+      "volume": 140,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing guttering near me",
+      "volume": 140,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing gutters near me",
+      "volume": 140,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter & roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "affordable roofing and guttering",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jsj roofing alexandria",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof ranger",
+      "volume": 110,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof 3 solutions",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing and gutters",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractor sydney",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractors sydney",
+      "volume": 70,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter installation sydney",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering installation sydney",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter repairs near me",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter sydney",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof guttering sydney",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and guttering sydney",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roofing",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutters and roofing",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and gutter",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and guttering",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and gutters",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs north shore",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "north shore roof repairs",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "north shore roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs north shore sydney",
+      "volume": 10,
+      "difficulty": 20,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs north sydney",
+      "volume": 10,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney reviews",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "north shore roof repairs reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing north shore sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0586,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594877",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:50:58.909Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.northshoreroofs.com.au/",
+        "domain": "northshoreroofs.com.au",
+        "title": "North Shore Roofs: Roof Repairs North Shore Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://northshoreroofinggutters.com.au/",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "North Shore Roofing & Gutters: Roofer Sydney North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.crownroofers.com.au/suburbs/north-sydney/roof-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Repairs North Sydney — From $300, Licensed",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.northshoreroofingsolutions.com/",
+        "domain": "northshoreroofingsolutions.com",
+        "title": "North Shore Roofing Solutions: New Roof Installation and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/north-shore-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in North Shore NSW 2444",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.donnellyroofrepairs.com.au/roof-repairs-north-shore",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Roof Repairs | North Shore, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.relianceroof.com.au/location/sydney-north-shore/",
+        "domain": "relianceroof.com.au",
+        "title": "Reliance Roof Restoration Sydney North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.facebook.com/p/North-Shore-Roofing-Gutters-61590569572208/",
+        "domain": "facebook.com",
+        "title": "North Shore Roofing & Gutters | Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/north_shore",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in North Shore NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://northshoreroofers.com.au/contact/",
+        "domain": "northshoreroofers.com.au",
+        "title": "Contact - North Shore Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://aussieroofrepairs.com.au/roof-repairs-north-shore/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof repairs North Shore: licensed local roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://northshoreroofrepairs.com.au/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs North Shore Sydney | Tile & Metal Roofing Expert",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://northshoreroofinggutters.com.au/roofer-lane-cove",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Lane Cove | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.service.com.au/listing/roof-repairs-north-sydney-2060-nsw-north-shore-metal-roofers",
+        "domain": "service.com.au",
+        "title": "North Shore Metal Roofers",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://northshoreroofrestoration.com.au/",
+        "domain": "northshoreroofrestoration.com.au",
+        "title": "North Shore Roof Restoration & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://nuroofing.com.au/roofing-company-north-shore/",
+        "domain": "nuroofing.com.au",
+        "title": "Roofing Company North Shore | Roof Installation, Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://samsroofing.com.au/locations/north-shore/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in North Shore | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://kangaroof.com.au/locations/upper-north-shore/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Upper North Shore | Expert Roofers - Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://aabacusroofing.com.au/roof-repairs-north-shore/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Repairs North Shore - Aabacus Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.whereis.com/north-shore-nsw-2444/roof-restoration-repairs",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in North Shore, NSW 2444",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://tomkatroofing.com.au/roof-repairs/north-shore/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Reliable Roof Repairs North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://empireroofing.com.au/locations/north-shore-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in North Shore | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://roofrepairsnorthshore.com.au/",
+        "domain": "roofrepairsnorthshore.com.au",
+        "title": "Roof Repairs North Shore | Expert Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.northshoreroofs.com.au/roof-repairs-hornsby-and-thornleigh25a2707d",
+        "domain": "northshoreroofs.com.au",
+        "title": "Hornsby & Thornleigh Roof Repairs | Local Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://roofingnorthshore.com.au/services/waverton-nsw-2060/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "Waverton Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://tsrd.com.au/roof-repairs/north-shore/",
+        "domain": "tsrd.com.au",
+        "title": "Roof Repairs North Shore Sydney | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://northshoreroofrestorations.com.au/",
+        "domain": "northshoreroofrestorations.com.au",
+        "title": "Roofing North Shore | Unparalleled Roofing Services in North ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://northshoreroofinggutters.com.au/roof-repairs",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roof Repairs North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://northshoreroofandgutters.com.au/roof-repairs",
+        "domain": "northshoreroofandgutters.com.au",
+        "title": "Roof Repairs Sydney North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.northshoreroofingsolutions.com/roof-repairs-northern-beaches",
+        "domain": "northshoreroofingsolutions.com",
+        "title": "Roof Repairs Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://northshoreroofing.au/roof-replacement/",
+        "domain": "northshoreroofing.au",
+        "title": "Expert Roof Replacement in North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://northshoreroofers.com.au/",
+        "domain": "northshoreroofers.com.au",
+        "title": "North Shore Roofers | Trusted Roofing Contractors Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.sydney-roof-repairs.com.au/north-shore-roofing/",
+        "domain": "sydney-roof-repairs.com.au",
+        "title": "North Shore Roofers - Southern Cross Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://roofingnorthshore.com.au/roofing-repairs/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "North Shore Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://hipages.com.au/find/roofing/upper_north_shore_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Upper North Shore NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://www.northshoreroofs.com.au/killara",
+        "domain": "northshoreroofs.com.au",
+        "title": "Killara Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://northshoreroofinggutters.com.au/roofer-chatswood",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Chatswood | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.service.com.au/find/roof-restoration/north-shore-vic",
+        "domain": "service.com.au",
+        "title": "Roof Restoration in North Shore, VIC | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://northshoreroofrestoration.com.au/home-2/",
+        "domain": "northshoreroofrestoration.com.au",
+        "title": "Contact Us - North Shore Roof Restoration & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://northshoreroofrepairs.com.au/about/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "About Steve Moore",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/sydney-lower-north-shore-northern-beaches/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof Restoration Lower North Shore & Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/north-shore/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Professional Roofing Contractor North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://roofrepairsnorthshore.com.au/services/roofing/",
+        "domain": "roofrepairsnorthshore.com.au",
+        "title": "Roofing Services North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://northernbeachesroofers.com.au/",
+        "domain": "northernbeachesroofers.com.au",
+        "title": "Northern Beaches Roofers | #1 Trusted Roofing Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://goldcoastbusinesses.com.au/roofing/roof-restoration-gold-coast-5/",
+        "domain": "goldcoastbusinesses.com.au",
+        "title": "Roof Restoration Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://roofingnorthshore.com.au/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "North Shore Roofing Experts | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.northshoreroofs.com.au/roseville",
+        "domain": "northshoreroofs.com.au",
+        "title": "Roseville Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://northshoreroofinggutters.com.au/roofer-cammeray",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Cammeray | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://northshoreroofing.au/roof-restoration/",
+        "domain": "northshoreroofing.au",
+        "title": "Expert Roof Restoration in North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/sydney-upper-north-shore/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof restoration - across Sydney's Upper North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://northshoreroofrestoration.com.au/about/",
+        "domain": "northshoreroofrestoration.com.au",
+        "title": "Who We Are - North Shore Roof Restoration & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://hipages.com.au/find/roofing_roofing_contractors/upper_north_shore_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Contractors in Upper North Shore NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://northshoreroofers.com.au/locations/",
+        "domain": "northshoreroofers.com.au",
+        "title": "Locations - North Shore Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://roofrepairsnorthshore.com.au/services/roof-restoration/",
+        "domain": "roofrepairsnorthshore.com.au",
+        "title": "Expert Roof Repair & Services - Roof Restoration North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.roofingdynamix.com.au/locations/roofing-north-shore/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Roofing North Shore: Stop Leaks, Proven Care | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.northshoreroofs.com.au/roof-restoration-north-shore",
+        "domain": "northshoreroofs.com.au",
+        "title": "Roof Restorations North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://northshoreroofinggutters.com.au/roofer-northbridge",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Northbridge | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://roofingnorthshore.com.au/replacement-installation-reroofing/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "North Shore Re-Roofing & New Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.facebook.com/sunshineroofing/videos/another-roof-restoration-done-by-sunshine-roofing-using-shieldcoats-roof-membran/3961038664033560/",
+        "domain": "facebook.com",
+        "title": "Another roof restoration done by Sunshine Roofing! Using ...",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://northshoreroofers.com.au/about/",
+        "domain": "northshoreroofers.com.au",
+        "title": "About - North Shore Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/roof-repair/chatswood/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Tile Roof Repair in Chatswood | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://northernbeachesroofrepairs.com.au/",
+        "domain": "northernbeachesroofrepairs.com.au",
+        "title": "https://northernbeachesroofrepairs.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://roofrepairsnorthshore.com.au/services/",
+        "domain": "roofrepairsnorthshore.com.au",
+        "title": "Roofing Experts - Roof Repairs North Shore Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://northshoreroofreplacement.com.au/",
+        "domain": "northshoreroofreplacement.com.au",
+        "title": "Residential & Commercial Roofing North Shore | Get a Quote ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.northshoreroofs.com.au/turramurra",
+        "domain": "northshoreroofs.com.au",
+        "title": "Turramurra Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://northshoreroofinggutters.com.au/roofer-waverton",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Waverton | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.instagram.com/reel/DFcVTO_Stem/",
+        "domain": "instagram.com",
+        "title": "Adam carrying out a full roof inspection on one of the many ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://roofingnorthshore.com.au/about/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "About North Shore Roofing Experts | Power Washing Across ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=1XpDY90X-hY",
+        "domain": "youtube.com",
+        "title": "Roof Repairs North Williamstown Roof Service Co Pty Ltd VIC",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/forestville/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Forestville | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofingsunshinecoast.com.au/quick-roofing-estimate-sunshine-coast/",
+        "domain": "roofingsunshinecoast.com.au",
+        "title": "Quick Roofing Estimate on the Sunshine Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.instagram.com/reel/DfZIOCkxkDn/",
+        "domain": "instagram.com",
+        "title": "6 months in the making, and what a result! Our North ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://northshoreroofinggutters.com.au/roofer-willoughby",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Willoughby | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.northshoreroofs.com.au/lindfield",
+        "domain": "northshoreroofs.com.au",
+        "title": "Lindfield Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://roofingnorthshore.com.au/repointing/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "North Shore Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/north-shore/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roofing Services Across Sydney's North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=5wYakoVCqDs",
+        "domain": "youtube.com",
+        "title": "Sydney roofing stories prologue",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://northshoreroofinggutters.com.au/roofer-north-sydney",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer North Sydney | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://ww17.roofrepairsnorthernbeaches.com.au/",
+        "domain": "ww17.roofrepairsnorthernbeaches.com.au",
+        "title": "Untitled",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.northshoreroofs.com.au/roof-leak-repairs-north-shore",
+        "domain": "northshoreroofs.com.au",
+        "title": "Roof Leak Repairs North Shore:",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://roofingnorthshore.com.au/services/north-sydney-nsw-2060/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "North Sydney Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://northshoreroofrepairs.com.au/roof-repairs-north-shore/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "North Shore Roof Repair Coverage | Suburbs We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.northshoreroofs.com.au/",
+    "https://northshoreroofinggutters.com.au/",
+    "https://www.crownroofers.com.au/suburbs/north-sydney/roof-repairs",
+    "https://www.northshoreroofingsolutions.com/",
+    "https://www.donnellyroofrepairs.com.au/roof-repairs-north-shore"
+  ],
+  "chosenAt": "2026-12-28T05:50:59.029Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-north-shore",
+    "ok": true,
+    "title": "Roof Repairs North Shore | Chatswood to Hunters Hill",
+    "meta": "Roof repairs and roofing across the lower North Shore, from North Sydney and Chatswood to Mosman, Lane Cove and Hunters Hill. Slate, terracotta and steep sites.",
+    "h1": "Roofing in North Shore",
+    "headings": [
+      "H1: Roofing in North Shore",
+      "H2: Roofing for North Sydney, Willoughby, Lane Cove and Hunters Hill",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Character Homes, Slate and Terracotta",
+      "H2: Steep Driveways, Tall Trees and Tricky Roof Access",
+      "H2: Recent Jobs in North Shore",
+      "H2: Suburbs We Cover in North Shore",
+      "H2: Reviews From Local Customers",
+      "H3: Do you repair slate roofs on older North Shore homes?",
+      "H3: How soon can you inspect a roof in the North Shore?",
+      "H3: What does roof work typically cost in the North Shore?",
+      "H3: What warranty comes with roof work in the North Shore?",
+      "H3: What happens on the day of a roof job in the North Shore?",
+      "H3: What maintenance keeps a roof in the North Shore in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 812,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.northshoreroofs.com.au/",
+      "ok": true,
+      "title": "Roof Repairs North Shore Sydney | North Shore Roofs",
+      "meta": "North Shore Roofs — licensed roof repairs, Colorbond installations &amp;amp; full restorations across Sydney",
+      "h1": "Roof Repairs & Restorations — Sydney's North Shore",
+      "headings": [
+        "H1: Roof Repairs & Restorations — Sydney's North Shore",
+        "H2: Quick Roofing Answers — North Shore Sydney",
+        "H4: Roof Repairs",
+        "H4: Roof Replacements",
+        "H4: Colorbond Roofing",
+        "H4: Competitive Prices",
+        "H2: N orth Shore Roof Repairs",
+        "H2: Roof leaking or damaged?",
+        "H2: You need it sorted ASAP?",
+        "H2: ...............Call NOW!",
+        "H2: Why North Shore Homeowners Choose North Shore Roofs",
+        "H2: Services",
+        "H3: Metal Roofing North Sore",
+        "H3: Roof Repairs",
+        "H3: Pitched Roofing",
+        "H3: Roof Installation",
+        "H3: Roof & Gutters",
+        "H3: Metal Roofing",
+        "H2: Our Roofing Services Across the North Shore",
+        "H2: Expert Roofing Across Sydney's North Shore — Explore Your Suburb",
+        "H2: Roofing Price Guide — North Shore Sydney",
+        "H2: What Your North Shore Neighbours Are Saying",
+        "H2: How It Works — From First Call to Finished Roof",
+        "H3: Get a Free Quote Today!",
+        "H2: Quality Backed by a 7-Year Workmanship Guarantee",
+        "H2: Roofing on Sydney's North Shore — What Makes This Area Different",
+        "H2: Roofing Standards & Compliance in NSW",
+        "H2: North Shore Suburbs We Service",
+        "H2: Recent Happy Clients",
+        "H2: Frequently Asked Questions — Roof Repairs North Shore",
+        "H2: Book Your Free North Shore Roofing Inspection",
+        "H5: Location",
+        "H5: Sydney's North Shore",
+        "H5: Shop 1 Level 1,",
+        "H5: 802-808 Pacific Highway, Gordon NSW 2072",
+        "H5: Contact Us",
+        "H5: 028014 8161"
+      ],
+      "words": 3594,
+      "faqs": 1,
+      "schemaTypes": [
+        "PostalAddress",
+        "GeoCoordinates",
+        "City",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "Review",
+        "Person",
+        "Rating",
+        "Organization",
+        "FAQPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://northshoreroofinggutters.com.au/",
+      "ok": true,
+      "title": "Roofer Sydney North Shore | North Shore Roofing & Gutters",
+      "meta": "Owner-run North Shore roofer: roof replacements, roof repairs and gutter replacement. Fixed-price quotes, photo-documented work. Call 0485 856 350.",
+      "h1": "Premium Roofing Contractor North Shore",
+      "headings": [
+        "H1: Premium Roofing Contractor North Shore",
+        "H2: Our transparent process.",
+        "H3: 1. Inspection & Quote",
+        "H3: 2. Expert Installation",
+        "H3: 3. Final Review",
+        "H3: Our services",
+        "H3: Complete Roof Replacement",
+        "H3: Gutter & Downpipe Replacement",
+        "H3: Roof Repairs",
+        "H3: Meet your local Roofer",
+        "H3: 500+",
+        "H3: 7+",
+        "H2: Get a free roofing quote.",
+        "H3: Service Areas",
+        "H3: Lower North Shore",
+        "H3: Upper North Shore",
+        "H3: Mid North Shore",
+        "H3: Frequently asked questions",
+        "H4: How do I know if I need a roof repair or a full replacement?",
+        "H4: Which is better: Colorbond steel or tile roofing?",
+        "H4: How much does a new roof or roof restoration cost?",
+        "H4: Can you help with an insurance claim for storm damage?",
+        "H4: Are you licensed and insured?",
+        "H4: Do you provide a warranty on your craftsmanship?",
+        "H4: How long will it take you to complete my roof replacement or restoration?",
+        "H3: North Shore Roofing & Gutters"
+      ],
+      "words": 1040,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebSite",
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/north-sydney/roof-repairs",
+      "ok": false,
+      "error": "The site answered 402"
+    },
+    {
+      "url": "https://www.northshoreroofingsolutions.com/",
+      "ok": true,
+      "title": "New Roof Installation and Repairs | North Shore Roofing Solutions",
+      "meta": "Professional Sydney Roofers specialising in Colorbond Metal Roofs, Re-roofing and Repairs. Experienced Aussie Roofers. Contact us for a Free Quote today!",
+      "h1": "Cutting cost, not quality",
+      "headings": [
+        "H1: Cutting cost, not quality",
+        "H3: Leaders in delivering quality roofing services for residential, commercial and strata properties in Sydney.",
+        "H2: SERVICES",
+        "H2: SERVICES",
+        "H2: ABOUT US",
+        "H2: ABOUT US",
+        "H2: CONTACT",
+        "H2: CONTACT",
+        "H3: James Finger - Strata Manager",
+        "H4: &quot;I&#39;m a strata manager in Chatswood and we recently had NSRS out to quote on our property. They won it with ",
+        "H5: Call Now 0457-383-466",
+        "H2: Why Choose Us?",
+        "H6: Qualified Professional Roofers",
+        "H6: Competitive Pricing",
+        "H6: Over 20 years combined experience",
+        "H6: 100% Local Aussies",
+        "H2: Contact Us",
+        "H6: Fill in the online form for a quote today and we&#39;ll get in touch with you.",
+        "H5: Employment Opportunities",
+        "H6: We currently have positions available . If you have roofing experience and would like to know more, please contact u"
+      ],
+      "words": 180,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.donnellyroofrepairs.com.au/roof-repairs-north-shore",
+      "ok": true,
+      "title": "Roof Repairs | North Shore, NSW | Donnelly Roofing Repairs",
+      "meta": "Explore Donnelly Roof Repairs Pty Ltd",
+      "h1": "Roof Repairs North Shore",
+      "headings": [
+        "H1: Roof Repairs North Shore",
+        "H2: FAQs",
+        "H3: 1.) I Have a Leak, what do I do?",
+        "H3: 2.) Should we do Roof repairs on your own?",
+        "H3: 3.) How Often should maintenance be carried out on a roof?",
+        "H3: 4.) How can roof leaks be prevented?",
+        "H3: 5.) Should I consider replacing my roof?"
+      ],
+      "words": 453,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets roof repairs north shore in its title but its H1 says Roofing in North Shore. At 812 words, with no schema, no table and placeholder job cards, it trails the leading competitor northshoreroofs.com.au (3,594 words, 12 schema types, price guide, compliance and process sections). It already beats most competitors on local specifics: 21 named suburbs, slate and terracotta detail, access challenges, 6 answer-first FAQs and real Google review counts.",
+    "scoreNow": 51,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 4 service blocks, character roofs, access and suburbs. It lacks the repair vs replace guidance, price guide, compliance, process and storm or insurance topics that 1 to 2 of the 4 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "Roof repairs north shore (50/mo) is in the title only. The H1 uses Roofing in North Shore, north shore roof repairs (50/mo) never appears as a phrase, and 2 of 4 competitors put the exact keyword in the H1."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 visible commercial FAQs, against a best of 7 on northshoreroofinggutters.com.au and 5 on donnellyroofrepairs.com.au, but it misses licence and repair vs replace questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 812 words it sits below northshoreroofs.com.au (3,594) and northshoreroofinggutters.com.au (1,040) but above Donnelly (453) and North Shore Roofing Solutions (180), and 4 job cards are still empty placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clean H1, 6 H2s and 10 H3s, but 0 tables. No competitor has a table either, so a repair vs replace or cost factors table is an easy gain."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page carries 0 schema types, while 3 of 4 competitors carry schema and northshoreroofs.com.au uses 12, including Service, AggregateRating and FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews but no licence number, no insurance, no years of experience and no completed local jobs. Competitors show a 7 year guarantee, 500+ jobs or 20+ years."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Roof repairs and leak repairs service block",
+        "evidence": "H3: Roof Repairs and Leaks, Slipped slates and tiles, flashings and leaks repaired."
+      },
+      {
+        "topic": "Slate and terracotta on character homes",
+        "evidence": "H2: Character Homes, Slate and Terracotta, Federation and interwar homes across Willoughby, Northbridge and Hunters Hill"
+      },
+      {
+        "topic": "Access challenges specific to the area",
+        "evidence": "H2: Steep Driveways, Tall Trees and Tricky Roof Access"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in North Shore, 21 suburbs from Artarmon to Wollstonecraft"
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "Leak detection from $98, Water showing on a ceiling? We find the source before anything is fixed."
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Commercial FAQ set",
+        "evidence": "H3: How soon can you inspect a roof in the North Shore? plus 5 other FAQs"
+      },
+      {
+        "topic": "Written quote with photos",
+        "evidence": "inspect the roof, photograph what we find and send a written quote"
+      },
+      {
+        "topic": "Related services",
+        "evidence": "H3: Roof Painting, H3: Roof Restoration, H3: Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Booking form",
+        "evidence": "H2: Book a Roof Inspection"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Primary keyword in H1 and opening line",
+        "why": "roof repairs north shore and north shore roof repairs total 100 searches a month, and 2 of 4 competitors use the exact phrase in the H1",
+        "keywords": [
+          "roof repairs north shore",
+          "north shore roof repairs"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Common North Shore roof problems and how we fix them (scenario set)",
+        "why": "Commercial decision support. northshoreroofs.com.au uses Roof leaking or damaged? and Donnelly opens its FAQ with I Have a Leak, what do I do?",
+        "keywords": [
+          "roof repair service",
+          "roof repairs north shore sydney"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or replace table",
+        "why": "No competitor uses a table. northshoreroofinggutters.com.au and Donnelly both answer the repair vs replacement question in their FAQs",
+        "keywords": [
+          "north shore roof repairs"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence, insurance and experience",
+        "why": "2 competitors answer Are you licensed and insured or state experience, and the audience is looking for a licensed specialist",
+        "keywords": [
+          "roof repairs north shore"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness, Service and FAQPage schema",
+        "why": "3 of 4 competitors carry schema and the page has none",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent North Shore repair jobs",
+        "why": "northshoreroofs.com.au shows Recent Happy Clients, and our 4 job cards are placeholders",
+        "keywords": [
+          "north shore roof repairs reviews"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "How a North Shore roof repair works, step by step",
+        "why": "2 competitors run a numbered process from first call to finished roof",
+        "keywords": [
+          "roof repair service"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Local cost factors for roof repairs",
+        "why": "northshoreroofs.com.au runs a Roofing Price Guide and northshoreroofinggutters.com.au a cost FAQ. Our page has only from prices",
+        "keywords": [
+          "roof repairs north shore"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roofing standards and compliance in NSW",
+        "why": "northshoreroofs.com.au has a full compliance section",
+        "keywords": [
+          "roofing north shore sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof and gutter repairs on leafy blocks",
+        "why": "Roof and gutter repair terms are high volume (720/mo) and 2 competitors cover gutters. The page mentions gutters only in a one line card",
+        "keywords": [
+          "roof and gutter repairs",
+          "gutter and roof repair"
+        ],
+        "volume": 720,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Upper and Mid North Shore coverage",
+        "why": "northshoreroofinggutters.com.au splits Lower, Mid and Upper North Shore. Our Upper North Shore suburbs have their own pages, so link to them rather than targeting them here",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs north shore",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "north shore roof repairs",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair or replace section heading and body"
+      },
+      {
+        "keyword": "roof repairs north shore sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening paragraph"
+      },
+      {
+        "keyword": "roofing north shore sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "compliance and licence section"
+      },
+      {
+        "keyword": "roof repair service",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "how a repair works section"
+      },
+      {
+        "keyword": "roof and gutter repairs",
+        "volume": 720,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "leafy blocks scenario section"
+      },
+      {
+        "keyword": "gutter and roof repair",
+        "volume": 720,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "leafy blocks scenario section"
+      },
+      {
+        "keyword": "north shore roof repairs reviews",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "reviews section"
+      },
+      {
+        "keyword": "roof repairs north sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "recent jobs section"
+      },
+      {
+        "keyword": "roof repairs near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, suburb list and schema areaServed, never written as near me"
+      },
+      {
+        "keyword": "repair roof near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, never written as near me"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs North Shore | Sydney Tile Roof Painting",
+      "meta": "Roof repairs across the Lower North Shore, from Neutral Bay and Crows Nest to Lane Cove and Hunters Hill. Slate and terracotta, leak detection from $98. Book.",
+      "h1": "Roof Repairs on Sydney's Lower North Shore"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Hero and opening paragraph",
+        "what": "Open answer first with roof repairs north shore: slipped slates, cracked terracotta, ridges and leaks repaired across the Lower North Shore, with leak detection from $98 and photos before any work. Change the H1 to the recommended one."
+      },
+      {
+        "action": "add",
+        "section": "Leaking Ceiling, Slipped Slate or Cracked Ridge? What It Usually Means",
+        "what": "Write at least 4 scenarios in the customer's words, each with a 2 to 4 sentence answer and a booking step: water on the ceiling after rain, slipped slate, cracked or loose ridge capping, blocked valley overflowing. Link leak detection to /our-services/roof-leak-detection and flashings to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Repair or Replace a North Shore Roof?",
+        "what": "Add a real table with the columns situation, repair or replace, and why, covering slate, terracotta and concrete tile. Do not invent figures. Mention replacement briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "add",
+        "section": "How a North Shore Roof Repair Works",
+        "what": "Describe the roof repair service from the inspection booking through access planning, photos, written quote, repair and clean up, using only the steps already stated on the page."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Roofers With 25 Years on Sydney Roofs",
+        "what": "State the 25 years in business and show the licence number and insurance once the client supplies them, as these are client inputs and must not be invented. Cover the relevant NSW standards only once the client confirms them."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in North Shore",
+        "what": "Replace the 4 placeholders with real jobs naming the suburb, the problem and the fix, for example a North Sydney job, using client records and photos only."
+      },
+      {
+        "action": "add",
+        "section": "Roof and Gutter Repairs Under Tall Trees",
+        "what": "Explain how leaf litter in valleys and gutters causes overflow leaks on North Shore homes and how roof and gutter repairs are handled together during a repair visit."
+      },
+      {
+        "action": "improve",
+        "section": "What does roof work typically cost in the North Shore?",
+        "what": "Add the local cost factors (access, roof pitch, slate vs tile, matching tiles) without new prices, then mention cost briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Suburbs We Cover in North Shore",
+        "what": "Keep the 21 suburbs. Mention Chatswood and Mosman briefly and link to /suburbs/roof-repairs-chatswood and /suburbs/roof-repairs-mosman. Mention the Upper North Shore briefly and link to /suburbs/roof-repairs-st-ives, /suburbs/roof-repairs-wahroonga and /suburbs/roofing-hornsby. Mention storm damage briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor (LocalBusiness) with areaServed for the listed suburbs and no street address, plus Service for roof repairs, AggregateRating only if it matches the live Google figure, BreadcrumbList, and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you repair slate roofs on older North Shore homes?",
+        "a": "Yes. We refix slipped slates and replace broken ones with matching slate where we can source it. Federation and interwar homes across Willoughby, Northbridge and Hunters Hill often have slate or original terracotta, and these roofs usually reward repair rather than replacement, with cracked tiles matched and ridges rebedded."
+      },
+      {
+        "q": "How soon can you inspect a roof on the North Shore?",
+        "a": "We book North Shore inspections at the earliest time we have, and urgent leaks get priority, so mention it when you call. We inspect the roof, photograph what we find and send a written quote, so you see the problem before any work is agreed."
+      },
+      {
+        "q": "What do roof repairs on the North Shore cost?",
+        "a": "It depends on the roof. Leak detection starts from $98 and roof painting from $999, with terms and conditions applying. For any other repair we photograph the roof and give you a written quote before work starts, so the price is clear before anything is fixed."
+      },
+      {
+        "q": "What warranty comes with roof repairs?",
+        "a": "Each job carries its own warranty terms, and they are set out in writing on the quote before we start. That way you know exactly what is covered for your roof, whether it is a slate refix, a tile replacement, a ridge rebed or a leak repair."
+      },
+      {
+        "q": "What happens on the day of a North Shore roof repair?",
+        "a": "Access and safety gear go up first, then plants and paths are protected. The work is done, the site is cleaned and you get photos of the result. On steep blocks and tight side passages we plan access before the job and protect neighbours' property as well."
+      },
+      {
+        "q": "Can you find a leak showing on my ceiling?",
+        "a": "Yes. Leak detection starts from $98, and we find the source of the water before anything is fixed. Water on a ceiling can come from slipped slates or tiles, flashings or blocked valleys, so we photograph what we find and send a written quote for the repair."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "northshoreroofs.com.au",
+        "note": "Runs 3,594 words with a price guide, a process section, NSW compliance, a 7 year workmanship guarantee and 12 schema types including AggregateRating and FAQPage."
+      },
+      {
+        "domain": "northshoreroofinggutters.com.au",
+        "note": "Answers 7 buyer FAQs including repair vs replacement, licence and insurance, and storm insurance claims, and splits coverage into Lower, Mid and Upper North Shore."
+      },
+      {
+        "domain": "donnellyroofrepairs.com.au",
+        "note": "Uses the exact H1 Roof Repairs North Shore, which our page currently lacks."
+      },
+      {
+        "domain": "northshoreroofingsolutions.com",
+        "note": "Shows a named strata manager testimonial from Chatswood and LocalBusiness schema, though its content is thin at 180 words."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Storm damage and insurance claims",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      },
+      {
+        "keyword": "recommended H1: Roof Repairs on Sydney's Lower North Shore",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.1945,
+  "reportAt": "2026-12-28T05:52:03.859Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
