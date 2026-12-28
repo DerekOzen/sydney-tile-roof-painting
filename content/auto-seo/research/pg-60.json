@@ -1,0 +1,1497 @@
+{
+  "pageId": "pg-60",
+  "path": "/suburbs/roofing-liverpool",
+  "keyword": "roofing liverpool",
+  "createdAt": "2026-12-28T05:42:15.686Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594871",
+  "serpDone": true,
+  "location": {
+    "code": 9189385,
+    "name": "Liverpool, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://jimsroofing.com.au/locations/sydney/liverpool/",
+      "domain": "jimsroofing.com.au",
+      "title": "Liverpool",
+      "position": 1
+    },
+    {
+      "url": "https://liverpoolroofrepairs.com.au/",
+      "domain": "liverpoolroofrepairs.com.au",
+      "title": "Liverpool Roof Repairs & Restoration | Affordable, Reliable ...",
+      "position": 2
+    },
+    {
+      "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Liverpool.htm",
+      "domain": "southwestroofing.com.au",
+      "title": "Liverpool - Southwest Roofing",
+      "position": 4
+    },
+    {
+      "url": "https://www.abcseamless.com.au/liverpool",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in Liverpool",
+      "position": 6
+    },
+    {
+      "url": "https://dbzcontracting.com.au/service-areas/liverpool",
+      "domain": "dbzcontracting.com.au",
+      "title": "Roofing Liverpool | Repairs & Re-roofs",
+      "position": 12
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofing contractors",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing companies sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing specialists",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "peaton roofing services",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "joe's roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing liverpool",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "exclusive roofing",
+      "volume": 40,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tiling apprenticeship",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "hooky's roofing",
+      "volume": 30,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "jims roofing reviews",
+      "volume": 20,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "edmonds roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs manly",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney strata roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing adelaide",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing repair",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing helensvale",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roof plumbing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "exclusive metal roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing balmain",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing liverpool",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "peaton roofing services reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "peaton roofing services photos",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing franchise",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing complaints",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "jim's roofing canberra",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "exclusive roofing reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0512,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594871",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:46:20.414Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://jimsroofing.com.au/locations/sydney/liverpool/",
+        "domain": "jimsroofing.com.au",
+        "title": "Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://liverpoolroofrepairs.com.au/",
+        "domain": "liverpoolroofrepairs.com.au",
+        "title": "Liverpool Roof Repairs & Restoration | Affordable, Reliable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.facebook.com/p/Jims-Roofing-Liverpool-61551661403311/",
+        "domain": "facebook.com",
+        "title": "Jim's Roofing Liverpool | Leppington NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Liverpool.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Liverpool - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://hipages.com.au/find/roofing/nsw/liverpool",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Liverpool NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.abcseamless.com.au/liverpool",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.airtasker.com/au/services/roofing/liverpool-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Liverpool",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/liverpool-nsw-2170",
+        "domain": "localsearch.com.au",
+        "title": "The BEST Roofing Contractors in Liverpool NSW - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://dbzcontracting.com.au/service-areas/liverpool",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Liverpool | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.yellowpages.com.au/liverpool-nsw-2170-nsw-2170-nsw-2170-nsw-2170/roofing-contractors",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in Liverpool Nsw 2170 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://stevensroofingandbuilding.com.au/areas/liverpool/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Liverpool | Roof Repairs & Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.service.com.au/find/roof-repairs-cleaning/liverpool-nsw",
+        "domain": "service.com.au",
+        "title": "Roof Repairs in Liverpool, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://ozpixdiscountroofrestore.com.au/areas/liverpool/",
+        "domain": "ozpixdiscountroofrestore.com.au",
+        "title": "Roof Repair Liverpool | OzPix Roof Restoration & Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://liverpoolroofing.com.au/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Liverpool and Fairfield NSW | Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://stormroofingnsw.com/areas/liverpool/",
+        "domain": "stormroofingnsw.com",
+        "title": "Liverpool Roof Replacement & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.mcluckiemetalroofing.com.au/locations/liverpool-metal-roofing",
+        "domain": "mcluckiemetalroofing.com.au",
+        "title": "Metal Roofing in Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Liverpool+New+South+Wales+2170",
+        "domain": "yelp.com",
+        "title": "THE BEST 10 ROOFING NEAR LIVERPOOL NEW SOUTH ...",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.topviewroofing.com.au/roof-restoration-liverpool/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Restoration Liverpool, NSW 2170 - Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://roofingwesternsydney.com.au/services/liverpool-nsw-2170/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Liverpool Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://duravex.com.au/liverpool-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Liverpool Roofing: Enhance Your Property's Value",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://tomkatroofing.com.au/roof-repairs-liverpool/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Liverpool- Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.abcseamless.com.au/liverpool/liverpool",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.serviceseeking.com.au/gutter-repairs/nsw/liverpool",
+        "domain": "serviceseeking.com.au",
+        "title": "$50-$100/Hr: Best Gutter Repairs in LIVERPOOL, NSW 2170",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.skibosouthwestroofing.com.au/roof-restoration-liverpool",
+        "domain": "skibosouthwestroofing.com.au",
+        "title": "We Provide Roof Restorations In Liverpool NSW 2170",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-liverpool/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://sydneyroofrestorers.com.au/services/liverpool-nsw-2170/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Liverpool Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-liverpool/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Liverpool NSW | Red Leaf Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://gutterandroofing.com.au/",
+        "domain": "gutterandroofing.com.au",
+        "title": "Gutter and Roofing Technicians",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://kingg.com.au/roof-restoration-liverpool/",
+        "domain": "kingg.com.au",
+        "title": "Roof Restoration Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.allozroofplumbing.com.au/",
+        "domain": "allozroofplumbing.com.au",
+        "title": "Gutter Replacement in Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://roofingexpert.com.au/roofing-liverpool",
+        "domain": "roofingexpert.com.au",
+        "title": "Roofer Liverpool NSW | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://activeroofing.net.au/roof-restoration/new-south-wales/liverpool/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Restoration - Liverpool, NSW - Activeroofing.net.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://www.yellowpages.com.au/liverpool-nsw-2170/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Liverpool, NSW 2170",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://liverpoolroofing.com.au/about/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "About Liverpool Roofing | How We Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.wordofmouth.com.au/nsw/liverpool/roofing-and-guttering",
+        "domain": "wordofmouth.com.au",
+        "title": "Find the best roofing experts in Liverpool, NSW - Word of Mouth",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://liverpoolroofrepairs.com.au/services/roof-replacement/",
+        "domain": "liverpoolroofrepairs.com.au",
+        "title": "Roof Replacement - Liverpool Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-liverpool/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.youtube.com/watch?v=9n37suPko8Q",
+        "domain": "youtube.com",
+        "title": "The most important lesson I learnt in 2026 on doing roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://hipages.com.au/find/roofing_roofing_contractors/liverpool_fairfield_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Contractors in Liverpool & Fairfield Region NSW ...",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://roofrepairliverpool.com.au/",
+        "domain": "roofrepairliverpool.com.au",
+        "title": "Roof Repairs Liverpool NSW | Top Shelf Quality Local Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://liverpoolroofing.com.au/service-areas/liverpool/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Liverpool NSW | Repairs and Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://kiteleys.com.au/news/video/",
+        "domain": "kiteleys.com.au",
+        "title": "Video",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.mrroofer.com.au/liverpool-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Liverpool Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.yellowpages.com.au/liverpool-nsw-2145/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Liverpool, NSW 2145",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://liverpoolroofrepairs.com.au/services/",
+        "domain": "liverpoolroofrepairs.com.au",
+        "title": "Services | Roof Restoration & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roofing-liverpool/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roofing Liverpool | Local Roofers for Old and New Homes",
+        "kind": "own"
+      },
+      {
+        "position": 54,
+        "url": "https://sydneyroofleaks.com.au/roof-repairs-liverpool/",
+        "domain": "sydneyroofleaks.com.au",
+        "title": "Roof Repairs Liverpool - Sydney Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://liverpoolroofrestoration.com.au/services",
+        "domain": "liverpoolroofrestoration.com.au",
+        "title": "Roofing Services Liverpool NSW | Roofwright Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://liverpoolroofing.com.au/service-areas/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Service Areas | Liverpool and Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://activeroofing.net.au/roof-repairs/new-south-wales/liverpool/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Repairs in Liverpool, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.facebook.com/7NEWSsydney/videos/roof-repair-scam-targeting-elderly-homeowners-in-sydneys-inner-west/1680841933157329/",
+        "domain": "facebook.com",
+        "title": "Sydney police want help to find a fake tradie trying to scam ...",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://roofrestorationliverpool.com.au/",
+        "domain": "roofrestorationliverpool.com.au",
+        "title": "Roof Restoration Liverpool | Local Professional Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.yellowpages.com.au/liverpool-nsw-2170-nsw-2170/roof-restoration-repairs?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Liverpool Nsw 2170, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://roofingtoday.com.au/liverpool/",
+        "domain": "roofingtoday.com.au",
+        "title": "Roofing Today of Liverpool | Roof Repairs & Restoration Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://hiroof.com.au/suburbs/liverpool",
+        "domain": "hiroof.com.au",
+        "title": "Roof Repairs & Restoration Liverpool | HiRoof",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://liverpoolroofrepairs.com.au/contact/",
+        "domain": "liverpoolroofrepairs.com.au",
+        "title": "Contact Us | Free Quote - Liverpool Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=rgnBLCd9V3g",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - What is the Mission?",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://liverpoolroofing.com.au/contact/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Contact Liverpool Roofing | Call or Request a Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://liverpoolroofrestoration.com.au/areas/liverpool",
+        "domain": "liverpoolroofrestoration.com.au",
+        "title": "Roof Restoration Liverpool NSW 2170 | Roofwright Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://roofrestorationliverpool.com.au/locations/roofing-services-in-liverpool/",
+        "domain": "roofrestorationliverpool.com.au",
+        "title": "Roofing Services in Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.yellowpages.com.au/liverpool-nsw-2170/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Liverpool, NSW 2170",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.youtube.com/watch?v=qGnEJoxnPrg",
+        "domain": "youtube.com",
+        "title": "NSW roofers gets a year grace from NCC2025 - why does it ...",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.youtube.com/watch?v=izvs4MWLYnA",
+        "domain": "youtube.com",
+        "title": "An Australian roof leak case study: underestimating foam wall ...",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneyroofmend.com.au/areas/liverpool/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Liverpool NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofchoice.com.au/guttering",
+        "domain": "roofchoice.com.au",
+        "title": "GUTTERING",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://liverpoolroofing.com.au/roof-replacement-liverpool/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roof Replacement Liverpool | Tile or Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=m78X8UfZGDw",
+        "domain": "youtube.com",
+        "title": "Beware of gypsy roofers in Sydney Inner West",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://liverpoolroofrestoration.com.au/",
+        "domain": "liverpoolroofrestoration.com.au",
+        "title": "Roof Restoration Liverpool NSW | Roofwright Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://roofrestorationliverpool.com.au/locations/roofing-services-in-willowdale/",
+        "domain": "roofrestorationliverpool.com.au",
+        "title": "Roofing Services in Willowdale",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.yellowpages.com.au/liverpool-nsw/roof-cleaning?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Cleaning in Liverpool, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://roofrepairliverpool.com.au/about/",
+        "domain": "roofrepairliverpool.com.au",
+        "title": "Your Professional Roofing Service Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=sgo5Uz2SRek",
+        "domain": "youtube.com",
+        "title": "Replacing a 115-Year-Old Roof | Steeline COLORBOND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://liverpoolroofing.com.au/roof-restoration-liverpool/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roof Restoration Liverpool | Rebed and Repoint",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://roofrestorationliverpool.com.au/locations/roofing-services-in-edmondson-park/",
+        "domain": "roofrestorationliverpool.com.au",
+        "title": "Roofing Services in Edmondson Park",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrepairliverpool.com.au/service-areas/",
+        "domain": "roofrepairliverpool.com.au",
+        "title": "Roof Repairs South West Sydney | Liverpool Areas Covered",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=JaNSU1NeEbM",
+        "domain": "youtube.com",
+        "title": "Roof Valley Repair in the Illawarra, Why Valleys Rust, Block ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=wMn0KMCj9Z4",
+        "domain": "youtube.com",
+        "title": "what kind of roofer should you look for?",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://liverpoolroofrestoration.com.au/areas",
+        "domain": "liverpoolroofrestoration.com.au",
+        "title": "Roof Restoration Service Areas Liverpool NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://roofrestorationliverpool.com.au/locations/roofing-services-in-elizabeth-hills/",
+        "domain": "roofrestorationliverpool.com.au",
+        "title": "Roofing Services in Elizabeth Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://liverpoolroofing.com.au/service-areas/fairfield/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Fairfield NSW | Repairs and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://roofrepairliverpool.com.au/roof-replacement/",
+        "domain": "roofrepairliverpool.com.au",
+        "title": "Roof Replacement Liverpool NSW | Tile to Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=5wYakoVCqDs",
+        "domain": "youtube.com",
+        "title": "Sydney roofing stories prologue",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrestorationliverpool.com.au/locations/roofing-services-in-austral/",
+        "domain": "roofrestorationliverpool.com.au",
+        "title": "Roofing Services in Austral",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://liverpoolroofrestoration.com.au/services/roof-restoration",
+        "domain": "liverpoolroofrestoration.com.au",
+        "title": "Roof Restoration Liverpool NSW | Roofwright Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://liverpoolroofing.com.au/gutter-repair-replacement-liverpool/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Gutter Repairs and Replacement, Liverpool and Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 53
+  },
+  "chosen": [
+    "https://jimsroofing.com.au/locations/sydney/liverpool/",
+    "https://liverpoolroofrepairs.com.au/",
+    "https://southwestroofing.com.au/about-us/areas-we-serve/Liverpool.htm",
+    "https://www.abcseamless.com.au/liverpool",
+    "https://dbzcontracting.com.au/service-areas/liverpool"
+  ],
+  "chosenAt": "2026-12-28T05:46:20.877Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-liverpool",
+    "ok": true,
+    "title": "Roofing Liverpool | Local Roofers for Old and New Homes",
+    "meta": "Liverpool roofers painting, repairing and restoring roofs on older brick homes and new south west estates across Liverpool City.",
+    "h1": "Roofing in Liverpool",
+    "headings": [
+      "H1: Roofing in Liverpool",
+      "H2: Roofing Across Liverpool",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Newer Estates and Older Brick Homes",
+      "H2: Roof Painting for Fast Growing Suburbs",
+      "H2: Recent Jobs in Liverpool",
+      "H2: Suburbs We Cover in Liverpool",
+      "H2: Reviews From Local Customers",
+      "H3: How do I know if my Liverpool roof needs painting?",
+      "H3: How soon can you inspect a roof in Liverpool?",
+      "H3: What does roof work typically cost in Liverpool?",
+      "H3: What warranty comes with roof work in Liverpool?",
+      "H3: What happens on the day of a roof job in Liverpool?",
+      "H3: What maintenance keeps a roof in Liverpool in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 805,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://jimsroofing.com.au/locations/sydney/liverpool/",
+      "ok": true,
+      "title": "Liverpool - Jim&#039;s Roofing",
+      "meta": "Franchise owner Neer is a qualified specialist in roofing in Liverpool, Sydney. If you live in the area or nearby and need a quality roofer at a quality price",
+      "h1": "Liverpool",
+      "headings": [
+        "H1: Liverpool",
+        "H1: Quality Roofing Services around Liverpool, Sydney",
+        "H2: WHY JIM’S ROOFING ?",
+        "H2: Our Roofing Services",
+        "H3: See our complete list of services below.",
+        "H3: Tile Repairs",
+        "H3: Skylight Installations",
+        "H3: Roof Restorations",
+        "H3: Roof Plumbing",
+        "H3: Roof Painting",
+        "H3: Roof cleaning",
+        "H3: Re-Bedding",
+        "H3: Metal Re-roofing",
+        "H3: Gutter Replacement",
+        "H3: Gutter Guard Protection",
+        "H2: want to be part of jim’s family ?"
+      ],
+      "words": 316,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "ImageObject",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://liverpoolroofrepairs.com.au/",
+      "ok": true,
+      "title": "Liverpool Roof Repairs & Restoration | Affordable, Reliable & Professional Roofers",
+      "meta": "Phone: 1300 809 287. Leading roof repair, restoration &amp; replacement solutions for commercial, residential and industrial customers in Liverpool.",
+      "h1": "Liverpool Roof Repairs & Restoration",
+      "headings": [
+        "H6: Your Local Liverpool Roofing Services",
+        "H1: Liverpool Roof Repairs & Restoration",
+        "H2: We Do Roofing Liverpool Like No One Else",
+        "H3: Professional Commercial, Residential & Industrial Roofing Solutions",
+        "H3: Superior Roofing Solutions",
+        "H3: Roof That Was Damaged In Weather?",
+        "H3: Reroofing That Will Save You Money In The Long Run",
+        "H3: Call 1300 809 287 Liverpool Roof Repairs & Restoration For Your Free Estimate!",
+        "H3: Complete Roof Restoration Repair & Replacement Services",
+        "H4: Roof Maintenance & Repair",
+        "H4: Roof Replacement",
+        "H4: Roof Restoration",
+        "H4: Residential Roofing",
+        "H4: Commercial Roofing",
+        "H4: Gutter Repair & Replacement",
+        "H4: Roof Insulation Repair & Replacement",
+        "H4: Servicing All Types Of Roofing Materials",
+        "H4: 24/7 Emergency Roofing Repairs",
+        "H4: Before & After Gallery",
+        "H3: Why Choose Our Team Of Roofers Liverpool",
+        "H3: Happy Client Reviews!",
+        "H3: Give Us A Call Today For Quality Roofing Services"
+      ],
+      "words": 1108,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Liverpool.htm",
+      "ok": true,
+      "title": "Roof Restoration & Painting Liverpool | Southwest Roofing",
+      "meta": "Tired of faded roof tiles? Roof restoration, painting, cleaning and gutters in Liverpool, with Dulux coatings and a 10-year guarantee. Free quotes.",
+      "h1": "Liverpool",
+      "headings": [
+        "H3: 1300 600 322",
+        "H3: 0407 693 575",
+        "H1: Liverpool",
+        "H2: Liverpool",
+        "H3: All Services",
+        "H3: Download Brochures",
+        "H3: Gallery"
+      ],
+      "words": 402,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.abcseamless.com.au/liverpool",
+      "ok": true,
+      "title": "Roofing and Guttering in Liverpool | ABC Seamless",
+      "meta": "Guttering and gutters in Liverpool, plus roof restoration, metal roofing and leaf protection. 50+ years of service. Free quote.",
+      "h1": "Roofing and guttering in Liverpool",
+      "headings": [
+        "H1: Roofing and guttering in Liverpool",
+        "H2: Our specialties in Liverpool",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - Liverpool"
+      ],
+      "words": 878,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://dbzcontracting.com.au/service-areas/liverpool",
+      "ok": true,
+      "title": "Roofing Liverpool | Repairs & Re-roofs | DBZ Contracting",
+      "meta": "Roofing in Liverpool, Casula, Moorebank, Prestons, Edmondson Park and Green Valley: roof repairs, re-roofs and new gutters. Call 0481 735 805.",
+      "h1": "Roofing in Liverpool",
+      "headings": [
+        "H1: Roofing in Liverpool",
+        "H2: Get a free quote",
+        "H2: Roofing in Liverpool: what to know",
+        "H3: Suburbs we cover",
+        "H2: Services in Liverpool",
+        "H3: Roofing in Liverpool",
+        "H2: Popular jobs in Liverpool",
+        "H3: Roof replacement in Liverpool",
+        "H3: Tile to Colorbond in Liverpool",
+        "H3: Colorbond & metal roofing in Liverpool",
+        "H3: Commercial & industrial roofing in Liverpool",
+        "H3: Strata roofing in Liverpool",
+        "H3: Metal pergolas & patios in Liverpool",
+        "H3: Repairs, gutters and smaller jobs",
+        "H2: Common roof issues in Liverpool",
+        "H3: Storm season",
+        "H3: Heat in the south-west",
+        "H3: Asbestos in established suburbs",
+        "H2: Roofing in Liverpool: questions",
+        "H2: Nearby areas",
+        "H2: Need help with your roof?"
+      ],
+      "words": 774,
+      "faqs": 4,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "Place",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "RoofingContractor",
+        "ImageObject",
+        "PropertyValue",
+        "PostalAddress"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a solid local roofing page with 805 words, 6 FAQs, real suburb coverage and pricing anchors (leak detection from $98, painting from $999*), so it already outpaces most Liverpool competitors on FAQs and local housing detail. It falls behind on schema (none, while DBZ Contracting carries RoofingContractor, Service and FAQPage), on visible trust proof (licence and 25 years are not shown, and the job cards are still placeholders) and on storm damage, ridge rebedding and decision-table content.",
+    "scoreNow": 58,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers 4 service groups plus a newer estates versus older homes section, but misses storm damage, ridge rebedding and repointing, and local issues such as heat and asbestos, which 2 to 4 of the 5 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The page uses 'roofing liverpool' in the title and 'Roofing in Liverpool' in the H1, but service plus Liverpool terms such as leak detection and roofers appear only in the meta, a price chip or separate sentences."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 4 for DBZ Contracting and 0 for the other 4 competitors, but most answers run under 30 words and do not lead with a full 40 to 60 word answer."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 805 words the page sits above the competitor average of about 696 words but below liverpoolroofrepairs.com.au at 1,108, and its 4 'Recent Jobs' cards are unfilled placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 10,
+        "max": 15,
+        "reason": "The page has a clean H1, 7 H2s and question-style H3s, but carries 0 tables where the Nifty rules require at least one decision table, and none of the 5 competitors has one either."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of the 5 competitors carry some, including DBZ with RoofingContractor, Service and FAQPage and ABC Seamless with LocalBusiness and Service."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, photos and written quotes, but does not state the licence or the 25 years in business, and has no completed Liverpool jobs, whereas 2 competitors show galleries."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Core service set for Liverpool",
+        "evidence": "H2: Roofing Across Liverpool with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Local housing mix",
+        "evidence": "H2: Newer Estates and Older Brick Homes (Moorebank and Casula brick homes versus Middleton Grange, Austral and West Hoxton estates)"
+      },
+      {
+        "topic": "Builder warranty guidance for new homes",
+        "evidence": "If a new home is still under builder warranty and the problem looks like a defect, speak to your builder first."
+      },
+      {
+        "topic": "Roof painting signs and process",
+        "evidence": "H2: Roof Painting for Fast Growing Suburbs (clean, repairs, sealer and two top coats; faded colour, chalky tiles, moss, ridge pointing cracking)"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "Leak detection from $98 and Roof painting from $999* (terms and conditions apply)"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Liverpool (16 suburbs from Austral to West Hoxton)"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "H2: Reviews From Local Customers, Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "6 H3 questions, for example: What does roof work typically cost in Liverpool?"
+      },
+      {
+        "topic": "Quote process",
+        "evidence": "H2: Book a Roof Inspection (we inspect, photograph what we find and send a written quote)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Real completed Liverpool jobs with photos",
+        "why": "All 4 job cards read 'Job details to add'. liverpoolroofrepairs.com.au and southwestroofing.com.au both show galleries, and local proof is required for location pages.",
+        "keywords": [
+          "roofing liverpool"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and 25 years of experience shown on the page",
+        "why": "The audience wants a licensed specialist, and Jim's Roofing and liverpoolroofrepairs.com.au both run a 'why choose us' section. The licence number is still needed from the client.",
+        "keywords": [
+          "roofing specialists",
+          "roofing contractors"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Storm damage and urgent leak repairs in Liverpool",
+        "why": "liverpoolroofrepairs.com.au (weather damage) and DBZ (storm season) both cover it, and it is a commercial fix intent. Do not claim 24/7 attendance unless the client confirms it.",
+        "keywords": [
+          "roof repairs liverpool",
+          "leak detection liverpool"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or replace decision table",
+        "why": "None of the 5 competitors has a table, so this is information gain, and the Nifty rules require one decision table on every money and location page.",
+        "keywords": [
+          "roofing liverpool"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Ridge capping rebedding and repointing",
+        "why": "Jim's Roofing lists Re-Bedding as a service, and our page only names 'Ridge pointing cracking' as a symptom.",
+        "keywords": [
+          "roof repairs liverpool"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "South west heat and tile coating wear",
+        "why": "DBZ has a 'Heat in the south-west' H3, while our page covers sun fade in a single sentence.",
+        "keywords": [
+          "roof painting liverpool"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutters, valleys and flashings on new estate homes",
+        "why": "Jim's Roofing and ABC Seamless both list gutter and leaf protection services, and our page covers gutters in only one line.",
+        "keywords": [
+          "roofing liverpool"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Asbestos roofs in established Liverpool suburbs",
+        "why": "DBZ has an 'Asbestos in established suburbs' H3, and the audience notes mention compliance-driven asbestos removal. Add this only if the client confirms the service.",
+        "keywords": [
+          "roofing liverpool"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Metal roof recoating in Liverpool",
+        "why": "Our page mentions metal roofs only in passing, while ABC Seamless and DBZ cover metal roofing. Keep the focus on recoating and repairs, since re-roofing is owned by another page.",
+        "keywords": [
+          "metal roofing liverpool"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing liverpool",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and first sentence of the intro"
+      },
+      {
+        "keyword": "roofing specialists",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new licence and experience section (as 'roofing specialists in Liverpool')"
+      },
+      {
+        "keyword": "roofing contractors",
+        "volume": 1300,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new licence and experience section, in one natural sentence"
+      },
+      {
+        "keyword": "roofers liverpool",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "intro paragraph under the H1"
+      },
+      {
+        "keyword": "roof repairs liverpool",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Roof Repairs and Leaks H3 and the new storm damage section"
+      },
+      {
+        "keyword": "leak detection liverpool",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Repairs and Leaks H3 copy and the cost FAQ"
+      },
+      {
+        "keyword": "roof painting liverpool",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Roof Painting for Fast Growing Suburbs H2 body"
+      },
+      {
+        "keyword": "roof restoration liverpool",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Roof Restoration H3 copy and the decision table"
+      },
+      {
+        "keyword": "metal roofing liverpool",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Painting H3, as a short line about recoating metal roofs"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Liverpool | Tile Roofs | Sydney Tile Roof Painting",
+      "meta": "Roofing in Liverpool for tile roofs: painting, leak detection from $98, repairs and restoration from Moorebank to Austral. Photos and a written quote first.",
+      "h1": "Roofing in Liverpool: Tile Roof Painting and Repairs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing Across Liverpool",
+        "what": "Open with an answer-first sentence that uses 'roofing liverpool' wording and 'roofers', then expand each service H3 beyond its single line. Add a short line on recoating metal roofs, and on ridge capping rebedding and repointing under Roof Repairs and Leaks."
+      },
+      {
+        "action": "add",
+        "section": "Storm Damage and Urgent Leaks in Liverpool",
+        "what": "Explain how a leak is found (leak detection from $98, photos before any work) and what is repaired after a storm. Mention insurance briefly and link to /does-home-insurance-cover-roof-damage. Make no 24/7 claim unless the client confirms it."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Liverpool Roof?",
+        "what": "Build a semantic table covering the roof's situation, the service that suits it and what is involved. Give replacement one row only, with a link to /our-services/roof-replacement. Use no invented prices, and add a 'guide only, not a quote' note."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Liverpool",
+        "what": "Replace the 4 placeholder cards with real client jobs showing suburb, problem, fix and photos. Remove any card the client cannot supply rather than leaving placeholder text live."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Roofing Specialists With 25 Years on Sydney Roofs",
+        "what": "State the licence (number to be supplied by the client) and the 25 years in business, with a natural sentence using 'roofing specialists' and 'roofing contractors'."
+      },
+      {
+        "action": "improve",
+        "section": "Newer Estates and Older Brick Homes",
+        "what": "Add a paragraph on gutters, valleys and flashings on young estate roofs, and on heat in the south west wearing through tile coatings. Mention gutter costs briefly and link to /gutter-cleaning-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Liverpool Roofing Questions",
+        "what": "Rewrite each answer to lead with a 40 to 60 word direct answer, and add a question on leak detection and storm repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Suburbs We Cover in Liverpool",
+        "what": "Add a contextual up-link to /suburbs. Mention neighbouring areas briefly in prose and link to /suburbs/roofing-fairfield, /suburbs/roofing-camden and /suburbs/roof-repairs-campbelltown, without targeting their keywords."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor and Service schema with areaServed set to Liverpool City suburbs and no street address, plus BreadcrumbList and a FAQPage that mirrors the visible FAQs word for word."
+      },
+      {
+        "action": "add",
+        "section": "Asbestos Roofs in Older Liverpool Suburbs",
+        "what": "Add this section only if the client confirms the service. Briefly explain why older homes may have asbestos roofing and how the business handles it compliantly."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does roofing work cost in Liverpool?",
+        "a": "It depends on the roof and the job. Leak detection starts from $98 and roof painting from $999*, with terms and conditions applying. For any other work we inspect first, photograph what we find and give you a written quote before anything starts, so you know the scope and price upfront."
+      },
+      {
+        "q": "How do I know if my Liverpool roof needs painting?",
+        "a": "Faded or patchy colour, chalky or rough tiles, moss on the shaded side and cracking ridge pointing are the usual signs the coating has worn through. Western Sydney sun fades roof colour quickly, and concrete tiles turn porous once their coating wears through, so an inspection confirms what the roof needs."
+      },
+      {
+        "q": "How soon can you inspect a roof in Liverpool?",
+        "a": "We book Liverpool inspections at the earliest time we have, and urgent leaks get priority, so mention it when you call 0492 000 020. On the inspection we photograph what we find and then send a written quote, so you can see the problem for yourself before deciding on any work."
+      },
+      {
+        "q": "My Liverpool home is in a new estate. Should I call you or my builder?",
+        "a": "If the home is still under builder warranty and the problem looks like a defect, speak to your builder first. Outside that, young roofs in estates such as Middleton Grange, Austral and West Hoxton usually need work on gutters, flashings and leaks around things added after handover, which we inspect and quote on."
+      },
+      {
+        "q": "Which Liverpool suburbs do you cover?",
+        "a": "We work across the Liverpool council area, including Austral, Casula, Chipping Norton, Green Valley, Hammondville, Hinchinbrook, Holsworthy, Horningsea Park, Hoxton Park, Liverpool, Middleton Grange, Moorebank, Prestons, Voyager Point, Wattle Grove and West Hoxton. Tell us your suburb when you book and we will arrange an inspection."
+      },
+      {
+        "q": "What warranty comes with roof work in Liverpool?",
+        "a": "Each job carries its own warranty terms, and they are set out in writing on the quote before we start. That way you know exactly what is covered for your roof painting, repair or restoration before agreeing to the work, along with photos of what we found and what we fixed."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "dbzcontracting.com.au",
+        "note": "DBZ carries RoofingContractor, Service and FAQPage schema, and adds a 'Common roof issues in Liverpool' section covering storm season, south west heat and asbestos."
+      },
+      {
+        "domain": "liverpoolroofrepairs.com.au",
+        "note": "At 1,108 words it is the deepest page in the set, with weather damage, a before and after gallery and a 'why choose our roofers' trust section."
+      },
+      {
+        "domain": "jimsroofing.com.au",
+        "note": "Jim's lists 10 named services including re-bedding, roof plumbing and gutter guard, plus a 'Why Jim's Roofing' section."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "ABC Seamless uses LocalBusiness and Service schema with AdministrativeArea, and details gutter, downpipe and leaf protection work."
+      },
+      {
+        "domain": "southwestroofing.com.au",
+        "note": "Southwest Roofing links to a gallery and downloadable brochures, giving visual proof of past work that our page currently lacks."
+      }
+    ]
+  },
+  "aiUsd": 0.2105,
+  "reportAt": "2026-12-28T05:47:40.618Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
