@@ -1,0 +1,1802 @@
+{
+  "pageId": "pg-74",
+  "path": "/our-services/roof-moss-treatment",
+  "keyword": "roof moss treatment sydney",
+  "createdAt": "2026-12-28T06:07:56.647Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594922",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+      "position": 1
+    },
+    {
+      "url": "https://www.ultimateexteriorclean.com.au/articles?post=roof-moss-removal-sydney",
+      "domain": "ultimateexteriorclean.com.au",
+      "title": "Roof Moss Removal Sydney for a Healthier Roof",
+      "position": 2
+    },
+    {
+      "url": "https://www.roofandpowerco.com.au/services/roof-cleaning",
+      "domain": "roofandpowerco.com.au",
+      "title": "Roof Cleaning Sydney | Roof Washing & Moss Removal",
+      "position": 3
+    },
+    {
+      "url": "https://www.spotlesspressurekleen.com.au/roof-cleaning-sydney",
+      "domain": "spotlesspressurekleen.com.au",
+      "title": "Roof Cleaning Sydney | Soft Wash & Moss Removal",
+      "position": 4
+    },
+    {
+      "url": "https://mossrooftreatment.com.au/service-areas/ringwood-north",
+      "domain": "mossrooftreatment.com.au",
+      "title": "Ringwood North Moss Roof Cleaning Service",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cleaning roof",
+      "volume": 1600,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop cleaning",
+      "volume": 1600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners near me",
+      "volume": 1000,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning near me",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaner",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaners",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clean tile roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tile roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tiled roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean service",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning service",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning services",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile washing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles cleaning",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing service",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop cleaning services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaning",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss removal from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss removal from roofs",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss roof treatment",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss treatment for roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure clean roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure roof cleaner",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss removal",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss remover",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure clean",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof treatment for moss",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to wash roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning prices",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning pricing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical roof cleaning",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof cleaner",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof wash",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning chemical",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning chemicals",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical cleaning roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high pressure cleaning roofs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high pressure roof cleaner",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high pressure roof cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss cleaner for roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss cleaner for roofs",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss cleaning roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss killer for roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss killer for roofs",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss killer roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss roof cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning and moss removal",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning moss",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof moss cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing roof cost",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning australia",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0371,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594922",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:11:45.668Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.ultimateexteriorclean.com.au/articles?post=roof-moss-removal-sydney",
+        "domain": "ultimateexteriorclean.com.au",
+        "title": "Roof Moss Removal Sydney for a Healthier Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.roofandpowerco.com.au/services/roof-cleaning",
+        "domain": "roofandpowerco.com.au",
+        "title": "Roof Cleaning Sydney | Roof Washing & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.spotlesspressurekleen.com.au/roof-cleaning-sydney",
+        "domain": "spotlesspressurekleen.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://mossrooftreatment.com.au/service-areas/ringwood-north",
+        "domain": "mossrooftreatment.com.au",
+        "title": "Ringwood North Moss Roof Cleaning Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-cleaning/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Cleaning Sydney | Roof Washing & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.facebook.com/tapptau/videos/the-difference-a-proper-treatment-makes/1407551487998389/",
+        "domain": "facebook.com",
+        "title": "5 Years of Mould Removed in 5 Minutes on Metal Roof in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://omegaroofing.com.au/roofing-services/roof-cleaning-sydney/",
+        "domain": "omegaroofing.com.au",
+        "title": "Roof Cleaning Sydney & Macarthur - Omega Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://30seconds.com.au/product/roof-treatment/",
+        "domain": "30seconds.com.au",
+        "title": "Roof Treatment | 30 SECONDS Australia | We know cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+        "domain": "bunnings.com.au",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://norwestenviroclean.com.au/roof-soft-washing/",
+        "domain": "norwestenviroclean.com.au",
+        "title": "Roof Soft Washing Sydney | Lichen, Moss, Algae",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.greenfrogroofing.com.au/roof-cleaning/",
+        "domain": "greenfrogroofing.com.au",
+        "title": "The alternative to Roof Cleaning Sydney - Remove Moss",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://h2ocleaning.com.au/roof-washing",
+        "domain": "h2ocleaning.com.au",
+        "title": "Roof Cleaning Northern Beaches & North Shore | H2O",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://bigdealexteriorcleaning.com.au/services/roof-cleaning",
+        "domain": "bigdealexteriorcleaning.com.au",
+        "title": "Tile & Colorbond Roof Wash | Big Deal",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://hookysroofing.sydney/roof-moss-removal-sydney/",
+        "domain": "hookysroofing.sydney",
+        "title": "Should You Remove Moss and Lichen from Your Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://cleannation.com.au/roof-cleaning-services-in-sydney/",
+        "domain": "cleannation.com.au",
+        "title": "Roof Cleaning Services in Sydney | Tackle Moss & Algae",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://sterlingroofsolutions.com.au/roof-cleaning-sydney/",
+        "domain": "sterlingroofsolutions.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://empireroofing.com.au/services/roof-cleaning-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Cleaning Sydney | Moss, Algae and Dirt Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://duravex.com.au/roof-cleaning-sydney-a-step-by-step-guide-for-roof-cleaning/",
+        "domain": "duravex.com.au",
+        "title": "Roof Cleaning Sydney - A Step-by-Step Guide For Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://alcoroofing.com.au/services/roof-cleaning/",
+        "domain": "alcoroofing.com.au",
+        "title": "High Pressure Roof Cleaning in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.ultimateexteriorclean.com.au/services/roof-moss-removal",
+        "domain": "ultimateexteriorclean.com.au",
+        "title": "Roof Moss & Lichen Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofranger.com.au/roof-cleaning/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://thejetco.com.au/roof-cleaning-sydney/",
+        "domain": "thejetco.com.au",
+        "title": "Biocide Roof Cleaning Sydney | 200+ 5 Star Reviews",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://prestigeroofingsolutions.com.au/roof-wash/",
+        "domain": "prestigeroofingsolutions.com.au",
+        "title": "Roof Wash Sydney | Moss & Grime Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://masterpressurewashing.com.au/roof-cleaning",
+        "domain": "masterpressurewashing.com.au",
+        "title": "Roof Cleaning Sydney | Master Pressure Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.youtube.com/watch?v=PzJTpwMihM4",
+        "domain": "youtube.com",
+        "title": "How To Clean Roof Tiles - DIY At Bunnings",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://www.avello.com.au/faq/roof-moss-treatment-sydney-brisbane",
+        "domain": "avello.com.au",
+        "title": "Do you provide roof moss treatment in Sydney and Brisbane?",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://sydneyroofrepair.net.au/roof-cleaning/",
+        "domain": "sydneyroofrepair.net.au",
+        "title": "Roof Cleaning Sydney | Pressure Clean & Treat",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.kleenit.com.au/service/moss-removal/",
+        "domain": "kleenit.com.au",
+        "title": "Moss Removal Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.sydneyroofpainting.com.au/services/roof-cleaning",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Roof Cleaning Sydney | Cleaning and Painting Prep",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.ozroof.com.au/index.php/roof-cleaning-sydney.html",
+        "domain": "ozroof.com.au",
+        "title": "Roof Tile Cleaning | OZROOF Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://pristinesydney.com/roof-cleaning-sydney",
+        "domain": "pristinesydney.com",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal | Pristine",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://awesomeguttercleaners.com.au/roof-cleaning-sydney/",
+        "domain": "awesomeguttercleaners.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://dbzcontracting.com.au/services/roof-cleaning",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://aabacusroofing.com.au/roof-cleaning-ryde/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Cleaning Ryde, NSW | High-Pressure Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://theprestigestandard.com.au/roof-cleaning-sydney/",
+        "domain": "theprestigestandard.com.au",
+        "title": "Roof Cleaning Sydney | Moss and Lichen Removal, No Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.facebook.com/hi2loexteriorcleaningmelbourne/videos/spray-and-leave-roof-treatment-safe-and-gentle-on-all-roof-surfaces-attacks-the/1796067071598172/",
+        "domain": "facebook.com",
+        "title": "Spray and Leave Roof Treatment for Mould, Lichen, Moss ...",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://thegutterguys.com.au/services/roof-cleaning/",
+        "domain": "thegutterguys.com.au",
+        "title": "Roof Cleaning | The Gutter Guys Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://roofnclean.com.au/services/moss-treatement-and-removal/",
+        "domain": "roofnclean.com.au",
+        "title": "Moss Treatement and Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.washrite.com.au/roof-wash",
+        "domain": "washrite.com.au",
+        "title": "Local Roof Washing Service | Moss & Mould Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://tqnconstruct.com/services/roof-cleaning/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Cleaning Near You — Expert in Moss and Lichen ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.elevateexteriorsolutions.com.au/roof-cleaning/",
+        "domain": "elevateexteriorsolutions.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.jetwetclean.com/services/roof-cleaning",
+        "domain": "jetwetclean.com",
+        "title": "Roof Cleaning Sydney | Roof Soft Washing & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://actionroofing.com.au/roof-cleaning/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Cleaning Services Sydney | Tile & Colorbond Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://rrsc.com.au/roof-washing/",
+        "domain": "rrsc.com.au",
+        "title": "Roof Washing – RRSC",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.ultimateexteriorclean.com.au/services/roof-cleaning",
+        "domain": "ultimateexteriorclean.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.ableroofrestoration.com.au/services/roof-cleaning/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Cleaning Sydney Roof Repair | Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.supersolutionsaustralia.com.au/services/roof-pressure-washing/",
+        "domain": "supersolutionsaustralia.com.au",
+        "title": "Roof Pressure Washing Sydney | Professional Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://westlinkservices.com.au/services/pressure-cleaning/roof/",
+        "domain": "westlinkservices.com.au",
+        "title": "Roof Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.sydneyroofers.net.au/service/wet-%26-forget-roof-treatment-",
+        "domain": "sydneyroofers.net.au",
+        "title": "Wet & Forget Roof Treatment",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://dript.com.au/roof-cleaning/",
+        "domain": "dript.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.rapidroofservices.com.au/roof-cleaning-sydney",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Cleaning Sydney | Roof Cleaners In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.youtube.com/watch?v=qn35POy7yP4",
+        "domain": "youtube.com",
+        "title": "Roof Soft Washing 101 - Removing Moss From Shingles Safely",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://firstchoicesol.com.au/roof-cleaning",
+        "domain": "firstchoicesol.com.au",
+        "title": "professional roof cleaning in sydney nsw",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://mossrooftreatment.com.au/service-areas/modewarre",
+        "domain": "mossrooftreatment.com.au",
+        "title": "Modewarre Moss Roof Cleaning Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://monkeysroofing.com.au/services/pressure-cleaning/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Pressure Cleaning Sydney: Roof, Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://powerwashing.com.au/roof-cleaning-sydney/",
+        "domain": "powerwashing.com.au",
+        "title": "Roof Cleaning Sydney NSW | Moss & Algae Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.elevate-exteriors.com.au/roof-cleaning-sydney",
+        "domain": "elevate-exteriors.com.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://roofingcorp.net.au/roof-cleaning/north-shore",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://pressurecleaninghillsdistrict.com.au/roof-cleaning/",
+        "domain": "pressurecleaninghillsdistrict.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://icareroofing.com.au/services/roof-cleaning-sydney",
+        "domain": "icareroofing.com.au",
+        "title": "Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.instagram.com/reel/DhR-syYMwut/",
+        "domain": "instagram.com",
+        "title": "Bringing roofs back to life! A fresh roof clean makes all the ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://aabacusroofing.com.au/roof-cleaning-sydney/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://leafscreenerinstallations.com.au/products-services/roof-cleaning.html",
+        "domain": "leafscreenerinstallations.com.au",
+        "title": "Roof Pressure Cleaning Sydney - Leafscreener Installations",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://sydneyroofingandgutters.com.au/roof-cleaning-services/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roof Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/shorts/_C8l_s4Psho",
+        "domain": "youtube.com",
+        "title": "Professional Roof Cleaning & Moss Removal Services in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://duravex.com.au/roof-cleaning-sydney-a-step-by-step-guide-for-professional-roof-pressure-cleaning-process/",
+        "domain": "duravex.com.au",
+        "title": "Roof Cleaning near me: The Key to Maintaining a Beautiful ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.facebook.com/tapptau/videos/that-moss-growing-on-your-home-its-causing-more-damage-than-you-think-get-it-cle/1610030736768200/",
+        "domain": "facebook.com",
+        "title": "Moss Removal on Sandstone: Tappt Exterior Cleaning in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://www.mrroofer.com.au/north-sydney-roof-cleaning/",
+        "domain": "mrroofer.com.au",
+        "title": "North Sydney Roof Cleaning - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-moss-treatment/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Moss and Lichen Treatment in Sydney",
+        "kind": "own"
+      },
+      {
+        "position": 74,
+        "url": "https://mossrooftreatment.com.au/service-areas/mannerim",
+        "domain": "mossrooftreatment.com.au",
+        "title": "Mannerim Moss Roof Cleaning Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.mrwaterblaster.com.au/residential-services/roof-cleaning",
+        "domain": "mrwaterblaster.com.au",
+        "title": "Roof Cleaning Sydney | Mr Waterblaster",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://tileandmetalroofing.com.au/terracotta-roof-cleaning/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Terracotta Roof Cleaning Sydney | Moss & Lichen Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://groupofroofers.com.au/roof-cleaning/",
+        "domain": "groupofroofers.com.au",
+        "title": "Roof Cleaning | Remove Dirt, Moss and Debris",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofingexpertsaustralia.com.au/services/roof-restoration/roof-moss-removal",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Moss Removal Sydney | Clear Moss Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://ghroofpainting.com.au/roof-restoration-sydney-gh-roof-painting/",
+        "domain": "ghroofpainting.com.au",
+        "title": "Roof Restoration Sydney | GH Roof Painting – Washing, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://innovateroofing.com.au/services/roof-cleaning-sydney",
+        "domain": "innovateroofing.com.au",
+        "title": "Roof Cleaning Sydney | Professional Moss & Algae ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneypressurecleaningexperts.com.au/roof-cleaning/",
+        "domain": "sydneypressurecleaningexperts.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://southsydneyroofing.com.au/terracotta-roof-cleaning/",
+        "domain": "southsydneyroofing.com.au",
+        "title": "Terracotta Roof Cleaning South Sydney | Remove Moss & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://grrbuild.com.au/roofing/roof-cleaning",
+        "domain": "grrbuild.com.au",
+        "title": "roof-cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=ZsExsAhQjOY",
+        "domain": "youtube.com",
+        "title": "Roof Moss Remover That Cleans & Waterproofs - Spray and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://sydneyhousewashing.com.au/roof-treatment",
+        "domain": "sydneyhousewashing.com.au",
+        "title": "Sydney Roof Treatment | Kill Moss and Lichen at the Root",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://360exteriorwash.com.au/roof-cleaning",
+        "domain": "360exteriorwash.com.au",
+        "title": "Roof Cleaning Sydney | 360 Exterior Wash",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://arsroofingservices.com.au/services/roof-cleaning",
+        "domain": "arsroofingservices.com.au",
+        "title": "Roof Cleaning Sydney | Moss and Debris Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://roofingguyssydney.com.au/residential/roof-cleaning-sydney/",
+        "domain": "roofingguyssydney.com.au",
+        "title": "Roof Cleaning Western Sydney | Tile and Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.amsroofcare.com.au/high-pressure-roof-cleaning-sydney/",
+        "domain": "amsroofcare.com.au",
+        "title": "High Pressure Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://localpressurecleaningsydney.com.au/services/roof-cleaning",
+        "domain": "localpressurecleaningsydney.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Treatment, Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://rezroofing.com.au/roofing-services/roof-cleaning",
+        "domain": "rezroofing.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=S-GmBPdJjWk",
+        "domain": "youtube.com",
+        "title": "Colorbond Moss Treatment & Soft Washing",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://pressurewashingnearme.au/services/roof-cleaning-sydney/",
+        "domain": "pressurewashingnearme.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Roof Soft Wash",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.facebook.com/thedirthunter.com.au/videos/colorbond-roof-cleaning/490309416434280/",
+        "domain": "facebook.com",
+        "title": "Would you like to restore your Colorbond Roof ? Our ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://mossrooftreatment.com.au/service-areas/beeac",
+        "domain": "mossrooftreatment.com.au",
+        "title": "Beeac Moss Roof Cleaning Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://bestsydneycleaner.com/residential/roof-cleaning/",
+        "domain": "bestsydneycleaner.com",
+        "title": "Roof Cleaning Sydney | Moss, Lichen & Black Stains Removed",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.mrroofer.com.au/oran-park-roof-cleaning/",
+        "domain": "mrroofer.com.au",
+        "title": "Oran Park Roof Cleaning - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-restoration/roof-cleaning/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Cleaning Sydney | Remove Moss, Grime & Growth",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=b2YC7ZAQqxM",
+        "domain": "youtube.com",
+        "title": "Remove Moss From Roof | DIY | 2 Methods",
+        "kind": "directory"
+      },
+      {
+        "position": 100,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-cleaning/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Tile and Metal Roofs Cleaned Safely",
+        "kind": "own"
+      },
+      {
+        "position": 101,
+        "url": "https://sydneyhousewashing.com.au/roof-cleaning",
+        "domain": "sydneyhousewashing.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash Moss & Mould Removal",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 73
+  },
+  "chosen": [
+    "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+    "https://www.ultimateexteriorclean.com.au/articles?post=roof-moss-removal-sydney",
+    "https://www.roofandpowerco.com.au/services/roof-cleaning",
+    "https://www.spotlesspressurekleen.com.au/roof-cleaning-sydney",
+    "https://mossrooftreatment.com.au/service-areas/ringwood-north"
+  ],
+  "chosenAt": "2026-12-28T06:11:46.088Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/roof-moss-treatment",
+    "ok": true,
+    "title": "Roof Moss Treatment Sydney | Moss and Lichen Removal",
+    "meta": "Roof moss and lichen treatment across Sydney for concrete and terracotta tiles and Colorbond. We remove growth, treat the roof and check for damage. Call us.",
+    "h1": "Roof Moss and Lichen Treatment in Sydney",
+    "headings": [
+      "H1: Roof Moss and Lichen Treatment in Sydney",
+      "H2: Why Moss and Lichen Damage Tile Roofs",
+      "H2: How We Treat Moss, Lichen and Algae",
+      "H3: Concrete Tiles",
+      "H3: Terracotta Tiles",
+      "H3: Colorbond and Metal",
+      "H2: Treatment Only or Clean and Treat",
+      "H2: How Long a Treatment Lasts",
+      "H2: When Moss Means the Roof Needs Restoring",
+      "H2: Book a Moss Treatment",
+      "H3: Does moss damage a tile roof?",
+      "H3: Will the moss come back after treatment?",
+      "H3: Is moss treatment safe for my garden and water tank?",
+      "H3: Do I need a clean as well as a treatment?",
+      "H3: Can moss treatment be done on a Colorbond roof?"
+    ],
+    "words": 608,
+    "faqs": 5,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+      "ok": true,
+      "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal | RoofingCorp",
+      "meta": "Roof cleaning in Sydney, usually $400 to $1,500. Controlled pressure cleaning or Spray &amp; Wait for moss, lichen and algae, gutters cleared. Written quote first.",
+      "h1": "Roof Cleaning Sydney",
+      "headings": [
+        "H1: Roof Cleaning Sydney",
+        "H3: Usually $400 to $1,500 a roof.",
+        "H2: What’s that on your roof?",
+        "H3: Green moss",
+        "H3: Grey or orange crusty spots",
+        "H3: Black streaks",
+        "H3: Faded colour",
+        "H2: What a clean does, and what it can’t",
+        "H3: Cleaned only",
+        "H3: Cleaned, then painted",
+        "H2: Choose the right cleaning method for the roof",
+        "H3: Usually a controlled pressure clean.",
+        "H3: A pressure clean, or Spray & Wait for older terracotta.",
+        "H3: A controlled pressure clean for sound metal.",
+        "H3: Never pressure cleaned.",
+        "H2: Spray & Wait, our own roof treatment",
+        "H2: What roof cleaning costs in Sydney",
+        "H3: With every roof clean",
+        "H2: What customers say about RoofingCorp",
+        "H2: Roof cleaning questions",
+        "H3: Worth a read first",
+        "H2: Roof cleaning across five parts of Sydney",
+        "H3: Based in Ermington",
+        "H2: Get a roof cleaning quote",
+        "H3: Get a free quote"
+      ],
+      "words": 1968,
+      "faqs": 13,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.ultimateexteriorclean.com.au/articles?post=roof-moss-removal-sydney",
+      "ok": true,
+      "title": "Exterior Cleaning Articles & Tips for Sydney Homes",
+      "meta": "Practical exterior cleaning advice for Sydney homeowners: how often to clear gutters, why roofs grow moss here and what a professional clean involves.",
+      "h1": "Articles",
+      "headings": [
+        "H1: Articles",
+        "H4: Ultimate Exterior Clean"
+      ],
+      "words": 2172,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.roofandpowerco.com.au/services/roof-cleaning",
+      "ok": true,
+      "title": "Roof Cleaning Sydney | Roof Washing & Moss Removal",
+      "meta": "Roof washing in Sydney: moss, lichen and grime removed, gutters cleaned, photos of the result. Clear written quote first. Call 0484 937 709.",
+      "h1": "Roof Cleaning Sydney",
+      "headings": [
+        "H1: Roof Cleaning Sydney",
+        "H2: A cleaner, clearer roof.",
+        "H2: Signs you may need this",
+        "H2: What we check",
+        "H2: What the service includes",
+        "H2: What affects the cost of roof cleaning?",
+        "H2: Our process",
+        "H3: Tell us about the job",
+        "H3: We inspect and quote",
+        "H3: We complete the work",
+        "H3: You see the result",
+        "H2: Roof Cleaning questions",
+        "H2: Request a free quote",
+        "H2: Roof Cleaning across Greater Sydney",
+        "H2: Related services",
+        "H2: Need something sorted above your home?"
+      ],
+      "words": 1148,
+      "faqs": 7,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PropertyValue",
+        "City",
+        "State",
+        "Place",
+        "OpeningHoursSpecification",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "FAQPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.spotlesspressurekleen.com.au/roof-cleaning-sydney",
+      "ok": true,
+      "title": "Roof Cleaning Sydney | Soft Wash & Moss Removal",
+      "meta": "Professional roof cleaning across Sydney. Soft wash removes moss, algae and lichen without damaging tiles. Beverly Hills based, fully insured. Free quotes.",
+      "h1": "Roof Cleaning Sydney",
+      "headings": [
+        "H1: Roof Cleaning Sydney",
+        "H2: Roof Cleaning",
+        "H2: Roof cleaning questions ' + roofItems.map(function(item) {\\n return ' ' + item[0] + ' ' + item[1] + ' ';\\n }).join('",
+        "H3: ' + item[0] + '",
+        "H2: Pressure cleaning near you"
+      ],
+      "words": 168,
+      "faqs": 1,
+      "schemaTypes": [
+        "HomeAndConstructionBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "City",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://mossrooftreatment.com.au/service-areas/ringwood-north",
+      "ok": true,
+      "title": "Ringwood North Moss Roof Treatment | Moss Roof Treatment",
+      "meta": "Professional moss &amp; lichen treatment, soft-wash roof cleaning and gutter care across greater Melbourne. Restore and protect your roof with Moss Roof Treatment.",
+      "h1": "",
+      "headings": [
+        "H3: Roof Washing for Moss Removal in Ringwood North.",
+        "H2: Get A Free Quote",
+        "H3: Colorbond Roof Cleaning",
+        "H3: Terracotta Roof Cleaning",
+        "H3: Laserlite Roof Cleaning"
+      ],
+      "words": 596,
+      "faqs": 0,
+      "schemaTypes": [
+        "HomeAndConstructionBusiness"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a focused, well-organised moss treatment money page with roof-type methods, a treatment-versus-clean choice and 5 FAQs, but at 608 words it is thinner than the main ranking pages (1,148 to 2,172 words), carries no schema and no table, and never uses its core phrases such as \"roof moss removal\" or \"moss treatment for roof\" in the copy. Competitors win by explaining what each growth type is, setting out cost factors, showing service areas and reviews, and answering 7 to 13 questions.",
+    "scoreNow": 46,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers why moss damages tiles, method by roof type, treatment versus clean, how long it lasts and restoration signs, but it misses growth identification, cost factors, process steps and areas served, which 2 to 3 of the 5 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "\"Moss treatment\" and \"Sydney\" appear, but none of the 260-volume moss phrases (roof moss removal, moss roof treatment, moss treatment for roof, roof treatment for moss) appear verbatim in the body."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 5 short FAQs against 13 on roofingcorp.net.au and 7 on roofandpowerco.com.au, and each answer runs under 30 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 608 words the page is under a third of roofingcorp.net.au (1,968) and ultimateexteriorclean.com.au (2,172), and about half of roofandpowerco.com.au (1,148)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has a clean H2/H3 tree and a treatment versus clean side-by-side block, but no semantic table, and competitors use 8 to 12 H2 sections compared with 6 here."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema is detected, while 4 of 5 competitors carry RoofingContractor or HomeAndConstructionBusiness, Service and, on 2 of them, FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and promises photos, but shows no licence, no 25 years of experience and no review section, which roofingcorp.net.au includes along with credentials."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Why moss and lichen damage tile roofs",
+        "evidence": "H2: Why Moss and Lichen Damage Tile Roofs"
+      },
+      {
+        "topic": "Treatment method for concrete tiles",
+        "evidence": "H3: Concrete Tiles, treated, left to work, then washed off"
+      },
+      {
+        "topic": "Low pressure treatment for terracotta",
+        "evidence": "H3: Terracotta Tiles, rinsed at low pressure to protect the fired surface"
+      },
+      {
+        "topic": "Moss treatment on Colorbond and metal",
+        "evidence": "H3: Colorbond and Metal"
+      },
+      {
+        "topic": "Treatment only versus clean and treat",
+        "evidence": "H2: Treatment Only or Clean and Treat"
+      },
+      {
+        "topic": "How long a treatment lasts",
+        "evidence": "H2: How Long a Treatment Lasts"
+      },
+      {
+        "topic": "Signs the roof needs restoring under the moss",
+        "evidence": "H2: When Moss Means the Roof Needs Restoring"
+      },
+      {
+        "topic": "Garden and rainwater tank safety",
+        "evidence": "FAQ: Is moss treatment safe for my garden and water tank?"
+      },
+      {
+        "topic": "Photo reporting and Google reviews",
+        "evidence": "Photos of what we find; 5.0 See our 17 Google reviews"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Moss removal wording in headings and copy",
+        "why": "Four 260-volume moss phrases are absent from the body, and all 5 competitors use moss removal wording in their title or headings",
+        "keywords": [
+          "roof moss removal",
+          "moss removal from roof",
+          "moss roof treatment",
+          "moss treatment for roof",
+          "roof treatment for moss"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Identify the growth: moss, lichen, algae and black streaks",
+        "why": "roofingcorp.net.au builds a full section (green moss, crusty spots, black streaks) and it helps buyers recognise their problem",
+        "keywords": [
+          "roof moss"
+        ],
+        "volume": 110,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "What affects the cost of a moss treatment",
+        "why": "2 of 5 competitors cover cost, and cost searches carry demand; detailed pricing belongs to /roof-cleaning-cost-sydney, so this section should cover moss-specific factors only",
+        "keywords": [
+          "roof moss remover"
+        ],
+        "volume": 260,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Treatment products and moss killer safety",
+        "why": "Moss killer and moss cleaner searches show buyers want to know what goes on the roof, and roofingcorp.net.au explains its own treatment",
+        "keywords": [
+          "moss killer for roof",
+          "moss cleaner for roof"
+        ],
+        "volume": 70,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Step by step process from quote to photos",
+        "why": "roofandpowerco.com.au sets out a 4-step process under H3s, and the page only hints at the steps",
+        "keywords": [
+          "roof moss cleaning",
+          "moss roof cleaning"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Signs your roof needs a moss treatment",
+        "why": "roofandpowerco.com.au has a signs section, and buyers decide on symptoms",
+        "keywords": [
+          "moss cleaning roof"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Areas of Sydney served",
+        "why": "3 of 5 competitors show Sydney coverage areas, and the page names no area beyond Sydney",
+        "keywords": [
+          "roof moss treatment sydney"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Licence and experience proof",
+        "why": "roofingcorp.net.au shows credentials in content and schema, and the client holds a licence and has 25 years in business",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roofs that must not be pressure washed",
+        "why": "roofingcorp.net.au has a 'Never pressure cleaned' section, and asbestos roofs should be mentioned briefly with a link to the asbestos page",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Customer reviews section",
+        "why": "roofingcorp.net.au has a full reviews H2, while the page shows only the rating badge",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof moss treatment sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "moss roof treatment",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: How We Treat Moss, Lichen and Algae intro"
+      },
+      {
+        "keyword": "moss treatment for roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ on what a treatment involves"
+      },
+      {
+        "keyword": "roof treatment for moss",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: How Long a Treatment Lasts"
+      },
+      {
+        "keyword": "roof moss removal",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Treatment Only or Clean and Treat"
+      },
+      {
+        "keyword": "moss removal from roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening paragraph"
+      },
+      {
+        "keyword": "roof moss remover",
+        "volume": 260,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new section on treatment products"
+      },
+      {
+        "keyword": "roof moss",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new section on identifying the growth"
+      },
+      {
+        "keyword": "moss killer for roof",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new section on treatment products"
+      },
+      {
+        "keyword": "moss cleaner for roof",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new section on treatment products"
+      },
+      {
+        "keyword": "roof moss cleaning",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new process section"
+      },
+      {
+        "keyword": "moss roof cleaning",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Moss Treatment Sydney | Sydney Tile Roof Painting",
+      "meta": "Roof moss treatment in Sydney for concrete, terracotta and Colorbond roofs. We kill moss and lichen, wash it off at safe pressure and send photos. Free quote.",
+      "h1": "Roof Moss Treatment in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Moss and Lichen Treatment in Sydney (opening)",
+        "what": "Open with a one-sentence definition of a roof moss treatment, then state answer-first that it covers moss removal from roof tiles and Colorbond across Sydney. Mention the licence and the business's 25 years in roof work once the client confirms the wording."
+      },
+      {
+        "action": "add",
+        "section": "Moss, Lichen, Algae or Black Streaks? What Is on Your Roof",
+        "what": "Describe roof moss, crusty lichen and dark algae streaks and what each means for the tiles. Mention lichen briefly and link to /what-causes-lichen-to-grow-on-your-roof rather than repeating that guide."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Roof Needs a Moss Treatment",
+        "what": "List the visible symptoms already noted on the page: growth in valleys and gutters, coating lifting, rough tiles and water stains inside, each tied to the right next step."
+      },
+      {
+        "action": "improve",
+        "section": "Treatment Only or Clean and Treat",
+        "what": "Rebuild the VS block as a semantic table under a question heading (growth level, what happens, when it is gone, best for), using roof moss removal wording. Mention that a full clean is handled by our service and link to /our-services/roof-cleaning."
+      },
+      {
+        "action": "add",
+        "section": "Which Treatment Suits Your Roof Type",
+        "what": "Add a table of concrete, terracotta and Colorbond against pressure used and approach, using only the facts on the page. Note that asbestos roofs are not pressure washed and link briefly to /our-services/asbestos-roof-removal."
+      },
+      {
+        "action": "add",
+        "section": "What Goes on the Roof: Moss Killer and Tank Safety",
+        "what": "Explain what a roof moss remover does, the protection of gardens and the rule to disconnect rainwater tanks until the roof rinses clean. Name products only once the client confirms them."
+      },
+      {
+        "action": "add",
+        "section": "What Affects the Price of a Moss Treatment",
+        "what": "Cover moss-specific factors such as growth level, roof type, pitch, access and whether a clean is added, with no invented figures. Link to /roof-cleaning-cost-sydney for full pricing."
+      },
+      {
+        "action": "add",
+        "section": "Our Moss Treatment Process",
+        "what": "Set out the steps already promised (tell us your suburb, inspect, treat, wash where needed, send photos) as a numbered list."
+      },
+      {
+        "action": "improve",
+        "section": "How Long a Treatment Lasts",
+        "what": "Lead with a 40 to 60 word answer and keep the prevention line brief, linking once to /how-can-you-prevent-algae-growth-on-your-roof."
+      },
+      {
+        "action": "add",
+        "section": "Moss Treatment Across Sydney",
+        "what": "Name the Sydney areas the client confirms it serves, and add a reviews block drawn only from the connected Google Business Profile. Add Service, RoofingContractor, BreadcrumbList and FAQPage schema that mirrors the visible FAQs."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does moss damage a tile roof?",
+        "a": "Yes. Moss and lichen act like a sponge, holding water against the tiles and rooting into tiny pores so the surface slowly roughens. On painted roofs they lift the coating, and in valleys and gutters they block the path water needs to drain, which can lead to stains inside below heavy growth."
+      },
+      {
+        "q": "Will the moss come back after a roof moss treatment?",
+        "a": "Shaded, damp roofs will always grow something eventually. A treatment slows regrowth, and a sunny, sealed roof stays clean much longer than a shaded, porous one. Trimming branches, keeping gutters clear and sealing porous tiles all stretch the time between treatments, so the roof needs attention less often."
+      },
+      {
+        "q": "Is moss treatment safe for my garden and water tank?",
+        "a": "We protect your garden while we work, and we ask you to disconnect any rainwater tanks before the treatment. The tanks stay disconnected until the roof has rinsed clean, so treated runoff does not reach your water supply. We explain the steps when we book the job so you know what to expect."
+      },
+      {
+        "q": "Do I need roof moss removal as well as a treatment?",
+        "a": "Not always. Light growth can be treated and left to die back and wash off with rain over time, which costs less and causes less disruption. Heavy growth is treated and then washed off on the day, which leaves the roof ready for repairs or painting if a recoat is planned."
+      },
+      {
+        "q": "Can moss treatment be done on a Colorbond roof?",
+        "a": "Yes. On Colorbond and other metal roofs we use products suited to painted steel and rinse at low pressure to protect the factory finish. Terracotta is also rinsed at low pressure to protect the fired surface, while sound concrete tiles can take a stronger wash."
+      },
+      {
+        "q": "What if you find damage under the moss?",
+        "a": "Heavy, long-standing growth often hides tiles that have lost their surface and ridges with cracking pointing. If we find this under the moss, we photograph it and explain your options, which may include a roof restoration. You see the photos before deciding on anything beyond the treatment."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "It identifies each type of roof growth, explains its own spray-and-wait treatment, shows a price range, reviews, 13 FAQs and five Sydney regions, and backs this with rich RoofingContractor and credential schema."
+      },
+      {
+        "domain": "ultimateexteriorclean.com.au",
+        "note": "It ranks with a 2,172-word article dedicated to roof moss removal in Sydney, which gives far more informational depth than our 608 words."
+      },
+      {
+        "domain": "roofandpowerco.com.au",
+        "note": "It covers signs you need the service, what is checked, cost factors and a 4-step process, and pairs 7 FAQs with matching FAQPage and BreadcrumbList schema."
+      },
+      {
+        "domain": "spotlesspressurekleen.com.au",
+        "note": "Despite thin copy it carries Service, OfferCatalog and FAQPage schema and targets soft wash and moss removal in the title."
+      },
+      {
+        "domain": "mossrooftreatment.com.au",
+        "note": "It uses an exact-match moss roof treatment domain and splits the service out by roof type, including Colorbond, terracotta and Laserlite."
+      }
+    ]
+  },
+  "aiUsd": 0.1849,
+  "reportAt": "2026-12-28T06:12:48.932Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
