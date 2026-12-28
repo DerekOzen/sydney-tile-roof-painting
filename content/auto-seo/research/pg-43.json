@@ -1,0 +1,1881 @@
+{
+  "pageId": "pg-43",
+  "path": "/what-causes-lichen-to-grow-on-your-roof",
+  "keyword": "lichen on your roof",
+  "createdAt": "2026-12-28T05:08:14.408Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594820",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.marley.co.uk/blog/how-do-i-remove-moss-or-lichen-from-my-roof",
+      "domain": "marley.co.uk",
+      "title": "How do I remove moss or lichen from my roof? | Marley",
+      "position": 2
+    },
+    {
+      "url": "https://www.wetandforget.com.au/blogs/tips-tricks-and-general-tidbits/roof-cleaning-information",
+      "domain": "wetandforget.com.au",
+      "title": "Roof Cleaning Information",
+      "position": 3
+    },
+    {
+      "url": "https://roofseal.com.au/why-moss-lichen-and-algae-are-more-than-just-cosmetic-problems/",
+      "domain": "roofseal.com.au",
+      "title": "Why Moss and Lichen are Problematic",
+      "position": 4
+    },
+    {
+      "url": "https://www.guttervac.com.au/southern-tasmania/lichen-on-roofs-in-tasmania-how-it-grows-and-why-proper-treatment-takes-time/",
+      "domain": "guttervac.com.au",
+      "title": "Lichen Removal Tasmania: Understanding the Damage",
+      "position": 5
+    },
+    {
+      "url": "https://www.bio-shield.com.au/pages/how-to-clean-and-remove-lichen",
+      "domain": "bio-shield.com.au",
+      "title": "How to Clean and Remove Lichen",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "clean tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning a tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tiled roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaner",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen on roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof lichen",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal on roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove lichen from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove moss on roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removing lichen from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "30 second roof treatment",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "30 seconds roof treatment",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof lichen removal",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do you remove lichen from a roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to get rid of lichen on roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove lichen from a roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove lichen from roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "30 seconds roof cleaner",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen on roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss on roof",
+      "volume": 110,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss on roofs",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical cleaning roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical for roof cleaning",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical roof cleaning",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemicals for roof cleaning",
+      "volume": 110,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a tile roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove lichen",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning chemical",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning chemicals",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean moss from a roof",
+      "volume": 90,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean moss off roof",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof moss",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to get rid of moss on roof",
+      "volume": 90,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove moss from roof",
+      "volume": 90,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove moss from the roof",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove moss off roof",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove moss on roof",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen roof treatment",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof lichen treatment",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove lichen from colorbond roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen treatment for roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaner",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to remove lichen",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kill moss on roof",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roofs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to get rid of lichen",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal roof bunnings",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaner products",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning how to",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning products",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss on tile roof removal",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removal of moss from roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove moss from roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove moss on roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove moss roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removing moss from roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removing moss on roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile moss",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof moss",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what kills lichen on roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen on colorbond roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss on roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "polycarbonate roof cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaner spray",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaner tool",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning spray",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning products",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile moss cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof treatment",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spray on roof cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0595,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594820",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:13:05.977Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/10mnqsd/removing_lichen_off_roof_any_diy_suggestions_that/",
+        "domain": "reddit.com",
+        "title": "Removing lichen off roof? Any DIY suggestions that don't ...",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.marley.co.uk/blog/how-do-i-remove-moss-or-lichen-from-my-roof",
+        "domain": "marley.co.uk",
+        "title": "How do I remove moss or lichen from my roof? | Marley",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.wetandforget.com.au/blogs/tips-tricks-and-general-tidbits/roof-cleaning-information",
+        "domain": "wetandforget.com.au",
+        "title": "Roof Cleaning Information",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://roofseal.com.au/why-moss-lichen-and-algae-are-more-than-just-cosmetic-problems/",
+        "domain": "roofseal.com.au",
+        "title": "Why Moss and Lichen are Problematic",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.guttervac.com.au/southern-tasmania/lichen-on-roofs-in-tasmania-how-it-grows-and-why-proper-treatment-takes-time/",
+        "domain": "guttervac.com.au",
+        "title": "Lichen Removal Tasmania: Understanding the Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.bio-shield.com.au/pages/how-to-clean-and-remove-lichen",
+        "domain": "bio-shield.com.au",
+        "title": "How to Clean and Remove Lichen",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.youtube.com/watch?v=zbUXS4Y2BY8",
+        "domain": "youtube.com",
+        "title": "How to remove Lichen and Fungi from Asphalt Roof? ...",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://30seconds.com.au/product/roof-treatment/",
+        "domain": "30seconds.com.au",
+        "title": "Roof Treatment | 30 SECONDS Australia | We know cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.leakyroof.com.au/blog/moss-and-lichen-friend-or-foe",
+        "domain": "leakyroof.com.au",
+        "title": "Moss and lichen on your roof: when it matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.facebook.com/groups/permaculturenz/posts/2001630370106147/",
+        "domain": "facebook.com",
+        "title": "Lichen on roof: potential consequences and removal",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+        "domain": "bunnings.com.au",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://nelsonwaterblasting.nz/news/what-lichen-does-to-your-roof/",
+        "domain": "nelsonwaterblasting.nz",
+        "title": "What Lichen Does To Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.burkesbackyard.com.au/fact-sheets/conservation-the-environment/lichens/",
+        "domain": "burkesbackyard.com.au",
+        "title": "Lichens - Burkes Backyard",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.tilesandpavers.com.au/how-to-remove-lichen-from-roof-tiles/",
+        "domain": "tilesandpavers.com.au",
+        "title": "how to remove lichen from roof tiles - Tiles & Pavers",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.facebook.com/underpressureproperty/videos/lichen-roof-treatment/521630130398772/",
+        "domain": "facebook.com",
+        "title": "Safe Roof Lichen Removal in Inglewood: 3-4 Year Protection ...",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://thinkingpaint.com.au/how-to-kill-roof-lichen-in-australia-forever/",
+        "domain": "thinkingpaint.com.au",
+        "title": "Can I Remove Lichen from My Roof Forever?",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://apexroofpainting.com.au/how-to-get-rid-of-lichen-on-your-roof/",
+        "domain": "apexroofpainting.com.au",
+        "title": "How to Get Rid of Lichen on Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.wetandforget.co.nz/pages/how-to-remove-lichen-from-your-roof",
+        "domain": "wetandforget.co.nz",
+        "title": "How To Remove Lichen From Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://topwash.au/moss-lichen-roof-tiles-toowoomba",
+        "domain": "topwash.au",
+        "title": "Moss & Lichen on Roof Tiles: How to Remove It | TopWash",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.sydneypressure.com.au/7-ways-to-remove-lichen-from-roof-tiles/",
+        "domain": "sydneypressure.com.au",
+        "title": "7 Ways to Remove Lichen from Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://brisbaneroofingsolutions.com.au/algae-lichen-and-mould/",
+        "domain": "brisbaneroofingsolutions.com.au",
+        "title": "Roof Algae, Lichen and Mould",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.powerdriveroofing.com.au/blog/roof-cleaning-removing-moss-lichen-and-black-streaks/",
+        "domain": "powerdriveroofing.com.au",
+        "title": "Roof Cleaning: Removing Moss, Lichen and Black Streaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://roofresto.com.au/moss-and-lichen-on-roof/",
+        "domain": "roofresto.com.au",
+        "title": "Moss and Lichen on the Roof: Should You Worry?",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.ultimateexteriorclean.com.au/articles?post=remove-roof-lichen",
+        "domain": "ultimateexteriorclean.com.au",
+        "title": "How to Remove Roof Lichen Without Roof Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.finehomebuilding.com/project-guides/roofing/lichen-moss-roof-remediation",
+        "domain": "finehomebuilding.com",
+        "title": "How to Remove Lichen and Moss from Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.guttervac.com.au/adelaide-south/the-impact-of-lichen-on-roof-health-what-you-need-to-know/",
+        "domain": "guttervac.com.au",
+        "title": "The impact of lichen on roof health: What you need to know",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.youtube.com/watch?v=PzJTpwMihM4",
+        "domain": "youtube.com",
+        "title": "How To Clean Roof Tiles - DIY At Bunnings",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://carltonroofing.co.nz/lichen-on-roof",
+        "domain": "carltonroofing.co.nz",
+        "title": "Lichen on Roof: Is It Harmful and How to Remove It",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.mhiroofing.com.au/do-i-need-a-fungicide-on-my-roof",
+        "domain": "mhiroofing.com.au",
+        "title": "Do I Need A Fungicide On My Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://hookysroofing.sydney/roof-moss-removal-sydney/",
+        "domain": "hookysroofing.sydney",
+        "title": "Should You Remove Moss and Lichen from Your Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://westsideroofcleaning.com.au/faqs/remove-lichen-from-roof-tiles-without-damage/",
+        "domain": "westsideroofcleaning.com.au",
+        "title": "Removing Lichen From Roof Tiles Without Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://waterworxpressurecleaning.com.au/blog/how-to-remove-lichen-and-moss-from-a-roof/",
+        "domain": "waterworxpressurecleaning.com.au",
+        "title": "How to Remove Lichen and Moss From a Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.tcroofing.com.au/roof-problems/moss-lichen-growth",
+        "domain": "tcroofing.com.au",
+        "title": "Moss and Lichen Growth | Town & Country Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.facebook.com/girdwoodexteriorcleaning/videos/yellow-lichen-covering-your-roof-get-us-in-to-give-it-a-clean-lichen-removal/2760516507621733/",
+        "domain": "facebook.com",
+        "title": "Yellow lichen covering your roof? Get us in to give it a clean",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=how-to-remove-lichen-from-roof",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "How to Remove Lichen From a Roof Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://ungrow.com.au/learn/remove-lichen-from-colorbond-roof",
+        "domain": "ungrow.com.au",
+        "title": "How do you get rid of lichen on a Colorbond roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.rapidroofservices.com.au/how-to-remove-moss-and-lichen-from-roof-tiles",
+        "domain": "rapidroofservices.com.au",
+        "title": "How To Remove Moss And Lichen From Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://conderoofing.com/blog/what-kills-lichen/",
+        "domain": "conderoofing.com",
+        "title": "How To Kill Lichen without Damaging Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://roofrestorationnarrewarren.com.au/blog/lichen-on-roof-narre-warren/",
+        "domain": "roofrestorationnarrewarren.com.au",
+        "title": "Lichen on Your Roof: Should You Worry, and How to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.oatesroofing.com.au/algae-lichen-and-moss-can-cause-roof-leaks/",
+        "domain": "oatesroofing.com.au",
+        "title": "Algae, lichen and moss can cause roof leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.youtube.com/watch?v=zbUXS4Y2BY8",
+        "domain": "youtube.com",
+        "title": "How to remove Lichen and Fungi from Asphalt Roof? ...",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://www.guttervac.com.au/blog/lichen-treatments-for-your-roof-footpath-or-driveway/",
+        "domain": "guttervac.com.au",
+        "title": "Lichen Treatments for Your Roof, Footpath or Driveway",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://exteriorcleanmelbourne.com.au/blog/what-is-lichen-how-to-remove-lichen-from-roof/",
+        "domain": "exteriorcleanmelbourne.com.au",
+        "title": "What is Lichen? How to Remove Lichen from Roof Surfaces?",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.roofinginmelbourne.com.au/problems/moss-and-lichen",
+        "domain": "roofinginmelbourne.com.au",
+        "title": "Advanced Moss & Lichen Eradication",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://roofrestorationnowra.com.au/blog/moss-lichen-roof-tiles-nowra/",
+        "domain": "roofrestorationnowra.com.au",
+        "title": "Moss and Lichen on Roof Tiles: Safe Removal in Nowra",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.aimlocal.com.au/moss-and-lichen-on-roof-tiles-hornsby/",
+        "domain": "aimlocal.com.au",
+        "title": "Moss and Lichen on Roof Tiles: Should You Remove It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.arthursroofandproperty.co.nz/how-to-safely-and-effectively-remove-roof-lichen",
+        "domain": "arthursroofandproperty.co.nz",
+        "title": "How to Safely and Effectively Remove Roof Lichen",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.metrowaterblasting.co.nz/blog/how-to-prevent-lichen-on-roof/",
+        "domain": "metrowaterblasting.co.nz",
+        "title": "Preventing Lichen Growth on Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://pressclean.com.au/guides/remove-moss-lichen-from-roof/",
+        "domain": "pressclean.com.au",
+        "title": "How to remove moss and lichen from a roof - Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.facebook.com/Roofparamedics/videos/terracotta-roof-tiles-are-typically-cleaned-to-have-the-visible-moss-and-lichen/572454263267428/",
+        "domain": "facebook.com",
+        "title": "Terracotta roof tiles are typically cleaned to have the visible ...",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://www.wetandforget.com/blog/2018/09/19/remove-lichen-on-roof/",
+        "domain": "wetandforget.com",
+        "title": "How to Easily Remove Lichen on Outdoor Surfaces",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.avello.com.au/faq/what-kills-lichen-on-roof",
+        "domain": "avello.com.au",
+        "title": "What kills lichen on a roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://westsideroofcleaning.com.au/faqs/moss-vs-lichen-vs-mould-on-roof/",
+        "domain": "westsideroofcleaning.com.au",
+        "title": "Moss, Lichen, Mould or Algae on Your Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.amazingroofrestoration.com.au/dealing-with-moulds-lichen-and-moss-on-tile-roofing/",
+        "domain": "amazingroofrestoration.com.au",
+        "title": "Dealing with Moulds, Lichen and Moss on Tile Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://pressurecleanpro.au/best-ways-to-remove-lichen/",
+        "domain": "pressurecleanpro.au",
+        "title": "Best Ways to Remove Lichen From Outdoor Surfaces",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.top4.com.au/article/detail/how-to-remove-moss-and-lichens-on-the-roof",
+        "domain": "top4.com.au",
+        "title": "How to Remove Moss and Lichens on the Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://waterattack.com.au/blog/lichen-moss-and-mould-are-they-bad-for-my-roof/",
+        "domain": "waterattack.com.au",
+        "title": "Lichen Moss & Mould: Are They Bad For My Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://roofrestoration.co.nz/roof-care-maintenance-restoration/roof-repairs-maintenance/the-silent-roof-invader-why-lichen-grows-on-your-roof-and-what-it-means-for-your-home/",
+        "domain": "roofrestoration.co.nz",
+        "title": "The Silent Roof Invader: Why Lichen Grows on Your Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=_KRlUV3fEYA",
+        "domain": "youtube.com",
+        "title": "Removing Lichen",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.vivifyroofing.com.au/roof-restoration/lichen-mould-and-moss-on-roofs/",
+        "domain": "vivifyroofing.com.au",
+        "title": "Lichen, Mould & Moss On Roofs - How It Affects Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.facebook.com/Greensoutdoorcleaning/videos/whats-growing-on-my-roof-lichen/814817074091715/",
+        "domain": "facebook.com",
+        "title": "What's growing on my roof? Lichen!",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://nationalroofcleaningauthority.com/lichen-removal-from-roofs/",
+        "domain": "nationalroofcleaningauthority.com",
+        "title": "Lichen on Lichen on Roofs: Why It's Hard to Remove and How ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://vacdup.com.au/mould-and-lichen-on-roofs-causes-and-removal/",
+        "domain": "vacdup.com.au",
+        "title": "Mould and Lichen on Roofs: Causes and Removal | Vac'd Up",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://ungrow.com.au/learn",
+        "domain": "ungrow.com.au",
+        "title": "Roof moss, lichen and algae explained: Case files",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.guttermaids.com/remove-lichens-from-roof/",
+        "domain": "guttermaids.com",
+        "title": "Why Lichens Should Be Removed From Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.youtube.com/watch?v=0Qhy5FweJ4I",
+        "domain": "youtube.com",
+        "title": "Lichen on Your Roof? Clean It Safely Without Walking on Tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.floodroofing.co.nz/blog/post/143760/how-moss-and-lichen-can-actually-damage-your-roof/",
+        "domain": "floodroofing.co.nz",
+        "title": "How Moss and Lichen Can Actually Damage Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://cleanupcrewcleaners.com.au/info/best-way-to-remove-lichen",
+        "domain": "cleanupcrewcleaners.com.au",
+        "title": "Best way to remove lichen",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://vertecroofing.com.au/how-to-remove-lichen-from-roof-tiles/",
+        "domain": "vertecroofing.com.au",
+        "title": "How to Remove Lichen from Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.linkedin.com/pulse/silent-invader-understanding-managing-lichen-covered-xnxfc",
+        "domain": "linkedin.com",
+        "title": "Lichen on the Roof - WHY it's a problem and how to remove it",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://myconote.com/en/blog/lichen-on-roof-australia",
+        "domain": "myconote.com",
+        "title": "Lichen on roof: damage and safe removal in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://ricksmainroofing.com/how-to-remove-lichen-from-roof-a-step-by-step-guide/",
+        "domain": "ricksmainroofing.com",
+        "title": "How to Remove Lichen from Roof: A Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofrepairquote.com.au/remove-lichen-from-roof-tiles/",
+        "domain": "roofrepairquote.com.au",
+        "title": "How to Remove Lichen From Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://conderoofing.com/blog/lichen-what-it-is-and-how-to-remove-it-from-your-roof/",
+        "domain": "conderoofing.com",
+        "title": "What is Lichen and How Can You Remove it from Your Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.roof-works.co.nz/blog/remove-lichen-from-roof",
+        "domain": "roof-works.co.nz",
+        "title": "Remove Lichen From Roof: What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneytileroofpainting.com.au/what-causes-lichen-to-grow-on-your-roof/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "What Causes Lichen to Grow on Your Roof?",
+        "kind": "own"
+      },
+      {
+        "position": 77,
+        "url": "https://www.wetandforget.com.au/blogs/tips-tricks-and-general-tidbits/lichen-or-black-mould-on-your-roof",
+        "domain": "wetandforget.com.au",
+        "title": "Lichen or black mould on your roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=7xLTHaGh3B8",
+        "domain": "youtube.com",
+        "title": "Polycarbonate Roof Cleaning Melbourne Lichen Removal",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://mossremoval.co.nz/pages/how-to-remove-lichen",
+        "domain": "mossremoval.co.nz",
+        "title": "Remove Lichen from Your Roof | Top Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://roofs.com.au/roof-moss-and-lichen-removal/",
+        "domain": "roofs.com.au",
+        "title": "Roof Moss & Lichen Removal - Roofs.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.sparkspressurewashingcompany.com/post/roof-cleaning-in-brisbane-why-moss-and-lichen-grow-on-roofs",
+        "domain": "sparkspressurewashingcompany.com",
+        "title": "Roof Cleaning in Brisbane: Why Moss and Lichen Grow on ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.highpressurecleaningcentralcoast.com.au/exterior-surface-contaminants/lichen-the-stubborn-growth-damaging-your-surfaces/",
+        "domain": "highpressurecleaningcentralcoast.com.au",
+        "title": "Lichen – The Stubborn Growth Damaging Your Surfaces",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.guttervac.com.au/mornington-peninsula/unveiling-the-mystery-what-causes-lichen-to-grow-on-your-roof-in-mornington-peninsula/",
+        "domain": "guttervac.com.au",
+        "title": "What Causes Lichen to Grow on Your Roof in Mornington ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrestoration.co.nz/roofing/the-hidden-threat-of-roof-moss-lichen-how-growth-damages-your-roof-and-what-you-can-do-about-it/",
+        "domain": "roofrestoration.co.nz",
+        "title": "The Hidden Threat of Roof Moss & Lichen: How Growth ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=24tVmRR0aw8",
+        "domain": "youtube.com",
+        "title": "How to Remove Heavy Lichen",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-restoration/roof-lichen-removal/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Lichen Removal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://traralgonroofing.com.au/roof-guides/lichen-moss-and-valley-fog/",
+        "domain": "traralgonroofing.com.au",
+        "title": "Lichen & Moss on Roofs | Traralgon Roofing Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.skyhighroofingqld.com.au/blog/how-to-remove-lichen-from-metal-roof",
+        "domain": "skyhighroofingqld.com.au",
+        "title": "How to remove lichen from metal roof - Sky High Roofing QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://rst-roofing.com/blogs/lichen-on-roof/",
+        "domain": "rst-roofing.com",
+        "title": "Lichen on Your Roof: Removal, Damage & Prevention",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://everestroofservices.com.au/why-melbourne-homeowners-are-losing-thousands-to-moss-and-lichen-damage-and-how-to-stop-it/",
+        "domain": "everestroofservices.com.au",
+        "title": "Why Melbourne Homeowners Are Losing Thousands to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=uvJaJYOKKcY",
+        "domain": "youtube.com",
+        "title": "Moss & Lichen Taking Over! 50 Years of Growth WIPED OUT In ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.guttervac.com.au/northern-tasmania/the-importance-of-lichen-treatment-for-long-term-roof-protection/",
+        "domain": "guttervac.com.au",
+        "title": "The Importance of Lichen Treatment for Long‑Term Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://pressurecleaningguys.com.au/blog/how-to-remove-moss-and-lichen-from-roof-tiles/",
+        "domain": "pressurecleaningguys.com.au",
+        "title": "How To Remove Moss and Lichen from Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.wetandforget.co.nz/blogs/news/how-to-remove-lichen-off-your-roof",
+        "domain": "wetandforget.co.nz",
+        "title": "How To Remove Lichen Off Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://conderoofing.com/not-lichen-the-lichen-on-your-roof/",
+        "domain": "conderoofing.com",
+        "title": "Not Lichen the Lichen on Your Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=2uGSpCnN7O4",
+        "domain": "youtube.com",
+        "title": "Roof Cleaning Cambridge | Roof Tile Moss & Lichen Removal",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://highlandspressurewashing.com.au/roof-moss-lichen-guide",
+        "domain": "highlandspressurewashing.com.au",
+        "title": "Roof Moss & Lichen Removal Guide",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 76
+  },
+  "chosen": [
+    "https://www.marley.co.uk/blog/how-do-i-remove-moss-or-lichen-from-my-roof",
+    "https://www.wetandforget.com.au/blogs/tips-tricks-and-general-tidbits/roof-cleaning-information",
+    "https://roofseal.com.au/why-moss-lichen-and-algae-are-more-than-just-cosmetic-problems/",
+    "https://www.guttervac.com.au/southern-tasmania/lichen-on-roofs-in-tasmania-how-it-grows-and-why-proper-treatment-takes-time/",
+    "https://www.bio-shield.com.au/pages/how-to-clean-and-remove-lichen"
+  ],
+  "chosenAt": "2026-12-28T05:15:57.915Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/what-causes-lichen-to-grow-on-your-roof",
+    "ok": true,
+    "title": "Lichen on Your Roof | What Causes It and How to Remove It",
+    "meta": "What causes lichen to grow on Sydney roofs, how its roots break down tile surfaces and the safe soft wash treatment that kills it for good.",
+    "h1": "What Causes Lichen to Grow on Your Roof?",
+    "headings": [
+      "H1: What Causes Lichen to Grow on Your Roof?",
+      "H2: What Lichen Is",
+      "H2: Why It Damages Tiles",
+      "H2: Removing Lichen Safely",
+      "H2: Signs Lichen Is Damaging Your Tiles",
+      "H2: How to Stop Lichen Coming Back",
+      "H2: When to Call a Professional Roofer",
+      "H3: What causes lichen on a roof?",
+      "H3: Is lichen bad for roof tiles?",
+      "H3: Can I pressure wash lichen off my roof?"
+    ],
+    "words": 491,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.marley.co.uk/blog/how-do-i-remove-moss-or-lichen-from-my-roof",
+      "ok": true,
+      "title": "How do I remove moss or lichen from my roof? | Marley",
+      "meta": "Discover why organic growth appears on roofs, how to prevent it and methods for removing moss and lichen from a roof.",
+      "h1": "How do I remove moss or lichen from my roof?",
+      "headings": [
+        "H2: Categories",
+        "H1: How do I remove moss or lichen from my roof?",
+        "H2: This guide explains how to safely remove moss and lichen from roof tiles including:",
+        "H2: When do I need to remove lichen or moss from roof tiles?",
+        "H2: Do moss and lichen need to be removed from roof-mounted solar panels?",
+        "H2: Methods for removing moss or lichen from roof tiles",
+        "H2: Preventing the growth of lichen and mould on roofs",
+        "H2: Questions about removing moss or lichen from a roof? Ask Marley",
+        "H2: Get in touch",
+        "H2: Download our roofing brochures",
+        "H2: Learn more about the Marley roof system",
+        "H2: Request a roof tile sample today"
+      ],
+      "words": 1260,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.wetandforget.com.au/blogs/tips-tricks-and-general-tidbits/roof-cleaning-information",
+      "ok": true,
+      "title": "Roof Cleaning Information &ndash; Wet & Forget Australia",
+      "meta": "Removing biological growth from your roof is easy. There are 2 main types of growth that can be found on a roof: lichen and black mould. How to identify lichen and black mould: Lichen often appears as a flat cauliflower-like growth, sometimes seen on rocks and logs out in the bush. Lichen is often a",
+      "h1": "",
+      "headings": [
+        "H3: How to identify lichen and black mould:",
+        "H3: Treating roof growth:",
+        "H4: Wet & Forget 5L Concentrate",
+        "H4: Rapid Application 2L Hose-End",
+        "H3: Treating Lichen and Black mould with Wet & Forget OR Rapid Application",
+        "H4: Treating Lichen",
+        "H4: Treating Black Mould",
+        "H3: How and When to treat your roof:",
+        "H3: Share this article",
+        "H2: Related Posts",
+        "H3: Get your home summer ready: 5 house cleaning jobs to tackle before summer fun begins",
+        "H3: How to Maintain a Spider-free Home and Control their Webs",
+        "H3: Window Witch – The Invisible Liquid Squeegee",
+        "H2: Your cart 0",
+        "H4: Order note",
+        "H4: Estimate Shipping",
+        "H4: Coupon",
+        "H2: Search",
+        "H4: Most searched keywords",
+        "H4: Most searched products"
+      ],
+      "words": 3476,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "Article",
+        "WebPage",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofseal.com.au/why-moss-lichen-and-algae-are-more-than-just-cosmetic-problems/",
+      "ok": true,
+      "title": "Why Moss and Lichen are Problematic",
+      "meta": "Discover how moss, lichen and algae can damage your roof, cause leaks and reduce its lifespan, and learn how restoration helps.",
+      "h1": "Why Moss, Lichen and Algae Are More Than Just Cosmetic Problems",
+      "headings": [
+        "H1: Why Moss, Lichen and Algae Are More Than Just Cosmetic Problems",
+        "H5: How Moss and Lichen Affect Your Roof?",
+        "H5: Are there Hidden Risks Beyond Appearance?",
+        "H4: Latest Posts",
+        "H4: JOIN THE ROOF SEAL NEWSLETTER"
+      ],
+      "words": 478,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.guttervac.com.au/southern-tasmania/lichen-on-roofs-in-tasmania-how-it-grows-and-why-proper-treatment-takes-time/",
+      "ok": true,
+      "title": "Lichen Removal Tasmania: Understanding the Damage - Gutter-Vac",
+      "meta": "Find effective lichen removal solutions for your home in Tasmania and safeguard your roof from damage due to lichen buildup.",
+      "h1": "Lichen on Roofs in Tasmania: How It Grows and Why Proper Treatment Takes Time",
+      "headings": [
+        "H1: Lichen on Roofs in Tasmania: How It Grows and Why Proper Treatment Takes Time",
+        "H2: What Is Lichen and How Does It Grow?",
+        "H2: Lichen’s Rooting System Explained",
+        "H2: Why Lichen Grows in Certain Areas",
+        "H2: Why Effective Lichen Treatment Takes Up to 12 Months",
+        "H2: How Gutter-Vac Treats Lichen Safely and Effectively",
+        "H2: Protecting Your Roof Long-Term",
+        "H2: Latest Posts",
+        "H5: Merry Christmas from the Gutter-Vac Northern and Southern Tasmania Team",
+        "H5: Solar Panel Cleaning in Dilston, Tasmania: Protect Your Solar Investment",
+        "H5: How Overgrown Vegetation Can Destroy a Roof and Guttering System",
+        "H5: Going Above and Beyond: A Shout-Out for Doug&#8217;s Gutter Cleaning in North Molton",
+        "H5: Exceptional Gutter Cleaning Service from Start to Finish: A Stress-Free Experience"
+      ],
+      "words": 901,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.bio-shield.com.au/pages/how-to-clean-and-remove-lichen",
+      "ok": true,
+      "title": "How to Clean and Remove Lichen &ndash; Bio Shield AU",
+      "meta": "Award Winning Bio-Shield® Outdoor Cleaner, Cleans and Removes Lichens from ANY Exterior Surface. Safe to Use and Easy DIY Application - No Pressure Cleaning, No Scrubbing Required . Treated Surface Stays Cleaner Longer. Australia Wide Delivery.",
+      "h1": "How to Clean and Remove Lichen",
+      "headings": [
+        "H2: Item added to your cart",
+        "H1: How to Clean and Remove Lichen",
+        "H2: Bio-Shield ® Cleans and Removes Lichen from any Exterior Surface.",
+        "H3: The Best Way to Remove Lichen - with Bio-Shield ®",
+        "H3: Follow these 3 simple steps to ensure a complete kill and removal of the lichen, and long lasting protection",
+        "H3: What is Lichen?"
+      ],
+      "words": 574,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question of what causes lichen on your roof in 491 words with 6 H2s, a key takeaways block and 3 short FAQs, but ranking competitors run 478 to 3,476 words (about 1,340 on average) and go deeper on how lichen roots, why dead lichen takes time to clear, lichen versus moss and algae, and solar panels. The page has no schema while 4 of 5 competitors carry Article markup, and the business's 25 years and licence do not appear on the page.",
+    "scoreNow": 50,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "Covers 6 core topics (what lichen is, damage, removal, signs, prevention, calling a pro) but misses the rooting system, treatment timing, lichen vs moss vs algae and solar panels, which 1 to 3 competitors each cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "The owned phrase 'lichen on your roof' is in the H1, but the highest-volume terms 'lichen on roof' (320), 'remove lichen from roof' (260) and 'how to get rid of lichen on roof' (170) do not appear as phrases in the body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 6,
+        "max": 10,
+        "reason": "3 FAQs against 0 on every competitor, but each answer is one or two sentences, under the 40 to 60 word answer-first standard, and questions such as what kills lichen are not answered."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "491 words against a competitor average of about 1,340 (Wet & Forget 3,476, Marley 1,260, Gutter-Vac 901), with each H2 section only 2 to 3 sentences long."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "6 H2s, 3 H3s, a contents list, key takeaways and 2 bullet lists beat most competitors, but there are 0 tables where a lichen vs moss vs algae table would be easy to extract."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while 4 of 5 competitors use Article and 2 add BreadcrumbList and Person."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "Has a named author byline and an updated date, but shows no licence, no 25 years in business and no real job example, while competitors show Person and Organization entities."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of lichen",
+        "evidence": "H2: What Lichen Is, 'Lichen is a partnership between a fungus and an alga.'"
+      },
+      {
+        "topic": "How lichen damages tiles",
+        "evidence": "H2: Why It Damages Tiles, 'anchors itself into tiny pores in the tile and holds moisture there'"
+      },
+      {
+        "topic": "Safe removal method",
+        "evidence": "H2: Removing Lichen Safely, 'Lichen needs killing, not just blasting.'"
+      },
+      {
+        "topic": "Warning signs of tile damage",
+        "evidence": "H2: Signs Lichen Is Damaging Your Tiles, bullet list including coating lifting and ceiling water stains"
+      },
+      {
+        "topic": "Prevention",
+        "evidence": "H2: How to Stop Lichen Coming Back, trim branches, clear gutters, treat early, seal or recoat"
+      },
+      {
+        "topic": "When to hire a professional",
+        "evidence": "H2: When to Call a Professional Roofer, steep, two storey, fragile or wet roofs"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways block near the top of the page"
+      },
+      {
+        "topic": "Pressure washing risk",
+        "evidence": "H3: Can I pressure wash lichen off my roof?"
+      },
+      {
+        "topic": "Named author and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      },
+      {
+        "topic": "Link to the money page",
+        "evidence": "'Our roof moss treatment team inspects the roof, photographs what we find and quotes in writing, free.'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Step-by-step guide to removing lichen from a roof",
+        "why": "Highest-volume removal cluster at 260 and 170 searches a month, informational intent; 3 of 5 competitors (Marley, Wet & Forget, Bio-Shield) give step-by-step methods",
+        "keywords": [
+          "remove lichen from roof",
+          "removing lichen from roof",
+          "how to get rid of lichen on roof",
+          "how to remove lichen from roof"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "What kills lichen on a roof",
+        "why": "A direct question with 50 searches a month; Wet & Forget and Bio-Shield explain the treatment that kills it, while our page only says 'a treatment is applied'",
+        "keywords": [
+          "what kills lichen on roof",
+          "remove lichen",
+          "how to remove lichen"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Why dead lichen takes time to clear after treatment",
+        "why": "Gutter-Vac builds a whole H2 on it and Wet & Forget covers how and when to treat; it sets expectations people search for",
+        "keywords": [
+          "roof lichen",
+          "lichen on roof"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Lichen vs moss vs algae vs black mould identification",
+        "why": "3 of 5 competitors cover identifying the different growths; 'moss on roof' has 110 searches a month",
+        "keywords": [
+          "lichen on roof tiles",
+          "moss on roof"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "How lichen roots into tiles",
+        "why": "Gutter-Vac has a dedicated 'Lichen's Rooting System Explained' H2 and Bio-Shield covers it; our page gives it one sentence",
+        "keywords": [
+          "lichen on roof tiles"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why lichen grows on some parts of a roof and not others",
+        "why": "Gutter-Vac and Marley explain shade, aspect and tree cover; it fits the 'what causes' intent this page owns",
+        "keywords": [
+          "lichen on roof",
+          "roof lichen"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Hidden risks beyond appearance",
+        "why": "Roof Seal and Marley cover blocked gutters, valleys and water ingress beyond the cosmetic problem",
+        "keywords": [
+          "lichen roof"
+        ],
+        "volume": 320,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Lichen on roofs with solar panels",
+        "why": "Marley has a dedicated H2 on solar panels; many Sydney tile roofs carry them",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Lichen on Colorbond and metal roofs",
+        "why": "'how to remove lichen from colorbond roof' has 90 searches a month, but /safe-cleaning-methods-colorbond-roof owns Colorbond cleaning, so mention briefly and link only",
+        "keywords": [],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "lichen on your roof",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "lichen on roof",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening paragraph and H2: What Lichen Is"
+      },
+      {
+        "keyword": "roof lichen",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Why Lichen Grows on Some Parts of a Roof"
+      },
+      {
+        "keyword": "lichen roof",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Why It Damages Tiles"
+      },
+      {
+        "keyword": "remove lichen from roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: How to Remove Lichen From a Roof Safely"
+      },
+      {
+        "keyword": "removing lichen from roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "steps under the removal H2"
+      },
+      {
+        "keyword": "lichen removal from roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "meta description and removal section"
+      },
+      {
+        "keyword": "how to get rid of lichen on roof",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "how to remove lichen from roof",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 removal section answer-first sentence"
+      },
+      {
+        "keyword": "lichen on roof tiles",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: How Lichen Roots Into Roof Tiles"
+      },
+      {
+        "keyword": "remove lichen",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "removal section body"
+      },
+      {
+        "keyword": "what kills lichen on roof",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H3 or FAQ: What kills lichen on a roof?"
+      },
+      {
+        "keyword": "how to remove lichen",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "key takeaways"
+      },
+      {
+        "keyword": "how to get rid of lichen",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "prevention section"
+      },
+      {
+        "keyword": "moss on roof",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "lichen vs moss vs algae table"
+      }
+    ],
+    "recommended": {
+      "title": "Lichen on Your Roof in Sydney | Sydney Tile Roof Painting",
+      "meta": "What causes lichen on your roof, how it damages Sydney roof tiles, what kills it and how to remove lichen from a roof safely without wrecking older tiles.",
+      "h1": "What Causes Lichen on Your Roof and How to Remove It"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "What Lichen Is",
+        "what": "Open with a one-sentence definition that uses 'lichen on roof', then add a semantic table under the heading 'Is it lichen, moss, algae or mould?' comparing colour, texture and where each grows. Mention algae briefly and link to /how-can-you-prevent-algae-growth-on-your-roof."
+      },
+      {
+        "action": "add",
+        "section": "Why Lichen Grows on Some Parts of a Roof",
+        "what": "Explain answer-first how shade, damp aspects, overhanging trees and older porous tiles decide where roof lichen settles on Sydney homes."
+      },
+      {
+        "action": "add",
+        "section": "How Lichen Roots Into Roof Tiles",
+        "what": "Expand the single damage sentence into how lichen on roof tiles anchors into pores, holds moisture and roughens the surface, and why painted coatings lift around it."
+      },
+      {
+        "action": "improve",
+        "section": "Removing Lichen Safely",
+        "what": "Rename it 'How to Remove Lichen From a Roof Safely' and lead with a 40 to 60 word answer, then add numbered steps (treat, wait, rinse gently, inspect). Mention briefly and link to /which-roof-cleaning-method-is-safest-for-tiles instead of comparing cleaning methods here."
+      },
+      {
+        "action": "add",
+        "section": "What Kills Lichen on a Roof?",
+        "what": "Explain that a treatment has to kill the growth and its roots before washing, using only facts on the page. Mention briefly and link to /our-services/roof-moss-treatment for professional treatment."
+      },
+      {
+        "action": "add",
+        "section": "Why Dead Lichen Takes Time to Clear",
+        "what": "Set expectations that treated lichen dies and weathers off over time rather than vanishing on the day. Have the client confirm the timeframe they see on Sydney jobs before stating one."
+      },
+      {
+        "action": "add",
+        "section": "Lichen Around Solar Panels, Gutters and Valleys",
+        "what": "Cover the hidden risks competitors raise: blocked gutters and valleys and growth near solar panels. Mention briefly and link to /can-you-restore-a-roof-with-solar-panels-installed."
+      },
+      {
+        "action": "improve",
+        "section": "How to Stop Lichen Coming Back",
+        "what": "Add a line that Colorbond and metal roofs need different care, and mention briefly and link to /safe-cleaning-methods-colorbond-roof. Recoating advice should mention and link to /why-is-your-painted-roof-tiles-attracting-more-moss-and-algae."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add trust facts from the client: 25 years in business, the licence number once supplied, and a real Sydney lichen job with photos if one exists. Never invent any of these."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Expand to 5 or 6 FAQs with 40 to 60 word answer-first replies. Add Article, BreadcrumbList, Person and FAQPage schema that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What causes lichen on a roof?",
+        "a": "Lichen on a roof is caused by damp, shade and a porous surface. It grows where the roof stays moist and still gets enough light for its algae to make food. The shaded side of a roof, areas under overhanging branches and older porous tiles are where it usually appears first."
+      },
+      {
+        "q": "Is lichen bad for roof tiles?",
+        "a": "Yes. Lichen anchors itself into tiny pores in the tile and holds moisture there. Over time that weakens and roughens the surface and lets more water and growth in. On painted roofs it also lifts the coating, so patches that spread across whole tiles should be treated."
+      },
+      {
+        "q": "Can I pressure wash lichen off my roof?",
+        "a": "Pressure alone often leaves the roots behind and can damage old tiles. Lichen needs killing, not just blasting. A treatment is applied and left to work, and then the dead growth is washed off at a pressure suited to the tile, so the surface is not stripped or cracked."
+      },
+      {
+        "q": "How do I get rid of lichen on my roof?",
+        "a": "Kill it first with a treatment and leave it to work, then wash the dead growth off gently at a pressure suited to the tile. Then trim overhanging branches, keep gutters and valleys clear and seal or recoat porous tiles so it is less likely to come back."
+      },
+      {
+        "q": "How do I know if lichen is damaging my tiles?",
+        "a": "Look for patches that have spread across whole tiles, rough, pitted or flaking tile surfaces underneath, and coating lifting around lichen spots. Water stains in the ceiling below heavy growth are a sign that moisture is getting through and the roof should be inspected."
+      },
+      {
+        "q": "When should I call a professional for roof lichen?",
+        "a": "Call a professional when the roof is steep, two storeys, fragile or wet, when you can see damage you cannot reach safely, or when you want the job done once and done properly. Our team inspects the roof, photographs what we find and quotes in writing for free."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "marley.co.uk",
+        "note": "It runs 1,260 words with separate H2s on when removal is needed, removal methods, prevention and solar panels."
+      },
+      {
+        "domain": "wetandforget.com.au",
+        "note": "It has 3,476 words with H3s on identifying lichen versus black mould and on how and when to treat, plus Article and Person schema."
+      },
+      {
+        "domain": "roofseal.com.au",
+        "note": "It frames moss, lichen and algae as more than cosmetic and covers hidden risks, backed by Article, BreadcrumbList and Person schema."
+      },
+      {
+        "domain": "guttervac.com.au",
+        "note": "It explains lichen's rooting system, why it grows in certain areas and why treatment takes time, each in its own H2, over 901 words."
+      },
+      {
+        "domain": "bio-shield.com.au",
+        "note": "It gives a clear 3-step kill and removal process that searchers looking for how to remove lichen can follow."
+      }
+    ]
+  },
+  "aiUsd": 0.3249,
+  "reportAt": "2026-12-28T05:17:13.631Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
