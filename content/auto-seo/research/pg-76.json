@@ -1,0 +1,1519 @@
+{
+  "pageId": "pg-76",
+  "path": "/suburbs/roof-repairs-baulkham-hills",
+  "keyword": "roof repairs baulkham hills",
+  "createdAt": "2026-12-28T06:12:42.159Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594928",
+  "serpDone": true,
+  "location": {
+    "code": 9194051,
+    "name": "Baulkham Hills, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/baulkham-hills",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Leak Detection & Repairs Baulkham Hills",
+      "position": 1
+    },
+    {
+      "url": "https://roofranger.com.au/locations/hills-district/baulkham-hills-roof-restoration/",
+      "domain": "roofranger.com.au",
+      "title": "Roof Restoration & Re-Roofing Baulkham Hills",
+      "position": 2
+    },
+    {
+      "url": "https://empireroofing.com.au/locations/baulkham-hills-roofing-services",
+      "domain": "empireroofing.com.au",
+      "title": "Roofing Services in Baulkham Hills",
+      "position": 3
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/baulkham-hills",
+      "domain": "crownroofers.com.au",
+      "title": "Roof Repairs & Replacement Baulkham Hills — Free Quote",
+      "position": 4
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-baulkham-hills/",
+      "domain": "spsroofing.com.au",
+      "title": "Roof Repairs Baulkham hills - SPS Roofing",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "restoration roof",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration cost",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration brisbane",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration gold coast",
+      "volume": 590,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "modern roof restoration",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting gold coast",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "tile roof restoration near me",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "tile roof restoration brisbane",
+      "volume": 90,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration and painting",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration campbelltown",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof restoration near me",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "brisbane roof restoration experts",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs baulkham hills",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "metal roof restoration near me",
+      "volume": 30,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting brisbane prices",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney west",
+      "volume": 10,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney reviews",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "modern roof restoration cost",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting canberra cost",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof repairs baulkham hills",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs baulkham hills",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration near sydney nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "aluminium roof restoration near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "brisbane tile roof restorations reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.052,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594928",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:17:42.793Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/baulkham-hills",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://roofranger.com.au/locations/hills-district/baulkham-hills-roof-restoration/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Restoration & Re-Roofing Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://empireroofing.com.au/locations/baulkham-hills-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.crownroofers.com.au/suburbs/baulkham-hills",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Repairs & Replacement Baulkham Hills — Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://spsroofing.com.au/roof-repairs-baulkham-hills/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Baulkham hills - SPS Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.airtasker.com/au/services/roof-repair/baulkham-hills-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Baulkham Hills",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://stevensroofingandbuilding.com.au/areas/baulkham-hills/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Baulkham Hills | Roof Repairs & Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.yellowpages.com.au/baulkham-hills-nsw-2153/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Baulkham Hills, NSW 2153",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.facebook.com/fb-answers/roofing-services-in-baulkham-hills/",
+        "domain": "facebook.com",
+        "title": "Roofing Services in Baulkham Hills",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-baulkham-hills",
+        "domain": "ivyroofing.com.au",
+        "title": "Professional Roofer in Baulkham Hills - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://aussieroofrepairs.com.au/roof-repairs-hills-district/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof repairs Hills District: licensed local roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.abcseamless.com.au/parramatta/baulkham-hills/roof-repairs",
+        "domain": "abcseamless.com.au",
+        "title": "Roof Repairs in Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://tqnconstruct.com/services/roof-repairs/nsw/baulkham-hills/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Repairs Baulkham Hills | Leaks, Tiles & Flashing",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://sydneyreroof.com.au/hills-district",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof restoration, Hills District, Baulkham Hills, Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.dcroofing.com.au/roof-repairs-baulkham-hills",
+        "domain": "dcroofing.com.au",
+        "title": "Roof Repairs in Baulkham Hills | DC Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Baulkham-Hills.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Baulkham Hills - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://hipages.com.au/find/roofing/nsw/baulkham_hills",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Baulkham Hills NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://actionroofing.com.au/",
+        "domain": "actionroofing.com.au",
+        "title": "Sydney Roofers | Roof Restoration, Repairs & Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://dbzcontracting.com.au/service-areas/the-hills-district",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Hills District | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://topnotchrestorations.com/roof-restoration-baulkham-hills/",
+        "domain": "topnotchrestorations.com",
+        "title": "Roof Restoration Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/baulkham-hills",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Roof Repairs, Painting & Restore Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.airtasker.com/au/services/roofing/baulkham-hills-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Baulkham Hills",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://kangaroof.com.au/locations/castle-hill-baulkham-hills/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Castle Hill & Baulkham Hills | Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.rapidroofservices.com.au/roof-restoration-baulkham-hills",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restoration Baulkham Hills | Repairs & Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://roofrepairblacktown.com.au/baulkham-hills-roof-repair/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Professional Baulkham Hills Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-baulkham-hills/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Roof Repairs & Maintenance in Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://kangarooroofrestorationthehills.com.au/",
+        "domain": "kangarooroofrestorationthehills.com.au",
+        "title": "Roof Restoration & Repairs in The Hills | Kangaroo Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://jimsroofing.com.au/baulkham-hills-nsw/",
+        "domain": "jimsroofing.com.au",
+        "title": "Baulkham Hills NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.advancedroofrestoration.com.au/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Cleaning and Roof Restoration near Castle Hill ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofranger.com.au/locations/hills-district/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Repairs & Restoration Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://roofinghillsdistrict.com.au/services/baulkham-hills-nsw-2153/",
+        "domain": "roofinghillsdistrict.com.au",
+        "title": "Baulkham Hills Roof Restoration | Repair, Repointing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.truelocal.com.au/baulkham-hills-bc-nsw-2153/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Baulkham Hills Bc, NSW 2153",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.gutterlines.com.au/sydney/baulkham-hills/",
+        "domain": "gutterlines.com.au",
+        "title": "Guttering Repairs & Replacement Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://hillsdistrictroofers.com.au/service-areas/baulkham-hills/",
+        "domain": "hillsdistrictroofers.com.au",
+        "title": "Roof Repairs in Baulkham Hills, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in the Blacktown area",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://roofingcorp.net.au/roof-restoration/baulkham-hills",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Restoration Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.allseasonsroofrepair.com.au/",
+        "domain": "allseasonsroofrepair.com.au",
+        "title": "All Seasons Roofing & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://roofrepairsbaulkhamhills.com.au/",
+        "domain": "roofrepairsbaulkhamhills.com.au",
+        "title": "Roof Repairs Baulkham Hills – Best Roofing Company in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.mrroofer.com.au/baulkham-hills-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Baulkham Hills Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://kangarooroofrepairs.com.au/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Roof Repair and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.service.com.au/find/roof-restoration/baulkham-hills-nsw?page=5",
+        "domain": "service.com.au",
+        "title": "Roof Restoration in Baulkham Hills, NSW - Page 5",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://actionroofing.com.au/roof-repairs/baulkham-hills/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repair Baulkham Hills | Tile & Metal - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.amsroofcare.com.au/roofing-baulkham-hills/",
+        "domain": "amsroofcare.com.au",
+        "title": "Roofing Baulkham Hills | Expert Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://roofresto.com.au/roof-repairs-box-hill/",
+        "domain": "roofresto.com.au",
+        "title": "Roof Repairs Box Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://thehillsdistrictroofers.com.au/roofers-baulkham-hills/",
+        "domain": "thehillsdistrictroofers.com.au",
+        "title": "Roofers Baulkham Hills | Local Roofing Experts & Repairs #1 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-baulkham-hills/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers in Baulkham Hills NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.libertyroofrepairs.com.au/",
+        "domain": "libertyroofrepairs.com.au",
+        "title": "Roof Repairs Melbourne - Glen Waverley, Burwood & Box Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.yellowpages.com.au/baulkham-hills-nsw-2756/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Baulkham Hills, NSW 2756",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://impactroofrestorations.com.au/baulkham-hills/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Roofing Contractor in Baulkham Hills | Impact Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/hills-districts/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roofing Contractor Hills Districts",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://61roofcare.com.au/",
+        "domain": "61roofcare.com.au",
+        "title": "61 Roof Care: Roof Restoration & Repairs Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://taniosroofinggroup.com.au/baulkham-hills",
+        "domain": "taniosroofinggroup.com.au",
+        "title": "Re-Roofing Baulkham Hills | Tile to Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://aboveallroofrestoration.com.au/roof-repairs/new-south-wales/baulkham-hills/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof repairs in Baulkham Hills, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://topknotchroofing.com.au/service-areas/hills-district/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Metal Roofing Hills District | Castle Hill Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://roofrepairblacktown.com.au/roof-repairs-baulkham-hills/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Roof Repairs Baulkham Hills | Free Roofing Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.abcseamless.com.au/hills-district/baulkham-hills",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://brarroofingsolutionptyltd.com/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Brar Roofing Solution: Roof Restoration & Repairs Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://roofrestorationhillsdistrict.com.au/locations/roofing-baulkham-hills/",
+        "domain": "roofrestorationhillsdistrict.com.au",
+        "title": "Roofing Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/baulkham_hills",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Baulkham Hills NSW ...",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://tileroofinghillsdistrict.com.au/location/tile-roofing-baulkham-hills",
+        "domain": "tileroofinghillsdistrict.com.au",
+        "title": "Tile Roofing Baulkham Hills | Local Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.wordofmouth.com.au/nsw/baulkham-hills/roofing-and-guttering",
+        "domain": "wordofmouth.com.au",
+        "title": "Find the best roofing experts in Baulkham Hills, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://roofinghillsdistrict.com.au/roofing-repairs/",
+        "domain": "roofinghillsdistrict.com.au",
+        "title": "Hills District Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.advancedroofrestoration.com.au/service-areas/roof-painting-services-baulkham-hills/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Painting Services Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://roofrepairscastlehill.com.au/in/baulkham-hills/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "Baulkham Hills's #1 Roofing Specialists You Can Depend On",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://actionroofing.com.au/roofing-contractor-baulkham-hills/",
+        "domain": "actionroofing.com.au",
+        "title": "Roofing Contractors in Baulkham Hills - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.instagram.com/reel/DfTQCeLTbWl/",
+        "domain": "instagram.com",
+        "title": "YOUR ROOF MIGHT LOOK PERFECT FROM THE GROUND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://www.rooflines.com.au/areas-we-serve/baulkham-hills",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration in Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://roofrepairsbaulkhamhills.com.au/contact-us/",
+        "domain": "roofrepairsbaulkhamhills.com.au",
+        "title": "Contact Us – Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://thehillsdistrictroofers.com.au/roofers-annangrove/",
+        "domain": "thehillsdistrictroofers.com.au",
+        "title": "Trusted Annangrove Roof Repair #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roof-repairs-baulkham-hills/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repairs Baulkham Hills | Tiles, Ridges and Leaks",
+        "kind": "own"
+      },
+      {
+        "position": 77,
+        "url": "https://www.abcseamless.com.au/parramatta/baulkham-hills",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://northernbeachesroofers.com.au/roofers-balgowlah/",
+        "domain": "northernbeachesroofers.com.au",
+        "title": "Roofers Balgowlah | Northern Beaches Roofers #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://roofrestorationhillsdistrict.com.au/",
+        "domain": "roofrestorationhillsdistrict.com.au",
+        "title": "Roof Restoration Hills District | Comprehensive Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://roofrestorationbluemountains.com.au/locations/blaxland/",
+        "domain": "roofrestorationbluemountains.com.au",
+        "title": "Roof Restoration Blaxland | Repairs & Replacement NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://masterlineroofing.com.au/service-areas/roof-replacement-baulkham-hills/",
+        "domain": "masterlineroofing.com.au",
+        "title": "Colorbond Roof Replacement Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://aboveallroofrestoration.com.au/guttering/new-south-wales/baulkham-hills/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Guttering - Baulkham Hills, NSW - Above All Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.facebook.com/Firstchoiceroofingandplumbing/videos/full-roof-and-box-gutter-replacement-completed-solid-finish-clean-lines-and-buil/1879482192667887/",
+        "domain": "facebook.com",
+        "title": "Full roof and box gutter replacement completed. Solid finish ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.mrroofer.com.au/baulkham-hills-roof-painting/",
+        "domain": "mrroofer.com.au",
+        "title": "Baulkham Hills Roof Painting - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://allroofrepair.com.au/",
+        "domain": "allroofrepair.com.au",
+        "title": "Expert Roof Restoration, Repairs, and Maintenance in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-baulkham-hills-and-hawkesbury",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Baulkham Hills and Hawkesbury, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.advancedroofrestoration.com.au/service-areas/roof-re-pointing-baulkham-hills/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Re-pointing Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://actionroofing.com.au/roof-restoration/baulkham-hills/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Restoration Baulkham Hills - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://thehillsdistrictroofers.com.au/roof-repairs/",
+        "domain": "thehillsdistrictroofers.com.au",
+        "title": "Roof Repairs - The Hills District Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/sunshineroofing/videos/another-roof-restoration-done-by-sunshine-roofing-using-shieldcoats-roof-membran/3961038664033560/",
+        "domain": "facebook.com",
+        "title": "Another roof restoration done by Sunshine Roofing! Using ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrepairsbaulkhamhills.com.au/about-us/",
+        "domain": "roofrepairsbaulkhamhills.com.au",
+        "title": "About Us – Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://roofrestorationhillsdistrict.com.au/locations/",
+        "domain": "roofrestorationhillsdistrict.com.au",
+        "title": "Locations",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.instagram.com/reel/DFcVTO_Stem/",
+        "domain": "instagram.com",
+        "title": "Adam carrying out a full roof inspection on one of the many ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://actionroofing.com.au/baulkham-hills/metal-roof/",
+        "domain": "actionroofing.com.au",
+        "title": "Metal Roof Installation & Replacement Baulkham Hills",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://aboveallroofrestoration.com.au/roof-painting/new-south-wales/baulkham-hills/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof painting in Baulkham Hills, New South Wales",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 76
+  },
+  "chosen": [
+    "https://roofingcorp.net.au/roof-leak-detection-and-repairs/baulkham-hills",
+    "https://roofranger.com.au/locations/hills-district/baulkham-hills-roof-restoration/",
+    "https://empireroofing.com.au/locations/baulkham-hills-roofing-services",
+    "https://www.crownroofers.com.au/suburbs/baulkham-hills",
+    "https://spsroofing.com.au/roof-repairs-baulkham-hills/"
+  ],
+  "chosenAt": "2026-12-28T06:17:43.281Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-baulkham-hills",
+    "ok": true,
+    "title": "Roof Repairs Baulkham Hills | Tiles, Ridges and Leaks",
+    "meta": "Baulkham Hills roof repairs for leaking ridges, slipped tiles and storm damage on established brick and tile homes. Local roofers, written quotes.",
+    "h1": "Roof Repairs in Baulkham Hills",
+    "headings": [
+      "H1: Roof Repairs in Baulkham Hills",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Established Brick and Tile Homes",
+      "H2: Storm Damage Along the Ridge Lines",
+      "H2: Recent Jobs in Baulkham Hills",
+      "H3: Are your roofers licensed and insured for work in Baulkham Hills?",
+      "H3: Can you come out after a storm in Baulkham Hills?",
+      "H3: How soon can you inspect a roof in Baulkham Hills?",
+      "H3: What does roof work typically cost in Baulkham Hills?",
+      "H3: What warranty comes with roof work in Baulkham Hills?",
+      "H3: What happens on the day of a roof job in Baulkham Hills?",
+      "H3: What maintenance keeps a roof in Baulkham Hills in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 821,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/baulkham-hills",
+      "ok": true,
+      "title": "Roof Leak Detection & Repairs Baulkham Hills | RoofingCorp",
+      "meta": "Roof leak detection and repairs in Baulkham Hills, Sydney&#x27;s Hills District. Fixed $99 leak check: we find the source or you don&#x27;t pay. Call 0414 424 878.",
+      "h1": "Roof Leak Detection & Repairs Baulkham Hills",
+      "headings": [
+        "H1: Roof Leak Detection & Repairs Baulkham Hills",
+        "H3: We find the source, or you don’t pay.",
+        "H2: Find the cause before the repair",
+        "H3: Can’t see where the water gets in? We find it first.",
+        "H2: Roof repair in Baulkham Hills",
+        "H3: Broken or slipped tiles",
+        "H3: Ridge capping and repointing",
+        "H3: Valleys",
+        "H3: Flashings",
+        "H3: Metal roofs",
+        "H3: Storm damage",
+        "H2: How the visit works",
+        "H3: We trace it and show you",
+        "H3: A written quote, then the repair",
+        "H3: Photos of the finished repair",
+        "H2: Questions about roof leaks in Baulkham Hills",
+        "H2: What customers say about RoofingCorp",
+        "H2: Nearby areas we service",
+        "H2: Other roofing services in Baulkham Hills",
+        "H2: Roof leaking in Baulkham Hills? Ask us about a leak check.",
+        "H3: Get a free quote"
+      ],
+      "words": 1424,
+      "faqs": 6,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofranger.com.au/locations/hills-district/baulkham-hills-roof-restoration/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://empireroofing.com.au/locations/baulkham-hills-roofing-services",
+      "ok": true,
+      "title": "Roofing & Roof Repairs Baulkham Hills | Empire Roofing",
+      "meta": "Roof repairs, restorations, painting, cleaning and Colorbond re-roofing in Baulkham Hills from a family-run roofer with 30+ years&#x27; experience. Call 0414 854 307.",
+      "h1": "Roofing services in Baulkham Hills",
+      "headings": [
+        "H1: Roofing services in Baulkham Hills",
+        "H2: Get a free quote",
+        "H3: Roof repairs",
+        "H3: Roof restoration",
+        "H3: Roof painting",
+        "H3: Roof cleaning",
+        "H3: Colorbond roofing",
+        "H3: Ridge repointing and rebedding",
+        "H3: Gutters, fascias and downpipes",
+        "H2: Roof repairs in Baulkham Hills",
+        "H2: Roof restoration in Baulkham Hills",
+        "H2: Roof cleaning in Baulkham Hills",
+        "H2: Roof painting in Baulkham Hills",
+        "H2: Colorbond roofing in Baulkham Hills",
+        "H3: Heritage homes",
+        "H3: Bush fire areas in Baulkham Hills",
+        "H3: Leak repair",
+        "H3: Tile replacement",
+        "H3: Ridge repointing",
+        "H3: Roof cleaning",
+        "H3: Tile roof restoration",
+        "H3: Roof painting",
+        "H3: Roof repair cost in Sydney",
+        "H3: Roof restoration cost in Sydney",
+        "H2: Nearby suburbs we cover",
+        "H2: Need a roofer in Baulkham Hills?"
+      ],
+      "words": 1243,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/baulkham-hills",
+      "ok": false,
+      "error": "The site answered 402"
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-baulkham-hills/",
+      "ok": true,
+      "title": "Baulkham Hills - SPS Roofing",
+      "meta": "",
+      "h1": "Roof Repairs Baulkham hills",
+      "headings": [
+        "H1: Roof Repairs Baulkham hills",
+        "H5: Same Day Service Guaranteed!",
+        "H5: Lifetime Workmanship Guarantee",
+        "H5: Emergency Roofing Repairs",
+        "H2: Roofing Repair Baulkham Hills",
+        "H2: Why You Need to Hire A Professional",
+        "H2: Secure Roofs for Homes and Businesses in Baulkham Hills",
+        "H2: Why Choose Us",
+        "H3: Fast & Reliable Service",
+        "H3: Warranty You Can Trust",
+        "H3: Clear & Fair Pricing",
+        "H3: All-in-One Roofing Partner",
+        "H3: Advanced Solutions",
+        "H3: Built on Integrity",
+        "H2: Our Range of Roofing Services",
+        "H2: SPS Sydney have been delivering an unparalleled service for over 15 years",
+        "H4: Box Gutter Replacement",
+        "H4: Gutter Cleaning",
+        "H4: Gutter & Downpipe Replacement",
+        "H4: Leaf Guard",
+        "H4: Roof Cleaning",
+        "H4: Roof Repairs",
+        "H4: Emergency Roof Repairs",
+        "H4: Roof Leak Detection",
+        "H4: Roof Replacements",
+        "H4: Roof Painting",
+        "H4: Roof Restorations",
+        "H4: Metal Roofing",
+        "H4: Gutter Services",
+        "H4: Strata Roofing",
+        "H4: Commercial Roofing",
+        "H2: SPS Roofing: Trusted Roofing Experts in Sydney",
+        "H2: What Our Clients Say",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan",
+        "H5: Daniel Scavone",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan"
+      ],
+      "words": 1577,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The page targets roof repairs in Baulkham Hills with a clear H1, 7 commercial FAQs and real Google rating proof (5.0 from 17 reviews), but at 821 words it is roughly 40 percent shorter than the three ranking competitors (1,243 to 1,577 words). It also has no schema, no table, placeholder job cards and no repair-type coverage of valleys, flashings or a visit process, all of which RoofingCorp in particular covers.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers tiles, ridges, storm damage, leaks and four service links, but it misses valleys, flashings, metal roofs and a step by step visit process that RoofingCorp covers in 6 repair-type H3s and 3 process H3s."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The primary term sits in the title, H1 and opening line, but supporting local variants such as tile roof repairs, ridge capping, valley and flashing repairs in Baulkham Hills appear 0 times, while RoofingCorp and Empire repeat them in H2s and H3s."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 FAQs against 6 on RoofingCorp and 0 on Empire and SPS, but there is no repair or replace question and no question on how a leak is traced, both of which RoofingCorp answers."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 821 words the page sits well below the competitors at 1,424, 1,243 and 1,577 words, and four job cards still read 'Job details to add'."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 16 headings but 4 service H3s sit above any H2 and there are 0 tables, while SPS has 1 table and RoofingCorp uses a clean H2 to H3 tree across 5 sections."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while RoofingCorp carries 12 types including RoofingContractor, Service and a credential, and Empire and SPS both carry BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, but no licence number, no years in business and no real local jobs, while SPS states 15 years and shows 7 named reviews and RoofingCorp marks up a credential."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title 'Roof Repairs Baulkham Hills | Tiles, Ridges and Leaks', H1 'Roof Repairs in Baulkham Hills'"
+      },
+      {
+        "topic": "Local housing context",
+        "evidence": "H2 'Established Brick and Tile Homes': concrete or terracotta tiles, cracked ridge pointing, loose caps"
+      },
+      {
+        "topic": "Storm damage on ridges",
+        "evidence": "H2 'Storm Damage Along the Ridge Lines': lifted ridge caps, slipped tiles, blocked gutters"
+      },
+      {
+        "topic": "Broken tile replacement and ridge rebedding",
+        "evidence": "'We replace broken tiles to match and rebed and repoint the ridges.'"
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "'roof leak detection and repairs start from $98'"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "7 H3 FAQs on licence, storm call outs, inspection timing, cost, warranty and the day of the job"
+      },
+      {
+        "topic": "Google review proof",
+        "evidence": "'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Link up to the Hills hub",
+        "evidence": "'Baulkham Hills is part of our roofing in The Hills Shire coverage'"
+      },
+      {
+        "topic": "Written quote and photo process",
+        "evidence": "'inspect the roof, photograph what we find and send a written quote'"
+      },
+      {
+        "topic": "Related services",
+        "evidence": "H3s 'Roof Painting', 'Roof Repairs and Leaks', 'Roof Restoration', 'Roof Cleaning and Gutters'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Valley repairs",
+        "why": "RoofingCorp has a dedicated 'Valleys' H3, and the page already says valleys fill under tall trees, so the repair is a natural local scenario",
+        "keywords": [
+          "valley repairs baulkham hills"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair types broken out as H3s (tiles, ridge capping, valleys, flashings)",
+        "why": "Two of three competitors list repair types as separate headings, while this page compresses them into one paragraph",
+        "keywords": [
+          "roof repairs baulkham hills",
+          "tile roof repairs baulkham hills",
+          "ridge capping repairs baulkham hills"
+        ],
+        "volume": 30,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How a repair visit works",
+        "why": "RoofingCorp runs a 3 step H2 (trace it, written quote, photos of the finished repair), and this page only has it inside one FAQ",
+        "keywords": [
+          "roof repairs baulkham hills"
+        ],
+        "volume": 30,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "SPS has 1 table, no competitor has a repair versus restoration decision table, and it would supply information gain for the term",
+        "keywords": [
+          "best roof repairs baulkham hills"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "LocalBusiness/RoofingContractor, Service, BreadcrumbList and FAQPage schema",
+        "why": "All 3 competitors carry schema, RoofingCorp has 12 types, and this page has none",
+        "keywords": [
+          "roof repairs baulkham hills"
+        ],
+        "volume": 30,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local jobs",
+        "why": "Four job cards still show 'Job details to add', while SPS and RoofingCorp show reviews and finished repair photos",
+        "keywords": [
+          "best roof repairs baulkham hills"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and years in business shown on the page",
+        "why": "SPS states 15 years and RoofingCorp marks up a credential, while this page only promises licence details with the quote",
+        "keywords": [
+          "best roof repairs baulkham hills"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Metal roofs in Baulkham Hills",
+        "why": "RoofingCorp and Empire both cover metal or Colorbond roofs, but this topic is owned by /colorbond-roof-repair",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Nearby suburbs named in content",
+        "why": "All 3 competitors list nearby areas, and this page only links to the hub without naming neighbours",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs baulkham hills",
+        "volume": 30,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, first sentence and one H2"
+      },
+      {
+        "keyword": "best roof repairs baulkham hills",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why homeowners choose us section, as a natural close variant"
+      },
+      {
+        "keyword": "tile roof repairs baulkham hills",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 over the repair types section"
+      },
+      {
+        "keyword": "ridge capping repairs baulkham hills",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 under repair types"
+      },
+      {
+        "keyword": "valley repairs baulkham hills",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 under repair types"
+      },
+      {
+        "keyword": "broken roof tiles baulkham hills",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 under repair types"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Baulkham Hills | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Baulkham Hills for slipped tiles, leaking ridges, valleys and storm damage. Leak detection from $98, photos of every fix and a written quote.",
+      "h1": "Roof Repairs in Baulkham Hills"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Baulkham Hills (opening)",
+        "what": "Open with one answer first sentence using 'roof repairs in Baulkham Hills' and the core offer of tile, ridge and leak repairs, then promote 'Roofing Services in Baulkham Hills' to a real H2 so the four service H3s sit under it."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs We Handle in Baulkham Hills",
+        "what": "Add H3s for broken or slipped tiles, ridge capping, valleys and flashings, each with a 40 to 60 word answer first explanation of the fault and how it is fixed. For ridge work, mention briefly and link to /our-services/roof-repointing."
+      },
+      {
+        "action": "add",
+        "section": "How a Roof Repair Visit Works",
+        "what": "Lay out three steps: inspect and photograph, written quote including warranty, then repair with photos sent afterwards, all drawn from what the page already promises."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Repaint Your Baulkham Hills Roof?",
+        "what": "Build a real table with the roof's situation, the service that fits and a link to that service, with no invented prices. For cost detail, mention briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Storm Damage Along the Ridge Lines",
+        "what": "Expand this into a scenario set (water through the ceiling, lifted caps, tiles broken by branches) with direct answers. For urgent call outs, mention briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Baulkham Hills",
+        "what": "Replace the 4 placeholder cards with real Baulkham Hills jobs supplied by the client (problem, fix, photo), or remove the cards until real jobs exist."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Tile Roofers With 25 Years on Sydney Roofs",
+        "what": "Show the licence number once the client supplies it, plus the 25 years in business and the 17 Google reviews, and link one or two named reviews from the Business Profile."
+      },
+      {
+        "action": "improve",
+        "section": "Coverage Around Baulkham Hills",
+        "what": "Name the neighbouring suburbs and link up to /suburbs/roofing-the-hills-shire. Mention Castle Hill, Kellyville and Cherrybrook briefly, linking to /suburbs/roof-repairs-castle-hill, /suburbs/roof-repairs-kellyville and /suburbs/roof-repairs-cherrybrook."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor (areaServed Baulkham Hills, no street address), Service, BreadcrumbList and FAQPage mirroring the visible FAQs verbatim."
+      },
+      {
+        "action": "improve",
+        "section": "Baulkham Hills Roof Repair Questions",
+        "what": "Add a repair versus replace question and a question on finding a leak's source that briefly links to /our-services/roof-leak-detection. Reframe the maintenance FAQ as when to book a check, and link metal roof questions to /colorbond-roof-repair."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in Baulkham Hills?",
+        "a": "Yes. We put our licence and insurance details in writing with every quote, so you can check them before any work starts on your Baulkham Hills roof. We have worked on Sydney roofs for 25 years and are rated 5.0 from 17 Google reviews."
+      },
+      {
+        "q": "Can you come out after a storm in Baulkham Hills?",
+        "a": "Yes. Call us and we will book the earliest time we have. If water is coming in, we make the roof safe first, then repair it properly. After storms we often find lifted ridge caps, slipped tiles and gutters blocked with debris on homes along the higher ridges."
+      },
+      {
+        "q": "How soon can you inspect a roof in Baulkham Hills?",
+        "a": "Usually within a few days, depending on the weather and the week. Tell us if water is coming in and we will do what we can to reach Baulkham Hills sooner. We photograph what we find and send you a written quote before any repair starts."
+      },
+      {
+        "q": "What does a roof repair cost in Baulkham Hills?",
+        "a": "Leak detection starts from $98 and roof painting from $999 (terms and conditions apply). Repairs and restorations are quoted in writing after we inspect, because the price depends on what we find, such as broken tiles, ridge pointing or storm damage. You see the quote before you agree to anything."
+      },
+      {
+        "q": "What warranty comes with roof repairs in Baulkham Hills?",
+        "a": "Warranty depends on the job, so we write it into your quote. You see the warranty terms before you agree to any work. That way you know exactly what is covered for your tile replacement, ridge rebedding or leak repair before we set up a ladder."
+      },
+      {
+        "q": "What happens on the day of a roof repair job?",
+        "a": "We turn up when we said we would and set up ladders and safety gear. We protect the garden, complete the repair and leave the site clean. Then we send you photos of the work, so you can see the finished repair without climbing up there yourself."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "Breaks the repair into 6 named repair types and a 3 step visit process, and backs it with 12 schema types including RoofingContractor and a credential."
+      },
+      {
+        "domain": "empireroofing.com.au",
+        "note": "Gives each service its own Baulkham Hills H2 and adds local angles such as heritage homes and bush fire areas, plus BreadcrumbList schema and a nearby suburbs list."
+      },
+      {
+        "domain": "spsroofing.com.au",
+        "note": "Leads with experience (over 15 years), named client reviews, a comparison table and a broad service list at 1,577 words."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "roof flashing repairs baulkham hills",
+        "path": "/roof-flashing-repairs",
+        "owner": "flashing repairs"
+      },
+      {
+        "keyword": "storm damage roof repairs baulkham hills",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      },
+      {
+        "keyword": "Flashing repairs",
+        "path": "/roof-flashing-repairs",
+        "owner": "flashing repairs"
+      }
+    ]
+  },
+  "aiUsd": 0.1899,
+  "reportAt": "2026-12-28T06:18:51.117Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
