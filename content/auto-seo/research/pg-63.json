@@ -1,0 +1,1754 @@
+{
+  "pageId": "pg-63",
+  "path": "/suburbs/roofing-parramatta",
+  "keyword": "roofing parramatta",
+  "createdAt": "2026-12-28T05:47:47.745Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594880",
+  "serpDone": true,
+  "location": {
+    "code": 9198766,
+    "name": "Parramatta, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://haloroofingservices.com.au/",
+      "domain": "haloroofingservices.com.au",
+      "title": "Expert Roofing Services from Halo Roofing - Best in the ...",
+      "position": 1
+    },
+    {
+      "url": "https://austoplineroofing.com.au/roofer-parramatta/",
+      "domain": "austoplineroofing.com.au",
+      "title": "Roofer Parramatta | Repairs And Re-Roofing",
+      "position": 3
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-parramatta/",
+      "domain": "spsroofing.com.au",
+      "title": "Roof Repairs Parramatta | Same Day Service ⭐️",
+      "position": 4
+    },
+    {
+      "url": "https://www.relianceroof.com.au/location/parramatta/",
+      "domain": "relianceroof.com.au",
+      "title": "Reliance Roof Restoration Parramatta",
+      "position": 5
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-parramatta",
+      "domain": "ivyroofing.com.au",
+      "title": "Roofer in Parramatta - Roof Repairs",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof plumber",
+      "volume": 5400,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers repair near me",
+      "volume": 5400,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repair",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repair sydney",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof co",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing specialists",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof fixing near me",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof repair near me",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ian's roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing specialists reviews",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof maintenance",
+      "volume": 90,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repair specialist",
+      "volume": 90,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair specialists",
+      "volume": 90,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "inner west roofing",
+      "volume": 70,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter and roofing",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "hallam roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing contractors sydney",
+      "volume": 50,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repair parramatta",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs parramatta",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration parramatta",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing parramatta",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "nu roofing",
+      "volume": 20,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "js roofing",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions near me",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions hobart",
+      "volume": 20,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney wide roofing",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "cross roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "riverstone roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions sydney",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "nu roofing services",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "nu-roof restoration",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofers balmain",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof trade services",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "rooftop repair near me",
+      "volume": 10,
+      "difficulty": 19,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing parramatta",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions melbourne",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions adelaide",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing solutions brisbane",
+      "volume": null,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "tas roofing solutions court",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "t and p roofing",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing group",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0542,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594880",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:52:21.936Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://haloroofingservices.com.au/",
+        "domain": "haloroofingservices.com.au",
+        "title": "Expert Roofing Services from Halo Roofing - Best in the ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://hipages.com.au/find/roofing/nsw/parramatta",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Parramatta NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://austoplineroofing.com.au/roofer-parramatta/",
+        "domain": "austoplineroofing.com.au",
+        "title": "Roofer Parramatta | Repairs And Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://spsroofing.com.au/roof-repairs-parramatta/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Parramatta | Same Day Service ⭐️",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.relianceroof.com.au/location/parramatta/",
+        "domain": "relianceroof.com.au",
+        "title": "Reliance Roof Restoration Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-parramatta",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Parramatta - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/parramatta-nsw-2150",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Parramatta NSW 2150",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://metalroofingnsw.com.au/services/metal-roofing-parramatta",
+        "domain": "metalroofingnsw.com.au",
+        "title": "Parramatta Metal Roofing | Colorbond Installation & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://samsroofing.com.au/locations/western-sydney/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Western Sydney & Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.jsjroofing.com.au/service-areas/parramatta/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in the Parramatta area",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.abcseamless.com.au/parramatta/parramatta",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.airtasker.com/au/services/roofing/parramatta/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Parramatta",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://stevensroofingandbuilding.com.au/areas/parramatta/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Parramatta | Roof Repairs & Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://dbzcontracting.com.au/service-areas/parramatta",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Parramatta | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://westernsydneytrades.com.au/roofers-parramatta/",
+        "domain": "westernsydneytrades.com.au",
+        "title": "Roofers Parramatta | Tile, Metal, Colorbond, Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://brarroofingsolutionptyltd.com/roofing-parramatta/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Roofing Parramatta | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.service.com.au/find/roof-tilers-slaters/parramatta-nsw",
+        "domain": "service.com.au",
+        "title": "Roof Tilers in Parramatta, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://jandssonsroofing.com.au/roofers-parramatta.php",
+        "domain": "jandssonsroofing.com.au",
+        "title": "Roofers in Parramatta - J&S Sons Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://parramattaroofrestoration.com.au/replacement-installation-reroofing/",
+        "domain": "parramattaroofrestoration.com.au",
+        "title": "Parramatta Re-Roofing & Roof Installation | #1 For Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/roofing-contractors/location/nsw/sydney-region/parramatta/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roofing Contractors in the Parramatta Area",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://sydneyroofrestorers.com.au/services/parramatta-nsw-2150/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Parramatta Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://tomkatroofing.com.au/roof-repair-parramatta/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Parramatta | Licensed Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.onixroofing.com.au/parramatta-roofing",
+        "domain": "onixroofing.com.au",
+        "title": "Roof Repairs & Restoration in Parramatta NSW - Onix Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://parramattaroofers.com.au/commercial-roofing/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Commercial Roofing Parramatta | Reliable Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.yellowpages.com.au/parramatta-nsw-2150/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Parramatta, NSW 2150",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-parramatta/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Parramatta | Red Leaf Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://roofingcorp.net.au/service-areas/parramatta",
+        "domain": "roofingcorp.net.au",
+        "title": "Roofers Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://localroofingcompany.com.au/areas/parramatta/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Parramatta - Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://kangaroof.com.au/locations/parramatta-carlingford/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Parramatta, Carlingford & Oatlands",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.abcseamless.com.au/parramatta",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://actionroofing.com.au/roof-restoration/parramatta/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Restoration Parramatta - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://empireroofing.com.au/locations/parramatta-area-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Parramatta Area - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://icareroofing.com.au/locations/parramatta",
+        "domain": "icareroofing.com.au",
+        "title": "Roofing Services Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://yourlocalroofers.com.au/locations/parramatta/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Parramatta Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.wordofmouth.com.au/nsw/parramatta/roofing-and-guttering",
+        "domain": "wordofmouth.com.au",
+        "title": "The 19 Best Roofing Experts in Parramatta, NSW (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://sydneyroofingcontractors.com.au/parramatta/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Roofing Contractors Parramatta | Affordable Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://activeroofing.net.au/roof-repairs/new-south-wales/parramatta/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Repairs in Parramatta, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://parramattaroofrestoration.com.au/roofing-repairs/",
+        "domain": "parramattaroofrestoration.com.au",
+        "title": "Parramatta Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://tileandmetalroofing.com.au/parramatta/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Repair Services in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://sydneycrownroofinggutters.com.au/blog/roof-restoration-parramatta",
+        "domain": "sydneycrownroofinggutters.com.au",
+        "title": "Roof Restoration Parramatta | Sydney Crown Roofing & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://parramattaroofers.com.au/about-us/",
+        "domain": "parramattaroofers.com.au",
+        "title": "About Us | Parramatta Roofers #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-parramatta/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://hipages.com.au/find/roof_repairs/parramatta_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Parramatta Region ...",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/on-time-on-budget-and-another-happy-roofing-crew-for-roof-rangers-re-roof-in-hun/2189546575289254/",
+        "domain": "facebook.com",
+        "title": "On time, on budget and another happy roofing crew. For ...",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://www.yellowpages.com.au/parramatta-nsw-2123/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Parramatta, NSW 2123",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/parramatta/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Licensed Roofing Contractor Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://portal.instantlead.com.au/directory/roofing/parramatta-nsw/",
+        "domain": "portal.instantlead.com.au",
+        "title": "Roofing near Parramatta, NSW | InstantLead",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.airtasker.com/au/services/roof-repair/parramatta/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Parramatta",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://parramattaroofers.com.au/metal-roofing/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Metal Roofing Parramatta | Parramatta Roofers #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://parramattaroofrestoration.com.au/painting-sealing/",
+        "domain": "parramattaroofrestoration.com.au",
+        "title": "Parramatta Roof Painting & Sealing | Colorbond, Terracotta ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/nsw/parramatta",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Maintenance Services in Parramatta NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.rooflines.com.au/areas-we-serve/parramatta",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://roofersparramatta.com.au/service-areas/parramatta/",
+        "domain": "roofersparramatta.com.au",
+        "title": "Roofer in Parramatta | Tile and Metal Roof Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-parramatta",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Parramatta, Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://roofrestorationblacktown.com.au/locations/roofing-services-in-parramatta/",
+        "domain": "roofrestorationblacktown.com.au",
+        "title": "Roofing Services in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://sydneyroofleaks.com.au/roof-repairs-parramatta/",
+        "domain": "sydneyroofleaks.com.au",
+        "title": "Roof Repairs Parramatta - Sydney Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://sydneylocalroofers.com.au/roofers-parramatta/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Roofers Parramatta | Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://sydneymetalroofreplacements.com.au/areas/parramatta/",
+        "domain": "sydneymetalroofreplacements.com.au",
+        "title": "Metal Roof Replacement in Parramatta by a Roof Plumber",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.instagram.com/reel/DeGXE75kanh/",
+        "domain": "instagram.com",
+        "title": "Whatever the job calls for, we'll help you find the right materials. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://roofingexpert.com.au/roofing-parramatta",
+        "domain": "roofingexpert.com.au",
+        "title": "Roofer Parramatta | Roof Repairs & Restoration | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://parramattaroofers.com.au/roofers-parramatta/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Top‑Rated Roofing Services in Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://roofrestorationparramatta.com.au/",
+        "domain": "roofrestorationparramatta.com.au",
+        "title": "https://roofrestorationparramatta.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://hiroof.com.au/suburbs/parramatta",
+        "domain": "hiroof.com.au",
+        "title": "Roof Repairs & Restoration Parramatta | HiRoof",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://parramattaroofrestoration.com.au/about/",
+        "domain": "parramattaroofrestoration.com.au",
+        "title": "About Parramatta Roof Restoration | Power Washing Across ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://roofrepairsparramatta.net.au/contact/",
+        "domain": "roofrepairsparramatta.net.au",
+        "title": "Contact - Roof Repairs Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneyroofingpros.com/parramatta-nsw/",
+        "domain": "sydneyroofingpros.com",
+        "title": "Roofing Contractor in Parramatta, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneyroofmend.com.au/areas/parramatta/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Parramatta NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofingtoday.com.au/parramatta-region/",
+        "domain": "roofingtoday.com.au",
+        "title": "Roofing Services Across Parramatta Region | Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://roofersparramatta.com.au/roof-replacement-parramatta/",
+        "domain": "roofersparramatta.com.au",
+        "title": "Roof Replacement Parramatta | Full Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://roodie.au/roofers/sydney-parramatta",
+        "domain": "roodie.au",
+        "title": "Roofers in Parramatta, Sydney - Roodie",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=rgnBLCd9V3g",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - What is the Mission?",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://roofmaintenancesydney.com/areas/parramatta",
+        "domain": "roofmaintenancesydney.com",
+        "title": "Roof Maintenance Parramatta 2150 | Sydney Roof Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://parramattaroofers.com.au/re-roofing-replacement-services/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Re-Roofing & Replacement Services - Parramatta Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://roofcontractorsydney.com/locations/parramatta",
+        "domain": "roofcontractorsydney.com",
+        "title": "Roofing Services in Parramatta | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://roofrepairsparramatta.com.au/",
+        "domain": "roofrepairsparramatta.com.au",
+        "title": "Roof Repairs Parramatta – Best Roofing Company in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://roofersparramatta.com.au/roof-repairs-parramatta/",
+        "domain": "roofersparramatta.com.au",
+        "title": "Roof Repairs Parramatta | Leaks Found and Fixed",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=C1c7bw2WBCM",
+        "domain": "youtube.com",
+        "title": "What is the cost of small roof repair in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://parramattaroofers.com.au/roof-repairs/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Roof Repairs Parramatta | Parramatta Roofers #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://roofersparramatta.com.au/service-areas/",
+        "domain": "roofersparramatta.com.au",
+        "title": "Roofing Service Areas Around Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=CmkDt4kGjnI",
+        "domain": "youtube.com",
+        "title": "The Bathla collapse and why roofers suffer the most",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://parramattaroofers.com.au/re-roofs/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Re-Roofs Parramatta | Parramatta Roofers #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://roofersparramatta.com.au/service-areas/north-parramatta/",
+        "domain": "roofersparramatta.com.au",
+        "title": "North Parramatta Roofing | Heritage Rooflines",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=f4bKotUZLTk",
+        "domain": "youtube.com",
+        "title": "colorbond guttering in Sydney - don't use anything cheaper.",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://parramattaroofers.com.au/metal-roof-repairs/",
+        "domain": "parramattaroofers.com.au",
+        "title": "Metal Roof Repairs - Parramatta Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://haloroofingservices.com.au/",
+    "https://austoplineroofing.com.au/roofer-parramatta/",
+    "https://spsroofing.com.au/roof-repairs-parramatta/",
+    "https://www.relianceroof.com.au/location/parramatta/",
+    "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-parramatta"
+  ],
+  "chosenAt": "2026-12-28T05:52:22.044Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-parramatta",
+    "ok": true,
+    "title": "Roofing Parramatta | Harris Park to Epping Roof Repairs",
+    "meta": "Parramatta roofing from heritage cottages in Harris Park to post war homes in Epping and Carlingford. Repairs, restoration and painting.",
+    "h1": "Roofing in Parramatta",
+    "headings": [
+      "H1: Roofing in Parramatta",
+      "H2: Roofing for Parramatta and Surrounds",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Older Homes Around Harris Park and North Parramatta",
+      "H2: Epping, Carlingford and Ermington Roofs",
+      "H2: Recent Jobs in Parramatta",
+      "H2: Suburbs We Cover in Parramatta",
+      "H2: Reviews From Local Customers",
+      "H3: Can you repair an older iron roof on a Parramatta cottage?",
+      "H3: How soon can you inspect a roof in Parramatta?",
+      "H3: What does roof work typically cost in Parramatta?",
+      "H3: What warranty comes with roof work in Parramatta?",
+      "H3: What happens on the day of a roof job in Parramatta?",
+      "H3: What maintenance keeps a roof in Parramatta in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 756,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://haloroofingservices.com.au/",
+      "ok": true,
+      "title": "Expert Roofing Services from Halo Roofing - Best in the Business",
+      "meta": "Parramatta Roof Repair | Halo Roofing Services",
+      "h1": "",
+      "headings": [
+        "H2: HALO ROOFING SERVICES",
+        "H2: Trusted Sydney Roofers Delivering Quality Roof Repairs & Restorations",
+        "H2: Your Most Trusted Local Roofers",
+        "H2: ABOUT US",
+        "H2: Why choose Halo Roofing Services ?",
+        "H3: Quality Workmanship",
+        "H3: 100% Customer Satisfaction",
+        "H3: Quick to Respond",
+        "H2: RESIDENTIAL & COMMERCIAL Roofing Company in Sydney, New South Wales",
+        "H2: Residential",
+        "H2: More On Residential Roofing",
+        "H2: Commercial",
+        "H2: More on Commercial Roofing",
+        "H2: SERVICES WE OFFER",
+        "H3: Roof Repair",
+        "H3: Roof Replacement",
+        "H3: Roof Cleaning",
+        "H3: Gutter Maintenance",
+        "H3: Roof Paint Restoration",
+        "H3: Solar Panel Maintenance",
+        "H2: Proudly Serving all of Sydney and Surrounding Suburbs!",
+        "H2: Get In Touch With Us"
+      ],
+      "words": 1204,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://austoplineroofing.com.au/roofer-parramatta/",
+      "ok": true,
+      "title": "Roofer Parramatta | Repairs And Re-Roofing | AUS Topline",
+      "meta": "Need a roofer in Parramatta? Repairs, re-roofing and gutters for homes and businesses. 24/7 emergency callouts. Free quotes: 0421 484 814.",
+      "h1": "Professional Roofer in Parramatta",
+      "headings": [
+        "H1: Professional Roofer in Parramatta",
+        "H2: Get a Quote",
+        "H2: Roofing Services Across Parramatta",
+        "H6: Roof Repairs",
+        "H6: Roof Replacement",
+        "H6: Re-Roofing",
+        "H6: Guttering",
+        "H6: Roof Maintenance",
+        "H6: Asbestos Roof Removal",
+        "H6: Slate Roofing",
+        "H2: Roofer Parramatta: Homes, Strata and Commercial Roofing",
+        "H2: Why Choose AUS Topline Roofing?",
+        "H3: Close to Parramatta",
+        "H3: Homes and Commercial",
+        "H3: Free Inspection & Quote",
+        "H2: Our 3-Step Process",
+        "H3: Book a Free Inspection",
+        "H3: Get a Transparent Quote",
+        "H3: We Get the Job Done",
+        "H2: Recent Roofing Projects in Parramatta",
+        "H3: Metal Roof Installation | New Early Learning Centre | Parramatta",
+        "H3: What Our Clients Have To Say",
+        "H3: Frequently Asked Questions",
+        "H2: Need a Roofer in Parramatta? Call Us Now"
+      ],
+      "words": 1446,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "RoofingContractor",
+        "PostalAddress",
+        "City",
+        "State",
+        "WebPage",
+        "SpeakableSpecification",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-parramatta/",
+      "ok": true,
+      "title": "Roof Repairs Parramatta | Same Day Service ⭐️",
+      "meta": "Hire award-winning roofing experts in Parramatta today. Get complete roofing services in Wentworth Point. Call ☎️ 02 9067 9574 for prompt assistance",
+      "h1": "Roof Repairs Parramatta",
+      "headings": [
+        "H1: Roof Repairs Parramatta",
+        "H5: Same Day Service Guaranteed!",
+        "H5: Lifetime Workmanship Guarantee",
+        "H5: Emergency Roofing Repairs",
+        "H2: Roofing Services in Parramatta",
+        "H2: Why You Need to Hire A Professional",
+        "H2: Secure Roofs For Homes and Businesses in Parramatta",
+        "H2: Why Choose Us",
+        "H3: Fast & Reliable Service",
+        "H3: Warranty You Can Trust",
+        "H3: Clear & Fair Pricing",
+        "H3: All-in-One Roofing Partner",
+        "H3: Advanced Solutions",
+        "H3: Built on Integrity",
+        "H2: Our Range of Roofing Services",
+        "H2: SPS Sydney have been delivering an unparalleled service for over 15 years",
+        "H4: Box Gutter Replacement",
+        "H4: Gutter Cleaning",
+        "H4: Gutter & Downpipe Replacement",
+        "H4: Leaf Guard",
+        "H4: Roof Cleaning",
+        "H4: Roof Repairs",
+        "H4: Emergency Roof Repairs",
+        "H4: Roof Leak Detection",
+        "H4: Roof Replacements",
+        "H4: Roof Painting",
+        "H4: Roof Restorations",
+        "H4: Metal Roofing",
+        "H4: Gutter Services",
+        "H4: Strata Roofing",
+        "H4: Commercial Roofing",
+        "H2: Roofing Services Backed By Workmanship Excellence",
+        "H2: What Our Clients Say",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan",
+        "H5: Daniel Scavone",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan"
+      ],
+      "words": 1576,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.relianceroof.com.au/location/parramatta/",
+      "ok": true,
+      "title": "Reliance Roof Restoration Parramatta - Roofing Parramatta",
+      "meta": "Reliance Roof Restoration Parramatta can help you with your roofing needs. Call 1300 300 748 for a no obligation free quote.",
+      "h1": "Reliance Roof Restoration Parramatta",
+      "headings": [
+        "H2: Parramatta",
+        "H1: Reliance Roof Restoration Parramatta",
+        "H3: Meet Your Local Parramatta Reliance Roofer To Make Your Old Roof New!",
+        "H4: What We Offer",
+        "H5: Riley Alcorn (Manager)",
+        "H6: Quick FREE Quote Most Quotes Responded To In 15 Minutes"
+      ],
+      "words": 568,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-parramatta",
+      "ok": true,
+      "title": "Roofer in Parramatta - Roof Repairs - Ivy Roofing Specialists",
+      "meta": "Looking for a professional roofer in Parramatta? Ivy Roofing offers expert roof repair, maintenance, and replacement services. Get a free quote from our licensed team today!",
+      "h1": "Expert Roofer in Parramatta",
+      "headings": [
+        "H1: Expert Roofer in Parramatta",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing in Parramatta: What Local Homeowners Need to Know",
+        "H3: Parramatta at a Glance",
+        "H2: Roofing Services in Parramatta",
+        "H3: Roof Leak Investigation and Repairs",
+        "H3: Tile Roof Repairs",
+        "H3: Metal Roof Repairs",
+        "H3: Gutters and Downpipes",
+        "H3: Roof Restoration",
+        "H3: Emergency Repairs",
+        "H3: Insurance Roof Repairs",
+        "H3: Strata and Commercial Roof Maintenance",
+        "H2: Need a Roofing Service?",
+        "H2: What Property Owners Say",
+        "H3: Mick Mintoff",
+        "H3: Philip Lo",
+        "H2: Why Parramatta Property Owners Choose Ivy Roofing Over the Rest",
+        "H2: Frequently Asked Questions About Roofing in Parramatta",
+        "H3: What are the most common roof problems in Parramatta?",
+        "H3: Do I need council approval for roof repairs in Parramatta?",
+        "H3: Do you work with strata managers and property managers in Parramatta?",
+        "H3: How much does a roof inspection cost in Parramatta?",
+        "H3: How often should strata and commercial roofs be inspected in Parramatta?",
+        "H3: Can you help with insurance claims for storm damage in Parramatta?",
+        "H2: Get Your Free Roof Inspection in Parramatta",
+        "H2: We’re Local to Parramatta",
+        "H3: Nearby Suburbs We Service",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 2615,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The Parramatta page has a clear local angle, with Harris Park and Epping housing sections, a 13 suburb coverage list, 6 FAQs and a 5.0 rating from 17 Google reviews, but at 756 words it is about half the competitor average of roughly 1,480 words. It has no schema, no table, placeholder job cards and no exact use of the repair and restoration Parramatta terms, while Ivy Roofing and AUS Topline cover more services, local rules and process detail.",
+    "scoreNow": 55,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "The page covers 4 services (painting, repairs and leaks, restoration, cleaning and gutters) in one line each, while competitors cover 7 to 15 services, including tile roof repairs, gutters and downpipes, insurance work and strata maintenance."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The phrase 'roofing parramatta' appears in the title and the H1 is a close variant, but 'roof repairs parramatta' and 'roof restoration parramatta' (50 searches each) never appear as phrases, while 3 of 5 competitors use their repair or restoration Parramatta term in the H1 or title."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 FAQs against a competitor maximum of 6 (Ivy Roofing), but most answers run 15 to 30 words rather than 40 to 60, and the page skips council approval and storm insurance questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 756 words the page sits well below competitors at 1,204, 1,446, 1,576 and 2,615 words, and only Reliance (568 words) is shorter."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clean H2 and H3 tree with 18 headings but 0 tables, while 2 of 5 competitors (SPS and Ivy) carry a table and AUS Topline uses a 3 step process section."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors carry schema, and AUS Topline uses RoofingContractor, Service, BreadcrumbList and FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and photo reporting, but it gives no licence detail, does not mention the 25 years in business, and its 4 job cards are unfilled placeholders, while SPS states 15 years and named reviewers."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Roofing Parramatta | Harris Park to Epping Roof Repairs; H1: Roofing in Parramatta"
+      },
+      {
+        "topic": "Service overview",
+        "evidence": "H2: Roofing for Parramatta and Surrounds, with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Heritage and older home roofs",
+        "evidence": "H2: Older Homes Around Harris Park and North Parramatta, covering matching old tiles, flashings and like for like heritage repairs"
+      },
+      {
+        "topic": "Local housing stock in the north of the LGA",
+        "evidence": "H2: Epping, Carlingford and Ermington Roofs, covering concrete and terracotta tiles, trees, cracked ridges and blocked valleys"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Parramatta, listing 13 suburbs from Carlingford to Winston Hills"
+      },
+      {
+        "topic": "Entry pricing",
+        "evidence": "Leak detection from $98, roof painting from $999* with terms and conditions"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "6 Parramatta Roofing Questions covering cost, warranty, inspection timing and the day of the job"
+      },
+      {
+        "topic": "Process and photo reporting",
+        "evidence": "Photos before any work; inspect the roof, photograph what we find and send a written quote"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Roof repairs in Parramatta as a full section",
+        "why": "'roof repairs parramatta' and 'roof repair parramatta' have 50 searches each with commercial intent, and 4 of 5 competitors give repairs a full section or the H1",
+        "keywords": [
+          "roof repairs parramatta",
+          "roof repair parramatta"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof restoration in Parramatta, explained step by step",
+        "why": "'roof restoration parramatta' has 50 searches, and Reliance builds its page around it while SPS and Ivy list restoration",
+        "keywords": [
+          "roof restoration parramatta"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Tile roof repairs (cracked tiles, ridge capping, valleys)",
+        "why": "This is the business's core trade, and Ivy has a dedicated Tile Roof Repairs H3 while our page gives it one line",
+        "keywords": [
+          "roof repairs parramatta",
+          "roofing specialists"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or paint comparison table",
+        "why": "There are 0 tables on our page, while 2 of 5 competitors carry one, and the house rule requires a decision table on money and location pages",
+        "keywords": [
+          "roof restoration parramatta",
+          "roof repair parramatta"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema (RoofingContractor, Service, BreadcrumbList, FAQPage)",
+        "why": "4 of 5 competitors carry schema, and AUS Topline adds FAQPage and Service while our page has none",
+        "keywords": [
+          "roofing parramatta"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local job write-ups",
+        "why": "Our 4 job cards are placeholders, while AUS Topline shows a named Parramatta project",
+        "keywords": [
+          "roofing parramatta"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Council and heritage approval questions",
+        "why": "Ivy answers whether council approval is needed in Parramatta, and our page already mentions heritage listed homes",
+        "keywords": [
+          "roofing parramatta"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Storm damage and insurance help",
+        "why": "Ivy covers insurance roof repairs and storm claims, and SPS and Ivy both list emergency repairs",
+        "keywords": [
+          "roof repairs parramatta"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Strata and property manager roofs",
+        "why": "Ivy, AUS Topline and SPS all mention strata roofing for Parramatta's unit stock",
+        "keywords": [
+          "roofing specialists"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Inspection and quote process steps",
+        "why": "AUS Topline uses a 3 step process (inspect, transparent quote, job done), while our process sits only inside one FAQ",
+        "keywords": [
+          "roof repair specialists"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and licence trust block",
+        "why": "SPS states 15 years in business and Ivy states its customer count, but our page omits the client's 25 years and its licence",
+        "keywords": [
+          "roofing specialists",
+          "roof repair specialist"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutters and valleys under Parramatta's trees",
+        "why": "SPS and Ivy have gutter and downpipe sections, and our page names blocked valleys without expanding on them",
+        "keywords": [
+          "roofing parramatta"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing parramatta",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and the opening sentence"
+      },
+      {
+        "keyword": "roof repairs parramatta",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 on the repairs section and the meta description"
+      },
+      {
+        "keyword": "roof repair parramatta",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Sentence in the repairs section and one FAQ answer"
+      },
+      {
+        "keyword": "roof restoration parramatta",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 on the restoration section and the comparison table heading"
+      },
+      {
+        "keyword": "roofing specialists",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Trust and experience section, for example 'tile roofing specialists in Parramatta'"
+      },
+      {
+        "keyword": "roof repair specialists",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why choose us section"
+      },
+      {
+        "keyword": "roof repair specialist",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Heritage section, a specialist for older Harris Park roofs"
+      },
+      {
+        "keyword": "roof repairs near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage and the suburb list, never written as 'near me'"
+      },
+      {
+        "keyword": "roofers repair near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage, schema areaServed and the Business Profile, not written in copy"
+      },
+      {
+        "keyword": "roof fixing near me",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage, not written in copy"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Parramatta, Tile Repairs | Sydney Tile Roof Painting",
+      "meta": "Roofing in Parramatta from Harris Park to Epping: tile roof repairs, restoration and painting, leak detection from $98, photos and a written quote before work.",
+      "h1": "Roofing in Parramatta: Tile Roof Repairs, Restoration and Painting"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing for Parramatta and Surrounds",
+        "what": "Open answer first with roofing Parramatta, the tile roof repair, restoration and painting offer, and the City of Parramatta coverage in 40 to 60 words. Expand each service H3 from one line to a short paragraph, and add the client's 25 years in business."
+      },
+      {
+        "action": "add",
+        "section": "Roof Repairs Parramatta: Cracked Tiles, Ridges and Valleys",
+        "what": "Cover what a roof repair in Parramatta involves on tile roofs: cracked and slipped tiles, ridge capping, flashings and blocked valleys under big trees. Mention leak finding briefly and link to /our-services/roof-leak-detection rather than targeting leak detection here."
+      },
+      {
+        "action": "add",
+        "section": "Roof Restoration in Parramatta, Step by Step",
+        "what": "Explain the restoration sequence the page already implies (clean, repairs, prime and top coats) and when restoration suits an older roof that is still sound. If a full replacement is needed, mention it briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Paint Your Parramatta Roof?",
+        "what": "Add a semantic table with columns for roof condition, recommended service and what is included, using only the page's facts ($98 leak detection, $999* painting with terms) and a 'guide only, not a quote' note. For detailed pricing, mention it briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Parramatta",
+        "what": "Replace the 4 placeholder cards with real client jobs showing the suburb, problem found, fix and photo. If none are supplied yet, list this as a client input and do not publish invented jobs."
+      },
+      {
+        "action": "add",
+        "section": "Heritage Roofs and Council Approval in Parramatta",
+        "what": "Expand the Harris Park section with what owners of heritage listed homes should check before roof work, once the client confirms its process. Keep the like for like repair approach already stated."
+      },
+      {
+        "action": "add",
+        "section": "Storm Damage and Strata Roofs",
+        "what": "Briefly cover storm damaged tiles and strata building roofs in Parramatta, only where the client confirms it offers this work. For urgent jobs, mention briefly and link to /emergency-roof-repairs, and for non tile commercial roofs link to /commercial-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "How a Parramatta Roof Job Runs",
+        "what": "Turn the existing day of the job FAQ into 3 or 4 visible steps: book an inspection, receive photos and a written quote, access and protection, then completion photos and clean up."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Add the client's licence details and 25 years of experience beside the 5.0 rating from 17 Google reviews, and quote real reviews from Parramatta customers drawn from the Business Profile only."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor (LocalBusiness) with areaServed for the 13 listed suburbs and no street address, plus Service, BreadcrumbList and a FAQPage that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you repair an older iron roof on a Parramatta cottage?",
+        "a": "Yes. On older Parramatta cottages, such as those around Harris Park and North Parramatta, we treat the rust and replace any sheets that are too far gone with a matching profile, then recoat the roof. Where a home is heritage listed, we repair like for like so the original look is kept."
+      },
+      {
+        "q": "How soon can you inspect a roof in Parramatta?",
+        "a": "We book Parramatta inspections at the earliest time we have, and urgent leaks get priority, so mention a leak when you call 0492 000 020. At the inspection we photograph what we find and send you a written quote before any work starts, so you can see the problem for yourself."
+      },
+      {
+        "q": "What does roof work typically cost in Parramatta?",
+        "a": "It depends on the roof and the job. Leak detection starts from $98 and roof painting from $999*, with terms and conditions applying. For anything else, you receive photos of the roof and a written quote before work starts, so the price is clear before you commit."
+      },
+      {
+        "q": "What warranty comes with roof work in Parramatta?",
+        "a": "Each job carries its own warranty terms, and they are set out in writing on the quote before we start. That way you know exactly what is covered for your roof painting, repair or restoration in Parramatta before you approve the work. Ask us at the inspection if you want any term explained."
+      },
+      {
+        "q": "What happens on the day of a roof job in Parramatta?",
+        "a": "Access and safety gear go up first, and plants and paths are protected. The repair, restoration or painting work is then completed and the site is cleaned up. You receive photos of the finished result, so you can see the work on your Parramatta roof without climbing up yourself."
+      },
+      {
+        "q": "Which Parramatta suburbs do you cover?",
+        "a": "We work across the City of Parramatta, including Carlingford, Dundas, Dundas Valley, Epping, Ermington, Harris Park, Newington, Northmead, Parramatta, Rydalmere, Wentworth Point, Westmead and Winston Hills. Tell us your suburb and what you are seeing, and we will book a time to inspect the roof and send a written quote."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "At 2,615 words it covers 8 services, a Parramatta at a glance section, a table and 6 local FAQs, including council approval and storm insurance claims."
+      },
+      {
+        "domain": "austoplineroofing.com.au",
+        "note": "It carries RoofingContractor, Service and FAQPage schema, a 3 step process and a named Parramatta project, giving clear trust and structure signals."
+      },
+      {
+        "domain": "spsroofing.com.au",
+        "note": "It puts the exact 'Roof Repairs Parramatta' term in the H1 and title, lists 15 services, states 15 years in business and shows named reviewers."
+      },
+      {
+        "domain": "relianceroof.com.au",
+        "note": "It targets restoration in Parramatta directly in the H1 and title, and names a local manager, despite thin 568 word copy."
+      },
+      {
+        "domain": "haloroofingservices.com.au",
+        "note": "It splits residential and commercial roofing into separate sections with 6 service H3s, and carries Organization and BreadcrumbList schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2073,
+  "reportAt": "2026-12-28T05:53:32.053Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
