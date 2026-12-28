@@ -1,0 +1,2167 @@
+{
+  "pageId": "pg-72",
+  "path": "/our-services/colorbond-roof-replacement",
+  "keyword": "colorbond roof replacement sydney",
+  "createdAt": "2026-12-28T06:07:17.151Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594916",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofreplacementsydney.com.au/",
+      "domain": "roofreplacementsydney.com.au",
+      "title": "Roof Replacement Sydney - The Experts In Colorbond ...",
+      "position": 1
+    },
+    {
+      "url": "https://www.greenscopeco.com.au/service/metal-colourbond-roof/",
+      "domain": "greenscopeco.com.au",
+      "title": "Colorbond Roofing Sydney, Installation & Replacements ...",
+      "position": 2
+    },
+    {
+      "url": "https://www.sydneygrr.com.au/",
+      "domain": "sydneygrr.com.au",
+      "title": "Trusted Roofers & Roofing Company in Sydney | SGRR",
+      "position": 3
+    },
+    {
+      "url": "https://www.crownroofers.com.au/services/roof-replacement",
+      "domain": "crownroofers.com.au",
+      "title": "Roof Replacement Sydney | 10-Year Workmanship ...",
+      "position": 4
+    },
+    {
+      "url": "https://straightupmetalroofing.com.au/roof-replacement/",
+      "domain": "straightupmetalroofing.com.au",
+      "title": "Re-Roofing & Roof Replacement Western Sydney",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter cleaners",
+      "volume": 880,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replace roof",
+      "volume": 720,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replaced",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to replace roof with colorbond",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing company sydney",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing company",
+      "volume": 480,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing contractors",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter supplier",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of colorbond roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replace roof gutters",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replacing roof gutters",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter replacement",
+      "volume": 320,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof guttering replacement",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "square roofing",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement cost calculator australia",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof and gutter repairs near me",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofers sydney",
+      "volume": 260,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist sydney",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialists sydney",
+      "volume": 260,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing sydney",
+      "volume": 260,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "green frog roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repair sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repairs sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jsj roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "red roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter repair",
+      "volume": 260,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements sydney",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and building supplies",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof replacement",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me roof repair sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in sydney",
+      "volume": 170,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter replacement sydney",
+      "volume": 170,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter sydney",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering in sydney",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering replacement sydney",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering sydney",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney guttering",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutters",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof repair",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roofing repairs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing nsw",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney affordable roofing services",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cloud9 roofing",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof repairs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gn roof restoration sydney pty ltd",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers sydney",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration sydney",
+      "volume": 140,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restorations sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter & roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter roof restoration",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof restorations",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair bunnings",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof replacement",
+      "volume": 110,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "red 8 roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing services sydney",
+      "volume": 110,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jsj roofing alexandria",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "red8 roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumber sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof ranger",
+      "volume": 110,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney local roofers",
+      "volume": 110,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing services",
+      "volume": 110,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing and gutters",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "colorbond roofers near me",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "combined roofing australia",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "combined roofing solutions",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof 3 solutions",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dga roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney pty ltd",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "colorbond roof sydney",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roofing sydney",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing companies sydney",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing contractors sydney",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractor sydney",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractors sydney",
+      "volume": 70,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractor sydney",
+      "volume": 70,
+      "difficulty": 37,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sunroof repair sydney",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney colorbond roofing",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs hornsby",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof installers sydney",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "redback roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement companies",
+      "volume": 50,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "new colorbond roof",
+      "volume": 50,
+      "difficulty": 26,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof replacement sydney",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof and gutter repairs sydney",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement cost per m2",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement cost sydney",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter replacement sydney cost",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repair sydney",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof replacement sydney reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "colorbond roof replacement sydney cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best colorbond roof replacement sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof and gutter repairs sydney prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof and gutter repairs sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "free roof and gutter repairs sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0273,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594916",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:11:14.624Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofreplacementsydney.com.au/",
+        "domain": "roofreplacementsydney.com.au",
+        "title": "Roof Replacement Sydney - The Experts In Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.greenscopeco.com.au/service/metal-colourbond-roof/",
+        "domain": "greenscopeco.com.au",
+        "title": "Colorbond Roofing Sydney, Installation & Replacements ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.sydneygrr.com.au/",
+        "domain": "sydneygrr.com.au",
+        "title": "Trusted Roofers & Roofing Company in Sydney | SGRR",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.crownroofers.com.au/services/roof-replacement",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Replacement Sydney | 10-Year Workmanship ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://hipages.com.au/find/roofing_metal_and_colorbond_roofing/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Best Colorbond Roofing in Sydney NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://straightupmetalroofing.com.au/roof-replacement/",
+        "domain": "straightupmetalroofing.com.au",
+        "title": "Re-Roofing & Roof Replacement Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://topknotchroofing.com.au/roof-replacement/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Colorbond Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.facebook.com/fb-answers/colourbond-roofing-services-sydney/",
+        "domain": "facebook.com",
+        "title": "Colourbond Roofing Services Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://www.atomicprojects.com.au/roof-repairs-replacement/metal-roof-replacement",
+        "domain": "atomicprojects.com.au",
+        "title": "Metal & Steel Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://hookysroofing.sydney/service/colorbond-roofing-sydney/",
+        "domain": "hookysroofing.sydney",
+        "title": "Colorbond Roofing Sydney | Roof Installers & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://city2surfroofing.com.au/colorbond-roofing-sydney/",
+        "domain": "city2surfroofing.com.au",
+        "title": "Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://fivestarroofing.com.au/sydney/service/colorbond-roof-replacement/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Get Reliable Colorbond® Roof Replacement Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://arsroofingservices.com.au/roof-replacement-sydney",
+        "domain": "arsroofingservices.com.au",
+        "title": "Colorbond Roof Replacement Sydney - AR Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://samsroofing.com.au/services/metal-colorbond-roofing/",
+        "domain": "samsroofing.com.au",
+        "title": "Metal & Colorbond Roofing Sydney | Licensed Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://empireroofing.com.au/services/colorbond-roofing-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Colorbond Roofing Sydney | Steel Roofing Installation ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://yourlocalroofers.com.au/services/roof-replacement",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Complete Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://austoplineroofing.com.au/roof-replacement-sydney/",
+        "domain": "austoplineroofing.com.au",
+        "title": "Roof Replacement Sydney | Metal & Colorbond Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://pocplumbing.com.au/metal-roofing-caringbah-south/",
+        "domain": "pocplumbing.com.au",
+        "title": "Metal Roofing Caringbah South | Colorbond Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://tomkatroofing.com.au/colorbond-roof-repair-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Expert Colorbond Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://aussieroofrepairs.com.au/colorbond-roofing-sydney/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Colorbond Roofing Sydney | Installers, Replacement & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.sydneyroofers.net.au/service/colorbond-roof-installation",
+        "domain": "sydneyroofers.net.au",
+        "title": "Colorbond Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.allroofingservices.com.au/colorbond-roof/",
+        "domain": "allroofingservices.com.au",
+        "title": "Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://roofingwesternsydney.com.au/replacement-installation-reroofing/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Western Sydney Re-Roofing & New Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://metalroofingnsw.com.au/services/metal-roofing-sydney",
+        "domain": "metalroofingnsw.com.au",
+        "title": "Sydney Metal Roofing | Colorbond Installation & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.swrp.com.au/services/metal-roof-replacement",
+        "domain": "swrp.com.au",
+        "title": "Metal Roof Replacement Sydney | Colorbond Re-Roof Costs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://industrymetalroofing.com.au/colorbond-roofing-sydney/",
+        "domain": "industrymetalroofing.com.au",
+        "title": "Colorbond Roofing Sydney | Installation & Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://fisherroofingservices.com.au/our-work/terrace-colorbond-roof-replacement",
+        "domain": "fisherroofingservices.com.au",
+        "title": "Terrace Colorbond Roof Replacement | Our Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.arrowroofing.com.au/services/colorbond-roofing/",
+        "domain": "arrowroofing.com.au",
+        "title": "Colorbond Metal Roof Replacement, Sydney North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://dbzcontracting.com.au/services/roof-replacements",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Replacement Sydney | Re-roofing Colorbond & Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://prestigeroofingsolutions.com.au/colorbond-roofing/",
+        "domain": "prestigeroofingsolutions.com.au",
+        "title": "Colorbond Roofing Sydney | All Profiles & Colours",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.crownroofers.com.au/suburbs/liverpool/colorbond-roofing",
+        "domain": "crownroofers.com.au",
+        "title": "Colorbond Roofing Liverpool — 10-Yr Guarantee",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://marvelroofingprojects.com.au/colorbond-roofing-sydney",
+        "domain": "marvelroofingprojects.com.au",
+        "title": "COLORBOND® Roofing Sydney - Marvel Roofing Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://kangaroof.com.au/metal-roofing-sydney-colorbond-roof-installation-replacement/",
+        "domain": "kangaroof.com.au",
+        "title": "metal roofing sydney | installation, repairs & colorbond roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://stevensroofingandbuilding.com.au/services/colorbond-roofing/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Colorbond Roofing Sydney | Local Roofing Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://roofingcorp.net.au/services/metal-roofing-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Metal Roofing Sydney | Colorbond & BlueScope",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.ozroof.com.au/index.php/metal-roofing-sydney.html",
+        "domain": "ozroof.com.au",
+        "title": "Metal Roof Installers | Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://promptroofingsydney.com.au/colourbond-roof-replacement/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Colourbond Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofplumbingsydney.com.au/colorbond-roofing-marrickville/",
+        "domain": "roofplumbingsydney.com.au",
+        "title": "Colorbond Roofing Marrickville - #1 ? Metal Roof Service ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://stormroofingnsw.com/roof-replacement/",
+        "domain": "stormroofingnsw.com",
+        "title": "Roof Replacement Sydney | Tile & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://sydneyroofrestorers.com.au/replacement-installation-reroofing/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Re-Roofing & Roof Installation | #1 For Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.abcseamless.com.au/eastern-suburbs/bellevue-hill/metal-roofing",
+        "domain": "abcseamless.com.au",
+        "title": "Metal Roofing and Colorbond in Bellevue Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://alcoroofing.com.au/services/metal-re-roofs/",
+        "domain": "alcoroofing.com.au",
+        "title": "Colorbond Metal Re-Roofing in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://mzrooflogic.com.au/colorbond-roof-installer/",
+        "domain": "mzrooflogic.com.au",
+        "title": "COLORBOND® Roof Installers | Metal Roofing by ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://sydneyroofsrepair.com.au/services/colorbond-roofing/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Colorbond Roofing Sydney | New Roofs & Re-Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://actionroofing.com.au/metal-roof/",
+        "domain": "actionroofing.com.au",
+        "title": "Metal Roofing Sydney | Installation, Repairs and; Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://sterlingroofsolutions.com.au/metal-roofing-sydney/",
+        "domain": "sterlingroofsolutions.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://roofrestorations.com.au/colorbond-roof-replacement-metal-roof-replacement/",
+        "domain": "roofrestorations.com.au",
+        "title": "Colorbond Roof Replacement and Painting Service in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://sydneyroofrepair.net.au/roof-installation/",
+        "domain": "sydneyroofrepair.net.au",
+        "title": "Roof Installation Sydney | Colorbond, Tile & Slate",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.benchmarkskylights.com.au/roofing",
+        "domain": "benchmarkskylights.com.au",
+        "title": "COLORBOND® Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://roofrestorations.com.au/colorbond-roof-replacement-metal-roof-replacement/",
+        "domain": "roofrestorations.com.au",
+        "title": "Colorbond Roof Replacement and Painting Service in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.rightchoiceroofingservices.com.au/colorbond-metal-roofing/",
+        "domain": "rightchoiceroofingservices.com.au",
+        "title": "Colorbond Roofing Sutherland Shire | Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.sydneygrr.com.au/our-services/colorbond-steel-roofing/",
+        "domain": "sydneygrr.com.au",
+        "title": "Colorbond Roofing Seven Hills, Sydney |SGRR",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://roofreplacementsydney.com.au/services/",
+        "domain": "roofreplacementsydney.com.au",
+        "title": "Roof Replacement Services Sydney - Free On-Site ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://roofingcentralcoast.com.au/locations/colorbond-metal-roofing-locations/colorbond-metal-roofing-north-sydney/",
+        "domain": "roofingcentralcoast.com.au",
+        "title": "Colorbond Metal Roofing North Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://xpatios.com.au/services/metal-roofing-sydney",
+        "domain": "xpatios.com.au",
+        "title": "Metal Roofing & Re-Roofing Specialists in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.mtgroofing.com.au/metal-roofing-sydney",
+        "domain": "mtgroofing.com.au",
+        "title": "Colorbond Roofing Sydney | Metal Roofs - MTG Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://corrugationcreations.com.au/metal-roofing-sydney/",
+        "domain": "corrugationcreations.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Re-Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://everythingmetalroofing.com.au/roof-replacement-bondi-junction/",
+        "domain": "everythingmetalroofing.com.au",
+        "title": "Roof replacement experts in Bondi Junction",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.a2zmetalroofing.com.au/services/colourbond-roofing",
+        "domain": "a2zmetalroofing.com.au",
+        "title": "Colour Bond Roofing Sydney | Metal Roofing Specialists | A2Z",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://industrymetalroofing.com.au/colorbond-roof-installation-sydney/",
+        "domain": "industrymetalroofing.com.au",
+        "title": "Colorbond Roof Installation Sydney | Expert Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://tileandmetalroofing.com.au/colorbond-roofing/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Colorbond Roofing Sydney | Durable Steel Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.roofinghornsby.com.au/colorbond-roofing.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Colorbond Roofing North Shore | Installation, Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.roofhero.com.au/services/colorbond-roofing",
+        "domain": "roofhero.com.au",
+        "title": "Colorbond roofing — Sydney & nationwide - RoofHero",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://ontimetradie.com.au/services/roofing-services/colorbond-roofing-services/",
+        "domain": "ontimetradie.com.au",
+        "title": "Colorbond Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.crownroofers.com.au/suburbs/north-sydney/colorbond-roofing",
+        "domain": "crownroofers.com.au",
+        "title": "Colorbond Roofing North Sydney — 10-Yr Guarantee",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://dbzcontracting.com.au/services/colorbond-metal-roofing",
+        "domain": "dbzcontracting.com.au",
+        "title": "Colorbond Roofing Sydney | Metal Roofs & Bushfire",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://tomkatroofing.com.au/roof-installation-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Installers Sydney - Colorbond, Metal & Tile Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://leichhardtlocalroofers.com.au/colorbond-roofing/",
+        "domain": "leichhardtlocalroofers.com.au",
+        "title": "Colorbond Roofing Leichhardt | Installation & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://metalroofingnsw.com.au/services/residential-roof-installation",
+        "domain": "metalroofingnsw.com.au",
+        "title": "New Residential Roof Installations Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.rooflines.com.au/colorbond-roof-sydney",
+        "domain": "rooflines.com.au",
+        "title": "Colorbond Roofing Sydney | Trusted Installation & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://test.arrowroofing.com.au/services/",
+        "domain": "test.arrowroofing.com.au",
+        "title": "Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://easternsuburbsroofing.com.au/roofing-repairs/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "1 Colorbond, Terracotta & Tile Roofing Repairer",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneyroofrestorers.com.au/roofing-repairs/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Repair | #1 Colorbond, Terracotta & Tile Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.donsgutteringandroofingservices.com.au/colorbond-roofing-blacktown-western-sydney/",
+        "domain": "donsgutteringandroofingservices.com.au",
+        "title": "Colorbond Roof Installation & Repairs | Blacktown & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://rooftek.com.au/colorbond-roofing-sydney/",
+        "domain": "rooftek.com.au",
+        "title": "Colorbond Roofing Sydney | Durable Metal Roofing - Roof Tek",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://roofplumbingsydney.com.au/colorbond-roofing/",
+        "domain": "roofplumbingsydney.com.au",
+        "title": "Colorbond Roofing - Metal Roofing Sheets",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://blroofingsolutions.com.au/services/metal-roofing-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://southsydneyroofing.com.au/colorbond-roofing/",
+        "domain": "southsydneyroofing.com.au",
+        "title": "Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://industrymetalroofing.com.au/roofing-services-sydney/",
+        "domain": "industrymetalroofing.com.au",
+        "title": "Professional Roofing Services Sydney & Wollongong",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://sydneytileroofpainting.com.au/our-services/colorbond-roof-replacement/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Colorbond Roof Replacement Sydney | Tile to Metal Re-Roof",
+        "kind": "own"
+      },
+      {
+        "position": 84,
+        "url": "https://promptroofingsydney.com.au/colourbond-steel-roofing/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Colourbond Steel Roofing in Sydney | Low Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.mainworx.com.au/services/residential-roofing",
+        "domain": "mainworx.com.au",
+        "title": "Residential Metal Roofing & Colorbond® Re-Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.crownroofers.com.au/suburbs/lansvale/colorbond-roofing",
+        "domain": "crownroofers.com.au",
+        "title": "Colorbond Roofing Lansvale — 10-Yr Guarantee",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://lp.straightupmetalroofing.com.au/roof-replacement/",
+        "domain": "lp.straightupmetalroofing.com.au",
+        "title": "Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://roofxpro.com.au/services/colorbond-roofing-sydney/",
+        "domain": "roofxpro.com.au",
+        "title": "Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://blackcombroofing.com.au/",
+        "domain": "blackcombroofing.com.au",
+        "title": "Metal Roofing Sydney | Colorbond Roof Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://showtimecontracting.com.au/colorbond-roof-repairs-sydney.html",
+        "domain": "showtimecontracting.com.au",
+        "title": "Colorbond Roof Repairs Sydney | Showtime Contracting",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://sydneymetalroofreplacements.com.au/services/colorbond-roof-replacement/",
+        "domain": "sydneymetalroofreplacements.com.au",
+        "title": "Colorbond Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://cmroofingsydney.com.au/services/roof-replacement/",
+        "domain": "cmroofingsydney.com.au",
+        "title": "Roof Replacement Northern Beaches | Tile to Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://tradeteksolutions.com.au/services/colorbond-roofing",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Colorbond Roofing Sydney | Metal Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneycolourfulservices.com.au/colorbond-roofing/",
+        "domain": "sydneycolourfulservices.com.au",
+        "title": "Colorbond Roofing - sydney colourful services",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://localroofrepairsydney.com.au/services/roof-replacement-sydney",
+        "domain": "localroofrepairsydney.com.au",
+        "title": "Roof Replacement Sydney | Re-Roofing Tile & Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://sydneyroofingandgutters.com.au/guides/lets-talk-colorbond-roof-restorations/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Colorbond Roof Restorations: What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://sprroofing.com.au/services/metal-roofing/",
+        "domain": "sprroofing.com.au",
+        "title": "Metal & Colorbond Roofing Sydney | Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://sydneylocalroofers.com.au/colorbond-roofing/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Colorbond Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-replacements/colorbond-re-sheeting/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Colorbond Re-Sheeting Sydney | Colour & Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-replacement/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Replacement Sydney | Re-Roofing in Tile or Colorbond",
+        "kind": "own"
+      }
+    ],
+    "ownPosition": 83
+  },
+  "chosen": [
+    "https://roofreplacementsydney.com.au/",
+    "https://www.greenscopeco.com.au/service/metal-colourbond-roof/",
+    "https://www.sydneygrr.com.au/",
+    "https://www.crownroofers.com.au/services/roof-replacement",
+    "https://straightupmetalroofing.com.au/roof-replacement/"
+  ],
+  "chosenAt": "2026-12-28T06:11:15.089Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/colorbond-roof-replacement",
+    "ok": true,
+    "title": "Colorbond Roof Replacement Sydney | Tile to Metal Re-Roof",
+    "meta": "Colorbond roof replacement in Sydney, including tile to Colorbond conversions and new metal roofs with insulation. Licensed roofers and a written warranty.",
+    "h1": "Colorbond Roof Replacement in Sydney",
+    "headings": [
+      "H1: Colorbond Roof Replacement in Sydney",
+      "H2: Why Sydney Homeowners Switch to Colorbond",
+      "H2: Tile to Colorbond Conversion",
+      "H2: Replacing an Old Metal Roof",
+      "H2: Profiles and Colours",
+      "H3: Custom Orb",
+      "H3: Trimdek and Klip-Lok",
+      "H3: Insulation Blanket and Sarking",
+      "H2: Colorbond Roof Replacement FAQs",
+      "H3: Can a tiled roof be replaced with Colorbond?",
+      "H3: Is Colorbond hotter than tiles?",
+      "H3: How long does Colorbond last near the coast?",
+      "H3: Do I need new gutters with a new roof?",
+      "H3: Is a Colorbond roof noisy in rain?",
+      "H3: How much does Colorbond roof replacement cost in Sydney?",
+      "H3: What warranty comes with Colorbond roof replacement?",
+      "H3: What happens on the day of a Colorbond roof replacement job?"
+    ],
+    "words": 859,
+    "faqs": 8,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://roofreplacementsydney.com.au/",
+      "ok": true,
+      "title": "Roof Replacement Sydney - The Experts In Colorbond Reroofing",
+      "meta": "The experts for roof replacement in Sydney. We can replace your old, worn out roof with a new metal roof that is custom fitted to your home!",
+      "h1": "Roof Replacement Sydney",
+      "headings": [
+        "H1: Roof Replacement Sydney",
+        "H6: Sydneys #1 Accredited Colorbond Roof Replacement Specialists",
+        "H6: Request A Free On-site Estimate",
+        "H3: Send Your Roof Replacement Enquiry Here 👉",
+        "H3: ✅ We Have A Quote Ready For You!",
+        "H6: About Our Roof Replacement Company In Sydney",
+        "H2: The Roof Replacement Specialists in Sydney",
+        "H3: 30+",
+        "H3: 1.5k",
+        "H3: 2.5k",
+        "H3: 18+",
+        "H6: Our Sydney Roof Replacement Services",
+        "H2: We Provide Superior Roof Replacement Services in Sydney",
+        "H6: New Roof Installations",
+        "H6: Colorbond Roof Replacement",
+        "H6: Insurance / Storm & Hail Damage Roof Replacement",
+        "H6: Additional Roofing Services in Sydney",
+        "H2: We Also Offer",
+        "H6: Sydneys Most Trusted Metal Roofing Company",
+        "H2: Roof Replacement Sydney",
+        "H5: Experts in Full Roof Replacements",
+        "H6: Why Choose Us",
+        "H2: Six Reasons For People Choose Us For Roof Replacement In Sydney",
+        "H6: Quality Material",
+        "H6: Accredited",
+        "H6: Speak WIth The Owner / Operator",
+        "H6: Quick Turn Around Times",
+        "H6: Quick Response",
+        "H6: 10 Year Warranty",
+        "H2: Frequently Asked Questions About Roof Replacement In Sydney",
+        "H6: Don't Know What To Start With?",
+        "H2: Get In Touch With Us To Discuss Our Roof Replacement Sydney Services",
+        "H6: Request A Free On-site Estimate",
+        "H3: Send Your Roof Replacement Enquiry Here 👉",
+        "H3: ✅ We Have A Quote Ready For You!"
+      ],
+      "words": 2025,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.greenscopeco.com.au/service/metal-colourbond-roof/",
+      "ok": true,
+      "title": "Colorbond Roofing Sydney, Installation & Replacements (Top Rated)",
+      "meta": "Greenscope Roofing is the leading colorbond roofing company in Sydney, providing installations and replacements. Call 0406 154 608",
+      "h1": "Colorbond Roofing Specialists Sydney",
+      "headings": [
+        "H2: Our All Services",
+        "H2: Get a free quote",
+        "H1: Colorbond Roofing Specialists Sydney",
+        "H2: Gallery"
+      ],
+      "words": 680,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneygrr.com.au/",
+      "ok": true,
+      "title": "Trusted Roofers & Roofing Company in Sydney | SGRR",
+      "meta": "Looking for trusted roofers in Sydney, Australia? Sydney Gutter &amp; Roof Restoration is your reliable roofing company. Call 1300 654 884 for a free inspection and quote!",
+      "h1": "Sydney's Trusted Roof & Gutter Experts for Over 40 Years",
+      "headings": [
+        "H1: Sydney's Trusted Roof & Gutter Experts for Over 40 Years",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Tile Roofing",
+        "H3: Colorbond® Steel Roofing",
+        "H3: Gutter Replacement",
+        "H3: Gutter Protection",
+        "H3: Need help? Talk to us now!",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Tile Roofing",
+        "H3: Colorbond® Steel Roofing",
+        "H3: Gutter Replacement",
+        "H3: Gutter Protection",
+        "H3: Need help? Talk to us now!",
+        "H2: We are very proud member and partners with",
+        "H2: Transformations You Can See",
+        "H2: Don't wait for a disaster, make the smart investment in roof repair today.",
+        "H2: Quality Roofing Services",
+        "H3: Colorbond® Steel Roofing",
+        "H3: Gutter & Downpipe Replacement",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Tile Roofing",
+        "H3: Gutter Protection",
+        "H2: What Will Your Project Cost? Find Out Now.",
+        "H2: Who We Are & How We Started",
+        "H2: Guaranteed Roofing and Guttering Products",
+        "H2: See what our customers are saying"
+      ],
+      "words": 1525,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.crownroofers.com.au/services/roof-replacement",
+      "ok": false,
+      "error": "The site answered 402"
+    },
+    {
+      "url": "https://straightupmetalroofing.com.au/roof-replacement/",
+      "ok": true,
+      "title": "Re-Roofing & Roof Replacement Western Sydney | COLORBOND® Specialists | Straight Up Metal Roofing",
+      "meta": "Western Sydney&#039;s re-roofing specialists. We replace ageing, damaged or storm-hit roofs with premium COLORBOND® steel - free inspection, 10-year workmanship warranty.",
+      "h1": "Western Sydney's Re-Roofing & COLORBOND® Roof Replacement Specialists",
+      "headings": [
+        "H5: Contractor Lic: 469764C",
+        "H5: ABN: 30604662044",
+        "H5: Connect with Us on",
+        "H1: Western Sydney's Re-Roofing & COLORBOND® Roof Replacement Specialists",
+        "H2: Full re-roofing services using premium COLORBOND® steel, built to handle Sydney's weather.",
+        "H3: Get Your Free Quote",
+        "H2: Why Choose Straight Up Metal Roofing.",
+        "H5: The Straight Up Difference",
+        "H2: Re-roofing Specialist Western Sydney. Quality Re-Roofing and Upgrades.",
+        "H2: What's Included in Our, Re-Roofing Process",
+        "H3: Full site inspection & Accurate Measurements",
+        "H3: Top Quality Materials",
+        "H3: Comprehensive",
+        "H3: Workmanship Warranty",
+        "H2: Professional Roofing Solutions You Can Rely On",
+        "H2: Re-roof",
+        "H2: Roof Replacement",
+        "H2: New Builds",
+        "H2: Tile to Metal",
+        "H2: Fascia & Gutters",
+        "H2: Commercial",
+        "H2: Government​",
+        "H2: All Roofing Needs Near You",
+        "H2: Before & After",
+        "H2: See the Difference Professional Re-Roofing Makes",
+        "H2: Signs You Need To Re-Roof",
+        "H2: Suppliers",
+        "H2: Trusted Suppliers. Premium Materials.",
+        "H2: Frequently Asked Questions",
+        "H2: Our Service Area​",
+        "H2: Western Sydney’s Trusted Roofing Experts ​",
+        "H4: Popular Locations:",
+        "H4: Our Services",
+        "H4: Contact Us",
+        "H4: Working Hours"
+      ],
+      "words": 1803,
+      "faqs": 15,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a focused Colorbond replacement page that already covers tile to Colorbond conversion, metal to metal replacement, profiles, insulation and 8 FAQs, and it is the only page in the set with a comparison table. It falls behind on depth (859 words against 1,525 to 2,025 on the three fullest competitors), has no schema at all, shows no licence number, years or project proof, and misses provider terms such as metal roofers sydney and steel roofing sydney.",
+    "scoreNow": 59,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers tile to Colorbond, old metal replacement, 3 profiles, insulation and gutters, but lacks signs you need to re-roof (1 of 4 competitors), before and after proof (2 of 4) and a service area section (1 of 4)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "colorbond roof replacement, metal roof replacement and new Colorbond roof appear, but metal roofers sydney (260), steel roofing sydney (260), metal roofing nsw (140) and colorbond roofing sydney (70) are absent."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "8 commercial FAQs beat 3 of 4 competitors (0 FAQs each) but trail straightupmetalroofing.com.au with 15."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "859 words against 2,025, 1,803 and 1,525 on the three fullest competitors, about 57% of their average."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "5 H2s, 11 H3s, a 5 step process and 1 profile table, while no competitor has a table, but there is no repair, restore or replace decision table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types against 2 to 10 types on competitors, including BreadcrumbList and Organization on 3 of 4."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "Shows 5.0 from 17 Google reviews and says licensed in the meta, but no licence number (straightupmetalroofing.com.au shows one), no stated 25 years and no project photos (2 of 4 competitors show transformations)."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in H1 and title",
+        "evidence": "H1: Colorbond Roof Replacement in Sydney"
+      },
+      {
+        "topic": "Tile to Colorbond conversion process",
+        "evidence": "H2: Tile to Colorbond Conversion, with 5 steps from inspecting the frame to sheets and flashings"
+      },
+      {
+        "topic": "Replacing old galvanised and corrugated iron roofs",
+        "evidence": "H2: Replacing an Old Metal Roof"
+      },
+      {
+        "topic": "Profile comparison table",
+        "evidence": "Table: Custom Orb, Trimdek, Klip-Lok by look, pitch range and typical use"
+      },
+      {
+        "topic": "Insulation and sarking",
+        "evidence": "H3: Insulation Blanket and Sarking"
+      },
+      {
+        "topic": "Benefits of switching",
+        "evidence": "H2: Why Sydney Homeowners Switch to Colorbond (lighter, colour range, fewer weak points)"
+      },
+      {
+        "topic": "Colorbond entity definition",
+        "evidence": "Colorbond roofing is pre-painted steel made in Australia by BlueScope"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "8 FAQs including cost, warranty, noise and what happens on the day"
+      },
+      {
+        "topic": "Review rating",
+        "evidence": "5.0 See our 17 Google reviews"
+      },
+      {
+        "topic": "Internal links to related services",
+        "evidence": "Links to roof replacement service, gutter cleaning, flat metal roofing and metal roof vs tile roof guide"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Signs it is time to replace a roof with Colorbond",
+        "why": "Covered by straightupmetalroofing.com.au as a full H2; it is decision support that answers when to act",
+        "keywords": [
+          "metal roof replacement",
+          "new colorbond roof"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Provider selection: who replaces Colorbond roofs in Sydney",
+        "why": "metal roofers sydney 260 and steel roofing sydney 260 are commercial provider terms not used anywhere on the page",
+        "keywords": [
+          "metal roofers sydney",
+          "steel roofing sydney",
+          "metal roofing companies sydney",
+          "metal roof installers sydney"
+        ],
+        "volume": 260,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or replace decision table",
+        "why": "No competitor has one, so it is an information gain asset and supports the cost and warranty questions buyers ask",
+        "keywords": [
+          "colorbond roof replacement",
+          "replace a metal roof"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Areas of Sydney served",
+        "why": "straightupmetalroofing.com.au has a service area section; supports colorbond roofers near me (90) through area coverage",
+        "keywords": [
+          "colorbond roofing sydney",
+          "colorbond roofers near me",
+          "metal roofing nsw"
+        ],
+        "volume": 90,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Materials and suppliers",
+        "why": "straightupmetalroofing.com.au and sydneygrr.com.au show supplier and product guarantee sections; the page names BlueScope once",
+        "keywords": [
+          "colorbond roof sydney",
+          "sydney colorbond roofing"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Storm and hail damage replacement",
+        "why": "roofreplacementsydney.com.au lists insurance and storm damage replacement; owned topics elsewhere, so mention and link only",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Cost pointer for Colorbond replacement",
+        "why": "cost to replace roof with colorbond (480) and cost of colorbond roof (320) are searched, but cost belongs to /roof-replacement-cost-sydney, so link there",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "colorbond roof replacement",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, opening sentence, FAQ heading"
+      },
+      {
+        "keyword": "metal roof replacement",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Replacing an Old Metal Roof section"
+      },
+      {
+        "keyword": "new colorbond roof",
+        "volume": 50,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "Signs section and closing CTA"
+      },
+      {
+        "keyword": "metal roofers sydney",
+        "volume": 260,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New provider selection section"
+      },
+      {
+        "keyword": "steel roofing sydney",
+        "volume": 260,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why Sydney Homeowners Switch to Colorbond section"
+      },
+      {
+        "keyword": "metal roofing nsw",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Materials section sentence"
+      },
+      {
+        "keyword": "colorbond roofers near me",
+        "volume": 90,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Served by the areas section, not written as near me"
+      },
+      {
+        "keyword": "colorbond roofing sydney",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Profiles and Colours intro"
+      },
+      {
+        "keyword": "colorbond roof sydney",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Project proof section"
+      },
+      {
+        "keyword": "metal roofing companies sydney",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Provider selection section"
+      },
+      {
+        "keyword": "metal roofing contractors sydney",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Trust section near licence"
+      },
+      {
+        "keyword": "metal roof installers sydney",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Day of the job FAQ or process section"
+      }
+    ],
+    "recommended": {
+      "title": "Colorbond Roof Replacement Sydney | Sydney Tile Roof Painting",
+      "meta": "Colorbond roof replacement in Sydney: tile to Colorbond conversions, old metal roofs replaced, insulation fitted. Licensed roofers, 25 years. Written quotes.",
+      "h1": "Colorbond Roof Replacement in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Colorbond Roof Replacement in Sydney (opening)",
+        "what": "Keep the answer-first lead with the exact phrase colorbond roof replacement sydney, then add a trust line with the licence number (client to supply) and 25 years in business."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Roof Is Ready for Colorbond",
+        "what": "Write 4 to 6 customer scenarios (rust through the laps, repeated leaks on an old iron roof, cracked and heavy tiles on an old frame) each with a 2 to 4 sentence answer and the next step toward a new Colorbond roof."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Roof?",
+        "what": "Add a semantic table comparing repair, restoration and full replacement by when each applies; mention briefly and link to /colorbond-roof-repair and /our-services/roof-restoration, with no invented prices."
+      },
+      {
+        "action": "improve",
+        "section": "Replacing an Old Metal Roof",
+        "what": "Expand on what metal roof replacement involves for galvanised and corrugated iron, and where steel roofing sydney homes most often need it, using only facts the client confirms."
+      },
+      {
+        "action": "add",
+        "section": "Choosing Metal Roofers in Sydney for Your Re-Roof",
+        "what": "Explain what to check when comparing metal roofing companies sydney homeowners shortlist: licence, written workmanship warranty, manufacturer material warranty, insulation included and a written quote after inspection."
+      },
+      {
+        "action": "add",
+        "section": "Recent Colorbond Roof Replacements",
+        "what": "Show real before and after photos from completed jobs with short write-ups and link to /portfolio; add reviews that mention Colorbond work from the Google Business Profile only."
+      },
+      {
+        "action": "improve",
+        "section": "Colorbond Roof Replacement FAQs",
+        "what": "Expand to 10 or more by adding licence, asbestos tile roofs and timing questions; for asbestos mention briefly and link to /our-services/asbestos-roof-removal, and for cost mention briefly and link to /roof-replacement-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Areas We Replace Colorbond Roofs",
+        "what": "List the Sydney regions actually served (client to confirm) so local and near me searches are met by area coverage, with no street address."
+      },
+      {
+        "action": "improve",
+        "section": "Profiles and Colours",
+        "what": "Add a sentence on BlueScope Colorbond steel as the material and a note that storm damage replacement is covered briefly with a link to /does-home-insurance-cover-roof-damage."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add Service schema with areaServed Sydney, BreadcrumbList matching Home, Our Services, Roof Replacement, Colorbond Roof Replacement, and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can a tiled roof be replaced with Colorbond?",
+        "a": "Yes. We inspect the frame first to check the rafters and roof shape suit metal sheets. The tiles and tile battens come off section by section, new battens spaced for the chosen profile go on, then sarking or an insulation blanket, and finally the new sheets, ridge capping and flashings."
+      },
+      {
+        "q": "Is Colorbond hotter than tiles?",
+        "a": "Not when it is installed properly. Lighter Colorbond colours reflect more heat, and an insulation blanket fitted under the sheets keeps heat out of the roof space. The blanket also reduces rain noise and helps stop condensation forming under the metal, which is why we fit it on our Colorbond roof replacements."
+      },
+      {
+        "q": "Is a Colorbond roof noisy in rain?",
+        "a": "An insulation blanket under the sheets reduces rain noise a lot, which is why we fit one as part of the job. Without it, metal roofs are noticeably louder than tile. We discuss the insulation option with you at the inspection so the new roof suits your home and how you use it."
+      },
+      {
+        "q": "How much does Colorbond roof replacement cost in Sydney?",
+        "a": "It depends on the roof size, pitch, profile, colour, access and what is needed underneath, such as new battens or insulation. Because every roof differs, we inspect first and then quote the job in writing. The written quote also sets out the workmanship warranty terms before any work starts."
+      },
+      {
+        "q": "What warranty comes with Colorbond roof replacement?",
+        "a": "Warranty terms for our workmanship are set out in writing on your quote before any work starts, so you know what is covered before you agree. Material warranties come from the manufacturer of the Colorbond steel. We explain both at the quote stage so you can compare them clearly."
+      },
+      {
+        "q": "What happens on the day of a Colorbond roof replacement job?",
+        "a": "We set up access and edge protection, then strip a section of the old roof. New battens, the insulation blanket or sarking and the new sheets go on, followed by ridge capping and flashings. Wherever possible we close the roof up before we leave each day, so the home stays protected."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofreplacementsydney.com.au",
+        "note": "Runs 2,025 words with experience counters, a stated 10 year warranty and a storm and hail damage replacement service block."
+      },
+      {
+        "domain": "greenscopeco.com.au",
+        "note": "Thin at 680 words but uses BreadcrumbList schema and a project gallery to show real Colorbond work."
+      },
+      {
+        "domain": "sydneygrr.com.au",
+        "note": "Leads with 40 years of experience, partner memberships, product guarantees, before and after transformations and Organization schema."
+      },
+      {
+        "domain": "straightupmetalroofing.com.au",
+        "note": "Shows its contractor licence and ABN, 15 FAQs, a signs you need to re-roof section, before and after photos, suppliers and a service area section."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "colorbond roof replacement sydney",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      },
+      {
+        "keyword": "best colorbond roof replacement sydney",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      },
+      {
+        "keyword": "colorbond roof replacement sydney reviews",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      },
+      {
+        "keyword": "Before and after project proof",
+        "path": "/portfolio",
+        "owner": "before and after"
+      },
+      {
+        "keyword": "Visible licence and experience",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      },
+      {
+        "keyword": "Fuller depth on each existing section",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      },
+      {
+        "keyword": "recommended title: Colorbond Roof Replacement Sydney | Sydney Tile Roof Painting",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      },
+      {
+        "keyword": "recommended H1: Colorbond Roof Replacement in Sydney",
+        "path": "/our-services/roof-replacement",
+        "owner": "roof replacement sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.2203,
+  "reportAt": "2026-12-28T06:12:35.278Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
