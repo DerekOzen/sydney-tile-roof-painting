@@ -1,0 +1,1782 @@
+{
+  "pageId": "pg-102",
+  "path": "/eco-friendly-roof-paints-are-low-voc-and-water-based-options-tough-enough-for-australian-roofs",
+  "keyword": "eco friendly roof paint",
+  "createdAt": "2026-12-28T07:02:48.345Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595015",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://chemstuk.com.au/product/roof-paint-extopa-ag-335/",
+      "domain": "chemstuk.com.au",
+      "title": "EXTOPA AG-335 | Eco-Friendly Roof Paint Solution",
+      "position": 1
+    },
+    {
+      "url": "https://www.haymespaint.com.au/collections/products-roof-coatings",
+      "domain": "haymespaint.com.au",
+      "title": "Roof Coatings",
+      "position": 2
+    },
+    {
+      "url": "https://supertherm.net.au/environmentally-friendly-insulation/",
+      "domain": "supertherm.net.au",
+      "title": "Environmentally Friendly Ceramic Coating",
+      "position": 4
+    },
+    {
+      "url": "https://www.thebrighterside.news/post/eco-friendly-roof-paint-cools-homes-and-extracts-fresh-water-from-the-air/",
+      "domain": "thebrighterside.news",
+      "title": "Eco-friendly roof paint cools homes and extracts fresh ...",
+      "position": 5
+    },
+    {
+      "url": "https://energystar.com.au/products/energy-star-olive-green-apa8102",
+      "domain": "energystar.com.au",
+      "title": "Heat Reflective Paint Colour Olive Green",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof guard paint",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "coating for roof",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint for roof",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on roof coating",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paints",
+      "volume": 2900,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing paint",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop paint",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint for roof tiles",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint for tile roof",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting a tile roof",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint for tiles",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile paint",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile painting",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile paints",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tile paint",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint near me",
+      "volume": 880,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "industrial roof coatings",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "industrial roofing coatings",
+      "volume": 720,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "regent paints",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint sydney",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof paint",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof painting",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective paints",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof paint",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint tin roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted steel roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted steel roofing",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint for metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing paint",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colour for roof tiles",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house coating",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile colour",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile colours",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof colours",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof sealer",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "acryloc building products",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof colours painting colours",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint colour",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint colours",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting colour",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing paint colors",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing paint colours",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bunnings roof tile paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement roof tile paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement tile roof paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "concrete roof tile paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective roof paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint for concrete roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting cement roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting concrete tile roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "premier roof coatings",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "premier roof paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint for concrete tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles paint bunnings",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing cement",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "behr multi surface roof paint",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on roof sealer",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on roof waterproofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on roofing membrane",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "acrylic paint for roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "acrylic roof coatings",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint supplies",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "thermal coating",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint for asbestos roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0367,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595015",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:06:08.395Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://chemstuk.com.au/product/roof-paint-extopa-ag-335/",
+        "domain": "chemstuk.com.au",
+        "title": "EXTOPA AG-335 | Eco-Friendly Roof Paint Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.haymespaint.com.au/collections/products-roof-coatings",
+        "domain": "haymespaint.com.au",
+        "title": "Roof Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.quora.com/Are-there-eco-friendly-roof-coatings-available-and-what-are-their-benefits",
+        "domain": "quora.com",
+        "title": "Are there eco-friendly roof coatings available, and what are ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://supertherm.net.au/environmentally-friendly-insulation/",
+        "domain": "supertherm.net.au",
+        "title": "Environmentally Friendly Ceramic Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.thebrighterside.news/post/eco-friendly-roof-paint-cools-homes-and-extracts-fresh-water-from-the-air/",
+        "domain": "thebrighterside.news",
+        "title": "Eco-friendly roof paint cools homes and extracts fresh ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://energystar.com.au/products/energy-star-olive-green-apa8102",
+        "domain": "energystar.com.au",
+        "title": "Heat Reflective Paint Colour Olive Green",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://industrialroofcoatings.com.au/",
+        "domain": "industrialroofcoatings.com.au",
+        "title": "Industrial Roof Coatings | Roof Protect",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.youtube.com/watch?v=8pgmuBKV5IE",
+        "domain": "youtube.com",
+        "title": "how ultra reflective white roof paint cools city buildings without ...",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://www.painted-earth.com.au/exterior-products/heat-reflective-roof-paint/",
+        "domain": "painted-earth.com.au",
+        "title": "heat reflective roof paint - Painted Earth",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://chemstuk.com.au/product/roof-paint-extopa-ag-335/",
+        "domain": "chemstuk.com.au",
+        "title": "EXTOPA AG-335 | Eco-Friendly Roof Paint Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.quickwallrender.com.au/products/cool-roof",
+        "domain": "quickwallrender.com.au",
+        "title": "cool roof heat reflective paint - Quickwall",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.quora.com/Are-there-eco-friendly-roof-coatings-available-and-what-are-their-benefits",
+        "domain": "quora.com",
+        "title": "Are there eco-friendly roof coatings available, and what are ...",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://energystar.com.au/pages/cool-roof-coating",
+        "domain": "energystar.com.au",
+        "title": "Cool Roof Coating with Energy Star Heat Reflective Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://duravex.com.au/heat-reflective-roof-paint-coating-a-smart-investment-for-commercial-buildings/",
+        "domain": "duravex.com.au",
+        "title": "Heat Reflective Roof Paint Coating for Efficiency",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.reddit.com/r/australia/comments/1okibab/paint_me_cool_scientists_reveal_roof_coating_that/",
+        "domain": "reddit.com",
+        "title": "Paint me cool: scientists reveal roof coating that can reduce ...",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://newatlas.com/materials/roof-paint-blocks-sunlight-collects-water/",
+        "domain": "newatlas.com",
+        "title": "This roof paint blocks 97% of sunlight and pulls water from ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://globalcote.com.au/infracote/",
+        "domain": "globalcote.com.au",
+        "title": "Best Heat Reflective Roof Coating and Paint in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://singhroofingsupplies.com.au/product/rgl-roof-paint/",
+        "domain": "singhroofingsupplies.com.au",
+        "title": "RGL Roof Paint 20L | Metal Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.solacoatvictoria.com.au/solacoat/",
+        "domain": "solacoatvictoria.com.au",
+        "title": "Heat-reflective roof coating - Solacoat",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.coating.com.au/green-coatings-australia/",
+        "domain": "coating.com.au",
+        "title": "Eco-Friendly, Low-VOC Paints are the Future - Coating.com",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.architectureanddesign.com.au/editorial/features/five-of-australias-best-low-or-zero-VOC-paints",
+        "domain": "architectureanddesign.com.au",
+        "title": "Five of Australia's Best Low and Zero VOC Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.coolroofpaint.com/green-sustainable-buildings/",
+        "domain": "coolroofpaint.com",
+        "title": "Green & Sustainable Buildings - Cool Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://industrialroofcoatings.com.au/colours/",
+        "domain": "industrialroofcoatings.com.au",
+        "title": "Colours | Industrial Roof Coatings | Roof Protect ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://greenpainters.org.au/Consumer-Information/Eco-Protective-Coatings.htm",
+        "domain": "greenpainters.org.au",
+        "title": "Eco Protective Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.wallmasterpaints.com.au/collections/energy-star-heat-reflective-paint",
+        "domain": "wallmasterpaints.com.au",
+        "title": "Energy Star Heat Reflective Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://coolwaterproofroofs.com.au/cool-roof-coating/",
+        "domain": "coolwaterproofroofs.com.au",
+        "title": "Cool Roof Coating for Commercial and Industrial Buildings",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.youtube.com/watch?v=Gh6xi6Ggv_0",
+        "domain": "youtube.com",
+        "title": "What are the benefits of eco-paints?",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.relianceroof.com.au/roof-coatings/",
+        "domain": "relianceroof.com.au",
+        "title": "Our Roof Coatings - Quality Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.dulux.com.au/specifier/products/acratex-roofing/",
+        "domain": "dulux.com.au",
+        "title": "Acratex roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.painted-earth.com.au/",
+        "domain": "painted-earth.com.au",
+        "title": "Painted Earth: Paints Online | Non Toxic Paint | Sustainable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://globalcote.com.au/restora-membrane/",
+        "domain": "globalcote.com.au",
+        "title": "Restora Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.crommelin.com.au/product/roof-defence/",
+        "domain": "crommelin.com.au",
+        "title": "Crommelin Roof Defence | Roof Sealing Paint for Aged Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.haymespaint.com.au/pages/sustainability",
+        "domain": "haymespaint.com.au",
+        "title": "Sustainability",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.homeone.com.au/articles/roof_repair/cool_roof_paints_the_key_to_saving_money_on_your_energy_bills",
+        "domain": "homeone.com.au",
+        "title": "Cool Roof Paints: The Key to Saving Money on Your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://netzerocoating.com/",
+        "domain": "netzerocoating.com",
+        "title": "NetZeroCoating: Cool Roof Coating Australia | Cut Heat ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://forums.whirlpool.net.au/archive/1835242",
+        "domain": "forums.whirlpool.net.au",
+        "title": "solar insulating roof paint - Solar PV discussion",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://thinkingpaint.com.au/product/20-year-roof-protect/",
+        "domain": "thinkingpaint.com.au",
+        "title": "Premium 20-Year Roof Paint Protection",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://evolvingelements.com.au/",
+        "domain": "evolvingelements.com.au",
+        "title": "Evolving Elements: Latest Paint And Roof Coating Systems",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://solacoat.com.au/solacoat/",
+        "domain": "solacoat.com.au",
+        "title": "Solacoat Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://science.slashdot.org/story/25/10/31/014230/scientists-reveal-roof-coating-that-can-reduce-surface-temperatures-up-to-6c-on-hot-days",
+        "domain": "science.slashdot.org",
+        "title": "Scientists Reveal Roof Coating That Can Reduce Surface ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://onestoproofing.com.au/blog/environmentally-friendly-roofing-options/",
+        "domain": "onestoproofing.com.au",
+        "title": "Environmentally Friendly Roofing Options",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://shieldcoat.com.au/products/nanobond-roof-membrane/",
+        "domain": "shieldcoat.com.au",
+        "title": "Nanobond Roof Membrane | 6-Year No Fade Warranty",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.solacoatvictoria.com.au/",
+        "domain": "solacoatvictoria.com.au",
+        "title": "Reflective Paint | Solacoat | Heat-reflective roof coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://integritypaints.com.au/categories/roof-paint",
+        "domain": "integritypaints.com.au",
+        "title": "Pure Acrylic Roof Paint Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.youtube.com/watch?v=3JYtMLIXyXY",
+        "domain": "youtube.com",
+        "title": "Australia's New Roof Paint Stays Cooler Than the Air",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://energystar.com.au/",
+        "domain": "energystar.com.au",
+        "title": "Roof Restoration with Energy Star Heat Reflective Roof Paints ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.oacsupplies.com.au/product/irc-roof-protect-roofing-membrane-assorted-colours/",
+        "domain": "oacsupplies.com.au",
+        "title": "IRC Roof Protect 15YR Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://thermaguardhrc.com.au/",
+        "domain": "thermaguardhrc.com.au",
+        "title": "ThermaGuard HRC | Roof Cooling & Protection System",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.wattyl.com.au/product/granoroof/",
+        "domain": "wattyl.com.au",
+        "title": "GranoRoof | Wattyl Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.theguardian.com/environment/2025/oct/31/scientists-invent-roof-coating-reduce-indoor-temperatures-hot-days",
+        "domain": "theguardian.com",
+        "title": "Paint me cool: scientists reveal roof coating that can reduce ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.spec-net.com.au/c/cocoon-coatings/solar-heat-reflective-coatings",
+        "domain": "spec-net.com.au",
+        "title": "Cocoon Coatings - Solar Heat Reflective ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://globalcote.com.au/",
+        "domain": "globalcote.com.au",
+        "title": "Globalcote: Paint & Coatings | Interior & Exterior Applications",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.reddit.com/r/Frugal/comments/3xnn19/painting_your_roof_white_may_be_more_effective_at/",
+        "domain": "reddit.com",
+        "title": "Painting your roof white may be more effective at fighting ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://industrialroofcoatings.com.au/product/visualise-the-colour/",
+        "domain": "industrialroofcoatings.com.au",
+        "title": "Colour Visualiser",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://tomkatroofing.com.au/roofing-options-for-environmentally-conscious-homeowners/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Sustainable Roofing Options for Eco-Conscious Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.workshop.bunnings.com.au/discussion/25854/roof-paint",
+        "domain": "workshop.bunnings.com.au",
+        "title": "Roof paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://shieldcoat.com.au/products/nanobond-roof-membrane/",
+        "domain": "shieldcoat.com.au",
+        "title": "Nanobond Roof Membrane | 6-Year No Fade Warranty",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.solacoatvictoria.com.au/",
+        "domain": "solacoatvictoria.com.au",
+        "title": "Reflective Paint | Solacoat | Heat-reflective roof coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://evolvingelements.com.au/roof-paint-coatings/",
+        "domain": "evolvingelements.com.au",
+        "title": "Roof Paint & Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://integritypaints.com.au/products/roof-paint/integrity-titanroof",
+        "domain": "integritypaints.com.au",
+        "title": "100% UV & Weather Resistant Acrylic Roof Paint.",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://globalcote.com.au/restora-membrane/",
+        "domain": "globalcote.com.au",
+        "title": "Restora Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.ecopaintingservices.com.au/products/",
+        "domain": "ecopaintingservices.com.au",
+        "title": "Products - Eco Painting Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://sydneytileroofpainting.com.au/eco-friendly-roof-paints-are-low-voc-and-water-based-options-tough-enough-for-australian-roofs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Eco Friendly Roof Paint | Low VOC and Water Based",
+        "kind": "own"
+      },
+      {
+        "position": 64,
+        "url": "https://coastalecopainter.com.au/products/",
+        "domain": "coastalecopainter.com.au",
+        "title": "PRODUCTS",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=V8dg1ePdJ68",
+        "domain": "youtube.com",
+        "title": "NASA Cool Roof Paints Busted: Real Tests for Europe & USA ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://shopastecpaints.com.au/",
+        "domain": "shopastecpaints.com.au",
+        "title": "Paint by Wallmaster Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://energystar.com.au/",
+        "domain": "energystar.com.au",
+        "title": "Energy Star Heat Reflective Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://industrialroofcoatings.com.au/colours/",
+        "domain": "industrialroofcoatings.com.au",
+        "title": "Colours | Industrial Roof Coatings | Roof Protect ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://shieldcoat.com.au/",
+        "domain": "shieldcoat.com.au",
+        "title": "Shieldcoat | Australian-Made Roof, Concrete & Wall Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://globalcote.com.au/infracote/",
+        "domain": "globalcote.com.au",
+        "title": "Best Heat Reflective Roof Coating and Paint in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://energystar.com.au/pages/cool-roof-coatings",
+        "domain": "energystar.com.au",
+        "title": "Cool Roof Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.youtube.com/watch?v=a0sOWXHJvA0",
+        "domain": "youtube.com",
+        "title": "Roof Paint - Fired Earth",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://graphenstone.com.au/graphenstone-australia-healthy-environments.html",
+        "domain": "graphenstone.com.au",
+        "title": "Healthy Environments",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.csr.com.au/products/by-application",
+        "domain": "csr.com.au",
+        "title": "by Application",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://solacoat.com.au/solacoat-waterproof-roof-membrane/",
+        "domain": "solacoat.com.au",
+        "title": "Solacoat Waterproof Roof Membrane",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=OxCE27NAFnE",
+        "domain": "youtube.com",
+        "title": "5 Ways to Make Your Roof Eco-Friendly | Green Living",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://britainherald.com/australian-roof-paint-reflects-sun/",
+        "domain": "britainherald.com",
+        "title": "Australian roof paint reflects sun and harvests water",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://thinkingpaint.com.au/what-is-the-best-heat-reflective-paint-in-australia/",
+        "domain": "thinkingpaint.com.au",
+        "title": "Best Heat Reflective Paint in Australia | Roof Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=dFI6-38ErRg",
+        "domain": "youtube.com",
+        "title": "What is Heat and Solar Reflective Roof Paint and how does it ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://globalcote.com.au/caravan-pack/",
+        "domain": "globalcote.com.au",
+        "title": "Durable Caravan Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=UGBUtbYB6g8&vl=en",
+        "domain": "youtube.com",
+        "title": "The $7 Roof Coating That Beats Your $20000 Cool ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://shieldcoat.com.au/collections/roof-coatings/",
+        "domain": "shieldcoat.com.au",
+        "title": "Roof Coating Products: Primers & Membranes",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=RW_5bKZUZUE",
+        "domain": "youtube.com",
+        "title": "Super Therm® Cool Roof Coating Protects Flinders Ranges ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://solacoat.com.au/solacoat-topcoat/",
+        "domain": "solacoat.com.au",
+        "title": "Solacoat Topcoat - Solacoat Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=7FaueC7Ujwc",
+        "domain": "youtube.com",
+        "title": "Keep your home cooler in summer | Roofkote CoolTech",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=v8oVa9jjKMA",
+        "domain": "youtube.com",
+        "title": "Roof Cooling Coating for Summer (brush or spray applied ...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=3JYtMLIXyXY",
+        "domain": "youtube.com",
+        "title": "Australia's New Roof Paint Stays Cooler Than the Air",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://globalcote.com.au/heat-reflective-paint-for-roof/",
+        "domain": "globalcote.com.au",
+        "title": "Heat Reflective Paint for Roof - Globalcote Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=pubzPXG0HNs",
+        "domain": "youtube.com",
+        "title": "Nippon Paint Walltron- Summer Cool Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=2WYR8SBnHbc",
+        "domain": "youtube.com",
+        "title": "Heat Reflective Roof Paint - Duram RoofKote CoolTech",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=bW7jyV9YfwI",
+        "domain": "youtube.com",
+        "title": "Solar Reflective liquid bitumen paint for flat roofs",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=BMI-3bsrJbY",
+        "domain": "youtube.com",
+        "title": "This Paint Cools Your Roof AND Makes Drinking Water",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=7Tw8GcVceJI",
+        "domain": "youtube.com",
+        "title": "Roof Cool Paint | Heat reduce floor coating",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://globalcote.com.au/most-popular-colorbond-roof-colours-and-their-globalcote-equivalent-2/",
+        "domain": "globalcote.com.au",
+        "title": "Popular Colorbond Roof Colours",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=7L1eCrdkNZ8",
+        "domain": "youtube.com",
+        "title": "The Only Roof Paint Warranty That Covers Colour Fade AND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=WC9Hf6GXkkQ",
+        "domain": "youtube.com",
+        "title": "This $40 Paint Cools Any Roof 50°F FOREVER (Science ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 63
+  },
+  "chosen": [
+    "https://chemstuk.com.au/product/roof-paint-extopa-ag-335/",
+    "https://www.haymespaint.com.au/collections/products-roof-coatings",
+    "https://supertherm.net.au/environmentally-friendly-insulation/",
+    "https://www.thebrighterside.news/post/eco-friendly-roof-paint-cools-homes-and-extracts-fresh-water-from-the-air/",
+    "https://energystar.com.au/products/energy-star-olive-green-apa8102"
+  ],
+  "chosenAt": "2026-12-28T07:06:08.878Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/eco-friendly-roof-paints-are-low-voc-and-water-based-options-tough-enough-for-australian-roofs",
+    "ok": true,
+    "title": "Eco Friendly Roof Paint | Low VOC and Water Based",
+    "meta": "Whether low VOC and water based roof paints stand up to Sydney conditions and what to know if you harvest rainwater.",
+    "h1": "Eco Friendly Roof Paints: Are They Tough Enough?",
+    "headings": [
+      "H1: Eco Friendly Roof Paints: Are They Tough Enough?",
+      "H2: Low VOC and Water Based Explained",
+      "H2: Performance in Sydney Conditions",
+      "H2: Safe Around Tanks and Gardens",
+      "H2: Why VOCs Matter",
+      "H2: Eco vs Standard Roof Paint Compared",
+      "H2: When to Call a Professional Roofer",
+      "H3: Are water based roof paints durable?",
+      "H3: Is roof paint safe for rainwater tanks?",
+      "H3: What does low VOC mean?"
+    ],
+    "words": 382,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://chemstuk.com.au/product/roof-paint-extopa-ag-335/",
+      "ok": true,
+      "title": "EXTOPA AG-335 | Eco-Friendly Roof Paint Solution | Chemstuk",
+      "meta": "Water-based gloss roof paint for cement and terracotta tiles and Zincalume. Touch dry in 2 hours. Pair with Primit HB2O. 20 L. Made in Melbourne.",
+      "h1": "EXTOPA AG-335 | Roof Paint",
+      "headings": [
+        "H1: EXTOPA AG-335 | Roof Paint",
+        "H2: Description",
+        "H2: EXTOPA AG-335 | Roof Paint",
+        "H2: Where it goes and where it doesn&#8217;t",
+        "H2: How far it goes",
+        "H2: The numbers",
+        "H2: Two things worth knowing before you start",
+        "H2: Surface prep",
+        "H2: What&#8217;s in the tin",
+        "H2: Downloads",
+        "H2: Talk the job through",
+        "H3: EXTOPA – Restore, Protect & Beautify Your Roof",
+        "H4: Contact us today for product data sheets or professional application support.",
+        "H3: Features & Benefits",
+        "H3: Designed For",
+        "H3: Physical Properties",
+        "H2: Additional Information",
+        "H2: Reviews",
+        "H3: Add a review Cancel reply",
+        "H2: Related Products",
+        "H2: Related products",
+        "H2: WESTFLEX STARPOINT | Flexible Roof Pointing – 10L",
+        "H2: SKYSEALER | Cement Tile Roof Sealer – 20L",
+        "H2: PRIMIT HB2O AC-611 | Roof Membrane",
+        "H2: EXTOPA CR-335 | Cool Roof Coating"
+      ],
+      "words": 1394,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "ItemPage",
+        "Product",
+        "QuantitativeValue",
+        "AggregateRating",
+        "Review",
+        "Rating"
+      ],
+      "tables": 4
+    },
+    {
+      "url": "https://www.haymespaint.com.au/collections/products-roof-coatings",
+      "ok": true,
+      "title": "Roof Coatings - Haymes Paint",
+      "meta": "Haymes Paint Protective Solutions Roofing is designed to withstand Australia&#39;s harsh climate, deliver exceptional durability, long-lasting colour and a professional, low maintenance finish. Browse the range below. Learn more about the Roofing Protective Solutions range here.",
+      "h1": "Roof Coatings",
+      "headings": [
+        "H2: Your cart is empty",
+        "H1: Roof Coatings",
+        "H2: Categories:",
+        "H2: Filter",
+        "H2: Filter and sort",
+        "H2: Filter",
+        "H2: 20 products",
+        "H3: Roof Heat Reflect Membrane",
+        "H3: Roof Heat Reflect Membrane",
+        "H3: Roof Heat Reflect Membrane Tint Pack",
+        "H3: Roof Heat Reflect Membrane Tint Pack",
+        "H3: Roof Membrane",
+        "H3: Roof Membrane",
+        "H3: Roof Membrane Tint Pack",
+        "H3: Roof Membrane Tint Pack",
+        "H3: Roof Prime Seal",
+        "H3: Roof Prime Seal",
+        "H3: Roof Prime Metal",
+        "H3: Roof Prime Metal",
+        "H3: Roof Prime Bond",
+        "H3: Roof Prime Bond",
+        "H3: Roof Prime HiBuild",
+        "H3: Roof Prime HiBuild",
+        "H3: Roof Wet Edge Extender",
+        "H3: Roof Wet Edge Extender",
+        "H3: Acryloc Roofcote CRC Membrane",
+        "H3: Acryloc Roofcote CRC Membrane",
+        "H3: Acryloc Roofcote Supacool Heat Reflecting Membrane",
+        "H3: Acryloc Roofcote Supacool Heat Reflecting Membrane",
+        "H3: Acryloc Primerbond Roof Restore",
+        "H3: Acryloc Primerbond Roof Restore",
+        "H3: Acryloc Primerbond Roof Recoat",
+        "H3: Acryloc Primerbond Roof Recoat",
+        "H3: Acryloc Primerbond Maxi High Build",
+        "H3: Acryloc Primerbond Maxi High Build",
+        "H3: Primerbond Metal & Galv",
+        "H3: Primerbond Metal & Galv",
+        "H3: Acryloc Roof Clean",
+        "H3: Acryloc Roof Clean",
+        "H3: Acryloc Mould Rid"
+      ],
+      "words": 9335,
+      "faqs": 15,
+      "schemaTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supertherm.net.au/environmentally-friendly-insulation/",
+      "ok": true,
+      "title": "Environmentally Friendly Ceramic Coating - Super Therm® Heat Block Coating",
+      "meta": "",
+      "h1": "Environmentally Friendly Ceramic Coating",
+      "headings": [
+        "H1: Environmentally Friendly Ceramic Coating",
+        "H1: Super Therm ® is great for our environment",
+        "H2: KW savings = Actual Dollar Savings 39% in utility costs reduction",
+        "H2: Better for the environment",
+        "H2: Energy leaks",
+        "H3: Radiation",
+        "H3: Conduction",
+        "H3: Convection",
+        "H2: California Cool Roof Program",
+        "H1: Eco-Friendly Solution",
+        "H2: Energy Star Ratings",
+        "H2: Cool Roofing: LEED and Metal Roofing",
+        "H2: Products and coatings can help buildings meet program requirements",
+        "H2: Better for employees comfort",
+        "H2: KW Reduction from Super Therm ® = Actual Dollar Reduction",
+        "H3: Make a Super Therm ® Enquiry",
+        "H3: PRODUCTS",
+        "H3: SOLUTIONS",
+        "H3: ABOUT NEOTECH"
+      ],
+      "words": 2248,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.thebrighterside.news/post/eco-friendly-roof-paint-cools-homes-and-extracts-fresh-water-from-the-air/",
+      "ok": true,
+      "title": "Eco-friendly roof paint cools homes and extracts fresh water from the air - The Brighter Side of News",
+      "meta": "University of Sydney team developed a paint that cools buildings and harvests clean water from the air—no power needed.",
+      "h1": "Eco-friendly roof paint cools homes and extracts fresh water from the air",
+      "headings": [
+        "H1: Eco-friendly roof paint cools homes and extracts fresh water from the air",
+        "H2: University of Sydney team developed a paint that cools buildings and harvests clean water from the air—no power need",
+        "H6: Written By: Rebecca Shavit / Edited By: Joseph Shavit",
+        "H3: Transforming Heat into Water",
+        "H3: The Science Inside the Paint",
+        "H3: Cooling Cities, One Roof at a Time",
+        "H3: From Lab Discovery to Real-World Change",
+        "H5: Related Stories"
+      ],
+      "words": 1501,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "Person",
+        "Article",
+        "WebPage",
+        "WebSite",
+        "Organization",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://energystar.com.au/products/energy-star-olive-green-apa8102",
+      "ok": true,
+      "title": "Heat Reflective Roof Paint - Energy Star Cool Roof Restoration Colours &ndash; Energy Star Heat Reflective Roof Restoration",
+      "meta": "Energy Star Heat Reflective Roof Paint colours reflect 50% of Solar heat and result in energy cost savings, cooler occupancy zones and reduced Co2 emissions.",
+      "h1": "Energy Star Roofing - Heat Reflective Paint Colour Olive Green",
+      "headings": [
+        "H1: Energy Star Roofing - Heat Reflective Paint Colour Olive Green"
+      ],
+      "words": 334,
+      "faqs": 0,
+      "schemaTypes": [
+        "Product",
+        "Offer",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question clearly: water based, low VOC roof membranes are built for Australian roofs when the system and prep are right. At 382 words, 3 FAQs, no schema and no detail on prep, coverage, product labels or rainwater safety steps, it is far thinner than the ranking pages, which run from 1,394 to 9,335 words and carry 3 to 12 schema types.",
+    "scoreNow": 43,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 13,
+        "max": 25,
+        "reason": "The page covers 6 topics (definition, performance, tanks, VOCs, comparison, hiring a pro) but none of the prep, coverage, product data sheet or 'where it goes and where it doesn't' detail that Chemstuk covers across 10 H2s."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "'Eco friendly roof paints' appears in the H1 and 'water based roof paints' in the body, but the 2,900 volume 'paint on roof coating' and the 1,300 volume 'roof tile paints' and 'painting a tile roof' are not used anywhere."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 one-line FAQ answers against 15 on Haymes, and none of them reaches the 40-60 word answer-first standard."
+      },
+      {
+        "area": "Depth and length",
+        "points": 3,
+        "max": 10,
+        "reason": "At 382 words, the page sits below every competitor except a 334 word product listing, while the others average roughly 3,600 words (1,394, 2,248, 1,501 and 9,335)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "6 H2s and 1 three-row comparison table give a clean structure, but Chemstuk carries 4 tables, and the page's table covers only odour, clean up and use, not durability, prep or tank suitability."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types, while all 5 competitors carry schema, ranging from 3 types (Haymes, Energy Star) to 12 types (Chemstuk), and include Article, Person and BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a named author and an updated date, but it does not show the business's licence or its 25 years of experience, and it has no reviews, while Chemstuk carries AggregateRating and Review markup."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of water based and low VOC paint",
+        "evidence": "H2: Low VOC and Water Based Explained"
+      },
+      {
+        "topic": "Durability in Sydney conditions",
+        "evidence": "H2: Performance in Sydney Conditions, 'Performance comes down to the product, the primer and the prep'"
+      },
+      {
+        "topic": "Rainwater tank and garden safety",
+        "evidence": "H2: Safe Around Tanks and Gardens, with the NSW Health reconnection advice"
+      },
+      {
+        "topic": "Health and air quality impact of VOCs",
+        "evidence": "H2: Why VOCs Matter"
+      },
+      {
+        "topic": "Eco vs solvent based comparison table",
+        "evidence": "H2: Eco vs Standard Roof Paint Compared (odour, clean up, common on homes)"
+      },
+      {
+        "topic": "When to hire a professional",
+        "evidence": "H2: When to Call a Professional Roofer, with the free written quote CTA"
+      },
+      {
+        "topic": "Short FAQ block",
+        "evidence": "H3s: Are water based roof paints durable? Is roof paint safe for rainwater tanks? What does low VOC mean?"
+      },
+      {
+        "topic": "Author byline and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What makes a roof paint genuinely eco friendly (labels, data sheets, what to check)",
+        "why": "Chemstuk covers 'What's in the tin', 'Downloads' and 'The numbers'. The page never explains how a homeowner can verify an eco claim.",
+        "keywords": [
+          "eco friendly roof paint",
+          "non toxic roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Prep and primer for water based coatings on tile roofs",
+        "why": "Chemstuk covers 'Surface prep' and 'Two things worth knowing before you start'. Our page says prep matters but never explains it.",
+        "keywords": [
+          "painting a tile roof",
+          "roof tile painting"
+        ],
+        "volume": 1300,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Choosing eco friendly roof tile paints for terracotta and concrete tiles",
+        "why": "The business specialises in tile roofs, and 'roof tile paints' has 1,300 searches a month with informational intent. Competitors focus on product listings rather than tile type.",
+        "keywords": [
+          "roof tile paints"
+        ],
+        "volume": 1300,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How long water based roof paint lasts and what shortens its life",
+        "why": "Durability is the page's own headline question, yet it gets a one-word FAQ answer. Chemstuk gives physical properties.",
+        "keywords": [
+          "water based roof paint",
+          "acrylic roof paint durability"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Step by step rainwater tank protection during a repaint",
+        "why": "This is the strongest information gain angle for eco searchers. The page has 2 sentences and no competitor covers it in depth.",
+        "keywords": [
+          "roof paint safe for rainwater tanks"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Where eco coatings suit and where they don't",
+        "why": "Chemstuk has a dedicated 'Where it goes and where it doesn't' H2. Our page does not say which roofs or conditions need a different system.",
+        "keywords": [
+          "low voc roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Coverage, coats and wastage as an environmental factor",
+        "why": "Chemstuk covers 'How far it goes' and 'The numbers'. Applying the right film build once reduces product use and repeat repaints.",
+        "keywords": [
+          "water based roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Restoring rather than replacing a tile roof as the greener choice",
+        "why": "No competitor covers this angle, so it is clear information gain. It also fits the business's restoration and repair services.",
+        "keywords": [
+          "eco friendly roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Wash down and run off care during roof cleaning before painting",
+        "why": "Garden and stormwater impact is part of the eco question. The page mentions gardens in a heading only.",
+        "keywords": [
+          "eco friendly roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "eco friendly roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1 and opening sentence (currently plural only)"
+      },
+      {
+        "keyword": "roof tile paints",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on eco options for terracotta and concrete tiles"
+      },
+      {
+        "keyword": "painting a tile roof",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": false,
+        "where": "prep and primer section"
+      },
+      {
+        "keyword": "roof tile painting",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": false,
+        "where": "restore vs replace section"
+      },
+      {
+        "keyword": "water based roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2: Low VOC and Water Based Explained and the durability FAQ"
+      },
+      {
+        "keyword": "low voc roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Why VOCs Matter and the meta description"
+      },
+      {
+        "keyword": "roof paint safe for rainwater tanks",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Safe Around Tanks and Gardens and FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Eco Friendly Roof Paint Sydney | Sydney Tile Roof Painting",
+      "meta": "Are eco friendly roof paints tough enough for Sydney? Low VOC and water based tile roof coatings compared, plus rainwater tank safety and key prep tips.",
+      "h1": "Eco Friendly Roof Paint: Is Low VOC Tough Enough for Sydney Roofs?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Low VOC and Water Based Explained",
+        "what": "Open with a one-sentence definition of eco friendly roof paint, then give a 40-60 word answer. Explain what to look for on the product data sheet to confirm low VOC and rainwater suitability claims, without naming unverified certifications."
+      },
+      {
+        "action": "add",
+        "section": "Paint on Roof Coatings: Paint vs Membrane",
+        "what": "Explain how a paint on roof coating differs from a decorative paint, and how primer, sealer and membrane layers work together. Mention membrane waterproofing briefly and link to /our-services/roof-sealing."
+      },
+      {
+        "action": "add",
+        "section": "Eco Friendly Roof Tile Paints for Terracotta and Concrete",
+        "what": "Cover how water based systems behave on porous concrete tiles compared with terracotta. Mention briefly and link to /which-paint-works-best-for-painting-concrete-roof-tiles and /can-you-paint-glazed-terracotta-roof-tiles rather than repeating their content."
+      },
+      {
+        "action": "improve",
+        "section": "Performance in Sydney Conditions",
+        "what": "Expand the section on UV, rain, flexing and how prep and film build decide lifespan, written answer-first. For cool or reflective colours, mention briefly and link to /is-solar-reflective-roof-coating-cost-effective-for-cooling and /does-roof-cooling-paint-improve-indoor-comfort."
+      },
+      {
+        "action": "add",
+        "section": "Prep and Primer Before Painting a Tile Roof",
+        "what": "Describe cleaning, repairs, drying and priming as the factors that make a water based system last. Link to /which-roof-cleaning-method-is-safest-for-tiles for cleaning methods."
+      },
+      {
+        "action": "improve",
+        "section": "Safe Around Tanks and Gardens",
+        "what": "Turn this section into a clear numbered sequence: choose a product the maker states suits rainwater collection, disconnect the tank, paint, then wait for rain or clean the roof as NSW Health suggests before reconnecting. Add run off care for gardens during wash down."
+      },
+      {
+        "action": "improve",
+        "section": "Eco vs Standard Roof Paint Compared",
+        "what": "Expand the table with rows for rainwater tank suitability (check the maker's statement), surface prep needs and typical use on tile roofs, using only verifiable facts. Place it under a question-style H2."
+      },
+      {
+        "action": "add",
+        "section": "Is Restoring a Tile Roof Greener Than Replacing It?",
+        "what": "Explain that restoring and repainting a sound tile roof keeps materials in use and avoids a full re-roof. Link to /what-are-the-signs-you-need-to-hire-a-roof-replacement-service for when restoration is not enough."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add visible trust facts: the business is licensed and has 25 years of tile roof painting experience. Mention briefly that leftover paint disposal is covered at /how-to-safely-dispose-of-leftover-roof-paint-and-materials and that asbestos roofs are covered at /why-is-painting-an-asbestos-roof-dangerous."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article schema with Person author, datePublished and dateModified, BreadcrumbList, and FAQPage markup that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are water based roof paints durable enough for Sydney?",
+        "a": "Yes. Quality water based acrylic roof membranes are made for Australian conditions, built to flex with the roof and handle UV and rain. How long they last depends on the product, the primer and the preparation, not on whether the paint is water based. Good prep is what makes an eco friendly system perform."
+      },
+      {
+        "q": "Is roof paint safe if I collect rainwater in a tank?",
+        "a": "It can be. Choose a roof paint the maker states is suitable for rainwater collection, and keep the tank disconnected while the work is done. NSW Health suggests cleaning the roof or waiting for the next rainfall before reconnecting a drinking water tank, so the first run off does not enter your supply."
+      },
+      {
+        "q": "What does low VOC mean on a roof paint?",
+        "a": "Low VOC means the paint releases fewer volatile organic compounds as it dries. VOCs add to air pollution and can cause headaches and irritation during drying. Choosing a lower VOC product is easier on the people applying it and on the household nearby, especially when windows and outdoor areas sit close to the roof."
+      },
+      {
+        "q": "How do water based and solvent based roof paints differ?",
+        "a": "Water based paints use water as the carrier, while solvent based paints use solvents. Water based, low VOC paints have a low odour while drying and clean up with water. Solvent based paints have a strong odour and need solvents to clean up. Most roof membranes used on homes today are water based."
+      },
+      {
+        "q": "When should I call a professional instead of painting the roof myself?",
+        "a": "Call a professional when the roof is steep, high, fragile or wet, or when you want the job done once and done properly. Sydney Tile Roof Painting inspects the roof, photographs what it finds and provides a written quote free of charge, so you know the condition before any paint goes on."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "chemstuk.com.au",
+        "note": "Answers practical buyer questions under clear H2s (where it goes, how far it goes, the numbers, surface prep, what's in the tin) and backs them with 4 tables, downloadable data sheets and 12 schema types including Review and AggregateRating."
+      },
+      {
+        "domain": "haymespaint.com.au",
+        "note": "Shows the full roof coating system of 20 primers, membranes and cleaners and answers 15 FAQs, which captures broad 'roof coating' searches."
+      },
+      {
+        "domain": "supertherm.net.au",
+        "note": "Ties its environmental claims to energy savings, cool roof programs and heat transfer explained in H3s across 2,248 words."
+      },
+      {
+        "domain": "thebrighterside.news",
+        "note": "Uses a University of Sydney research story with Article and Person schema to earn authority on the eco roof paint topic."
+      },
+      {
+        "domain": "energystar.com.au",
+        "note": "Uses Product and Offer schema on a focused heat reflective colour page despite only 334 words."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "paint on roof coating",
+        "path": "/the-best-roof-paints-for-sydneys-climate-what-actually-lasts-in-australian-conditions",
+        "owner": "best paint for roofs"
+      },
+      {
+        "keyword": "Paint on roof coatings explained (membrane vs paint)",
+        "path": "/the-best-roof-paints-for-sydneys-climate-what-actually-lasts-in-australian-conditions",
+        "owner": "best paint for roofs"
+      }
+    ]
+  },
+  "aiUsd": 0.1941,
+  "reportAt": "2026-12-28T07:07:16.686Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
