@@ -1,0 +1,1605 @@
+{
+  "pageId": "pg-109",
+  "path": "/how-do-you-clean-gutters-in-winter-safely",
+  "keyword": "how to clean gutters safely",
+  "createdAt": "2026-12-28T07:17:21.703Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595036",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.kaercher.com/int/home-garden/know-how/cleaning-gutters.html",
+      "domain": "kaercher.com",
+      "title": "Cleaning gutters: how to do it quickly & effectively",
+      "position": 1
+    },
+    {
+      "url": "https://www.husqvarna.com/au/learn-and-discover/top-10-gutter-cleaning-tips/",
+      "domain": "husqvarna.com",
+      "title": "How to Clean gutters Easily and Safely",
+      "position": 2
+    },
+    {
+      "url": "https://www.diy.com/ideas--advice/building--hardware/roofing--guttering/cleaning-gutters",
+      "domain": "diy.com",
+      "title": "Cleaning gutters",
+      "position": 4
+    },
+    {
+      "url": "https://gutterguarddirect.com.au/blogs/gutter-guard/how-to-clean-gutters",
+      "domain": "gutterguarddirect.com.au",
+      "title": "How to Clean Gutters in Australia: How Often and the Best ...",
+      "position": 5
+    },
+    {
+      "url": "https://www.homedepot.com/c/ah/how-to-clean-gutters/9ba683603be9fa5395fab90ce752a5b",
+      "domain": "homedepot.com",
+      "title": "How to Clean Gutters",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "clean roof gutter",
+      "volume": 880,
+      "difficulty": 19,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i clean my gutters",
+      "volume": 480,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do you clean your gutters",
+      "volume": 480,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean my gutters",
+      "volume": 480,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean rain gutters",
+      "volume": 480,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning how to",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do you clean gutters",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a gutter",
+      "volume": 480,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a rain gutter",
+      "volume": 480,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean gutters",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean out gutter",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean out gutters",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean the gutter",
+      "volume": 480,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean the gutters",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to gutter cleaning",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean outside gutters",
+      "volume": 480,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ladder for cleaning gutters",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ladder to clean gutters",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ladders to clean gutters",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "best way to clean gutters",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning gutters with pressure washer",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning gutter downpipes",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter downpipe cleaning",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean guttering",
+      "volume": 70,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean out rain gutters",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean your gutters",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean your house gutters",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning gutters with guards",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaners from the ground",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean home gutters",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean house gutters",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof gutter",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof gutters",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean your gutter",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power wash gutters",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing gutters",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash gutters",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing gutters",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is gutter cleaning",
+      "volume": 50,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean gutters safely",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0564,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595036",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:21:14.195Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.kaercher.com/int/home-garden/know-how/cleaning-gutters.html",
+        "domain": "kaercher.com",
+        "title": "Cleaning gutters: how to do it quickly & effectively",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.husqvarna.com/au/learn-and-discover/top-10-gutter-cleaning-tips/",
+        "domain": "husqvarna.com",
+        "title": "How to Clean gutters Easily and Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.youtube.com/watch?v=IX-pv3cH6Y4",
+        "domain": "youtube.com",
+        "title": "How to Clean Gutters | Cleaning Tips | The Home Depot",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.diy.com/ideas--advice/building--hardware/roofing--guttering/cleaning-gutters",
+        "domain": "diy.com",
+        "title": "Cleaning gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://gutterguarddirect.com.au/blogs/gutter-guard/how-to-clean-gutters",
+        "domain": "gutterguarddirect.com.au",
+        "title": "How to Clean Gutters in Australia: How Often and the Best ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.homedepot.com/c/ah/how-to-clean-gutters/9ba683603be9fa5395fab90ce752a5b",
+        "domain": "homedepot.com",
+        "title": "How to Clean Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.stihl.com.au/en/work-technique-power-tool-maintenance/outdoor-cleaning/domestic-outdoor-areas/cleaning-gutters",
+        "domain": "stihl.com.au",
+        "title": "Cleaning Gutters: A How-To Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://winducks.com/blog/how-to-clean-gutters-the-right-way-from-the-ground-or-a-ladder/",
+        "domain": "winducks.com",
+        "title": "How to Clean Gutters Safely: From the Ground or a Ladder",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://guaranteedgutterprotection.com.au/knowledgebase/how-to-clean-gutters-safely/",
+        "domain": "guaranteedgutterprotection.com.au",
+        "title": "How to Clean Gutters Safely: A Queensland Ladder Checklist",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.goodhousekeeping.com/uk/house-and-home/household-advice/a73865901/how-to-clean-gutters/",
+        "domain": "goodhousekeeping.com",
+        "title": "This is the best way to clean your gutters, with or without ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.sydneyguttercleaning.com.au/how-to-clean-gutters/",
+        "domain": "sydneyguttercleaning.com.au",
+        "title": "How To Clean Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://royceroofing.com.au/the-best-way-to-clean-your-gutters/",
+        "domain": "royceroofing.com.au",
+        "title": "The Best Way to Clean Your Gutters (and How Often)",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://skyvacaustralia.com.au/what-is-the-best-way-to-clean-gutters/",
+        "domain": "skyvacaustralia.com.au",
+        "title": "WHAT IS THE BEST WAY TO CLEAN GUTTERS?",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://homeupkeep.com.au/how-to-clean-gutters-safely-melbourne/",
+        "domain": "homeupkeep.com.au",
+        "title": "How to Clean Gutters Safely (Including Two-Storey Homes)",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.housebeautiful.com/lifestyle/cleaning-tips/a73594684/how-to-clean-gutters-according-to-pros/",
+        "domain": "housebeautiful.com",
+        "title": "How to Clean Gutters Easily, Quickly, and Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://blog.rooroofing.com.au/gutter-cleaning-safety-tips",
+        "domain": "blog.rooroofing.com.au",
+        "title": "Gutter Cleaning Safety Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=6ue6jpiC28I",
+        "domain": "youtube.com",
+        "title": "How to Clean Gutters | Taskrabbit",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://actiongarden.com.au/guides/how-to-clean-gutters",
+        "domain": "actiongarden.com.au",
+        "title": "How to clean gutters safely | Action Garden",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.artofmanliness.com/skills/homeownership/how-to-clean-your-gutters/",
+        "domain": "artofmanliness.com",
+        "title": "Clean Your Gutters: A Home Maintenance How-To",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://aussiediysolutions.com/the-best-way-to-clean-your-gutters-and-the-tools-youll-need/",
+        "domain": "aussiediysolutions.com",
+        "title": "The Best Way to Clean Your Gutters, and The Tools You'll ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://guttersense.com/how-to-safely-clean-gutters/",
+        "domain": "guttersense.com",
+        "title": "How to Safely Clean Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.homesandgardens.com/gardens/how-to-clean-gutters-from-the-roof",
+        "domain": "homesandgardens.com",
+        "title": "How to clean gutters: experts offer safety tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.happywindowscleaning.com.au/guides/how-to-clean-gutters",
+        "domain": "happywindowscleaning.com.au",
+        "title": "How to clean gutters safely, and when to call someone",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.inspectmyhome.com.au/blog/how-cleaning-your-gutters-can-save-you-money/",
+        "domain": "inspectmyhome.com.au",
+        "title": "How Cleaning Your Gutters Can Save You Money",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.leafsolution.com/how-to-clean-gutters-safely",
+        "domain": "leafsolution.com",
+        "title": "How to Clean Gutters Safely: A Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://gmtltd.org/blog/how-to-clean-gutters",
+        "domain": "gmtltd.org",
+        "title": "How to Clean Your Gutters Safely: A Step-by-Step UK Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.youtube.com/watch?v=ltfYVjIRCa8",
+        "domain": "youtube.com",
+        "title": "Stop Climbing That Ladder! Faster Gutter Cleaning",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://roofguttercleaningmelbourne.au/how-to-clean-roof-gutters/",
+        "domain": "roofguttercleaningmelbourne.au",
+        "title": "How to Clean Roof Gutters | From the Ground, Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.thisoldhouse.com/gutters/how-to-clean-gutters",
+        "domain": "thisoldhouse.com",
+        "title": "How To Clean Your Gutters Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.leakyroof.com.au/blog/how-to-clean-your-gutters-effectively",
+        "domain": "leakyroof.com.au",
+        "title": "How to Clean Gutters Safely - Canberra Homeowner Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://jimsmowing.com.au/2024/06/cleaning-gutters/",
+        "domain": "jimsmowing.com.au",
+        "title": "Cleaning Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://hipages.com.au/article/when_should_i_clean_my_gutters",
+        "domain": "hipages.com.au",
+        "title": "How and when to clean gutters",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://www.thespruce.com/how-to-clean-gutters-8654477",
+        "domain": "thespruce.com",
+        "title": "How to Clean Gutters Safely and Effectively",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://specializedpropertymaintenance.com.au/clean-gutters-guide/",
+        "domain": "specializedpropertymaintenance.com.au",
+        "title": "How to Safely and Effectively Clean Your Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://bamwindowcleaning.com.au/7-ways-to-clean-and-repair-gutters/",
+        "domain": "bamwindowcleaning.com.au",
+        "title": "Should you clean your own gutters? Ladders, safety and when ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.portervac.com.au/how-to-clean-roof-gutters-efficiently/",
+        "domain": "portervac.com.au",
+        "title": "How to Efficiently Clean Your Roof Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://cheapguttersperth.com.au/how-to-clean-your-gutters/",
+        "domain": "cheapguttersperth.com.au",
+        "title": "How to Clean Your Gutters - Cheap Gutters Perth WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://fantasticservicesgroup.com.au/blog/how-to-clean-gutters-from-the-ground/",
+        "domain": "fantasticservicesgroup.com.au",
+        "title": "5 Effective Methods to Clean Your Gutters from the Ground",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://perthgutterquotes.com/how-to-clean-gutters/",
+        "domain": "perthgutterquotes.com",
+        "title": "How to Clean Gutters Yourself: Safe Steps for a Perth Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.statefarm.com/simple-insights/residence/stepbystep-guide-to-gutter-cleaning",
+        "domain": "statefarm.com",
+        "title": "How to clean gutters and downspouts safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.outdoorcleaningspecialists.com.au/how-to-clean-gutters-safely-this-spring/",
+        "domain": "outdoorcleaningspecialists.com.au",
+        "title": "How to Clean Gutters Safely this Spring",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://dalton-roofing.com/how-to-clean-your-own-gutters/",
+        "domain": "dalton-roofing.com",
+        "title": "How to Clean Your Own Gutters in 5 Easy Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://pressclean.com.au/guides/how-to-clean-gutters/",
+        "domain": "pressclean.com.au",
+        "title": "How to Clean Gutters Safely: Tools, Steps, When to Stop",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.rapidroofservices.com.au/how-to-clean-roof-gutters",
+        "domain": "rapidroofservices.com.au",
+        "title": "How To Clean Roof Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.holmanindustries.com.au/clean-your-gutters-in-5-easy-steps/",
+        "domain": "holmanindustries.com.au",
+        "title": "How to Clean Your Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://guttercleaningco.com.au/best-way-to-clean-gutters/",
+        "domain": "guttercleaningco.com.au",
+        "title": "Crazy Gutter Cleaner Reveals, The Best Way to Clean ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.bhg.com.au/lifestyle/cleaning/how-to-clean-gutters/",
+        "domain": "bhg.com.au",
+        "title": "How to clean gutters with ease",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.bobvila.com/articles/how-to-clean-gutters/",
+        "domain": "bobvila.com",
+        "title": "How to Clean Gutters: 5 Effective Ways to Get the Job Done",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.refresh.com.au/how-to-clean-roof-gutters",
+        "domain": "refresh.com.au",
+        "title": "How To Clean Roof Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.homestolove.com.au/outdoor-gardening/how-to-clean-gutters-16183/",
+        "domain": "homestolove.com.au",
+        "title": "How and when to clean your gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.nine.com.au/tv-shows/the-block/how-to-clean-gutters-at-home-everything-to-know-explainer-20211115-p5r808.html",
+        "domain": "nine.com.au",
+        "title": "Cleaning gutters at home: Here's everything you need to know ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://shinebrightnsw.com.au/blog/how-to-clean-your-gutters/",
+        "domain": "shinebrightnsw.com.au",
+        "title": "How To Clean Your Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=SPhkI6h5yyo",
+        "domain": "youtube.com",
+        "title": "How We Clean Gutters in Australia. Hand and Bucket Method ft ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.moderngroup.com.au/gutter-cleaning-guide/",
+        "domain": "moderngroup.com.au",
+        "title": "Gutter Cleaning 101: A Practical Guide For Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.realestate.com.au/lifestyle/how-to-clean-your-gutters/",
+        "domain": "realestate.com.au",
+        "title": "How to Clean Your Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.womanandhome.com/homes/cleaning--decluttering/how-to-clean-gutters-expert-advice/",
+        "domain": "womanandhome.com",
+        "title": "How to clean gutters: an expert guide from drainage ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.swiftcover.com/home-insurance/tips-and-guides/a-step-by-step-guide-to-cleaning-your-gutters/",
+        "domain": "swiftcover.com",
+        "title": "A step-by-step guide to cleaning your gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.guttergurugeelong.com.au/how-to-clean-gutters/",
+        "domain": "guttergurugeelong.com.au",
+        "title": "How To Clean Gutters: DIY Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.himalayascleaning.com.au/6-easy-ways-to-clean-your-roof-gutters/",
+        "domain": "himalayascleaning.com.au",
+        "title": "6 Easy Ways To Clean Your Roof Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.airtasker.com/au/guides/how-to-clean-gutters/",
+        "domain": "airtasker.com",
+        "title": "How to Clean Gutters, Easy Steps",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.tomsguide.com/how-to/how-to-clean-gutters-in-9-steps-and-when-to-do-it",
+        "domain": "tomsguide.com",
+        "title": "How to clean gutters in 9 steps — and when to do it",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.lv.com/home-insurance/how-to-clean-your-gutters",
+        "domain": "lv.com",
+        "title": "How to clean your gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.nevsroofrestoration.com.au/how-to-clean-roof-gutters/",
+        "domain": "nevsroofrestoration.com.au",
+        "title": "How to Clean Roof Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://raywhitepicton.com.au/news/how-to-clean-your-gutters",
+        "domain": "raywhitepicton.com.au",
+        "title": "How To Clean Your Gutters - News",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://gutterreplacementbrisbane.com.au/blog/how-to-clean-gutters/",
+        "domain": "gutterreplacementbrisbane.com.au",
+        "title": "How To Clean Gutters Without Climbing A Ladder",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.brenniston.com.au/blogs/news/how-clean-roof-gutters-safely",
+        "domain": "brenniston.com.au",
+        "title": "How to clean your roof gutters safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.plymouthrock.com/resources/8-tips-cleaning-gutters",
+        "domain": "plymouthrock.com",
+        "title": "8 great tips for cleaning your gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.ageas.co.uk/solved/protect-your-home/how-to-keep-your-gutters-clear-and-protect-your-home/",
+        "domain": "ageas.co.uk",
+        "title": "How to clean your gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=Yyw2XN5Z-24",
+        "domain": "youtube.com",
+        "title": "How To Properly Clean Your Gutters | A Step-by-Step Guide",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.thumbtack.com/guide/content/how-to-clean-gutters",
+        "domain": "thumbtack.com",
+        "title": "How to clean your gutters (the complete guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.portervac.com.au/top-5-tips-for-clean-gutters-between-cleans/",
+        "domain": "portervac.com.au",
+        "title": "Top 5 Tips For Clean Gutters Between Cleans",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.perthroofingandgutters.com.au/gutter-cleaning-guide/",
+        "domain": "perthroofingandgutters.com.au",
+        "title": "Gutter Cleaning Guide: Benefits and How to Do It Properly",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=FSQvxb9A9E4",
+        "domain": "youtube.com",
+        "title": "EASY DIY GUTTER CLEANING TUTORIAL - HOMEOWNERS",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.leaffilter.com/blog/gutter-cleaning/clean-gutters-without-ladder/",
+        "domain": "leaffilter.com",
+        "title": "How to Clean Gutters from the Ground (Without a Ladder)",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.betterhandyman.com.au/5-safety-tips-for-effective-gutter-cleaning/",
+        "domain": "betterhandyman.com.au",
+        "title": "5 Safety Tips for Effective Gutter Cleaning - betterhandyman",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://perthgutterscleaning.com.au/how-to-clean-gutters-safely/",
+        "domain": "perthgutterscleaning.com.au",
+        "title": "How to Clean Gutters Safely Before Perth's Winter Rain",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://exteriorcleanmelbourne.com.au/blog/how-to-clean-house-gutters-from-the-ground-effective-methods/",
+        "domain": "exteriorcleanmelbourne.com.au",
+        "title": "How to Clean House Gutters from the Ground? Effective ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=SobHymgOfsk",
+        "domain": "youtube.com",
+        "title": "How To Clean Your Gutters | Home Tips with RACV's Handy ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://makinghome.com.au/how-to-clean-gutters/",
+        "domain": "makinghome.com.au",
+        "title": "How To Clean Gutters (The Safe Way)",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://fantasticservicesgroup.com.au/blog/how-to-clean-gutters/",
+        "domain": "fantasticservicesgroup.com.au",
+        "title": "How to Clean Gutters Safely - Fantastic Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://jimsmowing.com.au/2017/04/simple-gutter-cleaning-tips-techniques/",
+        "domain": "jimsmowing.com.au",
+        "title": "Simple Gutter Cleaning Tips and Techniques",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.mrhandyman.com/blog/whats-the-easiest-way-to-clean-gutters-/",
+        "domain": "mrhandyman.com",
+        "title": "How To Clean Gutters: 7 Simple Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://universaltradesman.com.au/easy-gutter-cleaning-guide/",
+        "domain": "universaltradesman.com.au",
+        "title": "Cleaning Gutters, The Easy Way!",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://jkroofing.com/7-ways-to-safely-clean-your-gutters/",
+        "domain": "jkroofing.com",
+        "title": "Seven Ways For Cleaning Gutters Without Risking Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=hsF5VxbydUs",
+        "domain": "youtube.com",
+        "title": "How To CLEAN GUTTERS, Safely. Ladder Safety, Window ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://indoorhabbit.com/how-to-clean-gutters/",
+        "domain": "indoorhabbit.com",
+        "title": "How to Clean Gutters Safely, Step by Step - Indoor Habbit",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://simonescleaningservices.com.au/how-to-clean-gutters/",
+        "domain": "simonescleaningservices.com.au",
+        "title": "How to Clean Gutters | Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.guttergurugeelong.com.au/gutter-cleaning-techniques/",
+        "domain": "guttergurugeelong.com.au",
+        "title": "3 Easy Gutter Cleaning Techniques: Aussie Homeowner's ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.heatreflectivepaints.net.au/How-To-Clean-Your-Gutters/",
+        "domain": "heatreflectivepaints.net.au",
+        "title": "How To Clean Your Gutters - Heat Reflective Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.drewandjonathan.com/how-to/how-to-clean-gutters/",
+        "domain": "drewandjonathan.com",
+        "title": "How to Clean Your Gutters in a Few Easy Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://jimsmowing.com.au/2016/02/cleaning-your-gutters/",
+        "domain": "jimsmowing.com.au",
+        "title": "Cleaning Your Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.service.com.au/articles/cleaning/how-to-clear-guttering",
+        "domain": "service.com.au",
+        "title": "How to Clear Your Guttering",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.diyhowto.com.au/guide/how-to-clean-gutters-quicker/",
+        "domain": "diyhowto.com.au",
+        "title": "How To Clean Gutters Quickly - DIY Guides That Work!",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.kaercher.com/int/home-garden/know-how/cleaning-gutters.html",
+    "https://www.husqvarna.com/au/learn-and-discover/top-10-gutter-cleaning-tips/",
+    "https://www.diy.com/ideas--advice/building--hardware/roofing--guttering/cleaning-gutters",
+    "https://gutterguarddirect.com.au/blogs/gutter-guard/how-to-clean-gutters",
+    "https://www.homedepot.com/c/ah/how-to-clean-gutters/9ba683603be9fa5395fab90ce752a5b"
+  ],
+  "chosenAt": "2026-12-28T07:21:14.287Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/how-do-you-clean-gutters-in-winter-safely",
+    "ok": true,
+    "title": "How to Clean Gutters Safely | Sydney Homeowner Guide",
+    "meta": "How to clean gutters and downpipes safely, extra care in winter and storm season and when to call a professional.",
+    "h1": "How to Clean Gutters Safely",
+    "headings": [
+      "H1: How to Clean Gutters Safely",
+      "H2: Ladder Safety",
+      "H2: Clearing Downpipes",
+      "H2: Winter and Storm Season Tips",
+      "H2: When to Call a Professional",
+      "H3: How often should gutters be cleaned?",
+      "H3: Is it safe to clean gutters from a ladder?",
+      "H3: How do I know if a downpipe is blocked?"
+    ],
+    "words": 274,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.kaercher.com/int/home-garden/know-how/cleaning-gutters.html",
+      "ok": true,
+      "title": "Cleaning gutters: how to do it quickly & effectively | Kärcher International",
+      "meta": "How can gutters and downpipes be cleaned quickly, effectively, and above all, safely? Practical tips on how to use gutter cleaning tools and cost.",
+      "h1": "How to clean gutters quickly & effectively",
+      "headings": [
+        "H4: Welcome to the International Website from K&auml;rcher",
+        "H1: How to clean gutters quickly & effectively",
+        "H2: What to consider when cleaning the gutter",
+        "H2: When and how often to clean gutters?",
+        "H2: What is the expected cost of gutter cleaning?",
+        "H2: Clean the gutters with or without a ladder?",
+        "H2: What safety precautions should be taken beforehand?",
+        "H2: Cleaning gutters yourself?",
+        "H3: Step-by-step instructions",
+        "H2: How to clean the downpipe and drains at the same time",
+        "H2: Suitable products for gutters and pipes",
+        "H2: This might also interest you:",
+        "H3: Removing moss",
+        "H3: Cleaning a conservatory",
+        "H3: Removing weeds"
+      ],
+      "words": 1349,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.husqvarna.com/au/learn-and-discover/top-10-gutter-cleaning-tips/",
+      "ok": true,
+      "title": "How to Clean gutters Easily and Safely | Husqvarna AU",
+      "meta": "Master gutter cleaning with our top expert tips! Prevent home damage and ensure efficient water drainage. Read now!",
+      "h1": "How to Clean Gutters Easily and Safely",
+      "headings": [
+        "H1: How to Clean Gutters Easily and Safely",
+        "H2: 1. The Importance of Gutter Cleaning",
+        "H2: 2. How Often Should I Clean the Gutters?",
+        "H2: 3. What Safety Precautions Should be Taken?",
+        "H2: 4. Should I Use a Ladder to Clean the Gutter?",
+        "H2: 5. Can I Walk on the Roof to Clean My Gutters?",
+        "H2: 6. How to Clean Gutters from the Ground",
+        "H2: 7. Gutter Cleaning Step-by-Step",
+        "H3: Clean the Roof First",
+        "H3: Clear Gutter Debris by Hand",
+        "H3: Select a Cleaning Solution",
+        "H3: Use an Angled Spray Lance and the Correct Nozzles",
+        "H3: Protecting Your Guttering",
+        "H3: Clean the Downpipes",
+        "H3: Clear the Drains",
+        "H3: Fit Gutter Guards",
+        "H2: 8. How Much Does Professional Gutters Cleaning Cost?",
+        "H2: Gutter Cleaning Made Easy",
+        "H2: Related articles",
+        "H3: Husqvarna protective wear: Washing and repair guides",
+        "H3: Offers Boxing Day Offers Out Now!",
+        "H3: Offers Christmas Gift Guide",
+        "H3: 3 things to consider when buying a garden tractor",
+        "H3: Offers SAVE UP TO 50% on Select Automower® Models This Summer!*",
+        "H3: Products & Innovations Husqvarna Aspire™ battery-powered tools",
+        "H3: Bars & chains guide",
+        "H3: Offers This competition is not available in your country",
+        "H3: Offers REDEEM YOUR BONUS PRODUCTS HERE!",
+        "H3: Offers Get it Right with our Summer Offers!"
+      ],
+      "words": 2273,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "Organization",
+        "Guide",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.diy.com/ideas--advice/building--hardware/roofing--guttering/cleaning-gutters",
+      "ok": true,
+      "title": "Cleaning gutters at B&Q",
+      "meta": "Learn how you can safely clean your gutters to keep the water flowing.",
+      "h1": "Cleaning gutters",
+      "headings": [
+        "H1: Cleaning gutters",
+        "H2: How to clean gutters:",
+        "H3: Safety",
+        "H3: 1. Set up your ladder",
+        "H3: Mac Allister Ladder stand off",
+        "H3: 2. Secure your bucket",
+        "H3: 3. Clear loose debris by hand",
+        "H3: 4. Flush debris with a hose",
+        "H2: Keeping gutters clear",
+        "H3: FloPlast Black Gutter guard (L)500mm, Pack of 10",
+        "H3: FloPlast Black Gutter guard (L)4000mm",
+        "H2: Related Roofing & guttering articles",
+        "H3: How to repair gutters",
+        "H3: How to replace guttering",
+        "H3: How to repair a roof",
+        "H3: How to reduce surface water flooding"
+      ],
+      "words": 891,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://gutterguarddirect.com.au/blogs/gutter-guard/how-to-clean-gutters",
+      "ok": true,
+      "title": "How to Clean Gutters in Australia: How Often and the Best Ways to Main | Gutter Guard Direct",
+      "meta": "Learn how to clean gutters safely and effectively. Discover DIY tips, safety advice, and when to hire professionals to protect your home from damage.",
+      "h1": "How to Clean Gutters in Australia: How Often and the Best Ways to Maintain Them",
+      "headings": [
+        "H1: How to Clean Gutters in Australia: How Often and the Best Ways to Maintain Them",
+        "H2: ⚠️ Important Safety Disclaimer",
+        "H2: Introduction",
+        "H2: 1. Why Gutter Cleaning Matters",
+        "H2: 2. How Often Should Gutters Be Cleaned?",
+        "H2: 3. Signs Your Gutters Need Cleaning",
+        "H2: 4. How to Clean Your Gutters Safely and Effectively",
+        "H3: Prepare Your Tools and Safety Gear",
+        "H3: Set Up Your Ladder Safely",
+        "H3: Remove Large Debris",
+        "H3: Flush the Gutters",
+        "H3: Clear and Check Downspouts",
+        "H3: Inspect Gutters for Damage",
+        "H3: Clean Up and Maintain Tools",
+        "H3: Additional Safety and Efficiency Tips",
+        "H2: 6. Gutter Guards: Integrated Mesh Systems",
+        "H3: How Integrated Mesh Systems Work",
+        "H3: Key Benefits",
+        "H3: Why Integrated Mesh is the Preferred Choice",
+        "H2: 7. Conclusion",
+        "H2: Corrugated - 3.5mm Aluminium - Gutter Guard Kit",
+        "H2: Corrugated Valley - 3.5mm Aluminium - Gutter Guard Kit",
+        "H2: Tiled - 3.5mm Aluminium - Gutter Guard Kit",
+        "H2: Tiled Valley - 3.5mm Aluminium - Gutter Guard Kit",
+        "H2: Trimdek - 3.5mm Aluminium - Gutter Guard Kit",
+        "H2: Frequently Asked Questions",
+        "H2: Added to your cart:"
+      ],
+      "words": 2097,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "WebPage",
+        "ImageObject",
+        "Person",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.homedepot.com/c/ah/how-to-clean-gutters/9ba683603be9fa5395fab90ce752a5b",
+      "ok": false,
+      "error": "The site answered 403"
+    }
+  ],
+  "report": {
+    "summary": "The page targets the right informational term in its H1 and already covers ladder safety, downpipes, storm season timing and when to call a roofer, but at 274 words it is far thinner than the four ranking guides, which run 891 to 2,273 words. It has no schema, no step-by-step method, no safety gear list and no section on cleaning from the ground, pressure washing or cleaning around gutter guards, all of which competitors use to answer the wider question set.",
+    "scoreNow": 37,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 10,
+        "max": 25,
+        "reason": "The page covers 4 topics (ladder safety, downpipes, seasonal timing, calling a pro). Competitors also cover a step-by-step method (4 of 4), safety gear (4 of 4), how often and warning signs (3 of 4), gutter guards (3 of 4), and cleaning from the ground or with a pressure washer (2 of 4)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "The primary term and the 480-volume head phrase 'how to clean gutters' sit in the H1. None of the other 480-volume variants (gutter cleaning how to, how to clean out gutters, how to clean rain gutters) appear, and neither do the 140 and 70 volume pressure washer and gutter guard terms."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page answers 3 FAQs, more than the 0 counted on any competitor, but each answer is one short line rather than a 40 to 60 word answer-first reply, and frequency, signs and guards questions are missing."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 274 words the page is about 17% of the competitor average of roughly 1,650 words (891 to 2,273), and every section is two to four lines."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "The page has 4 H2s and 3 H3s and a table of contents. Husqvarna and Gutter Guard Direct use 7 to 8 H2s with numbered step H3s, and no ranking page uses a table, so a methods comparison table would be a structural lead."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 3 of 4 competitors carry Article or BlogPosting with Organization, and 2 add BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "A named author and an updated date are present, which only B&Q and Gutter Guard Direct match with Person markup, but the page never mentions the licence or the 25 years in business that set a roofer apart from tool retailers."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Ladder safety basics",
+        "evidence": "H2: Ladder Safety (stable ladder on firm, level ground, someone holding the base, three points of contact, never lean past the rails)"
+      },
+      {
+        "topic": "Staying off the roof",
+        "evidence": "Stay off the roof itself"
+      },
+      {
+        "topic": "Checking and flushing downpipes",
+        "evidence": "H2: Clearing Downpipes (run a hose into each outlet, flush from the top or bottom)"
+      },
+      {
+        "topic": "Seasonal timing in Sydney",
+        "evidence": "H2: Winter and Storm Season Tips (after autumn leaf fall and before storm season)"
+      },
+      {
+        "topic": "Roof valleys collecting leaves",
+        "evidence": "keep an eye on valleys, which fill with leaves too"
+      },
+      {
+        "topic": "When to hire a professional",
+        "evidence": "H2: When to Call a Professional (two storey homes, steep blocks, overflowing box gutters)"
+      },
+      {
+        "topic": "How often to clean",
+        "evidence": "H3: How often should gutters be cleaned? At least once a year, more often under trees"
+      },
+      {
+        "topic": "Blocked downpipe check",
+        "evidence": "H3: How do I know if a downpipe is blocked?"
+      },
+      {
+        "topic": "Author byline and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Step-by-step method for clearing gutters",
+        "why": "The core search variants each carry 480 searches a month and all 4 competitors give a numbered method (scoop debris, bag it, flush, check outlets).",
+        "keywords": [
+          "gutter cleaning how to",
+          "how to clean out gutters",
+          "how to clean rain gutters",
+          "how do i clean my gutters"
+        ],
+        "volume": 480,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Safety gear and preparation before going up",
+        "why": "All 4 competitors have a dedicated safety or preparation section covering gloves, eye protection, footwear and a secured bucket; ours lists ladder rules only.",
+        "keywords": [
+          "how to clean gutters safely",
+          "how to clean my gutters"
+        ],
+        "volume": 480,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Signs your gutters need cleaning",
+        "why": "Gutter Guard Direct, Husqvarna and Kärcher answer when and how often with warning signs; ours has a one-line frequency answer.",
+        "keywords": [
+          "how to clean your gutters",
+          "how to clean house gutters"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Cleaning gutters from the ground",
+        "why": "Husqvarna and Kärcher have dedicated sections on extension wands and lances, the safest option for many homes and directly relevant to a safety-led guide.",
+        "keywords": [
+          "how to clean outside gutters",
+          "best way to clean gutters"
+        ],
+        "volume": 480,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Using a pressure washer on gutters",
+        "why": "'cleaning gutters with pressure washer' has 140 searches and Husqvarna and Kärcher both explain lances and nozzles; a safety angle on tile roofs adds information gain.",
+        "keywords": [
+          "cleaning gutters with pressure washer"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cleaning gutters that have guards fitted",
+        "why": "'cleaning gutters with guards' has 70 searches and 3 competitors cover gutter guards, though mostly to sell them.",
+        "keywords": [
+          "cleaning gutters with guards"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Methods compared in a table",
+        "why": "None of the 4 competitors uses a table, so a hand, ground wand, hose and pressure washer comparison with a safety rating would be unique and extractable.",
+        "keywords": [
+          "best way to clean gutters"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Checking gutters for damage while cleaning",
+        "why": "Gutter Guard Direct has an inspection step; it gives readers a natural reason to call a roofer when they find rust, sagging or leaks.",
+        "keywords": [
+          "how to clean roof gutters"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why gutter cleaning matters",
+        "why": "Husqvarna and Gutter Guard Direct open with why it matters; ours has one intro line about water on walls and footings.",
+        "keywords": [
+          "what is gutter cleaning"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Why walking on a tile roof is risky",
+        "why": "Husqvarna asks 'Can I walk on the roof to clean my gutters?'. Tiles crack underfoot, which is information gain from a tile roof specialist.",
+        "keywords": [
+          "how to clean roof gutter"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "how to clean gutters safely",
+        "volume": 10,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1 and opening sentence"
+      },
+      {
+        "keyword": "how to clean gutters",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and step-by-step section intro"
+      },
+      {
+        "keyword": "gutter cleaning how to",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "step-by-step section intro"
+      },
+      {
+        "keyword": "how to clean out gutters",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 step-by-step section"
+      },
+      {
+        "keyword": "how to clean rain gutters",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "step-by-step section, flushing step"
+      },
+      {
+        "keyword": "how do i clean my gutters",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "how to clean outside gutters",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "cleaning from the ground section"
+      },
+      {
+        "keyword": "best way to clean gutters",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "methods comparison table heading"
+      },
+      {
+        "keyword": "cleaning gutters with pressure washer",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "pressure washer H3"
+      },
+      {
+        "keyword": "cleaning gutters with guards",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "gutter guards H3"
+      },
+      {
+        "keyword": "how to clean roof gutters",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "inspect for damage section"
+      },
+      {
+        "keyword": "how to clean your gutters",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "signs your gutters need cleaning section"
+      },
+      {
+        "keyword": "how to clean house gutters",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "safety gear and preparation section"
+      },
+      {
+        "keyword": "what is gutter cleaning",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening definition sentence"
+      }
+    ],
+    "recommended": {
+      "title": "How to Clean Gutters Safely | Sydney Tile Roof Painting",
+      "meta": "How to clean gutters safely in Sydney: ladder setup, safety gear, step-by-step clearing, downpipes, storm season timing and when to call a licensed roofer.",
+      "h1": "How to Clean Gutters Safely"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How to Clean Gutters Safely (intro)",
+        "what": "Open with a one-sentence definition of what gutter cleaning is and a 40 to 60 word answer-first summary of the safe method. Add a short key takeaways list underneath."
+      },
+      {
+        "action": "add",
+        "section": "What You Need Before You Start",
+        "what": "Cover gloves, eye protection, non-slip footwear, a bucket hooked to the ladder, a scoop and a hose. Add a line on checking for overhead power lines and wet or windy weather."
+      },
+      {
+        "action": "improve",
+        "section": "Ladder Safety",
+        "what": "Expand the bullet list into answer-first prose on ladder type and height, standoffs that keep the ladder off the gutter, and moving the ladder rather than overreaching. Add that tiles crack underfoot, which is why we tell homeowners to stay off a tile roof."
+      },
+      {
+        "action": "add",
+        "section": "How to Clean Out Gutters, Step by Step",
+        "what": "Write numbered steps: scoop loose debris into a bucket, work towards the outlet, flush with a hose, and check the water runs to the downpipe. Use 'gutter cleaning how to' and 'how to clean rain gutters' naturally."
+      },
+      {
+        "action": "add",
+        "section": "Can You Clean Gutters From the Ground?",
+        "what": "Explain extension wands and hose attachments for single storey homes, plus their limits. Add an H3 on pressure washers that warns about spraying under roof tiles and blasting debris onto walls."
+      },
+      {
+        "action": "add",
+        "section": "What Is the Best Way to Clean Gutters?",
+        "what": "Add a semantic table comparing cleaning by hand from a ladder, a ground wand, a hose flush and a pressure washer, with columns for best for, safety risk and limitations. Use general facts only and no prices."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Gutters Need Cleaning",
+        "what": "List overflow in rain, plants growing in the gutter, sagging sections, staining on fascias and water pooling at footings. Link to the frequency answer in the FAQ."
+      },
+      {
+        "action": "add",
+        "section": "Cleaning Around Gutter Guards and Checking for Damage",
+        "what": "Explain clearing leaves off guards and lifting sections to flush underneath, then checking for rust, sagging, leaking joints and cracked tiles near the gutter line. When damage turns up, link with the anchor 'roof repairs' to /our-services/roof-repair."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional",
+        "what": "Expand into answer-first prose, and mention briefly that the company is licensed with 25 years in business. Link with the anchor 'gutter cleaning in Sydney' to /our-services/gutter-cleaning, mention briefly and link to /gutter-cleaning-cost-sydney for prices, and mention briefly and link to /what-is-a-box-gutter for box gutter overflows."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer (FAQ)",
+        "what": "Rewrite each answer to 40 to 60 words, answer first, and add FAQs on when to clean in Sydney and whether to walk on the roof. Add Article, BreadcrumbList, Person and FAQPage schema that mirrors the visible Q&As word for word, with dateModified."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often should gutters be cleaned?",
+        "a": "Clean your gutters at least once a year, and more often if your home sits under trees. In Sydney the best timing is after autumn leaf fall and again before storm season. Check them after big winds too, and keep an eye on roof valleys, which fill with leaves as well."
+      },
+      {
+        "q": "Is it safe to clean gutters from a ladder?",
+        "a": "Yes, on a single storey home, if you use a stable ladder on firm, level ground with someone holding the base. Keep three points of contact, never lean out past the rails and stay off the roof itself. Two storey homes and steep blocks are best left to a roofer."
+      },
+      {
+        "q": "How do I know if a downpipe is blocked?",
+        "a": "Once the gutter is clear, run a hose into each outlet. If the water backs up instead of draining away, the downpipe is blocked. Flushing from the top or the bottom often clears it, but stubborn blockages may need a plumber to remove them properly."
+      },
+      {
+        "q": "When should I call a professional to clean my gutters?",
+        "a": "Call a professional for two storey homes, steep blocks, overflowing box gutters and any job that needs someone on the roof. These jobs carry a higher fall risk. Sydney Tile Roof Painting can clear gutters and downpipes, so you do not have to climb past a safe single storey ladder height."
+      },
+      {
+        "q": "Should I walk on the roof to clean my gutters?",
+        "a": "No. Stay off the roof itself and work from a stable, held ladder instead. Climbing onto the roof greatly increases the fall risk, so any gutter job that needs you on the roof is best left to a roofer who has the right equipment and experience to do it safely."
+      },
+      {
+        "q": "When is the best time to clean gutters in Sydney?",
+        "a": "Clean gutters after autumn leaf fall and before storm season, so they can carry heavy rain away from your roof, walls and footings. Check them again after big winds, and look at roof valleys as well, because they collect leaves just like the gutters do."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "husqvarna.com",
+        "note": "Runs 2,273 words across 8 numbered question-style H2s, including walking on the roof and cleaning from the ground, with step H3s and Article plus BreadcrumbList schema."
+      },
+      {
+        "domain": "gutterguarddirect.com.au",
+        "note": "Australian-focused guide with a safety disclaimer, a signs-your-gutters-need-cleaning section and 8 step H3s including inspecting for damage, backed by BlogPosting and Person schema."
+      },
+      {
+        "domain": "kaercher.com",
+        "note": "Covers when and how often, with or without a ladder, safety precautions and cleaning downpipes and drains together in 1,349 words."
+      },
+      {
+        "domain": "diy.com",
+        "note": "Gives a tight four-step ladder method with practical details like securing the bucket and using a ladder stand-off, plus BlogPosting and Person schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1886,
+  "reportAt": "2026-12-28T07:22:20.677Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
