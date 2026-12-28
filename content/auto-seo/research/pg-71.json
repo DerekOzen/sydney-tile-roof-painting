@@ -1,0 +1,2060 @@
+{
+  "pageId": "pg-71",
+  "path": "/inner-west-roofing-repairs",
+  "keyword": "roof repairs inner west",
+  "createdAt": "2026-12-28T06:02:42.636Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594913",
+  "serpDone": true,
+  "location": {
+    "code": 9056927,
+    "name": "Inner West, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.sydneyinnerwestroofing.com.au/roofing/",
+      "domain": "sydneyinnerwestroofing.com.au",
+      "title": "Sydney Inner West Roofing | Roofing Contractors Sydney",
+      "position": 1
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/",
+      "domain": "innerwestroofrepairs.com.au",
+      "title": "Inner West Roof Repairs | Roof & Gutter Repairs Sydney ...",
+      "position": 2
+    },
+    {
+      "url": "https://theinnerwestmums.com.au/business/inner-west-roof-repairs/",
+      "domain": "theinnerwestmums.com.au",
+      "title": "Inner West Roof Repairs",
+      "position": 3
+    },
+    {
+      "url": "https://au.trustpilot.com/review/innerwestroofrepairs.com.au",
+      "domain": "au.trustpilot.com",
+      "title": "Inner West Roof Repairs Reviews",
+      "position": 4
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/inner-west/",
+      "domain": "ivyroofing.com.au",
+      "title": "Roof Repairs Inner West",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "near me roofing",
+      "volume": 6600,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me",
+      "volume": 6600,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers near me",
+      "volume": 6600,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "repair roof near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof",
+      "volume": 5400,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair near me",
+      "volume": 5400,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and repair",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair",
+      "volume": 4400,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repairs",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorer",
+      "volume": 3600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractor near me",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofers near me",
+      "volume": 1600,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors",
+      "volume": 1300,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repair near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repair near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repairs near me",
+      "volume": 1300,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repairs near me",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks repairs near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak repair near me",
+      "volume": 1300,
+      "difficulty": 36,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repairs",
+      "volume": 1300,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering replacement near me",
+      "volume": 880,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixers near me",
+      "volume": 880,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement near me",
+      "volume": 880,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter and roof repair",
+      "volume": 720,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roof repairs",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters and roof repair",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replace roof",
+      "volume": 720,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter repairs",
+      "volume": 720,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair sydney",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replaced",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements",
+      "volume": 720,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing & guttering repairs",
+      "volume": 720,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tilers near me",
+      "volume": 590,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tilers near me",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tomkat roofing",
+      "volume": 480,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "apartment roofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof near me",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company sydney",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moon roof repair near me",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof maintenance",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "zinc roofers",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contractor for roof repair",
+      "volume": 320,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roof repair",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roof repairs",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roofing repair",
+      "volume": 320,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixed",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixing",
+      "volume": 320,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist sydney",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all roofing services",
+      "volume": 210,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs inner west",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "inner west roof repairs",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repair inner west",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof west",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me roof repair sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in sydney",
+      "volume": 170,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "anz roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ian's roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ians roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney local roofers",
+      "volume": 110,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "inner west roofing",
+      "volume": 70,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing inner west",
+      "volume": 70,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof contractor sydney",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractors sydney",
+      "volume": 70,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractor sydney",
+      "volume": 70,
+      "difficulty": 37,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney inner west roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofwest roof restorations",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "john ross roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me chatswood",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs marrickville",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "inner west roof repairs reviews",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "ian's inner west roofing",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney reviews",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0417,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594913",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:06:21.682Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.sydneyinnerwestroofing.com.au/roofing/",
+        "domain": "sydneyinnerwestroofing.com.au",
+        "title": "Sydney Inner West Roofing | Roofing Contractors Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.innerwestroofrepairs.com.au/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Inner West Roof Repairs | Roof & Gutter Repairs Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://theinnerwestmums.com.au/business/inner-west-roof-repairs/",
+        "domain": "theinnerwestmums.com.au",
+        "title": "Inner West Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://au.trustpilot.com/review/innerwestroofrepairs.com.au",
+        "domain": "au.trustpilot.com",
+        "title": "Inner West Roof Repairs Reviews",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/inner-west/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/inner-west-sydney-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Inner West Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.jsjroofing.com.au/service-areas/inner-west/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Inner West | Inner West Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://innerwestroofingrepairs.com.au/",
+        "domain": "innerwestroofingrepairs.com.au",
+        "title": "Inner West Roofing & Repairs Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://hipages.com.au/find/roofing/sydney_inner_west_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Sydney Inner West NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.greenfrogroofing.com.au/",
+        "domain": "greenfrogroofing.com.au",
+        "title": "Green Frog Roofing: Roof Replacement | Inner west Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/inner-west",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.innerwestroofrepairs.com.au/services/gutter-repairs-replacement/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Gutter Repairs & Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://spsroofing.com.au/services/roof-repairs-inner-west/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Inner West | Same Day Service ⭐️ - SPS Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://kangaroof.com.au/locations/inner-west/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Inner West Sydney | Balmain Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://dbzcontracting.com.au/service-areas/inner-west",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Inner West | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.sydneyguttercleaning.com.au/roof-repairs-inner-west/",
+        "domain": "sydneyguttercleaning.com.au",
+        "title": "Roof Repairs Inner West | Call 8310 6770",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.youtube.com/watch?v=m78X8UfZGDw",
+        "domain": "youtube.com",
+        "title": "Beware of gypsy roofers in Sydney Inner West",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-inner-west/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Inner West Sydney | Red Leaf Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://aussieroofrepairs.com.au/roof-repairs-inner-west/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof repairs Inner West: licensed local roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://samsroofing.com.au/locations/inner-west/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Inner West | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/inner-west/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Expert Roofing Contractor in Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://theroofingprofessionalswestside.com.au/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Sydney Roof Repairs - Let the professionals repair your roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.crownroofers.com.au/areas/inner-west",
+        "domain": "crownroofers.com.au",
+        "title": "Roofing Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://southwestroofing.com.au/",
+        "domain": "southwestroofing.com.au",
+        "title": "Southwest Roofing: Roof Restoration Sydney & Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/roofing-inner-west/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Roofing Inner West | Roof Repairs, Leaks, Tiles | Blox",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.allroofingservices.com.au/inner-west/",
+        "domain": "allroofingservices.com.au",
+        "title": "Looking for a Trusted Roofing Specialist in Inner West ?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://monkeysroofing.com.au/areas/inner-west/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roofing Services Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.airtasker.com/au/services/roof-repair/inner-west-sydney/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Inner West Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-inner-west",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Inner West, Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://duravex.com.au/roofing-services-innerwest/",
+        "domain": "duravex.com.au",
+        "title": "Best Inner West Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://sydneyroofsrepair.com.au/roof-repairs-areas/inner-west/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Roof Repairs Inner West Sydney | Terraces, Slate & Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://actionroofing.com.au/roofers-in-inner-west/",
+        "domain": "actionroofing.com.au",
+        "title": "Roofers in Inner West | Roof Repairs & Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.sydneyinnerwestroofing.com.au/roofing/roof-repairs-sydney-inner-west/",
+        "domain": "sydneyinnerwestroofing.com.au",
+        "title": "Roof Repairs Sydney Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.facebook.com/7NEWSsydney/videos/roof-repair-scam-targeting-elderly-homeowners-in-sydneys-inner-west/1680841933157329/",
+        "domain": "facebook.com",
+        "title": "Sydney police want help to find a fake tradie trying to scam ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://innerwestroofingexperts.com.au/",
+        "domain": "innerwestroofingexperts.com.au",
+        "title": "Inner West Roofing Experts | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://blroofingsolutions.com.au/locations",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roof Repairs Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://sydneywideroofingco.com.au/roofing-inner-west/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://hipages.com.au/find/roof_repairs/sydney_inner_west_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Sydney Inner West ...",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://homepulsegroup.com.au/roof-restoration-inner-west/",
+        "domain": "homepulsegroup.com.au",
+        "title": "Roof Restoration Inner West | Tile Repairs & Repointing",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.innerwestroofrepairs.com.au/services/re-roofing-roof-replacement/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof Replacement Sydney: Re-Roofing & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.jsjroofing.com.au/service-areas/inner-sydney/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Inner Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://tileandmetalroofing.com.au/inner-west-sydney/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Repair Services in Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://innerwestlocalroofing.com.au/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Inner West Local Roofing | Roof Repairs, Restoration ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://southshorebuildingsolutions.com.au/services/",
+        "domain": "southshorebuildingsolutions.com.au",
+        "title": "Services | Roofing Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://roofinginnerwest.com.au/blog/roof-repairs-inner-west-fix-small-issues-before-they-become-big-problems/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Roof Repairs Inner West: Fix Small Issues Before They ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://www.airtasker.com/au/services/roofing/inner-west-sydney/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Inner West Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://blroofingsolutions.com.au/locations/inner-west",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofers Inner West | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.sydneyinnerwestroofing.com.au/roofing/roof-tile-repair-sydney/",
+        "domain": "sydneyinnerwestroofing.com.au",
+        "title": "Roof-Tile-Repair-Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://innerwestroofingexperts.com.au/services/dulwich-hill-nsw-2203/",
+        "domain": "innerwestroofingexperts.com.au",
+        "title": "Dulwich Hill Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.innerwestroofrepairs.com.au/services/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://hipages.com.au/find/roof_repairs_repointing/sydney_inner_west_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Pointing Experts in Sydney Inner West NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://agraderoofing.com.au/locations/inner-west/",
+        "domain": "agraderoofing.com.au",
+        "title": "Inner West Roof Restoration, Repair And Gutter Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://roofinginnerwest.com.au/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Roofing Inner West | Tile & Metal Roof Restorations Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.jsjroofing.com.au/service-areas/inner-city/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Inner City Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.mrroofer.com.au/inner-west-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Inner West Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://tileandmetalroofing.com.au/inner-sydney/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Repair Services in Inner Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://southshorebuildingsolutions.com.au/roofing-services/",
+        "domain": "southshorebuildingsolutions.com.au",
+        "title": "Roofing Services | Roofing Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=9n37suPko8Q",
+        "domain": "youtube.com",
+        "title": "The most important lesson I learnt in 2026 on doing roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://innerwestroofers.com.au/roof-repairs-inner-west/",
+        "domain": "innerwestroofers.com.au",
+        "title": "Roof Repairs Inner West | Leaks, Box Gutters, Slate",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.sydneyinnerwestroofing.com.au/roofing/roof-restorations-sydney/",
+        "domain": "sydneyinnerwestroofing.com.au",
+        "title": "Roof Restorations Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.innerwestroofrepairs.com.au/about/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "About Us | Family-Run Sydney Roofing Company, 30+ Years",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://innerwestmetalroofers.com/",
+        "domain": "innerwestmetalroofers.com",
+        "title": "Inner West Metal Roofers | Expert Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/marrickville",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Marrickville NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneytileroofpainting.com.au/inner-west-roofing-repairs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repairs Inner West | Roofing for Terraces and Homes",
+        "kind": "own"
+      },
+      {
+        "position": 73,
+        "url": "https://budgetroofpainting.com.au/roofing-inner-west/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Roofing Inner West | Roof Painting, Repairs & Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://innerwestlocalroofing.com.au/roof-repairs/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Roof Repairs Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/glebe/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Repairs in Glebe",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://getfixed.com.au/roofers/area/inner-west/",
+        "domain": "getfixed.com.au",
+        "title": "Best roofers in Inner West, Sydney - Get Fixed",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofinginnerwest.com.au/contact-us/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Contact Us - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://sydneylocalroofers.com.au/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Sydney Local Roofers: Sydney Roofers | Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://innerwestlocalroofing.com.au/roof-restoration/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Roof Restoration Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/dulwich-hill/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Repairs in Dulwich Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://roofinginnerwest.com.au/locations/roofing-services-in-canada-bay/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Roofing Services in Canada Bay - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=0rBIgQYYAh0",
+        "domain": "youtube.com",
+        "title": "Where did this Sydney roofer go wrong with this colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://innerwestlocalroofing.com.au/roofing-ashfield/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Roofing Ashfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Service Areas | Roof & Gutter Repairs Across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://roofinginnerwest.com.au/services/roof-repairs/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Roof Repairs - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=CmkDt4kGjnI",
+        "domain": "youtube.com",
+        "title": "The Bathla collapse and why roofers suffer the most",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://innerwestlocalroofing.com.au/roofing-inner-west/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Inner West Local Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/stanmore/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Repairs in Stanmore 2048",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://roofinginnerwest.com.au/services/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Services - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=IB3qPYiCMBY",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - The CORE Team",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=rgnBLCd9V3g",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - What is the Mission?",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 72
+  },
+  "chosen": [
+    "https://www.sydneyinnerwestroofing.com.au/roofing/",
+    "https://www.innerwestroofrepairs.com.au/",
+    "https://theinnerwestmums.com.au/business/inner-west-roof-repairs/",
+    "https://au.trustpilot.com/review/innerwestroofrepairs.com.au",
+    "https://ivyroofing.com.au/roof-repairs-locations/inner-west/"
+  ],
+  "chosenAt": "2026-12-28T06:06:21.963Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/inner-west-roofing-repairs",
+    "ok": true,
+    "title": "Roof Repairs Inner West | Roofing for Terraces and Homes",
+    "meta": "Roof repairs and roofing across the Inner West for terraces, semis and Federation homes, from slate to box gutters. See local jobs and book a quote.",
+    "h1": "Roofing and Roof Repairs in the Inner West",
+    "headings": [
+      "H1: Roofing and Roof Repairs in the Inner West",
+      "H2: Terraces, Semis and Federation Cottages",
+      "H2: Slate, Terracotta and Box Gutters on Older Roofs",
+      "H2: Repairs on Tight Inner West Sites",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Recent Jobs in the Inner West",
+      "H2: Suburbs We Cover in the Inner West",
+      "H2: Reviews From Local Customers",
+      "H3: Do you service every suburb in the Inner West?",
+      "H3: How soon can you inspect a roof here?",
+      "H3: Do local council rules affect roof colour or material?",
+      "H3: What do roof repairs cost locally?",
+      "H3: Can you show recent jobs nearby?",
+      "H3: Do you offer free quotes in this area?",
+      "H3: What warranty comes with roof work in the Inner West?",
+      "H3: What happens on the day of a roof job in the Inner West?",
+      "H3: What maintenance keeps a roof in the Inner West in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 1215,
+    "faqs": 9,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.sydneyinnerwestroofing.com.au/roofing/",
+      "ok": true,
+      "title": "Sydney Inner West Roofing | Roofing Contractors Sydney",
+      "meta": "Roof Repairs, Roof Restoration &amp; Complete Re-Roofing | Sydney Inner West. Tile Roofs, Metal &amp; Colorbond, New and Recycled Slate. Sydney Inner West Roofing.",
+      "h1": "Complete Roofing Services Sydney Inner West",
+      "headings": [
+        "H1: Complete Roofing Services Sydney Inner West",
+        "H4: One Step Ahead",
+        "H2: Why We Are The Best",
+        "H2: Our Google reviews",
+        "H4: Sydney Inner West Roofing",
+        "H2: What We Are Doing Better",
+        "H2: Get Your Free Quote Now",
+        "H4: Ian’s Inner West Roofing | Roofing Contractors Sydney Inner West",
+        "H2: Common Sydney Roofs",
+        "H3: tiles",
+        "H3: Steel",
+        "H3: Slate",
+        "H2: Roof Repairs Sydney Inner West",
+        "H4: What People Say About Us",
+        "H2: Client Testimonials",
+        "H2: You can relax with Ian’s Inner West Roofing",
+        "H4: We have lots of experience",
+        "H2: Recently Completed",
+        "H3: New Tile Roof Rozelle",
+        "H3: Colorbond Roof Birchgrove",
+        "H3: Metal Roof Balmain"
+      ],
+      "words": 1928,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Product",
+        "Brand",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/",
+      "ok": true,
+      "title": "Inner West Roof Repairs | Roof & Gutter Repairs Sydney, Open 24/7",
+      "meta": "Family-run Sydney roofing contractors: roof and gutter repairs across the Inner West, CBD and Greater Sydney. 30+ years, licensed, open 24/7. 1300 169 810.",
+      "h1": "Roof & gutter repairs across Sydney’s Inner West",
+      "headings": [
+        "H1: Roof & gutter repairs across Sydney’s Inner West",
+        "H2: Tell us what’s going on up there",
+        "H3: We call you back",
+        "H3: We come out and look, free",
+        "H3: You get a written, fixed-price quote",
+        "H2: What our customers say",
+        "H2: Roofing services across Sydney",
+        "H3: Roof leak repairs",
+        "H3: Gutter repairs & replacement",
+        "H3: Re-roofing & roof replacement",
+        "H3: Metal roof repairs",
+        "H3: Tile roof repairs & repointing",
+        "H3: Roof restoration",
+        "H3: Emergency & storm damage",
+        "H3: Flashing, valleys & sarking",
+        "H3: Skylights & roof windows",
+        "H3: Whirlybirds & roof ventilation",
+        "H3: Commercial & strata roofing",
+        "H3: Which roofer do you need?",
+        "H2: What failure looks like, and what the fix looks like",
+        "H2: Inner West roofs are their own trade",
+        "H3: Victorian terraces share more than a wall",
+        "H3: Federation terracotta outlasts what holds it on",
+        "H3: Sawtooth warehouses drain inward",
+        "H2: What a roof repair costs",
+        "H3: How much of the roof is involved",
+        "H3: What it&#x27;s made of",
+        "H3: How hard it is to get to",
+        "H3: What&#x27;s underneath",
+        "H2: Accredited, associated, and fussy about materials",
+        "H2: Where we work",
+        "H2: Questions we get asked",
+        "H2: Roof or gutter trouble? Talk to us today."
+      ],
+      "words": 2629,
+      "faqs": 7,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PropertyValue",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "AdministrativeArea",
+        "Place",
+        "Offer",
+        "Service",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://theinnerwestmums.com.au/business/inner-west-roof-repairs/",
+      "ok": true,
+      "title": "Inner West Roof Repairs | Inner West Mums",
+      "meta": "",
+      "h1": "Inner West Roof Repairs",
+      "headings": [
+        "H1: Inner West Roof Repairs",
+        "H3: Location",
+        "H3: Categories",
+        "H3: Follow us",
+        "H3: Video URL",
+        "H3: Website",
+        "H3: Email",
+        "H3: Phone",
+        "H3: Open",
+        "H3: Contact business",
+        "H4: Add a review",
+        "H3: Leave a Reply &middot; Cancel reply",
+        "H2: You May Also Be Interested In",
+        "H4: Jetset Plumbing",
+        "H6: Jetset Plumbing provides expert plumbing services across Sydney. Fast, reliable, and&hellip;",
+        "H4: Newtown Garden Market",
+        "H6: Newtown Garden Market is a small, independent, female-owned garden centre tucked into the heart of Newtown on&hellip",
+        "H4: IMPRESSIVE WARDROBES",
+        "H2: Cart",
+        "H2: Sign up to our Newsletter to be the first to know of upcoming events, competitions and everything Inner West!",
+        "H3: \"+esc(card.title)+\""
+      ],
+      "words": 265,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "LocalBusiness",
+        "ContactPoint",
+        "GeoCoordinates"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://au.trustpilot.com/review/innerwestroofrepairs.com.au",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/inner-west/",
+      "ok": true,
+      "title": "Roof Repairs Inner West - Ivy Roofing Specialists",
+      "meta": "Ivy Roofing Specialists provide roofing services throughout the Inner West and beyond, with repair services designed for residential, strata, and commercial properties.",
+      "h1": "Our Locations",
+      "headings": [
+        "H1: Our Locations",
+        "H3: Roof Repairs Erskineville",
+        "H3: Roof Repairs Glebe",
+        "H3: Roof Repairs Gladesville",
+        "H3: Roof Repairs Canada Bay",
+        "H3: Roof Repairs Balmain",
+        "H3: Roof Repairs Leichhardt",
+        "H3: Roof Repairs Rozelle",
+        "H3: Roof Repairs Hunters Hill",
+        "H3: Roof Repairs Marrickville",
+        "H2: Inner West",
+        "H2: Ivy Roofing Inner West: Roof Contractors",
+        "H2: The Services We Provide: Roofing and Repair",
+        "H3: Residential Roofing Services",
+        "H3: Commercial Roof Repairs",
+        "H3: Gutter Replacement Sydney",
+        "H2: Why Choose Ivy Roofing Company Sydney",
+        "H2: Contact Us: Roofing Repairs Near Me",
+        "H2: Frequently Asked Questions",
+        "H2: Our trusted Suppliers"
+      ],
+      "words": 1818,
+      "faqs": 5,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "CollectionPage"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a solid local hub with real Inner West detail (terraces, slate, box gutters, tight access), one roof type table, 9 FAQs and 1,215 words, but it trails the strongest competitor (innerwestroofrepairs.com.au, 2,629 words) on service depth, cost factors, scenario coverage and trust content. It carries no schema at all, while every competitor ships 9 to 12 schema types, and its suburb list strays into Eastern Suburbs and CBD areas that other pages own.",
+    "scoreNow": 64,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "Covers repairs, painting, restoration, cleaning and gutters plus 3 local H2s, but the top competitor runs 11 service H3s, a cost factors section and a failure-and-fix section that this page lacks."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The 170 volume head term appears only as a close variant in the H1 and breadcrumb, and 'tile roof repairs' (1,300) and 'gutter and roof repairs' (720) never appear in body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "9 FAQs beats every competitor (7, 5, 0 and 0), but they skip commercial scenarios such as leaks into ceilings and repair versus replace."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "1,215 words against 2,629, 1,928 and 1,818 words on the three real competitor pages."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "1 semantic roof type table while no competitor has any, but the page has no service selector table and no cost factors table under a question heading."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while competitors carry 9 to 12 types including RoofingContractor, Service, BreadcrumbList and AggregateRating."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews, but has no licence number, no years in business, no review text and no accreditation section, which innerwestroofrepairs.com.au has."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Inner West housing types",
+        "evidence": "H2: Terraces, Semis and Federation Cottages"
+      },
+      {
+        "topic": "Roof type problems and fixes table",
+        "evidence": "H2: Slate, Terracotta and Box Gutters on Older Roofs (table: Slate, Unglazed terracotta, Box gutters, Concrete tile, Metal sheet)"
+      },
+      {
+        "topic": "Access planning on tight sites",
+        "evidence": "H2: Repairs on Tight Inner West Sites (Plan, Protect, Tidy)"
+      },
+      {
+        "topic": "Valleys and box gutters as leak points",
+        "evidence": "Valleys and box gutters carry the most water"
+      },
+      {
+        "topic": "Service range",
+        "evidence": "H3: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Local job photos",
+        "evidence": "H2: Recent Jobs in the Inner West"
+      },
+      {
+        "topic": "Suburb coverage and child page links",
+        "evidence": "H2: Suburbs We Cover in the Inner West, links to roof repairs in Marrickville and roof repairs in Newtown"
+      },
+      {
+        "topic": "Google rating",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Heritage conservation and council approval",
+        "evidence": "FAQ: Do local council rules affect roof colour or material?"
+      },
+      {
+        "topic": "Free inspection and written quote",
+        "evidence": "FAQ: Do you offer free quotes in this area?"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Schema graph (RoofingContractor or LocalBusiness with areaServed, Service, BreadcrumbList, FAQPage)",
+        "why": "All 4 competitors carry schema (9 to 12 types); this page has none",
+        "keywords": [
+          "roof repairs inner west"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Tile roof repairs and repointing for Inner West roofs",
+        "why": "1,300 monthly searches; innerwestroofrepairs.com.au has a dedicated tile repairs and repointing H3 and the business is a tile roof specialist",
+        "keywords": [
+          "tile roof repairs",
+          "tile roofers near me"
+        ],
+        "volume": 1300,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Problem and scenario set for Inner West roofs",
+        "why": "Top competitor has 'What failure looks like, and what the fix looks like'; the ruleset asks for at least 4 scenarios on a money page",
+        "keywords": [
+          "roof repair inner west",
+          "inner west roof repairs"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Gutter and box gutter repairs",
+        "why": "720 monthly searches each for two variants; 2 competitors list gutter repairs as a service, the page only mentions clearing",
+        "keywords": [
+          "gutter and roof repairs",
+          "roof and gutter repairs"
+        ],
+        "volume": 720,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Trust and credentials section (licence, years of experience)",
+        "why": "Top competitor has an accreditation H2 and Ian's page has 'We have lots of experience'; client notes confirm a licence and 25 years in business but the page shows neither",
+        "keywords": [
+          "roof repairs inner west"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "What affects the price of a roof repair (short summary)",
+        "why": "Top competitor runs a 4 part cost section; the full cost topic is owned by /roof-repairs-cost-sydney so this page summarises and links",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Which repair do I need (service selector table)",
+        "why": "Top competitor has 'Which roofer do you need?'; no competitor uses a real table, so a table is information gain",
+        "keywords": [
+          "roof fixing"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Written customer reviews from Google Business Profile",
+        "why": "Ian's Inner West Roofing shows a testimonials H2 and AggregateRating; this page links out only; 'inner west roof repairs reviews' has 30 searches",
+        "keywords": [
+          "inner west roof repairs reviews"
+        ],
+        "volume": 30,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Recent jobs named by suburb with short write-ups",
+        "why": "Ian's page names each job (New Tile Roof Rozelle, Colorbond Roof Birchgrove, Metal Roof Balmain); this page's job captions name no suburb",
+        "keywords": [
+          "sydney inner west roofing"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Three step booking process",
+        "why": "Top competitor spells out call back, free inspection, fixed written quote as H3s; this page buries it in a FAQ",
+        "keywords": [
+          "inner west roofing",
+          "roofing inner west"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Roof restoration for tired tile roofs in the Inner West",
+        "why": "'roof restorer' has 3,600 searches; 2 competitors list restoration; this page gives it one sentence",
+        "keywords": [
+          "roof restorer",
+          "roof restoration near me"
+        ],
+        "volume": 3600,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs inner west",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and first sentence verbatim"
+      },
+      {
+        "keyword": "inner west roof repairs",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "intro paragraph and Book a Roof Inspection section"
+      },
+      {
+        "keyword": "roof repair inner west",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "new scenario section heading"
+      },
+      {
+        "keyword": "tile roof repairs",
+        "volume": 1300,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title and new H3 under the repairs section"
+      },
+      {
+        "keyword": "tile roofers near me",
+        "volume": 1600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage and suburb list, never written as near me"
+      },
+      {
+        "keyword": "gutter and roof repairs",
+        "volume": 720,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 on gutter and box gutter repairs"
+      },
+      {
+        "keyword": "roof and gutter repairs",
+        "volume": 720,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "body sentence in the gutter section"
+      },
+      {
+        "keyword": "inner west roofing",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "process section"
+      },
+      {
+        "keyword": "roofing inner west",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1 area (close variant already present)"
+      },
+      {
+        "keyword": "sydney inner west roofing",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Recent Jobs intro"
+      },
+      {
+        "keyword": "roof restorer",
+        "volume": 3600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Restoration H3 body"
+      },
+      {
+        "keyword": "roof restoration near me",
+        "volume": 3600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, never written as near me"
+      },
+      {
+        "keyword": "roof repairs near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, never written as near me"
+      },
+      {
+        "keyword": "roof fixing",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "service selector table intro"
+      },
+      {
+        "keyword": "inner west roof repairs reviews",
+        "volume": 30,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Reviews From Local Customers section"
+      }
+    ],
+    "recommended": {
+      "title": "Tile Roof Repairs Inner West | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in the Inner West for terraces, semis and Federation homes: cracked tiles, slate, ridges, valleys and box gutters. Free inspection, written quote.",
+      "h1": "Roof Repairs in the Inner West for Terraces and Older Homes"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing and Roof Repairs in the Inner West",
+        "what": "Open with 'Roof repairs Inner West homeowners book with us cover...' style answer-first sentence carrying 'roof repairs inner west' verbatim, then the free inspection offer and the base service area."
+      },
+      {
+        "action": "add",
+        "section": "Is Your Inner West Roof Doing One of These?",
+        "what": "Write 4 to 6 scenarios in customers' words (water through the ceiling below a box gutter, slipped slate after wind, crumbling ridge bedding, water at a parapet wall), each with a 2 to 4 sentence answer and next step; mention leak finding briefly and link to /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs and Repointing",
+        "what": "New H3 under the repairs section on matching terracotta and concrete tiles, re-bedding and re-pointing ridges, using 'tile roof repairs' naturally; no prices."
+      },
+      {
+        "action": "add",
+        "section": "Gutter and Box Gutter Repairs",
+        "what": "Explain clearing, resealing and replacing box gutters behind parapets, using 'gutter and roof repairs' and 'roof and gutter repairs' in natural sentences; mention flashings briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Which Roof Repair Do You Need?",
+        "what": "Real table: what you are seeing, the likely cause, the usual fix, and the page that covers it; link repair versus replacement decisions to /our-services/roof-replacement and Colorbond issues to /colorbond-roof-repair."
+      },
+      {
+        "action": "add",
+        "section": "What Changes the Cost of an Inner West Roof Repair?",
+        "what": "Short answer-first summary of the factors already on the page (roof type, access, extent of work, fixed written quote), then mention briefly and link to /roof-repairs-cost-sydney for figures."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Roofers With 25 Years on Sydney Roofs",
+        "what": "Show the real licence number and years in business from the Client Fact Register; the licence number is a client input and must not be invented."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in the Inner West",
+        "what": "Give each photo its suburb and a one line write-up of the real job (only from client job records), and add 'Sydney Inner West roofing' naturally in the intro."
+      },
+      {
+        "action": "improve",
+        "section": "Suburbs We Cover in the Inner West",
+        "what": "Reconcile the list with the map: remove Darlinghurst, Elizabeth Bay, Rushcutters Bay, Centennial Park, Moore Park and Sydney CBD and mention briefly and link to /our-services/roof-repairs-eastern-suburbs; add Birchgrove, Hurlstone Park and St Peters shown on the map."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Embed 2 to 3 real Google reviews from Inner West customers (verbatim from the Business Profile) and add RoofingContractor, Service, BreadcrumbList and FAQPage schema with areaServed and no street address."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you service every suburb in the Inner West?",
+        "a": "Yes. We cover the Inner West Council area, including Balmain, Leichhardt, Marrickville, Ashfield, Newtown, Dulwich Hill and the suburbs in between. Tell us your suburb when you call or book online and we will arrange a time to inspect your roof, photograph what we find and send a written quote."
+      },
+      {
+        "q": "What do roof repairs cost in the Inner West?",
+        "a": "It depends on the roof type, access and how much needs fixing. Replacing a few cracked tiles costs far less than re-bedding a full ridge or replacing a box gutter. We inspect the roof first, then give you a fixed written quote, so you know the price before any work starts."
+      },
+      {
+        "q": "Do council rules affect roof repairs on heritage homes?",
+        "a": "They can. Many Inner West streets sit in heritage conservation areas, where changing a roof colour or material may need council approval. Like-for-like repairs with matching tiles usually keep the original look. Check with Inner West Council before changing a heritage roof, and we will flag anything that may need approval."
+      },
+      {
+        "q": "Can you repair slate and original terracotta roofs?",
+        "a": "Yes. On older Inner West homes we replace cracked or slipped slates with matching ones, source matching tiles for older terracotta profiles, and re-bed ridges and finials rather than removing them. We also check parapets and party-wall flashings, because shared walls between terraces are a common source of leaks."
+      },
+      {
+        "q": "Why do box gutters cause leaks in Inner West terraces?",
+        "a": "Box gutters behind parapets carry most of the roof's run-off. When they rust or block, often under big street trees, water backs up under the tiles and overflows inside into ceilings. We clear and reseal them, and checking valleys and box gutters is part of every Inner West inspection we do."
+      },
+      {
+        "q": "Is the roof inspection and quote free?",
+        "a": "Yes. The roof inspection and written quote are free across the Inner West. We book a time, inspect the roof, photograph what we find and send you a written quote. Warranty terms depend on the work and are set out in writing with your quote, before any work starts."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "innerwestroofrepairs.com.au",
+        "note": "Runs 2,629 words with 11 service H3s, a failure-and-fix section, a 4 part cost section, an accreditation H2 and a RoofingContractor plus Service and BreadcrumbList schema graph."
+      },
+      {
+        "domain": "sydneyinnerwestroofing.com.au",
+        "note": "Names recent jobs by suburb (Rozelle, Birchgrove, Balmain), shows client testimonials on the page and marks up AggregateRating."
+      },
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "Links to 9 suburb pages under H3s on the hub and adds BreadcrumbList and CollectionPage schema, giving a clear crawl path through its location set."
+      },
+      {
+        "domain": "theinnerwestmums.com.au",
+        "note": "A thin 265 word directory listing that ranks mainly on the exact business name and LocalBusiness schema, so it offers little content to match."
+      }
+    ]
+  },
+  "aiUsd": 0.2433,
+  "reportAt": "2026-12-28T06:07:48.744Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
