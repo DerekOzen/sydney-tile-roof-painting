@@ -1,0 +1,1629 @@
+{
+  "pageId": "pg-124",
+  "path": "/roof-inspection-cost-sydney",
+  "keyword": "roof inspection cost sydney",
+  "createdAt": "2026-12-28T07:42:51.819Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595078",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofingcorp.net.au/services/roof-reports-sydney",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Reports Sydney | $299 Condition Report",
+      "position": 1
+    },
+    {
+      "url": "https://roofinspector.com.au/",
+      "domain": "roofinspector.com.au",
+      "title": "Roof Inspector Sydney: Sydney Roof Inspections & Reports",
+      "position": 2
+    },
+    {
+      "url": "https://www.insightri.com.au/post/what-does-a-commercial-roof-inspection-cost-in-australia",
+      "domain": "insightri.com.au",
+      "title": "Commercial Roof Inspection Costs in Australia | Insight RI",
+      "position": 3
+    },
+    {
+      "url": "https://irinspections.com.au/roof-inspections-sydney/",
+      "domain": "irinspections.com.au",
+      "title": "Residential & Commercial Roof Inspections Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://riax.com.au/commercial-roof-inspection-cost-in-sydney-nsw/",
+      "domain": "riax.com.au",
+      "title": "Commercial Roof Inspection Cost in Sydney",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof inspection",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspector",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspection",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspector near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspectors near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspections near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspector near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspections near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspectors near me",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection services",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent roof inspection",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent roof inspections",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent roof inspector",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection service",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspection services",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "certified roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent roofing inspections",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "independent roofing inspector",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection report",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspection report",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for roof inspection",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof inspection",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspections cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspector cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing inspection cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "national roof inspections",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection australia",
+      "volume": 90,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof report",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection for hail damage",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hail damage roof inspection",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof hail damage inspection",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair & inspection services",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing signs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof certification",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof check",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof checks",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak inspector",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof inspection cost sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0248,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595078",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:46:15.005Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofingcorp.net.au/services/roof-reports-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Reports Sydney | $299 Condition Report",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://roofinspector.com.au/",
+        "domain": "roofinspector.com.au",
+        "title": "Roof Inspector Sydney: Sydney Roof Inspections & Reports",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.insightri.com.au/post/what-does-a-commercial-roof-inspection-cost-in-australia",
+        "domain": "insightri.com.au",
+        "title": "Commercial Roof Inspection Costs in Australia | Insight RI",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://irinspections.com.au/roof-inspections-sydney/",
+        "domain": "irinspections.com.au",
+        "title": "Residential & Commercial Roof Inspections Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://riax.com.au/commercial-roof-inspection-cost-in-sydney-nsw/",
+        "domain": "riax.com.au",
+        "title": "Commercial Roof Inspection Cost in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://whatsthedamage.com.au/roofing-cost-sydney/",
+        "domain": "whatsthedamage.com.au",
+        "title": "Roof Replacement Cost Sydney 2026 - What's The Damage?",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://bestplumbingandroofing.com.au/99-roof-inspection-sydney/",
+        "domain": "bestplumbingandroofing.com.au",
+        "title": "$99 Roof Inspection Sydney | Best Plumbing & Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://yourlocalroofers.com.au/roofing-inspection-checklist/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Complete Roof Inspection Checklist: DIY & Professional ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://royceroofing.com.au/how-much-does-a-roof-inspection-cost-melbourne/",
+        "domain": "royceroofing.com.au",
+        "title": "Roof Inspection Cost Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://roofinspectionreports.com.au/sydney-roof-inspections/",
+        "domain": "roofinspectionreports.com.au",
+        "title": "Sydney Roof Inspections - Qualified Roof Inspectors",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://zenithroofingsydney.com.au/roof-maintenance/the-ultimate-guide-to-roof-maintenance-costs-frequency-and-essential-checklist/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "Roof Maintenance Costs & Checklist: A 2026 Sydney Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://sydney.ispect.com.au/building-inspection-cost",
+        "domain": "sydney.ispect.com.au",
+        "title": "iSPECT Sydney Building Inspection Services - Cost Table",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://aussieroofrepairs.com.au/roof-inspection-sydney/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof inspection Sydney: on the roof, in the roof space, in writing",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.youtube.com/watch?v=C1c7bw2WBCM",
+        "domain": "youtube.com",
+        "title": "What is the cost of small roof repair in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://ivyroofing.com.au/commercial-roof-repair-cost-in-sydney-what-actually-affects-the-price/",
+        "domain": "ivyroofing.com.au",
+        "title": "Commercial Roof Repair Cost in Sydney: What Actually ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://roofscan.au/roof-inspection-cost-sydney",
+        "domain": "roofscan.au",
+        "title": "Roof Inspection Cost Sydney: From $660 inc GST | Roof Scan",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.thequoteyard.com.au/services/roofing-cost-sydney-nsw",
+        "domain": "thequoteyard.com.au",
+        "title": "Roofing Cost Sydney NSW 2027 - Complete Pricing Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://dbzcontracting.com.au/services/roof-inspections",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Inspection Sydney | Roof Condition Reports",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.holymessrepairs.com.au/how-much-does-a-roof-inspection-cost/",
+        "domain": "holymessrepairs.com.au",
+        "title": "How Much Does A Roof Inspection Cost In Australia (2025)",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://hookysroofing.sydney/understanding-roof-leak-repair-costs-a-sydney-homeowners-guide/",
+        "domain": "hookysroofing.sydney",
+        "title": "Understanding Roof Leak Repair Costs - Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://ownerinspections.com.au/roof-inspection",
+        "domain": "ownerinspections.com.au",
+        "title": "Roof Inspection Cost & Drone Roof Surveys",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.buildinginspectionsyd.com.au/building-inspection-cost",
+        "domain": "buildinginspectionsyd.com.au",
+        "title": "Building Inspection Cost",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://theroofingprofessionalswestside.com.au/sydney-roof-repair-inspections-saving-you-money/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Sydney Roof repair inspections - saving you money",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://allyourroofingneeds.com.au/roof-repair-cost-sydney/",
+        "domain": "allyourroofingneeds.com.au",
+        "title": "Roof Repair Cost Sydney 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofinspector.com.au/pre-purchase-roof-inspections-in-sydney-why-theyre-worth-it/",
+        "domain": "roofinspector.com.au",
+        "title": "Pre-Purchase Roof Inspections in Sydney: Why They're ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://westernsydneytrades.com.au/roofing-cost/",
+        "domain": "westernsydneytrades.com.au",
+        "title": "Roofing Cost 2026 | Re-Roof Calculator + Quote Checker",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.youtube.com/watch?v=tFnKxi9pEw0",
+        "domain": "youtube.com",
+        "title": "How Much Does a Roof Inspection Cost?",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.pestandbuildinginspections.com.au/blog/building-inspection-cost",
+        "domain": "pestandbuildinginspections.com.au",
+        "title": "Building Inspection Cost Sydney (2026 Prices)",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://empireroofing.com.au/blog/roof-repair-cost-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Repair Cost Sydney | Typical Prices - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://haloroofingservices.com.au/free-roof-inspection/",
+        "domain": "haloroofingservices.com.au",
+        "title": "Secure Your Roof's Future: Halo Roofing's Free Inspections",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://icareroofing.com.au/services/roof-inspections-sydney",
+        "domain": "icareroofing.com.au",
+        "title": "Roof Inspections Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://riax.com.au/roof-inspection-cost/",
+        "domain": "riax.com.au",
+        "title": "Roof Inspection Cost | What Affects Your Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://sydneyroofsrepair.com.au/roof-replacement-cost-sydney-2025/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Roof Replacement Cost Sydney 2026 | Price Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://spsroofing.com.au/how-much-does-a-roof-replacement-cost-in-sydney/",
+        "domain": "spsroofing.com.au",
+        "title": "How Much Does It Cost to Replace a Roof in Sydney? (2026 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://roofingexpert.com.au/roof-inspection-sydney",
+        "domain": "roofingexpert.com.au",
+        "title": "Roof Inspection Sydney – Free Quote - Roofing Expert",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://actionroofing.com.au/average-roof-maintenance-cost-in-australia/",
+        "domain": "actionroofing.com.au",
+        "title": "Average Roof Maintenance Cost in Australia? - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://tqnconstruct.com/blog/roof-replacement-cost/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Replacement Cost in Sydney (2027 Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://leadingbpi.com.au/building-inspection-cost-in-sydney-a-complete-price-guide/",
+        "domain": "leadingbpi.com.au",
+        "title": "Building Inspection Cost Sydney 2026 | Price Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.thequoteyard.com.au/services/roof-inspection-cost-nsw",
+        "domain": "thequoteyard.com.au",
+        "title": "Roof Inspection Cost NSW 2027 - Get Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://tomkatroofing.com.au/cost-of-roof-leak-repairs-what-you-should-expect/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Leak Repair Costs in Sydney - Price Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://ausinspections.com.au/pricing",
+        "domain": "ausinspections.com.au",
+        "title": "Pricing",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.youtube.com/watch?v=OMlFHdYKNu4",
+        "domain": "youtube.com",
+        "title": "Free roof repair inspections and where is the money made?",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://suresightinspections.com.au/cost/building-and-pest-inspection-cost-sydney",
+        "domain": "suresightinspections.com.au",
+        "title": "Building and Pest Inspection Cost Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://whatsthedamage.com.au/roofing-cost/roof-inspections/",
+        "domain": "whatsthedamage.com.au",
+        "title": "Roof Inspection Cost 2026: $200–$500 for a Report",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://city2surfroofing.com.au/how-much-does-roof-restoration-cost-in-sydney/",
+        "domain": "city2surfroofing.com.au",
+        "title": "How Much Does Roof Restoration Cost in Sydney?",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://affordableroofrestorationsydney.com.au/roof-inspections/",
+        "domain": "affordableroofrestorationsydney.com.au",
+        "title": "Roof Inspections - Affordable Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.roofingandgutteringexperts.com.au/get-quote",
+        "domain": "roofingandgutteringexperts.com.au",
+        "title": "Get Free Quote | Roofing & Guttering Experts Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://aussieroofrepairs.com.au/roof-replacement-cost-calculator/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof Replacement Cost Calculator (2026): From $170 per m²",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://robertpridmoreroofing.com.au/index.php/roofing-costs/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Roofing Costs & Pricing",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://jimsbuildinginspections.com.au/building-inspection-cost/",
+        "domain": "jimsbuildinginspections.com.au",
+        "title": "Building Inspection Cost",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://roofingcorp.net.au/blog/roof-restoration-cost-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Restoration Cost Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://theroofingprofessionalswestside.com.au/how-much-to-repair-a-roof-leak-in-sydney/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Roof repairs costs in Sydney will vary greatly depending on ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://goingrate.com.au/roofing/roof-repair-cost/sydney",
+        "domain": "goingrate.com.au",
+        "title": "Roof Repair Cost in Sydney (2026) - Going Rate",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.canstar.com.au/home-loans/roof-restoration-cost/",
+        "domain": "canstar.com.au",
+        "title": "How Much Does A Roof Restoration Cost In 2026?",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://vitalbuildinginspection.com.au/how-much-does-a-building-inspection-cost-in-western-sydney/",
+        "domain": "vitalbuildinginspection.com.au",
+        "title": "Building Inspection Cost Western Sydney: Price Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.youtube.com/watch?v=z_ZrxZrcdWc",
+        "domain": "youtube.com",
+        "title": "Roof inspections an introduction to the essentials",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://roofingnorthernbeaches.com.au/roof-replacement-cost/",
+        "domain": "roofingnorthernbeaches.com.au",
+        "title": "Roof Replacement Cost: What a New Roof Costs in Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://csibuilding.com.au/prices/",
+        "domain": "csibuilding.com.au",
+        "title": "Prices - Sydney Building Inspections",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://monolithroofing.com.au/calculators/roof-restoration-cost-calculator-nsw/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Restoration Cost Calculator NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.openagent.com.au/blog/much-building-inspection-cost",
+        "domain": "openagent.com.au",
+        "title": "How much does a building inspection cost in 2026?",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://sydneycrownroofinggutters.com.au/blog/how-much-does-it-cost-to-repair-a-roof-in-sydney",
+        "domain": "sydneycrownroofinggutters.com.au",
+        "title": "How Much Does It Cost to Repair a Roof in Sydney?",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://roofscan.au/blog/pre-purchase-roof-building-inspection",
+        "domain": "roofscan.au",
+        "title": "We Inspect, Not Repair | Roof Scan",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://yourlocalroofers.com.au/estimating-the-cost-to-fix-a-roof-leak/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Estimating the Cost to Fix a Roof Leak: Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://sydneywideroofingco.com.au/blogs/roof-repair-cost-in-sydney-what-affects-the-price/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair Cost in Sydney: What Affects the Price",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.sydneyemergencyplumbing.com.au/roof-repair-cost/",
+        "domain": "sydneyemergencyplumbing.com.au",
+        "title": "Roof Repair Cost in Sydney? A Guide to Pricing & Factors",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://roofxpro.com.au/services/roof-inspection-sydney/",
+        "domain": "roofxpro.com.au",
+        "title": "Roof Inspection Sydney | Expert Leak Detection",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://spsroofing.com.au/roof-restoration-cost-sydney/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Restoration Cost in Sydney: What You Should Expect to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.amsroofcare.com.au/what-is-the-average-cost-of-roof-repairs-in-sydney-2026-guide/",
+        "domain": "amsroofcare.com.au",
+        "title": "What Is the Average Cost of Roof Repairs in Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://sydneyroofingandgutters.com.au/guides/how-much-does-it-cost-to-fix-a-roof-leak/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "How Much Does It Cost To Fix A Roof Leak?",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.effectiveconsultancy.com.au/pricing/",
+        "domain": "effectiveconsultancy.com.au",
+        "title": "Pricing | Effective Building Inspections Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.ratemyroofer.com.au/cost-of-roof-painting-and-repairs-in-sydney/",
+        "domain": "ratemyroofer.com.au",
+        "title": "Cost of Roof Painting and Repairs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://biddaro.com/au/cost/roofing/sydney",
+        "domain": "biddaro.com",
+        "title": "Roofing Cost in Sydney, New South Wales 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://whatsthedamage.com.au/building-inspector-cost-sydney/",
+        "domain": "whatsthedamage.com.au",
+        "title": "Building Inspection Cost Sydney 2026 - What's The Damage?",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://tradevault.com.au/services/roof-inspection",
+        "domain": "tradevault.com.au",
+        "title": "Roof Inspection Services in Australia | Compare Local Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://aabacusroofing.com.au/affordable-roof-restoration-in-sydney-costs-and-tips/",
+        "domain": "aabacusroofing.com.au",
+        "title": "How Much Does Roof Restoration Cost in Sydney (2026)?",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.provisioninspections.au/inspection-advice/",
+        "domain": "provisioninspections.au",
+        "title": "Inspection advice for Sydney property buyers",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://actionroofing.com.au/average-cost-to-repair-a-roof-in-australia/",
+        "domain": "actionroofing.com.au",
+        "title": "Average Cost to Repair a Roof in Australia - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofrepairprices.com.au/roof-inspection-cost/",
+        "domain": "roofrepairprices.com.au",
+        "title": "Roof inspection cost | Roof Repair Prices",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://icareroofing.com.au/blog/roof-repair-cost-sydney",
+        "domain": "icareroofing.com.au",
+        "title": "Roof Repair Cost Sydney (What to Expect in 2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://roofingcorp.net.au/services/roof-leak-detection-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection Sydney | $99 Guaranteed",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://tradeteksolutions.com.au/services/roof-inspection",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Roof Inspection Sydney | Roof Report in 24 Hours",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://fivestarroofing.com.au/post/roof-replacement-cost-calculator-australia/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Roof Replacement Cost Calculator Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://besafe.com.au/articles/how-much-do-building-inspections-cost/",
+        "domain": "besafe.com.au",
+        "title": "How Much Does A Building Inspection Cost In Sydney?",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://lucidplumbingandroofing.com.au/roofing-inspections-save-repair-costs/",
+        "domain": "lucidplumbingandroofing.com.au",
+        "title": "How Roofing Inspections Can Save You Thousands in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://benchmarkroofreports.com.au/blog/how-much-should-a-roof-inspection-cost/",
+        "domain": "benchmarkroofreports.com.au",
+        "title": "How Much Should A Roof Inspection Cost?",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://roofingnorthernbeaches.com.au/roof-repair-cost/",
+        "domain": "roofingnorthernbeaches.com.au",
+        "title": "Roof Repair Cost: Leaks, Tiles & Ridge Capping (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://roofinspector.com.au/services/roof-inspections/",
+        "domain": "roofinspector.com.au",
+        "title": "Roof Inspections",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://roofsure.com.au/services/roof-inspections",
+        "domain": "roofsure.com.au",
+        "title": "Roof Inspection Cost and What a Roof Report Includes",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://vitalbuildinginspection.com.au/understanding-the-costs-of-pre-purchase-inspections-in-sydney/",
+        "domain": "vitalbuildinginspection.com.au",
+        "title": "Pre-Purchase Building Inspection Costs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://adkoroofing.com.au/how-much-does-it-cost-to-repair-a-roof-in-sydney/",
+        "domain": "adkoroofing.com.au",
+        "title": "How Much Does It Cost to Repair a Roof in Sydney?",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://pointcookroofing.com.au/roofing-cost/",
+        "domain": "pointcookroofing.com.au",
+        "title": "Roofing cost guide 2026 | Point Cook and Wyndham",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.sydneybuildingpestinspection.com.au/cost/",
+        "domain": "sydneybuildingpestinspection.com.au",
+        "title": "Building & Pest Inspection Cost Sydney (2026 Price Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrepairspenrith.com.au/services/roof-inspections/",
+        "domain": "roofrepairspenrith.com.au",
+        "title": "Roof Inspections Penrith – Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://mytradecrew.com.au/guides/roof-replacement-cost-sydney/",
+        "domain": "mytradecrew.com.au",
+        "title": "Roof Replacement Cost Sydney: Re-Roofing Prices 2026",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://roofingcorp.net.au/services/roof-reports-sydney",
+    "https://roofinspector.com.au/",
+    "https://www.insightri.com.au/post/what-does-a-commercial-roof-inspection-cost-in-australia",
+    "https://irinspections.com.au/roof-inspections-sydney/",
+    "https://riax.com.au/commercial-roof-inspection-cost-in-sydney-nsw/"
+  ],
+  "chosenAt": "2026-12-28T07:46:15.102Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/roof-inspection-cost-sydney",
+    "ok": true,
+    "title": "Roof Inspection Cost Sydney | Free Check or Paid Report?",
+    "meta": "What a roof inspection or written roof report costs in Sydney, how it differs from a free quote visit, and when to pay for one.",
+    "h1": "Roof Inspection Costs in Sydney",
+    "headings": [
+      "H1: Roof Inspection Costs in Sydney",
+      "H2: How Much a Roof Inspection Costs",
+      "H2: What You Get for the Fee",
+      "H2: Free Inspections vs Paid Reports",
+      "H2: When a Paid Report Is Worth It",
+      "H3: Is a roof inspection free?",
+      "H3: Do I need a report when buying a house?",
+      "H3: Will the report include photos?"
+    ],
+    "words": 330,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://roofingcorp.net.au/services/roof-reports-sydney",
+      "ok": true,
+      "title": "Roof Reports Sydney | $299 Condition Report | RoofingCorp",
+      "meta": "Roof inspections in Sydney: a $299 roof condition report from the roofer who goes up, with photos, practical recommendations and a repair quote where needed.",
+      "h1": "Roof Reports Sydney",
+      "headings": [
+        "H1: Roof Reports Sydney",
+        "H2: What’s included in your roof inspection report",
+        "H2: Who needs a roof report?",
+        "H3: Buying a home",
+        "H3: Selling a home",
+        "H3: After a storm",
+        "H3: Looking after your roof",
+        "H2: How the roof report works",
+        "H3: Book a time",
+        "H3: The roofer goes up",
+        "H3: Your report and quote",
+        "H2: What a roof inspection costs",
+        "H2: What customers say about RoofingCorp",
+        "H2: Roof report questions",
+        "H2: Roof reports across five parts of Sydney",
+        "H3: Based in Ermington",
+        "H2: Book a roof inspection",
+        "H3: Book your inspection"
+      ],
+      "words": 1346,
+      "faqs": 10,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofinspector.com.au/",
+      "ok": true,
+      "title": "Sydney Roof Inspections & Reports - Roof Inspector Sydney",
+      "meta": "Fully independent with decades of experience in the roofing industry, Roof Inspector Sydney offers trusted comprehensive roofing reports",
+      "h1": "Comprehensive Reports from Roof Inspector Sydney",
+      "headings": [
+        "H6: Don’t risk expensive surprises, Roof Inspector Sydney reports will give you the full picture",
+        "H1: Comprehensive Reports from Roof Inspector Sydney",
+        "H4: A proper roof inspection and report can be important in many circumstances, including:",
+        "H2: The Independent Experts You Can Trust",
+        "H2: Roof Inspections & Reporting Sydney",
+        "H2: Commercial Roof Inspector Sydney",
+        "H4: Need A Trusted Roof Inspector?",
+        "H2: Our Recent Assignments",
+        "H2: Hurstville Roof Inspection &#8211; Case Study",
+        "H2: Maroubra Roof Inspection &#8211; Case Study",
+        "H2: Chatswood Roof Inspection &#8211; Case Study",
+        "H2: Liverpool Roof Inspection &#8211; Case Study"
+      ],
+      "words": 692,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.insightri.com.au/post/what-does-a-commercial-roof-inspection-cost-in-australia",
+      "ok": true,
+      "title": "Commercial Roof Inspection Costs in Australia | Insight RI",
+      "meta": "Wondering what a commercial roof inspection costs in Australia? Read our guide on pricing, expert maintenance planning, and what factors impact your quote.",
+      "h1": "",
+      "headings": [],
+      "words": 858,
+      "faqs": 1,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "ItemPage",
+        "ImageObject",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://irinspections.com.au/roof-inspections-sydney/",
+      "ok": true,
+      "title": "Residential & Commercial Roof Inspections Sydney",
+      "meta": "Independent roof inspections across Sydney with photos and standards based findings. Clear recommendations. Reports in five business days.",
+      "h1": "Residential & Commercial Independent Roof Inspections Sydney",
+      "headings": [
+        "H1: Residential & Commercial Independent Roof Inspections Sydney",
+        "H2: Independent Roof Inspection Services for Homes and Businesses in Sydney",
+        "H2: Trusted by Industry Partners Across Sydney",
+        "H2: Residential Roof Inspections in Sydney",
+        "H2: Commercial Roof Inspections Sydney Businesses Can Rely On",
+        "H3: Large-span roofs (warehouses, shopping centres, office blocks)",
+        "H3: Multi-storey and high-risk property assessments",
+        "H3: Energy efficiency and insulation checks",
+        "H3: Compliance and insurance-ready reporting",
+        "H3: Assistance sourcing reputable contractors",
+        "H2: Memberships & Accreditations",
+        "H2: How it Works?",
+        "H3: Walk-Through",
+        "H3: Master Map",
+        "H3: Safety & Risk Mitigation",
+        "H3: Photos Evidence",
+        "H3: Easy to Understand Reports",
+        "H3: 5 Working Days",
+        "H2: Sydney’s Most Trusted Independent Roof Inspectors",
+        "H2: Why We’re the Best Roof Inspection Company in Sydney",
+        "H3: Independent advice",
+        "H3: Senior Trade Inspectors",
+        "H3: Two Inspectors for Complex Sites",
+        "H3: Full Access Coverage",
+        "H2: Roof Inspection Services Available in Sydney",
+        "H2: What You Get from Our Roof Inspections in Sydney",
+        "H2: Book Your Roof Inspection in Sydney Today",
+        "H2: Everything You Need to Know About Roof Inspections in Sydney",
+        "H2: FAQ"
+      ],
+      "words": 1860,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://riax.com.au/commercial-roof-inspection-cost-in-sydney-nsw/",
+      "ok": true,
+      "title": "Commercial Roof Inspection Cost in Sydney",
+      "meta": "What drives commercial roof inspection cost in Sydney? Factors, what a report includes, and a fixed-fee quote scoped to your building from RIA.",
+      "h1": "Commercial Roof Inspection Cost in Sydney: What Businesses Should Expect",
+      "headings": [
+        "H1: Commercial Roof Inspection Cost in Sydney: What Businesses Should Expect",
+        "H2: Request a Roof Inspection",
+        "H1: What Drives Commercial Roof Inspection Cost in Sydney",
+        "H1: How Commercial Roof Inspection Scope Scales in Sydney",
+        "H1: Factors That Influence Commercial Roof Inspection Cost in Sydney",
+        "H1: Cost of Roof Assessment for Asbestos and Older Sydney Commercial Buildings",
+        "H1: Compare the Scope, Not the Lump Sum",
+        "H1: What a Commercial Roof Inspection Report Includes",
+        "H1: How Drone and Thermal Technology Affect the Assessment",
+        "H1: Strategic Roof Asset Management: Why Regular Commercial Inspections Pay Off",
+        "H1: When Should a Sydney Business Get a Commercial Roof Inspection?",
+        "H1: National Roof Inspections Australia: Sydney and Beyond",
+        "H1: Frequently Asked Questions",
+        "H4: How much does a commercial roof inspection cost in Sydney?",
+        "H4: Why doesn't RIA publish commercial roof inspection prices?",
+        "H4: What makes a commercial roof inspection cost more than a residential one?",
+        "H4: Does a strata building need a different kind of inspection?",
+        "H4: Do you provide commercial roof inspections beyond Sydney?",
+        "H4: How do I get an accurate commercial quote?"
+      ],
+      "words": 1972,
+      "faqs": 1,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "WebPage",
+        "Person",
+        "BlogPosting",
+        "Organization",
+        "PostalAddress",
+        "Country",
+        "ContactPoint",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question (free inspection with a quote versus a paid written report) in 330 words with one table and 3 FAQs, while the ranking pages run 692 to 1,972 words with up to 10 FAQs, process steps, trust proof and full schema. It has the right angle for 'roof inspection cost sydney' but no cost factors, no schema, no licence or experience proof, and thin coverage of the cost keyword variants that carry 110 searches each.",
+    "scoreNow": 38,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 11,
+        "max": 25,
+        "reason": "Covers 4 topics (free vs paid, inclusions, when a report is worth it, photos) but misses cost factors (3 of 5 competitors), process (2 of 5), storm and hail checks (1 of 5) and commercial or strata pricing differences (3 of 5)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "The H1 and title carry 'roof inspection cost sydney' as a close variant, but 5 of the 7 cost variants at 110 searches each (cost of roof inspection, roof inspector cost, roofing inspection cost, roof inspections cost, cost for roof inspection) never appear in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "3 short FAQs with one-line answers against 10 on roofingcorp.net.au and 6 question headings on riax.com.au."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "330 words against a competitor range of 692 to 1,972 words (average about 1,345), so every section is a single sentence or a short list."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "4 H2s, 3 H3s, a key takeaways block, a contents list and 1 comparison table, which matches riax.com.au on tables (1). It has no cost factors table and no process steps, where roofingcorp.net.au has 18 headings and irinspections.com.au has 30."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while all 5 competitors carry schema and 2 (insightri, riax) use BlogPosting plus FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 3,
+        "max": 10,
+        "reason": "Has a named author byline and an updated date, but no licence mention, no 25 years of experience and no reviews, where 3 competitors show credentials, ratings, reviews or case studies."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Free inspection with a written quote",
+        "evidence": "H2: How Much a Roof Inspection Costs: 'When you want work quoted, our inspection is free: we look over the roof, photograph what we find and send a written quote.'"
+      },
+      {
+        "topic": "Paid written roof condition report priced on roof size and detail",
+        "evidence": "'A detailed written roof condition report, for a purchase, a sale, strata or insurance, is a separate service quoted on the size of the roof and the detail you need.'"
+      },
+      {
+        "topic": "What the report includes",
+        "evidence": "H2: What You Get for the Fee: every roof area checked and photographed, faults rated by urgency, notes on tiles, ridges, valleys, flashings and gutters, a written summary"
+      },
+      {
+        "topic": "Free inspection vs paid report comparison table",
+        "evidence": "H2: Free Inspections vs Paid Reports, table with Purpose, Output and Best for rows"
+      },
+      {
+        "topic": "When a paid report is worth paying for",
+        "evidence": "H2: When a Paid Report Is Worth It: buying, strata maintenance, insurer evidence"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways block near the top of the page"
+      },
+      {
+        "topic": "FAQs on free inspections, buying a house and photos",
+        "evidence": "H3: Is a roof inspection free? / H3: Do I need a report when buying a house? / H3: Will the report include photos?"
+      },
+      {
+        "topic": "Named author and freshness date",
+        "evidence": "'Amir Aboueemehrizi, Updated 13 December 2026' and 'Written by Amir Aboueemehrizi'"
+      },
+      {
+        "topic": "Link to the roof inspection service page",
+        "evidence": "'See our roof inspection service.'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What affects the cost of a roof inspection (roof size, storeys, access, roof type, report detail)",
+        "why": "Core of the cost intent; 'cost of roof inspection' and 'roof inspector cost' each have 110 searches and 3 of 5 competitors explain cost drivers (riax has a full factors section)",
+        "keywords": [
+          "cost of roof inspection",
+          "roof inspector cost",
+          "roofing inspection cost"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Indicative price guide for the paid report",
+        "why": "roofingcorp.net.au puts a fixed report price in its title and riax.com.au uses a cost table; our page gives no figure at all. Needs a client confirmed range, shown as a guide only, not a quote",
+        "keywords": [
+          "roof inspection cost",
+          "roof inspections cost",
+          "cost for roof inspection"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "More cost-focused FAQs",
+        "why": "roofingcorp.net.au answers 10 questions and riax.com.au 6; our 3 answers are one line each",
+        "keywords": [
+          "roof inspection cost sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Trust proof: licence, 25 years in business, reviews",
+        "why": "3 of 5 competitors show credentials, ratings, reviews or case studies; the audience wants a licensed specialist",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Article, FAQPage and BreadcrumbList schema",
+        "why": "All 5 competitors have schema; insightri.com.au and riax.com.au pair BlogPosting with FAQPage on cost pages",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Inspection after a storm or hail and what it costs",
+        "why": "'roof inspection for hail damage' has 90 searches and 'hail damage roof inspection' 70; roofingcorp.net.au covers 'After a storm'",
+        "keywords": [
+          "roof inspection for hail damage",
+          "hail damage roof inspection",
+          "roof hail damage inspection"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How the inspection works and turnaround",
+        "why": "roofingcorp.net.au (book, roofer goes up, report and quote) and irinspections.com.au (walk-through to report in working days) both lay out steps that set expectations on what the fee buys",
+        "keywords": [
+          "roof check"
+        ],
+        "volume": 50,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Residential vs strata and commercial inspection cost",
+        "why": "riax.com.au, insightri.com.au and irinspections.com.au all explain why larger or commercial roofs cost more; our page names strata but never explains the price difference",
+        "keywords": [
+          "roofing inspection cost"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Independent inspector vs a roofing contractor's inspection",
+        "why": "'independent roof inspection' has 170 searches and 2 competitors lead with independence; an honest comparison helps buyers choose what to pay for",
+        "keywords": [
+          "independent roof inspection",
+          "independent roof inspector"
+        ],
+        "volume": 170,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Example findings from real inspections",
+        "why": "roofinspector.com.au shows 4 suburb case studies; ours shows none. Use only real jobs from the portfolio",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof inspection cost sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and opening sentence"
+      },
+      {
+        "keyword": "roof inspection cost",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and the answer-first paragraph under 'How Much a Roof Inspection Costs'"
+      },
+      {
+        "keyword": "cost of roof inspection",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 'What Affects the Cost of a Roof Inspection?'"
+      },
+      {
+        "keyword": "roof inspector cost",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Independent inspector vs roofer section"
+      },
+      {
+        "keyword": "roofing inspection cost",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Residential vs strata and commercial section"
+      },
+      {
+        "keyword": "roof inspections cost",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "cost for roof inspection",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "price guide table note"
+      },
+      {
+        "keyword": "roof inspection for hail damage",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on storm and hail inspections"
+      },
+      {
+        "keyword": "hail damage roof inspection",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "storm and hail section body"
+      },
+      {
+        "keyword": "roof hail damage inspection",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "storm and hail FAQ"
+      },
+      {
+        "keyword": "independent roof inspection",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Independent inspector vs roofer section"
+      },
+      {
+        "keyword": "roof check",
+        "volume": 50,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "How the inspection works section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Inspection Cost Sydney | Sydney Tile Roof Painting",
+      "meta": "What a roof inspection costs in Sydney, what drives the price, and how a free inspection and quote differs from a paid written roof report with photos.",
+      "h1": "Roof Inspection Cost in Sydney: Free Check or Paid Report?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How Much a Roof Inspection Costs",
+        "what": "Open with a 40 to 60 word answer-first paragraph using 'roof inspection cost' verbatim: free when quoting work, paid report quoted on roof size and detail. Add a client confirmed indicative range for the report with a visible 'guide only, not a quote' note; if the client will not publish a range, say so plainly."
+      },
+      {
+        "action": "add",
+        "section": "What Affects the Cost of a Roof Inspection?",
+        "what": "A semantic table of cost factors (roof size, number of storeys, roof access, tile type, level of report detail, turnaround) with what each does to the price, using 'cost of roof inspection' naturally. No figures unless the client supplies them."
+      },
+      {
+        "action": "improve",
+        "section": "Free Inspections vs Paid Reports",
+        "what": "Add rows for turnaround, who keeps the report and whether a quote is included, so the table answers the whole decision. Keep the existing three rows."
+      },
+      {
+        "action": "add",
+        "section": "Should You Pay an Independent Inspector or a Roofer?",
+        "what": "An honest comparison of an independent roof inspector versus an inspection by a licensed roofing contractor, using 'roof inspector cost' and 'independent roof inspection'. Do not claim independence for the business."
+      },
+      {
+        "action": "add",
+        "section": "Roof Inspection Cost After a Storm or Hail",
+        "what": "Explain what a hail damage roof inspection checks and how it is charged, using 'roof inspection for hail damage'. Mention insurance briefly and link to /does-home-insurance-cover-roof-damage; mention urgent storm work briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Why Strata and Commercial Inspections Cost More",
+        "what": "Explain how larger, multi-level or strata roofs change the scope and price, using 'roofing inspection cost'. Mention commercial repair work briefly and link to /commercial-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "How Our Roof Inspection Works",
+        "what": "Three to four plain steps from booking to the photographed report or quote. Turnaround times only if the client confirms them."
+      },
+      {
+        "action": "improve",
+        "section": "When a Paid Report Is Worth It",
+        "what": "Expand each scenario (buying, selling, strata, insurer request) to two or three sentences. Mention condition reports briefly and link to /our-services/roof-condition-reports with its KET anchor instead of targeting 'roof inspection sydney' here."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Roofers With 25 Years in Sydney",
+        "what": "A short trust block stating the licence (number from the client) and 25 years in business, plus real Google reviews only if connected. Link real jobs to /portfolio."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Rewrite as a full FAQ of 6 questions with 40 to 60 word answer-first replies and add BlogPosting, FAQPage (verbatim) and BreadcrumbList schema."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does a roof inspection cost in Sydney?",
+        "a": "When you want work quoted, our roof inspection is free. We look over the roof, photograph what we find and send a written quote. A detailed written roof condition report, for a purchase, a sale, strata or insurance, is a separate service quoted on the size of the roof and the detail you need."
+      },
+      {
+        "q": "Is a roof inspection free?",
+        "a": "Yes, when the inspection is for a quote on work. We check the roof, photograph what we find and send you a written quote at no cost. A detailed written condition report is a different, more thorough service, so it is quoted separately based on roof size and the level of detail required."
+      },
+      {
+        "q": "What is the difference between a free inspection and a paid roof report?",
+        "a": "A free inspection exists to quote for work such as repairs or painting, and you receive photos and a quote. A paid report is an independent record of the roof's condition, with a written report, photos and faults rated by urgency. Reports suit buyers, sellers, strata and insurance."
+      },
+      {
+        "q": "What do I get in a paid roof report?",
+        "a": "Every roof area is checked and photographed, faults are rated by urgency, and the report includes notes on tiles, ridges, valleys, flashings and gutters. You also receive a written summary you can share with a buyer, seller, strata committee or insurer, so everyone works from the same evidence."
+      },
+      {
+        "q": "Do I need a roof report when buying a house?",
+        "a": "It is worth it, especially for older roofs, because roof faults are expensive and hard to see from the ground. A written report with photos shows the condition of the tiles, ridges, valleys, flashings and gutters before you commit, and faults are rated by urgency so you can plan."
+      },
+      {
+        "q": "Will the roof report include photos?",
+        "a": "Yes. Every fault is photographed, and every roof area is checked and photographed as part of the report. Our free inspection for a quote also includes photos of what we find, so you can see the problem yourself rather than relying on a description from someone on the roof."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "Puts a clear report price in the title, answers 10 FAQs, lays out a 3-step process and backs it with reviews and RoofingContractor, Service and credential schema."
+      },
+      {
+        "domain": "roofinspector.com.au",
+        "note": "Proves experience with 4 suburb case studies (Hurstville, Maroubra, Chatswood, Liverpool) and positions itself as an independent inspector."
+      },
+      {
+        "domain": "insightri.com.au",
+        "note": "Runs a dedicated cost article with BlogPosting, Person and FAQPage schema, giving it a named author entity and a marked-up answer."
+      },
+      {
+        "domain": "irinspections.com.au",
+        "note": "Covers residential and commercial inspections in 1,860 words with a 6-step process, memberships and accreditations, and AggregateRating schema."
+      },
+      {
+        "domain": "riax.com.au",
+        "note": "Breaks the cost down by drivers, scope, asbestos-era buildings and drone or thermal methods across 1,972 words with a table and FAQPage schema."
+      }
+    ]
+  },
+  "aiUsd": 0.214,
+  "reportAt": "2026-12-28T07:47:34.833Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
