@@ -1,0 +1,1737 @@
+{
+  "pageId": "pg-133",
+  "path": "/signs-your-roof-is-leaking-sydney",
+  "keyword": "signs your roof is leaking",
+  "createdAt": "2026-12-28T07:57:32.589Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595105",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.familyhandyman.com/list/silent-signs-you-have-a-damaged-roof/",
+      "domain": "familyhandyman.com",
+      "title": "15 Silent Signs You Have a Damaged Roof",
+      "position": 1
+    },
+    {
+      "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+      "domain": "racv.com.au",
+      "title": "Guide to house roof leaks, repairs, maintenance and ...",
+      "position": 2
+    },
+    {
+      "url": "https://munrobuildinggroup.com.au/8-signs-your-roof-damage-requires-emergency-repair/",
+      "domain": "munrobuildinggroup.com.au",
+      "title": "8 Signs Your Roof Damage Requires Emergency Repair",
+      "position": 3
+    },
+    {
+      "url": "https://roofshield.com.au/7-warning-signs-your-brisbane-roof-might-leak-in-the-next-downpour/",
+      "domain": "roofshield.com.au",
+      "title": "7 Warning Signs Your Brisbane Roof Might Leak in ...",
+      "position": 4
+    },
+    {
+      "url": "https://www.moderngroup.com.au/how-find-roof-leak-steps/",
+      "domain": "moderngroup.com.au",
+      "title": "How To Find A Roof Leak In 4 Steps",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix a leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leak",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leaking",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing leaky roof",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair leak in roof",
+      "volume": 3600,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repairing a leaky roof",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leakage repair",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking fix",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repairs",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair leak",
+      "volume": 3600,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs leak",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak from roof",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking",
+      "volume": 1600,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs leaking",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rebuild relief",
+      "volume": 880,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tarping",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix a roof",
+      "volume": 320,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leakage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leaks",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for repairing roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for roof leak repair",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of fixing a leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of fixing roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof leak repair",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof repair leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix roof leaks",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cover roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leak cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak in roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak on the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage in ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage on ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair roof leak cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof coverage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leakage repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair cost leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair costs for leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing coverage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leak water",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leakage",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i fix a leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damaged roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0553,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595105",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T08:01:20.989Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.familyhandyman.com/list/silent-signs-you-have-a-damaged-roof/",
+        "domain": "familyhandyman.com",
+        "title": "15 Silent Signs You Have a Damaged Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+        "domain": "racv.com.au",
+        "title": "Guide to house roof leaks, repairs, maintenance and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://munrobuildinggroup.com.au/8-signs-your-roof-damage-requires-emergency-repair/",
+        "domain": "munrobuildinggroup.com.au",
+        "title": "8 Signs Your Roof Damage Requires Emergency Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://roofshield.com.au/7-warning-signs-your-brisbane-roof-might-leak-in-the-next-downpour/",
+        "domain": "roofshield.com.au",
+        "title": "7 Warning Signs Your Brisbane Roof Might Leak in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.moderngroup.com.au/how-find-roof-leak-steps/",
+        "domain": "moderngroup.com.au",
+        "title": "How To Find A Roof Leak In 4 Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofrepairsperth.net.au/blog/signs-your-roof-is-leaking/",
+        "domain": "roofrepairsperth.net.au",
+        "title": "7 Warning Signs Your Perth Roof Is Leaking (and What to Do)",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.idealroofing.com.au/blog/category/roof-leak",
+        "domain": "idealroofing.com.au",
+        "title": "From The Rooftop - Ideal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://sevenroofing.com.au/blog/what-to-do-when-roof-leaks/",
+        "domain": "sevenroofing.com.au",
+        "title": "Leaking Roof? What to Do Right Now (Melbourne Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://tsrd.com.au/leaking-roof-dont-wait-5-red-flags-you-cant-ignore/",
+        "domain": "tsrd.com.au",
+        "title": "Leaking Roof? Don't Wait: 5 Red Flags You Can't Ignore",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.angi.com/articles/4-signs-leaky-roof.htm",
+        "domain": "angi.com",
+        "title": "8 Signs of a Roof Leak and What to Do About It",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+        "domain": "rac.com.au",
+        "title": "How to Find and Fix Leaks in Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.melbournequalityroofing.com.au/blog/post/signs-of-roof-leaks-and-how-it-can-damage-your-overall-home-structure/",
+        "domain": "melbournequalityroofing.com.au",
+        "title": "Signs of roof leaks and how it can damage your overall ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://hotedge.com/5-early-signs-you-have-a-roof-leak/",
+        "domain": "hotedge.com",
+        "title": "5 Early Signs You Have a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://trueroof.com.au/blog/roof-leaks-melbourne/",
+        "domain": "trueroof.com.au",
+        "title": "5 warning signs your Melbourne roof has a leak - True Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://spsroofing.com.au/how-to-find-a-roof-leak/",
+        "domain": "spsroofing.com.au",
+        "title": "How to Find and Repair a Roof Leak: A Sydney Homeowner's ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://todayshomeowner.com/roofing/guides/4-signs-your-roof-is-leaking-and-what-to-do-about-it/",
+        "domain": "todayshomeowner.com",
+        "title": "4 Signs Your Roof Is Leaking and What To Do About It",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.leakyroof.com.au/blog/signs-of-a-leaky-roof",
+        "domain": "leakyroof.com.au",
+        "title": "6 Signs of a Leaky Roof - Canberra Homeowner Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.diamondcutroofing.com.au/blog/roof-leak-repairs-warning-signs",
+        "domain": "diamondcutroofing.com.au",
+        "title": "Roof Leak Repairs | Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.mrplumbers.com.au/how-to-find-a-leak-in-a-metal-roof",
+        "domain": "mrplumbers.com.au",
+        "title": "How To Find A Leak In A Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.owenscorning.com/en-us/roofing/blog/leaks",
+        "domain": "owenscorning.com",
+        "title": "How to Spot a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://gutterandroofrepairs.com.au/what-to-do-if-your-roof-is-leaking/",
+        "domain": "gutterandroofrepairs.com.au",
+        "title": "What To Do If Your Roof Is Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.youtube.com/watch?v=4q3DUOYpUAg",
+        "domain": "youtube.com",
+        "title": "How To Find Where Your Roof Leak Is",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://roofleakrepairsydney.com.au/what-are-the-signs-of-a-water-leak-on-the-roof/",
+        "domain": "roofleakrepairsydney.com.au",
+        "title": "Water Leak on the Roof? Don't Ignore These Signs",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://hrproofing.com.au/how-pros-locate-roof-leaks-in-your-home/",
+        "domain": "hrproofing.com.au",
+        "title": "How Pros Locate Roof Leaks in Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://urbnroofing.com.au/roof-is-leaking-identifying-common-sources-of-leaks-and-fix-it-right-away/",
+        "domain": "urbnroofing.com.au",
+        "title": "Roof Leaking? Find & Fix Common Sources of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://riax.com.au/how-to-detect-roof-leaks/",
+        "domain": "riax.com.au",
+        "title": "How to Detect Roof Leaks Early: Signs and Methods",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://compliancecapital.com.au/signs-you-need-a-roof-leak-inspection/",
+        "domain": "compliancecapital.com.au",
+        "title": "8 Signs You Need a Roof Leak Inspection (Before It Gets Worse)",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://dynamicroofingipswich.com.au/roofing-advice/how-to-tell-if-your-roof-is-leaking/",
+        "domain": "dynamicroofingipswich.com.au",
+        "title": "How to Tell If Your Roof Is Leaking | Roofing Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://allsideroofing.com.au/8-warning-signs-of-a-leaking-roof-how-to-fix-it/",
+        "domain": "allsideroofing.com.au",
+        "title": "8 Warning Signs of a Leaking Roof & How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://gardencityroofing.com.au/how-to-spot-roof-leaks-before-they-cause-major-damage/",
+        "domain": "gardencityroofing.com.au",
+        "title": "How To Spot Roof Leaks Before They Cause Major Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://joesroofingreno.com/fun-facts/recognizing-the-six-telltale-signs-of-a-leaking-roof/",
+        "domain": "joesroofingreno.com",
+        "title": "Recognizing the Six Telltale Signs of a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://seqplumbingandroofing.com.au/roof-leaks-early-warning-signs/",
+        "domain": "seqplumbingandroofing.com.au",
+        "title": "Early Warning Signs of a Roof Leak | SEQ Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.youtube.com/watch?v=gE2-sW2yius",
+        "domain": "youtube.com",
+        "title": "These 5 Signs Mean Your Roof Needs Replacing",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://www.waceilingfixers.com.au/what-steps-to-take-immediately-if-your-roof-starts-leaking",
+        "domain": "waceilingfixers.com.au",
+        "title": "What Steps to Take Immediately if Your Roof Starts Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://southernplumbing.co.nz/5-signs-of-a-roof-leak/",
+        "domain": "southernplumbing.co.nz",
+        "title": "5 Signs of a Roof Leak - Why You Need Roof Repair ASAP",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://actionroofing.com.au/signs-of-roof-leaks/",
+        "domain": "actionroofing.com.au",
+        "title": "Signs of Roof Leaks & How They Damage - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.evershieldroofing.co.uk/signs-your-roof-is-leaking/",
+        "domain": "evershieldroofing.co.uk",
+        "title": "Signs Your Roof May Be Leaking & What To Do",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://tomkatroofing.com.au/roof-leak-warning-signs/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Leak Warning Signs to Catch Before They Spread",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://roofrestorations.co.nz/how-to-tell-if-your-roof-is-leaking/",
+        "domain": "roofrestorations.co.nz",
+        "title": "How to tell if your roof is leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.mensjournal.com/home-living/how-do-i-know-if-a-roof-leak-is-serious",
+        "domain": "mensjournal.com",
+        "title": "7 Signs a Roof Leak Is Serious and Needs Urgent Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.roofrestorationgroup.melbourne/roof-leak-warning-signs-melbourne/",
+        "domain": "roofrestorationgroup.melbourne",
+        "title": "Roof Leak Warning Signs Melbourne | Roof Repair Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://hookysroofing.sydney/how-to-detect-and-fix-roof-leaks-the-complete-guide-for-homeowners/",
+        "domain": "hookysroofing.sydney",
+        "title": "How to Detect and Fix Roof Leaks: The Complete Guide for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://tsrd.com.au/how-to-find-a-roof-leak-inside-your-ceiling/",
+        "domain": "tsrd.com.au",
+        "title": "How to Find a Roof Leak Inside Your Ceiling - TSRD",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.adaptroofing.com.au/how-to-detect-roof-leaks-early-solution-for-roof-protection",
+        "domain": "adaptroofing.com.au",
+        "title": "How to Detect Roof Leaks: Early Solution for Roof Protection",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://unleashplumbing.com.au/how-to-spot-roof-leaks-before-they-become-a-major-problem/",
+        "domain": "unleashplumbing.com.au",
+        "title": "How to Spot Roof Leaks Before They Become a Major ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://roofresto.com.au/how-to-find-and-fix-a-leaky-roof-roof-resto-melbourne/",
+        "domain": "roofresto.com.au",
+        "title": "How to Find and Fix a Leaky Roof | Roof Resto Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://oz-roof.com.au/top-8-reasons-your-roof-is-leaking/",
+        "domain": "oz-roof.com.au",
+        "title": "Top 8 Reasons Your Roof Is Leaking – And What You Can ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.leakyroof.com.au/blog/roof-leaks-detect-trace-repair",
+        "domain": "leakyroof.com.au",
+        "title": "Roof Leaks: Detect, Trace & Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://integrityroofers.com/7-warning-signs-to-indicate-you-may-have-a-leaking-roof/",
+        "domain": "integrityroofers.com",
+        "title": "7 Warning Signs to Indicate You May Have a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://localroofcare.com.au/signs-that-you-have-a-roof-leak-dont-ignore-these-warning-signals/",
+        "domain": "localroofcare.com.au",
+        "title": "Signs That You Have a Roof Leak: Don't Ignore These ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.allroofingservices.com.au/Leak_Repair_Manual-2020.pdf",
+        "domain": "allroofingservices.com.au",
+        "title": "SOME COMMON ROOF LEAKS & HOW TO FIX THEM",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://oaksroofingandsiding.com/signs-of-leaking-roof/",
+        "domain": "oaksroofingandsiding.com",
+        "title": "7 Unexpected Signs Your Roof Might Be Leaking!",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.globalexteriorexperts.com/blog/signs-of-a-leaking-roof",
+        "domain": "globalexteriorexperts.com",
+        "title": "5 Signs Your Roof is Leaking: Causes & Fixes Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.youtube.com/watch?v=5tb4fnfxrNA",
+        "domain": "youtube.com",
+        "title": "How to find a roof leak that does not have obvious roof damage ...",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://www.empire-rs.co.uk/blog/signs-of-a-leaking-roof",
+        "domain": "empire-rs.co.uk",
+        "title": "Warning Signs of a Leaking Roof You Should Never Ignore",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://eufouria.com.au/roof-leak-or-plumbing-leak-how-to-tell-the-difference-in-homes/",
+        "domain": "eufouria.com.au",
+        "title": "Roof Leak or Plumbing Leak? How to Tell the Difference in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://hrproofing.com.au/subtle-signs-of-a-roof-leak/",
+        "domain": "hrproofing.com.au",
+        "title": "Subtle Signs of a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://waterattack.com.au/blog/signs-of-a-roof-leak/",
+        "domain": "waterattack.com.au",
+        "title": "Signs Of A Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.happyplumbing.com.au/how-to-detect-roof-leaks/",
+        "domain": "happyplumbing.com.au",
+        "title": "How to Detect Roof Leaks Before Damage Spreads",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.vivifyroofing.com.au/roof-restoration/leaking-roofs-melbourne/",
+        "domain": "vivifyroofing.com.au",
+        "title": "Leaking Roofs in Melbourne: Causes, Risks, and Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.everythingroofing.com.au/how-to-find-a-roof-leak",
+        "domain": "everythingroofing.com.au",
+        "title": "How To Find A Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://kirklandrooffix.com/blog/warning-signs-your-roof-has-a-leak/",
+        "domain": "kirklandrooffix.com",
+        "title": "10 Warning Signs Your Roof Has a Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.holymessrepairs.com.au/how-to-find-a-leak-in-roof-australia/",
+        "domain": "holymessrepairs.com.au",
+        "title": "How To Find A Leak In Roof | Avoid Further Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://sydneyroofingandgutters.com.au/guides/what-are-the-signs-of-a-leaking-roof/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "What Are the Signs of a Leaking Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=WFt4s14WvNA",
+        "domain": "youtube.com",
+        "title": "How to find roof leaks. Flashing, siding, Chimneys, flat roofs",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://trueblueplumbing.com.au/roofing/spot_roof_damage/",
+        "domain": "trueblueplumbing.com.au",
+        "title": "How to Spot Roof Damage: A Guide for Australian Conditions",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://hammerheadroof.com/blog/how-to-spot-a-roof-leak/",
+        "domain": "hammerheadroof.com",
+        "title": "6 Helpful Tips On How To Spot A Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://topglaze.com.au/blog/how-to-check-for-roof-leaks/",
+        "domain": "topglaze.com.au",
+        "title": "Essential Steps on How to Check for Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=rKX2AwV_t6k",
+        "domain": "youtube.com",
+        "title": "How To Find A Roof Leak",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.roofingdynamix.com.au/blogs/how-to-pinpoint-a-leaking-roof/",
+        "domain": "roofingdynamix.com.au",
+        "title": "How to Pinpoint a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://theroofers.ca/blog/5-common-signs-of-roof-leaks/",
+        "domain": "theroofers.ca",
+        "title": "5 Ways to Tell if Your Roof is Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.allstarsroofing.com/post/how-to-tell-when-a-roof-is-leaking-7-warning-signs-burlington-homeowners-shouldn-t-ignore",
+        "domain": "allstarsroofing.com",
+        "title": "7 Signs Your Roof Is Leaking | Roof Repair Burlington",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=6mPNsOsiuqs",
+        "domain": "youtube.com",
+        "title": "How to find leaks on a roof",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://meloroofing.com/signs-of-roof-leak/",
+        "domain": "meloroofing.com",
+        "title": "8 Common Signs of Roof Leak (Homeowners Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://r1-roofing.com/signs-your-roof-is-leaking/",
+        "domain": "r1-roofing.com",
+        "title": "7 Warning Signs Your Roof Is Leaking (Before It Hits the Ceiling)",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://rdwroofing.com.au/blog/fixing-repairing-leaking-roof/",
+        "domain": "rdwroofing.com.au",
+        "title": "Fixing & Repairing a Leaking Roof Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneytileroofpainting.com.au/signs-your-roof-is-leaking-sydney/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Signs Your Roof Is Leaking | Inside and Outside Clues",
+        "kind": "own"
+      },
+      {
+        "position": 78,
+        "url": "https://www.roof-crafters.com/learn/what-does-a-roof-leak-look-like",
+        "domain": "roof-crafters.com",
+        "title": "What Does a Roof Leak Look Like? 11 Common Signs You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://apexplumbingservices.com.au/leaky-roofs-how-to-fix-a-leaking-roof/",
+        "domain": "apexplumbingservices.com.au",
+        "title": "Where Roof Leaks Start and How to Spot Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.strongguard.com.au/news/my-roof-is-leaking-what-should-i-do/",
+        "domain": "strongguard.com.au",
+        "title": "My Roof Is Leaking | What Should I Do?",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://ecroofinginc.com/blog/signs-your-roof-is-leaking/",
+        "domain": "ecroofinginc.com",
+        "title": "5 Signs Your Roof Is Leaking | Roof Replacement Maryland",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://localplumbingandgasco.com.au/roof-plumbing/leaking-roof-repair-signs/",
+        "domain": "localplumbingandgasco.com.au",
+        "title": "How To Spot Early Signs You Need Leaking Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=rS9Cu5FJGrM",
+        "domain": "youtube.com",
+        "title": "How To Spot A Leak on a Metal Roof - Roof Revivers",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.roofs-master.com/how-do-you-know-if-roof-has-leak",
+        "domain": "roofs-master.com",
+        "title": "10 Signs You Have a Roof Leak and How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://lookafterroofrepair.com.au/blog-how-to-find-a-roof-leak",
+        "domain": "lookafterroofrepair.com.au",
+        "title": "How to Find a Roof Leak (Safely) | LookAfter Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://toproofrestorationadelaide.com.au/blog/how-to-detect-roof-leaks-checklist/",
+        "domain": "toproofrestorationadelaide.com.au",
+        "title": "How to Detect Roof Leaks | Complete Checklist",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://resoluteroofing.com.au/blog-roof-leak-signs-what-to-do.html",
+        "domain": "resoluteroofing.com.au",
+        "title": "Roof Leak? 6 Signs to Look For and What to Do Next",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://brastinroofing.com.au/blog/roof-leak-detection-signs-that-your-roof-is-leaking/",
+        "domain": "brastinroofing.com.au",
+        "title": "Roof leak detection: Signs that your roof is leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.leakyroof.com.au/blog/identifying-and-fixing-common-roof-leaks",
+        "domain": "leakyroof.com.au",
+        "title": "Identifying and Fixing Roof Leaks - Canberra Repair Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://allneedsplumbing.com.au/blog/leaking-roof-signs/",
+        "domain": "allneedsplumbing.com.au",
+        "title": "Leaking Roof Signs and What to Do",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://homeresolution.com.au/advice/roof-leak",
+        "domain": "homeresolution.com.au",
+        "title": "Roof Leak: Record the Signs & Plan Investigation | HRA",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://maitlandroofrepairs.com.au/guides/roof-leak-warning-signs/",
+        "domain": "maitlandroofrepairs.com.au",
+        "title": "Roof Leak Warning Signs for Maitland Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=ezX7u6ySsng",
+        "domain": "youtube.com",
+        "title": "Roof leaking into your ceiling, how to find the ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 77
+  },
+  "chosen": [
+    "https://www.familyhandyman.com/list/silent-signs-you-have-a-damaged-roof/",
+    "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+    "https://munrobuildinggroup.com.au/8-signs-your-roof-damage-requires-emergency-repair/",
+    "https://roofshield.com.au/7-warning-signs-your-brisbane-roof-might-leak-in-the-next-downpour/",
+    "https://www.moderngroup.com.au/how-find-roof-leak-steps/"
+  ],
+  "chosenAt": "2026-12-28T08:01:22.271Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/signs-your-roof-is-leaking-sydney",
+    "ok": true,
+    "title": "Signs Your Roof Is Leaking | Inside and Outside Clues",
+    "meta": "The inside and outside signs of a roof leak, from ceiling stains to cracked tiles, and when to call a Sydney roofer.",
+    "h1": "Signs Your Roof Is Leaking",
+    "headings": [
+      "H1: Signs Your Roof Is Leaking",
+      "H2: Inside Signs",
+      "H2: Outside Signs",
+      "H2: When to Call a Roofer",
+      "H3: How do I know if my roof is leaking?",
+      "H3: Can a roof leak without visible drips?",
+      "H3: What causes most roof leaks?"
+    ],
+    "words": 218,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.familyhandyman.com/list/silent-signs-you-have-a-damaged-roof/",
+      "ok": true,
+      "title": "Roof Damage to Watch For: 15 Silent Signs Your Roof is Failing",
+      "meta": "Make your roof last longer by knowing the silent signs of roof leak and 15 indicators of common roof problems.",
+      "h1": "15 Silent Signs You Have a Damaged Roof",
+      "headings": [
+        "H1: 15 Silent Signs You Have a Damaged Roof",
+        "H2: Damaged Plumbing Vent Boots",
+        "H2: Ceiling Stains",
+        "H2: Shiners",
+        "H4: More from Family Handyman",
+        "H2: Damaged Shingles",
+        "H2: Dirty, Clogged Soffits",
+        "H2: Mold Where Roof and Exterior Wall Meet",
+        "H2: Rusted Gutters",
+        "H2: Roof Vent Issues",
+        "H2: Loose Step Flashing",
+        "H2: Mold on Exterior Walls",
+        "H2: Holes Drilled on Purpose",
+        "H2: Missing Gutter Apron",
+        "H2: Rusted Chimney Flashing",
+        "H2: Stains Around a Bathroom Fan",
+        "H2: Hail Damage"
+      ],
+      "words": 1707,
+      "faqs": 0,
+      "schemaTypes": [
+        "NewsArticle",
+        "Person",
+        "WebPage",
+        "NewsMediaOrganization",
+        "ItemList",
+        "ListItem",
+        "BreadcrumbList"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+      "ok": true,
+      "title": "Guide to house roof leaks, repairs, maintenance and reroofing | RACV",
+      "meta": "A roof protects your home against the elements, but it needs to be kept in good condition to help protect your asset. Here’s a guide to roofing materials, common roof issues, dealing with solar panels, and maintenance tips.",
+      "h1": "Guide to house roof leaks, repairs, maintenance and reroofing",
+      "headings": [
+        "H1: Guide to house roof leaks, repairs, maintenance and reroofing",
+        "H5: RACV",
+        "H4: Roofing and guttering both protect your home from water damage",
+        "H2: Roofing repairs and maintenance guide",
+        "H3: Common causes of roof leaks in Victorian homes",
+        "H4: Cracked or dislodged roof tiles",
+        "H4: Rusted corrugated iron or Colorbond sheets",
+        "H4: Blocked gutters and downpipes",
+        "H4: Damaged flashings and valleys",
+        "H4: Poor installation or workmanship",
+        "H4: Moss and lichen growing on the roof",
+        "H3: Signs your roof may be leaking",
+        "H3: What to do if your roof is leaking",
+        "H4: Contain the water",
+        "H4: Call a roofing professional",
+        "H4: Contact your insurer",
+        "H3: Reroofing: when repairs aren&#39;t enough",
+        "H4: Signs you may need to reroof",
+        "H4: What&#39;s involved in reroofing?",
+        "H4: What factors do I need to consider if I need a new roof?",
+        "H3: Best roofing materials for Victorian homes",
+        "H4: Colorbond steel",
+        "H4: Terracotta tiles",
+        "H4: Concrete tiles",
+        "H4: Slate roofs",
+        "H4: Galvanised iron",
+        "H4: Zincalume",
+        "H3: Choosing a reputable roofing contractor in Victoria",
+        "H3: Insurance and roof work in Victoria",
+        "H4: What may be covered",
+        "H4: What&#39;s not covered",
+        "H3: How do I check if my roof is ready for solar panels?",
+        "H3: Preventative roof maintenance for Victorian homes",
+        "H4: Clean gutters twice annually",
+        "H4: Book an annual roof inspection",
+        "H4: Trim overhanging trees",
+        "H4: Monitor interior signs",
+        "H4: RACV Trades can help you get your home in order",
+        "H2: Related reading",
+        "H4: The most common home emergencies for calls to tradies"
+      ],
+      "words": 2444,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "Organization",
+        "VideoObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://munrobuildinggroup.com.au/8-signs-your-roof-damage-requires-emergency-repair/",
+      "ok": true,
+      "title": "8 Signs Your Roof Damage Requires Emergency Repair &#8211; Munro Building Group",
+      "meta": "",
+      "h1": "Blog Detail",
+      "headings": [
+        "H1: Blog Detail",
+        "H1: 8 Signs Your Roof Damage Requires Emergency Repair",
+        "H2: 1. Water Leaking Through The Ceiling During Storms",
+        "H2: 2. Sagging Sections Or Visible Roof Dips",
+        "H2: 3. Metal Sheets Or Tiles Blown Off After High Winds",
+        "H2: 4. Water Stains On Internal Walls Or Ceilings",
+        "H3: 5. Mould Or Musty Smells In The Attic",
+        "H3: 6. Flashing Or Roof Edges Visibly Detached Or Missing",
+        "H3: 7. Guttering Overflowing Or Pulling Away From The Fascia",
+        "H3: 8. A Tree Branch Or Debris Has Fallen Onto The Roof",
+        "H3: Get Expert Help for Roof Repairs in Logan"
+      ],
+      "words": 1043,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://roofshield.com.au/7-warning-signs-your-brisbane-roof-might-leak-in-the-next-downpour/",
+      "ok": true,
+      "title": "Is Your Roof at Risk? 7 Signs Your Brisbane Home Could Leak During Heavy Rain",
+      "meta": "Spot trouble before the wet season hits. Learn the 7 key warning signs that your Brisbane roof might leak — from missing tiles to clogged gutters — and protect your home from costly water damage.",
+      "h1": "7 Warning Signs Your Brisbane Roof Might Leak in the Next Downpour",
+      "headings": [
+        "H1: 7 Warning Signs Your Brisbane Roof Might Leak in the Next Downpour",
+        "H2: Warning Sign #1: Damaged or Missing Roof Tiles",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Warning Sign #2: Deteriorated Ridge Capping",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Warning Sign #3: Blocked or Damaged Gutters and Downpipes",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Warning Sign #4: Damaged or Deteriorated Flashing",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Warning Sign #5: Interior Water Stains or Mold Growth",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Warning Sign #6: Granules in Gutters or Downpipes",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Warning Sign #7: Aging Roof Materials",
+        "H3: What to Look For:",
+        "H3: Why It Matters:",
+        "H2: Seasonal Roof Inspection Checklist for Queensland&#8217;s Climate",
+        "H3: Pre-Wet Season (September-October)",
+        "H3: Post-Wet Season (April-May)",
+        "H3: Winter Preparation (May-June)",
+        "H3: Summer Preparation (August-September)",
+        "H2: Professional Roof Leak Detection Methods",
+        "H3: Thermal Imaging",
+        "H3: Drone Inspections",
+        "H3: Water Testing",
+        "H3: Electronic Leak Detection",
+        "H3: Moisture Meters",
+        "H2: When to Call the Professionals",
+        "H2: Preventative Measures to Protect Your Brisbane Home",
+        "H4: Regular Maintenance",
+        "H4: Protective Treatments",
+        "H4: Structural Improvements",
+        "H2: Conclusion",
+        "H3: Additional Resources:"
+      ],
+      "words": 2196,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "GeoCoordinates",
+        "OpeningHoursSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.moderngroup.com.au/how-find-roof-leak-steps/",
+      "ok": false,
+      "error": "The site answered 404"
+    }
+  ],
+  "report": {
+    "summary": "The page lists 10 genuine inside and outside leak signs and has a named author, an update date and 3 short FAQs, but at 218 words with 3 H2s, no table and no schema it is far thinner than the four ranking pages (1,043 to 2,444 words, 9 to 40 headings). Competitors explain what each sign means, cover storm and emergency signs, what to do straight away, how professionals find leaks and when to check the roof, none of which this page does yet.",
+    "scoreNow": 37,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 11,
+        "max": 25,
+        "reason": "The page names 10 signs as bare bullet points with no explanation, while competitors explain 7 to 15 signs each and add immediate steps (RACV), storm and emergency signs (Munro), detection methods and a seasonal checklist (Roofshield)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "The page uses 'roof leaks' and the H1 phrase, but the 1,600-volume 'roof leaking' and 'leak from roof' terms and the 260-volume ceiling cluster ('leaking ceiling', 'leak on the ceiling') do not appear as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page has 3 FAQs where none of the 4 competitors has a FAQ, but each answer is under 15 words, not answer-first at 40 to 60 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 218 words the page is about 12% of the competitor average of roughly 1,850 words (1,043 to 2,444)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 5,
+        "max": 15,
+        "reason": "The page has 3 H2s and 3 H3s with 0 tables, against 9 to 40 headings on competitors; none of them has a table either, so a sign, cause and urgency table is an open gap to win."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 3 of 4 competitors carry Article or NewsArticle, and 2 also carry BreadcrumbList and Person."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a named author, a 13 December 2026 update date and a written free quote offer, but it does not mention the 25 years in business or the licence, and it has no photos of real leak findings."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Inside leak signs",
+        "evidence": "H2: Inside Signs (brown stains or rings on the ceiling, bubbling or peeling paint, musty smells or mould, drips during heavy rain, damp insulation)"
+      },
+      {
+        "topic": "Outside leak signs on tile roofs",
+        "evidence": "H2: Outside Signs (cracked or slipped tiles, gaps in ridge pointing, rusty or blocked valleys, lifted flashing, overflowing gutters)"
+      },
+      {
+        "topic": "When to call a professional",
+        "evidence": "H2: When to Call a Roofer (steep, high, fragile or wet roofs)"
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "Leak detection starts from $98."
+      },
+      {
+        "topic": "Written inspection and quote",
+        "evidence": "we inspect, photograph what we find and quote in writing, free"
+      },
+      {
+        "topic": "Hidden leaks without drips",
+        "evidence": "H3: Can a roof leak without visible drips?"
+      },
+      {
+        "topic": "Common causes summary",
+        "evidence": "H3: What causes most roof leaks?"
+      },
+      {
+        "topic": "Author byline and freshness",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What each sign means and how urgent it is",
+        "why": "All 4 competitors explain why each sign matters (Roofshield uses 'What to look for' and 'Why it matters' under every sign); our page lists signs with no explanation",
+        "keywords": [
+          "roof leaking",
+          "roof leaks"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Ceiling leak signs in detail",
+        "why": "The ceiling cluster carries 260 searches a month per variant, and 3 competitors cover ceiling and internal wall stains",
+        "keywords": [
+          "leaking ceiling",
+          "leak on the ceiling",
+          "ceiling leaks",
+          "leakage in ceiling",
+          "ceiling leak water"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Sign, likely cause and urgency comparison table",
+        "why": "None of the 4 competitors has a table, so a structured block is an extractable gap; it also supports the 1,600-volume 'leak from roof' searches",
+        "keywords": [
+          "leak from roof",
+          "roofs leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Storm and emergency leak signs",
+        "why": "Munro builds its whole page on storm signs (water through the ceiling in storms, tiles blown off, fallen branches), and RACV and Roofshield cover heavy rain",
+        "keywords": [
+          "roof leak"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "What to do the moment you spot a leak",
+        "why": "RACV covers containing the water, calling a roofer and contacting your insurer; our page goes straight to calling a roofer",
+        "keywords": [
+          "water damaged roof"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Checking the roof space safely",
+        "why": "Family Handyman and Munro cover mould, smells and stains in the attic or roof space; our page mentions damp insulation only as a single bullet",
+        "keywords": [
+          "roof leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "How professionals pinpoint a leak (summary only)",
+        "why": "Roofshield lists thermal imaging, water testing and moisture meters; the full topic belongs to the leak detection money page, so this page only needs a short summary that links there",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "When to check your roof in Sydney's seasons",
+        "why": "Roofshield runs a seasonal inspection checklist and RACV recommends an annual inspection and twice-yearly gutter cleaning",
+        "keywords": [
+          "roof leaks"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Signs around penetrations, vents and bathroom fans",
+        "why": "Family Handyman covers vent boots and stains around bathroom fans; the vent pipe and flashing topics belong to other pages, so this page should mention them briefly and link",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "signs your roof is leaking",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "roof leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening definition sentence and the H2 on what each sign means"
+      },
+      {
+        "keyword": "roof leaks",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "intro and the causes FAQ"
+      },
+      {
+        "keyword": "roof leak",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "storm signs section"
+      },
+      {
+        "keyword": "leak from roof",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "heading above the sign, cause and urgency table"
+      },
+      {
+        "keyword": "roofs leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Sydney seasons section"
+      },
+      {
+        "keyword": "leaking ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "inside signs H3 on ceilings"
+      },
+      {
+        "keyword": "leak on the ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "ceiling leaks",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "inside signs section"
+      },
+      {
+        "keyword": "leakage in ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "inside signs section"
+      },
+      {
+        "keyword": "ceiling leak water",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "what to do first section"
+      },
+      {
+        "keyword": "water damaged roof",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "roof space checks section"
+      }
+    ],
+    "recommended": {
+      "title": "Signs Your Roof Is Leaking Sydney | Sydney Tile Roof Painting",
+      "meta": "Ceiling stains, musty smells, cracked tiles and blocked valleys: the inside and outside signs your roof is leaking, what each means and what to do in Sydney.",
+      "h1": "Signs Your Roof Is Leaking: Inside and Outside Clues"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "What a roof leak looks like at first",
+        "what": "Open the page with a one-sentence definition of a roof leak, then a 40 to 60 word answer naming the five most common signs, so the page answers the question before any detail."
+      },
+      {
+        "action": "improve",
+        "section": "Inside Signs",
+        "what": "Give each sign its own H3 with what to look for and what it usually means. Add a 'Stains on a leaking ceiling or wall' H3 that works in 'leaking ceiling', 'ceiling leaks' and 'leakage in ceiling' naturally."
+      },
+      {
+        "action": "improve",
+        "section": "Outside Signs",
+        "what": "Explain why cracked or slipped tiles, gaps in ridge pointing, rusty or blocked valleys, lifted flashing and overflowing gutters let water in on a tile roof. Mention repointing briefly and link to /how-to-tell-if-your-roof-needs-repointing, and mention flashing briefly and link to /why-are-roof-flashing-repairs-essential-for-preventing-leaks."
+      },
+      {
+        "action": "add",
+        "section": "Which leak signs are urgent? Sign, likely cause and what to do",
+        "what": "Add a semantic table with columns for sign, likely cause, where to look and urgency, built only from the signs and causes already on the page. Do not include prices."
+      },
+      {
+        "action": "add",
+        "section": "Signs to check after a Sydney storm",
+        "what": "Cover water coming through the ceiling during heavy rain, tiles shifted by wind, debris on the roof and gutters overflowing in a downpour. Mention sagging briefly and link to /why-is-your-roof-sagging-in-the-middle."
+      },
+      {
+        "action": "add",
+        "section": "Checking the roof space for hidden leaks",
+        "what": "Explain safe checks from the manhole: damp insulation, stained timbers, musty smells and mould. Note that water can soak in for a long time before it shows, and mention leaks around vents briefly with a link to /what-happens-if-your-roof-leaks-around-a-vent-pipe."
+      },
+      {
+        "action": "add",
+        "section": "Found a leak? What to do first",
+        "what": "Cover containing the water, keeping clear of wet electrical fittings, photographing the damage and not climbing a wet or steep roof. Mention the consequences of waiting briefly and link to /what-are-the-consequences-of-not-fixing-a-leaking-roof."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Roofer",
+        "what": "Keep the 'from $98' leak detection fact and the free written, photographed quote. Briefly describe how a professional traces a leak, then link with the anchor 'roof leak detection and repairs' to /our-services/roof-leak-detection. Also mention briefly and link to /what-are-the-signs-you-need-to-hire-a-roof-replacement-service for when repairs are not enough."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Rewrite the 3 FAQs answer-first at 40 to 60 words and add 3 more on ceiling leaks, storm leaks and hidden leaks, so the FAQ set reaches 6. Mirror them exactly in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema and trust",
+        "what": "Add Article schema with the Person author, dateModified 13 December 2026 and BreadcrumbList. Show the 25 years in business in the author byline and ask the client to supply the licence number rather than writing a placeholder."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I know if my roof is leaking?",
+        "a": "The clearest signs are brown stains or rings on the ceiling, bubbling or peeling paint, musty smells or mould, and drips during heavy rain. Outside, look for cracked or slipped tiles, gaps in ridge pointing, rusty or blocked valleys, lifted flashing and overflowing gutters. Seeing any of these is a reason to have the roof checked."
+      },
+      {
+        "q": "Can a roof leak without visible drips?",
+        "a": "Yes. Water can soak into insulation and roof timbers for a long time before any drip or stain shows inside. Damp insulation in the roof space, a musty smell or mould are often the first clues, so a leak can be well established by the time a ceiling stain appears."
+      },
+      {
+        "q": "What causes most roof leaks?",
+        "a": "Most roof leaks come from cracked tiles, gaps in ridge pointing, rusty or blocked valleys and lifted flashings. On a tile roof these are the places where water gets past the outer layer, which is why a roofer checks tiles, ridges, valleys and flashings first when tracing a leak."
+      },
+      {
+        "q": "What does a brown stain on my ceiling mean?",
+        "a": "A brown stain or ring on the ceiling usually means water has been getting through the roof and soaking into the plaster. Bubbling or peeling paint around it points the same way. The stain shows where the water has collected, which is not always where it entered the roof, so the source needs tracing."
+      },
+      {
+        "q": "When should I call a roofer instead of checking myself?",
+        "a": "Call a professional when the roof is steep, high, fragile or wet, or when you want the problem found and fixed once and properly. Sydney Tile Roof Painting inspects the roof, photographs what it finds and provides a written quote free, and leak detection starts from $98."
+      },
+      {
+        "q": "Do overflowing gutters mean my roof is leaking?",
+        "a": "Not always, but overflowing gutters are one of the outside signs to watch. When gutters or valleys are blocked, water can back up under the tiles and into the roof space instead of draining away. If you also see ceiling stains or damp insulation, a leak is likely and the roof should be checked."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "familyhandyman.com",
+        "note": "Covers 15 signs under separate H2s, including vent boots, shiners and stains around bathroom fans, in 1,707 words with ItemList and Person schema."
+      },
+      {
+        "domain": "racv.com.au",
+        "note": "Pairs the signs with what to do next (contain the water, call a professional, contact your insurer) and a preventative maintenance schedule across 2,444 words."
+      },
+      {
+        "domain": "munrobuildinggroup.com.au",
+        "note": "Frames the signs around storms and emergencies, such as water through the ceiling during storms, tiles blown off and fallen branches, which our page does not cover."
+      },
+      {
+        "domain": "roofshield.com.au",
+        "note": "Explains what to look for and why it matters under every sign, and adds a seasonal inspection checklist and professional detection methods with Article and BreadcrumbList schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1856,
+  "reportAt": "2026-12-28T08:02:34.035Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
