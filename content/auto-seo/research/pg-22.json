@@ -1,0 +1,1582 @@
+{
+  "pageId": "pg-22",
+  "path": "/commercial-roof-repairs",
+  "keyword": "commercial roof repairs sydney",
+  "createdAt": "2026-12-28T04:27:46.491Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594751",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://commercialroofers.net.au/",
+      "domain": "commercialroofers.net.au",
+      "title": "Best Commercial Roofers Sydney | Industrial Roofing Services",
+      "position": 1
+    },
+    {
+      "url": "https://ivyroofing.com.au/services/commercial-roofing/",
+      "domain": "ivyroofing.com.au",
+      "title": "Commercial Roofing Services",
+      "position": 2
+    },
+    {
+      "url": "https://blackcatcommercialroofing.com.au/",
+      "domain": "blackcatcommercialroofing.com.au",
+      "title": "Commercial Roofing Contractors and Industrial Asbestos ...",
+      "position": 3
+    },
+    {
+      "url": "https://austekmetal.com.au/commercial-roofing/",
+      "domain": "austekmetal.com.au",
+      "title": "Commercial Roofing Contractors Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://nlroofing.com.au/commercial-roofing-sydney/",
+      "domain": "nlroofing.com.au",
+      "title": "Commercial Roofing Sydney",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing contractors",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs near me",
+      "volume": 480,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tomkat roofing",
+      "volume": 480,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commerce roofing",
+      "volume": 320,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roofing",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tomkat roofing pty ltd",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "evolve roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roof repair",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roof repairs",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roofer",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roofers",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roofing repairs",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "industrial roofing",
+      "volume": 110,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair commercial",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs commercial",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "combined roofing",
+      "volume": 90,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "combined roofing australia",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "combined roofing solutions",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roof plumber",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roof plumbers",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roof plumbing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing professionals llc",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "black roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "black roofing inc",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nyc roofing",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mcbride roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mr roofer",
+      "volume": 50,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sentinel commercial roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "commercial roof repairs sydney",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0525,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594751",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:31:46.658Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://commercialroofers.net.au/",
+        "domain": "commercialroofers.net.au",
+        "title": "Best Commercial Roofers Sydney | Industrial Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://ivyroofing.com.au/services/commercial-roofing/",
+        "domain": "ivyroofing.com.au",
+        "title": "Commercial Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://blackcatcommercialroofing.com.au/",
+        "domain": "blackcatcommercialroofing.com.au",
+        "title": "Commercial Roofing Contractors and Industrial Asbestos ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://austekmetal.com.au/commercial-roofing/",
+        "domain": "austekmetal.com.au",
+        "title": "Commercial Roofing Contractors Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://nlroofing.com.au/commercial-roofing-sydney/",
+        "domain": "nlroofing.com.au",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://lidoran.com.au/roofing/sydney-commercial-roofing/",
+        "domain": "lidoran.com.au",
+        "title": "Sydney Commercial & Industrial Roofing Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.facebook.com/fb-answers/commercial-roofing-services-sydney/",
+        "domain": "facebook.com",
+        "title": "Commercial Roofing Services Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.bloommaintenance.com.au/commercial-roof-restoration-sydney/",
+        "domain": "bloommaintenance.com.au",
+        "title": "Commercial Roof Restoration Sydney 2026: Proven Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.innerwestroofrepairs.com.au/services/commercial-strata/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Commercial & Strata Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.roofandconcreteremedial.com.au/commercial-roofing-waterproofing-and-concrete-remediation-sydney/",
+        "domain": "roofandconcreteremedial.com.au",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.roofingsolutions.com.au/commercial-roofing/",
+        "domain": "roofingsolutions.com.au",
+        "title": "Commercial Metal Roofing & Cladding — Sydney & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://adko.com.au/sectors/commercial/",
+        "domain": "adko.com.au",
+        "title": "Commercial & Industrial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://mzrooflogic.com.au/commercial-roofing/",
+        "domain": "mzrooflogic.com.au",
+        "title": "Metal Commercial Roofing |MZ Roof Logic Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.allroofingservices.com.au/commercial-roofing/",
+        "domain": "allroofingservices.com.au",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.gladison.com.au/our-services/commercial-roofing-sydney-nsw",
+        "domain": "gladison.com.au",
+        "title": "Commercial Roofing Sydney NSW | Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.crownroofers.com.au/suburbs/wetherill-park/emergency-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Wetherill Park — Same Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.sydneyroofers.net.au/service/commercial-roof-replacement",
+        "domain": "sydneyroofers.net.au",
+        "title": "Commercial Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://roofandbuildingservice.com.au/services/commercial-industrial-roof-repair-and-maintenance/sydney-commercial-industrial-roof-repairs-maintenance/",
+        "domain": "roofandbuildingservice.com.au",
+        "title": "Commercial and industrial roof repairs & maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://nuroofing.com.au/commercial-roofing-sydney/",
+        "domain": "nuroofing.com.au",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://showtimecontracting.com.au/commercial-roof-repairs-sydney.html",
+        "domain": "showtimecontracting.com.au",
+        "title": "Commercial Roof Repairs Sydney | Showtime Contracting",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://commercialroofrestorationnsw.com.au/",
+        "domain": "commercialroofrestorationnsw.com.au",
+        "title": "Commercial Roof Restoration Sydney | Roofing Sydney North",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.kimickroofingsolutions.com.au/locations/sydney/commercial-roofing-sydney",
+        "domain": "kimickroofingsolutions.com.au",
+        "title": "Commercial Roofing Sydney | Kimick Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.arcplumbing.com.au/services/commercial-roof-repairs/",
+        "domain": "arcplumbing.com.au",
+        "title": "Commercial Roof Repairs | ARC Plumbing",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.afitouts.com/roofing",
+        "domain": "afitouts.com",
+        "title": "Roofing in Wetherill Park",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://dbzcontracting.com.au/services/commercial-roofing",
+        "domain": "dbzcontracting.com.au",
+        "title": "Commercial Roofing Sydney | Industrial & Warehouse",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://senfixroofing.com/commercial-roofing-sydney/",
+        "domain": "senfixroofing.com",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.arrowroofing.com.au/services/commercial-roofing-services/",
+        "domain": "arrowroofing.com.au",
+        "title": "Commercial Roofing Services, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://duravex.com.au/service/commercial-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Expert Commercial Roofing Services for Your Property",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://topknotchroofing.com.au/commercial-roofing/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Commercial Roofers Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.tandemtrades.com.au/commercial-metal-roofing-carpentry-services-sydney.html",
+        "domain": "tandemtrades.com.au",
+        "title": "Commercial Metal Roofing & Carpentry Trade Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://topnotchrestorations.com/commercial-roof-restoration-sydney/",
+        "domain": "topnotchrestorations.com",
+        "title": "Commercial Roof Restoration Sydney | Topnotch Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://clearviewroofingsydney.com.au/commercial-roofing/",
+        "domain": "clearviewroofingsydney.com.au",
+        "title": "Commercial Roofing Services -",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://fivestarroofing.com.au/sydney/service/commercial-roof-replacement/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Commercial Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://haloroofingservices.com.au/commercial/",
+        "domain": "haloroofingservices.com.au",
+        "title": "Commercial",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://tomkatroofing.com.au/commercial-roof-repairs-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roofing Company Sydney: Expert Commercial Roof Repairs.",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://spsroofing.com.au/services/commercial-roofing-services/",
+        "domain": "spsroofing.com.au",
+        "title": "Commercial Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://robertpridmoreroofing.com.au/index.php/commercial-roofing/commercial-roof-repairs/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Commercial Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://fisherroofingservices.com.au/services/commercial-roofing",
+        "domain": "fisherroofingservices.com.au",
+        "title": "Commercial Roofing | Fisher Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://watertight.com.au/services/plumbing-facilities-maintenance-services/commercial-roofing/",
+        "domain": "watertight.com.au",
+        "title": "Commercial Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.sydneyeasternsuburbsroofing.com.au/roofing/commercial-roofing-services-sydney/",
+        "domain": "sydneyeasternsuburbsroofing.com.au",
+        "title": "Commercial Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/commercial-and-warehouse-roof-repairs/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Commercial & Warehouse Roof Repairs Sydney | Blox",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://lidoran.com.au/roofing/commercial-roof-replacement/",
+        "domain": "lidoran.com.au",
+        "title": "Sydney Commercial and Industrial Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://promptroofingsydney.com.au/commercial-roof-replacement/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Commercial Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://affordablewesternsydneyroofing.com.au/commercial-roof-repair-service/",
+        "domain": "affordablewesternsydneyroofing.com.au",
+        "title": "Commercial Roof Repair Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://mcbrideroofing.com.au/roof-replacement-for-sydney-commercial-industrial-businesses/",
+        "domain": "mcbrideroofing.com.au",
+        "title": "Roof Replacement for Sydney Commercial & Industrial ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://blackcatcommercialroofing.com.au/location/western-suburbs-roofer/",
+        "domain": "blackcatcommercialroofing.com.au",
+        "title": "Western Suburbs Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.roofingandgutteringexperts.com.au/industries/commercial",
+        "domain": "roofingandgutteringexperts.com.au",
+        "title": "Commercial Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://adko.com.au/roofing-services/commercial-roofing-sydney/",
+        "domain": "adko.com.au",
+        "title": "Commercial Roofing Sydney | Industrial Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.elementmetalroofing.com.au/sydney/commercial-industrial-roof-replacement",
+        "domain": "elementmetalroofing.com.au",
+        "title": "Sydney Commercial & Industrial Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.youtube.com/watch?v=rJ8xuccQkiw",
+        "domain": "youtube.com",
+        "title": "How to Repair a Leaking Commercial Flat Roof: Full Walkthrough",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://meteoraconstructions.com.au/pages/blog/commercial-roof-repairs-sydney.html",
+        "domain": "meteoraconstructions.com.au",
+        "title": "Commercial Roof Repairs in Sydney: Leaks, Patches and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://showtimecontracting.com.au/commercial-roofing-sydney.html",
+        "domain": "showtimecontracting.com.au",
+        "title": "Commercial Roofing Sydney & NSW - Showtime Contracting",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://commercialroofrestorationnsw.com.au/services/commercial-roof-repairs-sydney",
+        "domain": "commercialroofrestorationnsw.com.au",
+        "title": "Commercial Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://nuroofing.com.au/commercial-services/",
+        "domain": "nuroofing.com.au",
+        "title": "Commercial Services | NU Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://commercialroofers.net.au/services/roof-restoration-sydney/",
+        "domain": "commercialroofers.net.au",
+        "title": "Roof Restoration Sydney - Commercial Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://roofrepairsnorthshore.com.au/services/commercial-roofing-contractors/",
+        "domain": "roofrepairsnorthshore.com.au",
+        "title": "Commercial Roofing Contractors North Shore #1 Expert Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.allroofingservices.com.au/commercial-industrial-roofing/",
+        "domain": "allroofingservices.com.au",
+        "title": "Sydney Commercial & Industrial Roofing Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://sydneycommercialandstrataroofing.com.au/",
+        "domain": "sydneycommercialandstrataroofing.com.au",
+        "title": "Commercial & Strata Roofing Sydney | Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://duravex.com.au/expert-solutions-for-sydney-commercial-roof-repairs/",
+        "domain": "duravex.com.au",
+        "title": "Expert Solutions for Sydney Commercial Roof Repairs Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://blroofingsolutions.com.au/services/commercial-roof-repairs-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Commercial Roof Repairs Sydney | Leaks, Flat Roofs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://vertecroofing.com.au/commercial-roofing/",
+        "domain": "vertecroofing.com.au",
+        "title": "Commercial Roofing Sydney | Vertec Roofing Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://groupofroofers.com.au/commercial-roofing/",
+        "domain": "groupofroofers.com.au",
+        "title": "Commercial Roofing | Roofing Solutions for Businesses",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.sydneyroofers.net.au/commercial-roofing-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.bsgcommercial.com.au/commercial-building/commercial-roofing-protect-your-business-from-the-top-down/",
+        "domain": "bsgcommercial.com.au",
+        "title": "Commercial Roofing & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://auscityroofing.com.au/roof-repairs/",
+        "domain": "auscityroofing.com.au",
+        "title": "Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://roofxpro.com.au/commercial/",
+        "domain": "roofxpro.com.au",
+        "title": "Expert Roofing Services for Sydney Commercial Businesses",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneyroofingandgutters.com.au/commercial-roofing-service/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Commercial Roofing Service Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://commercialroofrestorationnsw.com.au/contact",
+        "domain": "commercialroofrestorationnsw.com.au",
+        "title": "Contact Commercial Roofing Sydney North",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://blacktownroofers.com.au/commercial-roofing/",
+        "domain": "blacktownroofers.com.au",
+        "title": "1 Commercial Roof Experts - Roofers Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://tomkatroofing.com.au/commercial-roofing-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Commercial Roofing Sydney - Professional ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.roofingdynamix.com.au/commercial-roof-repairs-sydney/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Expert Commercial Roof Repairs Sydney: Stop Loss",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://showtimecontracting.com.au/commercial-roof-replacement-sydney.html",
+        "domain": "showtimecontracting.com.au",
+        "title": "Commercial Roof Replacement Sydney | Showtime Contracting",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://commercialroofers.net.au/services/commercial-warehouse-roofing-sydney/",
+        "domain": "commercialroofers.net.au",
+        "title": "Commercial Warehouse Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.allroofingservices.com.au/commercial-industrial-roofing/roof-restoration/",
+        "domain": "allroofingservices.com.au",
+        "title": "Commercial Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://blackcatcommercialroofing.com.au/leaking-roof-repair/",
+        "domain": "blackcatcommercialroofing.com.au",
+        "title": "Industrial Leaking Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://commercialandstrataroofinggroup.com.au/commercial-roofing-services/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Commercial Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://duravex.com.au/service/sydneys-commercial-and-industrial-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Sydney's Commercial and Industrial Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.ratemyroofer.com.au/commercial-roof-restoration/",
+        "domain": "ratemyroofer.com.au",
+        "title": "7 Bountiful Commercial Roof Restoration Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://arsroofingservices.com.au/services/commercial-repair-restoration",
+        "domain": "arsroofingservices.com.au",
+        "title": "Commercial Roof Repairs and Restoration in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://adkoroofing.com.au/roofing-services/commercial-roofing-sydney/",
+        "domain": "adkoroofing.com.au",
+        "title": "Expert Commercial Roofing Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://rooftek.com.au/commercial-roofing-sydney/",
+        "domain": "rooftek.com.au",
+        "title": "Commercial Roofing Sydney | Restoration and Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://masterlineroofing.com.au/services/commercial-roofing/",
+        "domain": "masterlineroofing.com.au",
+        "title": "Commercial Metal Roofing Sydney | Strata & Industrial",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://blroofingsolutions.com.au/services/commercial-roofing-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Commercial Roofing Sydney | Strata & Industrial Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://sydneytileroofpainting.com.au/commercial-roof-repairs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Commercial Roof Repairs Sydney | Warehouses and ...",
+        "kind": "own"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneylocalroofers.com.au/commercial-roofing/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Commercial Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://sprroofing.com.au/services/commercial-roofing/",
+        "domain": "sprroofing.com.au",
+        "title": "Commercial Roofing Sydney | Strata, Retail & Industrial | SPR",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://commercialroofers.net.au/services/roof-replacement-sydney/",
+        "domain": "commercialroofers.net.au",
+        "title": "Roof Replacement Sydney - Commercial Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://commercialroofrestorationnsw.com.au/services/commercial-roof-replacement-sydney",
+        "domain": "commercialroofrestorationnsw.com.au",
+        "title": "Commercial Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.allroofingservices.com.au/commercial-industrial-roofing/roof-replacement/",
+        "domain": "allroofingservices.com.au",
+        "title": "Commercial Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://innerwestlocalroofing.com.au/commercial-roofing/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Commercial Roofing Inner West Sydney | Roof Repairs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://sydneycommercialmetalroofing.com.au/commercial-roof-repairs",
+        "domain": "sydneycommercialmetalroofing.com.au",
+        "title": "Commercial Roof Repairs Sydney | Leaks, Flashings, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://blackcatcommercialroofing.com.au/commercial-roofing-services/",
+        "domain": "blackcatcommercialroofing.com.au",
+        "title": "Commercial Roof Repair & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 102,
+        "url": "https://roofxpro.com.au/services/commercial-roof-repairs-sydney/",
+        "domain": "roofxpro.com.au",
+        "title": "Commercial Roof Repairs Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 93
+  },
+  "chosen": [
+    "https://commercialroofers.net.au/",
+    "https://ivyroofing.com.au/services/commercial-roofing/",
+    "https://blackcatcommercialroofing.com.au/",
+    "https://austekmetal.com.au/commercial-roofing/",
+    "https://nlroofing.com.au/commercial-roofing-sydney/"
+  ],
+  "chosenAt": "2026-12-28T04:31:47.971Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/commercial-roof-repairs",
+    "ok": true,
+    "title": "Commercial Roof Repairs Sydney | Warehouses and Factories",
+    "meta": "Repairs to warehouse, factory and strata roofs across Sydney, from box gutters to metal deck leaks, scheduled around your operations. Request a site visit.",
+    "h1": "Commercial Roof Repairs in Sydney",
+    "headings": [
+      "H1: Commercial Roof Repairs in Sydney",
+      "H2: Commercial Roofs We Repair",
+      "H3: Metal Deck and Box Gutters",
+      "H3: Skylights and Roof Sheeting",
+      "H3: Strata and Multi Unit Roofs",
+      "H2: Planned Repairs vs Reactive Repairs",
+      "H2: Safety, Access and Compliance",
+      "H2: Repairs Without Shutting Down Your Business",
+      "H2: Commercial Roof Repair FAQs",
+      "H3: What commercial roofs do you repair?",
+      "H3: How much does commercial roof repairs cost in Sydney?",
+      "H3: How long does commercial roof repairs take, and how soon can you start?",
+      "H3: What warranty comes with commercial roof repairs?",
+      "H3: What happens on the day of a commercial roof repairs job?",
+      "H3: Do you work with strata managers and building managers?",
+      "H3: Can you work while the building is occupied?"
+    ],
+    "words": 720,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://commercialroofers.net.au/",
+      "ok": true,
+      "title": "Best Commercial Roofers Sydney | Industrial Roofing Services",
+      "meta": "Professional commercial roofers Sydney offering expert industrial roofing services, repairs, and maintenance. Durable, reliable &amp; tailored solutions for every business.",
+      "h1": "We are Commercial Roofing Experts in Sydney",
+      "headings": [
+        "H1: We are Commercial Roofing Experts in Sydney",
+        "H2: Roof Improvement",
+        "H3: Explore Our Services",
+        "H3: Asbestos Roof Replacement Sydney",
+        "H3: Asbestos Roof Removal Sydney",
+        "H3: Industrial Roof Replacement",
+        "H3: Box Gutters",
+        "H3: Guttering",
+        "H3: Roof Inspection",
+        "H3: Roof Tiling",
+        "H2: Top Rated Roofing Construction Company",
+        "H4: Roof Inspections",
+        "H4: Installation and Maintenance",
+        "H4: Roof Replacement",
+        "H2: Roofing done the right way",
+        "H3: Get Roofing Inspection",
+        "H3: Fully Licensed Commercial Roofing Experts",
+        "H3: Commercial Roofers Pty Ltd",
+        "H3: 750+",
+        "H3: 100%",
+        "H3: 25+",
+        "H3: 30+",
+        "H2: Client Testimonials",
+        "H3: Reliable and top-quality workmanship",
+        "H3: Great service from start to finish",
+        "H3: Highly recommend this company!",
+        "H2: Latest Blogs",
+        "H3: 7 Warning Signs You Need a Roof Replacement",
+        "H3: A Homeowner’s Guide to Planning a Colorbond Roof Replacement",
+        "H3: Standing Seam Roof Installation for Commercial Sites"
+      ],
+      "words": 630,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "LocalBusiness"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/services/commercial-roofing/",
+      "ok": true,
+      "title": "Commercial Roofing Services - Ivy Roofing Specialists",
+      "meta": "Are you looking for a reliable commercial roofing company? Ivy Roofing Specialists provide a wide range of commercial roofing services, sure to cater to your every need.",
+      "h1": "Our Services",
+      "headings": [
+        "H1: Our Services",
+        "H3: Commercial Emergency Roofing Repairs",
+        "H3: Commercial Roof Leak Investigations",
+        "H3: Strata &#38; Commercial Roof Maintenance",
+        "H3: Commercial Metal Re-Roofing",
+        "H3: Commercial Skylight Repair &#38; Replacement",
+        "H3: Commercial Insurance Roof Repairs",
+        "H3: Aged Care Roof Maintenance &#38; Repairs",
+        "H3: Roof Anchor Certification &#38; Installation",
+        "H2: Commercial",
+        "H2: Strata and Commercial Roof Repairs",
+        "H2: Metal Roof Repairs: Roof Maintenance Sydney",
+        "H2: Commercial Roof Replacement Roofing for Aged Care",
+        "H2: Roofing Specialists Sydney: New Skylight Installation",
+        "H2: Insurance: Roofing Emergency Repairs",
+        "H2: Commercial Roofer: Anchor Installation and Certification",
+        "H2: We Also Do Factory Skylight Replacement",
+        "H2: Roof Leak Investigation: Leaking Roof Repairs Near Me",
+        "H2: Why Choose Ivy Roofing Specialists? Roofing Company Sydney",
+        "H2: Contact Ivy Roofing Specialists Sydney: Commercial Roofers Near Me",
+        "H2: Frequently Asked Questions",
+        "H2: Our trusted Suppliers"
+      ],
+      "words": 2077,
+      "faqs": 5,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "CollectionPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://blackcatcommercialroofing.com.au/",
+      "ok": true,
+      "title": "Commercial Roofing Contractors and Industrial Asbestos Repair | Sydney",
+      "meta": "We hold an expertise in providing commercial, residential and industrial roofing repair service in Sydney. Our company is satisfying the roofing needs of the entire city for a long time. We also offer Industrial Asbestos Repairs.",
+      "h1": "Commercial Roofing Services & Industrial Roofing Specialists",
+      "headings": [
+        "H1: Commercial Roofing Services & Industrial Roofing Specialists",
+        "H3: Call us now &#8211; 1300 476 634",
+        "H2: Our Roofing Services",
+        "H2: Commercial Roofing Services",
+        "H2: Industrial Roofing Services",
+        "H2: Roof Replacements",
+        "H2: Commercial Asbestos Repair",
+        "H2: Commercial Roof Repairs",
+        "H2: Fibreglass Roof Replacement",
+        "H2: No roof is too large or small — we’re willing and able to tackle any sized roof."
+      ],
+      "words": 300,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://austekmetal.com.au/commercial-roofing/",
+      "ok": true,
+      "title": "Commercial Roofing Contractors Sydney | Austek",
+      "meta": "Commercial roofing and wall cladding for Sydney developments, schools and public buildings, delivered around occupied sites. See real project scopes.",
+      "h1": "Commercial Roofing Contractors in Sydney",
+      "headings": [
+        "H1: Commercial Roofing Contractors in Sydney",
+        "H2: Commercial roofing and wall cladding for Sydney developments, schools and public buildings, delivered around occupie",
+        "H2: What we take on",
+        "H2: Three commercial and public projects",
+        "H2: Why roof and wall cladding belong in one package",
+        "H2: Working in occupied buildings",
+        "H2: Re-roofing an existing commercial building",
+        "H2: For builders and architects: what we need to price it",
+        "H2: Frequently asked questions",
+        "H3: Do you provide free quotes for commercial roofing?",
+        "H3: Do you do roof and wall cladding together?",
+        "H3: Can you work around our operating hours?",
+        "H3: Do you offer ongoing maintenance for commercial roofs?",
+        "H3: Do you work on schools and government buildings?",
+        "H3: What documentation do you provide before starting?",
+        "H2: Send us the drawings",
+        "H2: More Services",
+        "H3: Industrial Roofing",
+        "H3: Commercial Roofing",
+        "H3: Residential Roofing",
+        "H3: Height Safety Systems",
+        "H3: Solar Roofing",
+        "H3: Repairs & Maintenance",
+        "H3: Industrial Roofing",
+        "H3: Commercial Roofing",
+        "H3: Residential Roofing",
+        "H3: Height Safety Systems",
+        "H3: Solar Roofing",
+        "H3: Repairs & Maintenance"
+      ],
+      "words": 1170,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://nlroofing.com.au/commercial-roofing-sydney/",
+      "ok": false,
+      "error": "The site answered 403"
+    }
+  ],
+  "report": {
+    "summary": "The page is a focused commercial repair page with 7 FAQs, a priority table and a clear operations section, which is more structured than three of the four ranking competitors. It falls behind on depth (720 words against 2,077 and 1,170 for Ivy Roofing and Austek), carries no schema while three competitors do, and gives no project proof, sector coverage or visible licence and experience details.",
+    "scoreNow": 62,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "Covers metal deck, box gutters, skylights, sheeting and strata (5 roof types), but misses industrial sites, sectors served, insurance work, project examples and commercial leak investigation that 2 to 3 of the 4 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "Uses 'commercial roof repairs' and the Sydney variant in the title, H1 and FAQs, but 'commercial roofing' (320), 'commercial roofers' (110), 'industrial roofing' (110) and 'commercial roofing repairs' (110) are absent from the body."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "7 visible FAQs against 5 on Ivy Roofing, 6 on Austek and 0 on the other two, but no answer covers the documentation provided before work starts, which Austek answers."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "720 words against a competitor average of about 1,044 (300 to 2,077), with each H3 roof type covered in only one or two sentences."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "5 H2s, 1 priority table and a 4 step process match or beat every competitor (only Austek has a table), but there is no repair or replace decision table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while 3 of 4 competitors carry LocalBusiness, RoofingContractor or Organization plus BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews, but no licence number, no years in business and no project examples, while commercialroofers.net.au shows 25+ years and 750+ projects and Austek shows 3 named projects."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Metal deck and box gutter repairs",
+        "evidence": "H3: Metal Deck and Box Gutters"
+      },
+      {
+        "topic": "Skylight and roof sheeting replacement",
+        "evidence": "H3: Skylights and Roof Sheeting"
+      },
+      {
+        "topic": "Strata and multi unit roofs",
+        "evidence": "H3: Strata and Multi Unit Roofs"
+      },
+      {
+        "topic": "Urgent, planned and preventive repair priorities table",
+        "evidence": "H2: Planned Repairs vs Reactive Repairs (table with Priority, Examples, When we act)"
+      },
+      {
+        "topic": "Safe access and fall protection",
+        "evidence": "H2: Safety, Access and Compliance (safe work method statement, fall protection, fragile areas, exclusion zones)"
+      },
+      {
+        "topic": "Working around operations",
+        "evidence": "H2: Repairs Without Shutting Down Your Business"
+      },
+      {
+        "topic": "Four step process with photo report",
+        "evidence": "Site visit, Report and quote, Scheduled work, Sign off"
+      },
+      {
+        "topic": "Working with strata and building managers",
+        "evidence": "FAQ: Do you work with strata managers and building managers?"
+      },
+      {
+        "topic": "Google review rating",
+        "evidence": "5.0 See our 17 Google reviews"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Industrial roof repairs for factories and warehouses",
+        "why": "'industrial roofing' has 110 searches; 3 of 4 competitors name industrial roofing in headings",
+        "keywords": [
+          "industrial roofing"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Commercial roofer and commercial roofing wording in the body",
+        "why": "'commercial roofing' 320 and 'commercial roofers' 110 searches; all 4 competitors use roofing or roofer wording in title or H1",
+        "keywords": [
+          "commercial roofing",
+          "commercial roofers",
+          "commercial roofer"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Real commercial project examples",
+        "why": "Austek shows 3 named projects and commercialroofers.net.au shows project counts; this page shows none",
+        "keywords": [
+          "commercial roof repairs"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and experience shown on the page",
+        "why": "commercialroofers.net.au leads with licensing and 25+ years; the client has 25 years in business but the page does not say so",
+        "keywords": [
+          "commercial roofer"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Building types and sectors served (offices, retail, aged care, schools)",
+        "why": "Ivy covers aged care and Austek covers schools and public buildings; the page lists building types only in the intro",
+        "keywords": [
+          "commercial roofing repairs",
+          "roof repairs commercial"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Repair or replace decision for an ageing commercial roof",
+        "why": "3 of 4 competitors cover re-roofing or replacement; the page gives no decision guide (replacement belongs to /our-services/roof-replacement)",
+        "keywords": [
+          "commercial roof repair"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Documentation provided before work starts",
+        "why": "Austek answers this as an FAQ; commercial buyers need SWMS and insurance paperwork",
+        "keywords": [
+          "commercial roofing repairs"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Commercial leak investigation",
+        "why": "Ivy has a dedicated section; the topic is owned by /our-services/roof-leak-detection, so it should be mentioned briefly with a link",
+        "keywords": [
+          "roof repair commercial"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Commercial asbestos roof work",
+        "why": "2 competitors cover it; the topic is owned by /our-services/asbestos-roof-removal, so it should be mentioned briefly with a link",
+        "keywords": [
+          "roof repairs commercial"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Insurance roof repairs for commercial buildings",
+        "why": "Ivy covers commercial insurance repairs; include only if the client confirms the service",
+        "keywords": [
+          "commercial roof repairs"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "commercial roof repairs",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, intro paragraph, FAQ"
+      },
+      {
+        "keyword": "commercial roof repair",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Planned Repairs vs Reactive Repairs section, FAQ"
+      },
+      {
+        "keyword": "commercial roofing repairs",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Commercial Roofs We Repair intro"
+      },
+      {
+        "keyword": "roof repairs commercial",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new sectors section as a natural close variant"
+      },
+      {
+        "keyword": "roof repair commercial",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Safety, Access and Compliance section as a close variant"
+      },
+      {
+        "keyword": "commercial roofing",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "intro paragraph and new sectors section"
+      },
+      {
+        "keyword": "commercial roofers",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new Why businesses choose us section"
+      },
+      {
+        "keyword": "commercial roofer",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ on documentation and licensing"
+      },
+      {
+        "keyword": "industrial roofing",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 Industrial Roofs and Factories"
+      }
+    ],
+    "recommended": {
+      "title": "Commercial Roof Repairs Sydney | Sydney Tile Roof Painting",
+      "meta": "Commercial roof repairs across Sydney for warehouses, factories, offices and strata. Box gutters, metal deck and skylights fixed around your operating hours.",
+      "h1": "Commercial Roof Repairs in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Commercial Roof Repairs in Sydney (intro)",
+        "what": "Open with a one sentence answer first definition of the service using 'commercial roof repairs Sydney' and 'commercial roofing repairs', and add the 25 years in business and the client's licence number once supplied (client input, never invented)."
+      },
+      {
+        "action": "add",
+        "section": "Industrial Roofs and Factories",
+        "what": "New H3 under Commercial Roofs We Repair covering long span metal deck, fixings and laps on factory and warehouse roofs, using 'industrial roofing' naturally. For Colorbond specific leak and rust repairs, mention briefly and link to /colorbond-roof-repair."
+      },
+      {
+        "action": "improve",
+        "section": "Skylights and Roof Sheeting",
+        "what": "Expand to 3 or 4 sentences on what fails (brittle polycarbonate and fibreglass, cracked sheets, lap sealing) and how fragile areas are protected during replacement."
+      },
+      {
+        "action": "add",
+        "section": "Buildings and Sectors We Work On",
+        "what": "New H2 listing the building types already named on the page (warehouses, factories, shops, offices, strata) with what matters for each, using 'commercial roofing' and 'roof repairs commercial'. Add aged care or schools only if the client confirms that work."
+      },
+      {
+        "action": "add",
+        "section": "Repair or Replace Your Commercial Roof?",
+        "what": "Add a real table comparing targeted repair against re-roofing by roof condition and disruption, with no invented prices. Mention replacement briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Safety, Access and Compliance",
+        "what": "Add what documentation is supplied before work starts (safe work method statement, insurance details once confirmed). For commercial asbestos roofs, mention briefly and link to /our-services/asbestos-roof-removal."
+      },
+      {
+        "action": "improve",
+        "section": "Planned Repairs vs Reactive Repairs",
+        "what": "Under the Urgent row, mention that hidden leaks are traced first and link to /our-services/roof-leak-detection, and that storm damage is handled by /emergency-roof-repairs, each linked once in the prose."
+      },
+      {
+        "action": "add",
+        "section": "Recent Commercial Roof Repairs",
+        "what": "Add 2 or 3 real commercial jobs with suburb, building type, fault and fix, plus photos, supplied by the client. Do not publish until real examples are provided."
+      },
+      {
+        "action": "add",
+        "section": "Commercial Roof Repair FAQs",
+        "what": "Add an FAQ on what paperwork commercial roofers provide before starting, and keep the cost FAQ linking to /what-factors-impact-the-cost-of-commercial-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor (areaServed Sydney, no street address unless confirmed), Service for commercial roof repairs, BreadcrumbList and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What commercial roofs do you repair in Sydney?",
+        "a": "We repair metal deck roofs on warehouses and factories, box gutters, skylights and roof sheeting, plus the tiled and metal roofs on shops, offices and strata buildings across Sydney. Most commercial leaks start at box gutters, laps and fixings on long metal deck runs, so we clear, reseal and replace sections as needed."
+      },
+      {
+        "q": "How much do commercial roof repairs cost in Sydney?",
+        "a": "The cost depends on the roof size, the fault, access and whether the work needs to be staged around your operations. We inspect the roof, prepare a photo report that ranks each fault by priority, and give you a written quote before any work starts, so you can budget for urgent and planned repairs."
+      },
+      {
+        "q": "How soon can you start, and how long do repairs take?",
+        "a": "Small commercial roof repairs often take a day, while larger work is staged so only part of the building is affected at once. We give you a schedule with the quote and book the earliest time that suits your operations. Active leaks over stock, power or people get the first available booking and are made safe first."
+      },
+      {
+        "q": "Can you repair the roof while the building is occupied?",
+        "a": "Yes. We agree work areas, times and access with your site contact before starting, and plan noise and work areas around your staff, tenants and customers. Larger repairs are staged so the business keeps running, and we keep noise and debris away from people below while the work is underway."
+      },
+      {
+        "q": "How do you keep commercial roof work safe?",
+        "a": "Commercial roofs carry more risk than houses, with fragile skylights, long falls and busy sites below. We prepare a safe work method statement for the job, use fall protection suited to the roof, identify and protect fragile areas, and set exclusion zones below the work area. We also follow the site rules you give us."
+      },
+      {
+        "q": "Do you work with strata managers and building managers?",
+        "a": "Yes. We can quote to the owners corporation or the building manager and provide a photo report the committee can act on. For tiled and metal roofs on unit blocks, the report ranks faults by priority, and on completion we supply photos of the finished work for your records."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "Covers 8 commercial services including insurance repairs, aged care, skylight replacement and leak investigation across 2,077 words, far more depth than our 720."
+      },
+      {
+        "domain": "austekmetal.com.au",
+        "note": "Shows 3 named commercial projects, a sections for builders on what is needed to price a job, and an FAQ on documentation supplied before starting."
+      },
+      {
+        "domain": "commercialroofers.net.au",
+        "note": "Puts trust up front with licensing, 25+ years, 750+ projects, testimonials and LocalBusiness schema."
+      },
+      {
+        "domain": "blackcatcommercialroofing.com.au",
+        "note": "Thin at 300 words but uses RoofingContractor schema and separates commercial and industrial roofing in its headings."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "commercial roof repairs sydney",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "LocalBusiness or RoofingContractor, Service, BreadcrumbList and FAQPage schema",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "recommended title: Commercial Roof Repairs Sydney | Sydney Tile Roof Painting",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "recommended H1: Commercial Roof Repairs in Sydney",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.184,
+  "reportAt": "2026-12-28T04:32:56.449Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
