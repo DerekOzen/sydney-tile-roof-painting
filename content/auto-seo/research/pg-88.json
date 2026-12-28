@@ -1,0 +1,1754 @@
+{
+  "pageId": "pg-88",
+  "path": "/roof-flashing-repairs",
+  "keyword": "roof flashing repairs sydney",
+  "createdAt": "2026-12-28T06:38:00.958Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594964",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofernearme.com.au/",
+      "domain": "roofernearme.com.au",
+      "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+      "position": 1
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/services/flashing-valleys-sarking/",
+      "domain": "innerwestroofrepairs.com.au",
+      "title": "Roof Flashing, Valleys & Sarking Sydney",
+      "position": 2
+    },
+    {
+      "url": "https://nlroofing.com.au/roof-repairs-sydney/",
+      "domain": "nlroofing.com.au",
+      "title": "Roof Repairs Sydney",
+      "position": 3
+    },
+    {
+      "url": "https://alcoroofing.com.au/services/flashing-leak-repairs/",
+      "domain": "alcoroofing.com.au",
+      "title": "Roof Leak Repairs and Flashing Replacement in Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://stormroofingnsw.com/roof-repairs/",
+      "domain": "stormroofingnsw.com",
+      "title": "Roof Repairs Sydney | Leak Detection",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "near me roofing",
+      "volume": 6600,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me",
+      "volume": 6600,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers close to me",
+      "volume": 6600,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers near me",
+      "volume": 6600,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing near me",
+      "volume": 6600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair roof near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof",
+      "volume": 5400,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair near me",
+      "volume": 5400,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers repair near me",
+      "volume": 5400,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs",
+      "volume": 5400,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and repair",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair",
+      "volume": 4400,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumber near me",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumbers near me",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing business near me",
+      "volume": 2900,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing companies near me",
+      "volume": 2900,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company close to me",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractor near me",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors.near me",
+      "volume": 2900,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "company roofing near me",
+      "volume": 2400,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nearme roofing company",
+      "volume": 2400,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers company near me",
+      "volume": 2400,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers contractors near me",
+      "volume": 2400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing businesses near me",
+      "volume": 2400,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors near me",
+      "volume": 2400,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof-er",
+      "volume": 1900,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer",
+      "volume": 1900,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiling near me",
+      "volume": 1600,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer contractor",
+      "volume": 1600,
+      "difficulty": 40,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractor",
+      "volume": 1600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofer near me",
+      "volume": 1600,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofers near me",
+      "volume": 1600,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repair near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repair near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repairs near me",
+      "volume": 1300,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repairs near me",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks repairs near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors",
+      "volume": 1300,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak repair near me",
+      "volume": 1300,
+      "difficulty": 36,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ivy roof",
+      "volume": 880,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixers near me",
+      "volume": 880,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement near me",
+      "volume": 880,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company",
+      "volume": 880,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "eme roofing",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replace roof",
+      "volume": 720,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair sydney",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement near me",
+      "volume": 720,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tilers near me",
+      "volume": 590,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof flashing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof flashing repairs sydney",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0362,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594964",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:41:47.938Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.innerwestroofrepairs.com.au/services/flashing-valleys-sarking/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof Flashing, Valleys & Sarking Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://nlroofing.com.au/roof-repairs-sydney/",
+        "domain": "nlroofing.com.au",
+        "title": "Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://alcoroofing.com.au/services/flashing-leak-repairs/",
+        "domain": "alcoroofing.com.au",
+        "title": "Roof Leak Repairs and Flashing Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://stormroofingnsw.com/roof-repairs/",
+        "domain": "stormroofingnsw.com",
+        "title": "Roof Repairs Sydney | Leak Detection",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofrepairssydney.com.au/services/flashing-valleys-sarking/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Roof Flashing and Valley Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://roofrepairssutherlandshire.com.au/services/roof-repairs",
+        "domain": "roofrepairssutherlandshire.com.au",
+        "title": "Roof Repairs & Roof Leak Repair | Sutherland Shire Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://www.sydneyroofers.net.au/service/flashing-repairs",
+        "domain": "sydneyroofers.net.au",
+        "title": "Flashing Repairs | SYDNEY ROOFERS",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://redleafroofrepairs.com.au/roof-flashing-repairs-sydney/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Flashing Repairs Sydney | Red Leaf Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://dbzcontracting.com.au/services/roof-flashing-valley-repairs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Flashing Repairs Sydney | Valley & Chimney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://kangaroof.com.au/roof-flashing/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Flashing Sydney | Installation, Replacement & Leak ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=Ym9wgY838Eo",
+        "domain": "youtube.com",
+        "title": "colorbond tile flashing to old kliplok metal roof - part 1",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://theroofingprofessionalswestside.com.au/roof-repair-replacement-sydney/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Roof repair replacement - Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://prestigeroofingsolutions.com.au/roof-repairs/",
+        "domain": "prestigeroofingsolutions.com.au",
+        "title": "Roof Repairs Sydney | Fast Response",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.bayfrontroofing.net/roof-flashing-repairs-sydney",
+        "domain": "bayfrontroofing.net",
+        "title": "Transition Flashings & Flashing Repairs Sydney | Bayfront",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://tomkatroofing.com.au/flashing-repairs-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Expert Roof Flashing Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://gutterfix.com.au/service/flashing-replacement-and-repairs/",
+        "domain": "gutterfix.com.au",
+        "title": "Roof Flashing Repairs & Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://sydneyroofrepairservices.com.au/",
+        "domain": "sydneyroofrepairservices.com.au",
+        "title": "Sydney Roof Repairs | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.jsjroofing.com.au/roofing-services/roof-repairs/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Sydney | Tile and Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://youroofrepair.com.au/services/replacement-flashing/",
+        "domain": "youroofrepair.com.au",
+        "title": "Replacement Flashing",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://fishtailroofing.com.au/service/flashing-repair/",
+        "domain": "fishtailroofing.com.au",
+        "title": "Roof Flashing Repair in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://senfixroofing.com/services/",
+        "domain": "senfixroofing.com",
+        "title": "Roof Repairs, Replacement & COLORBOND",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.facebook.com/fb-answers/roof-flashing-repairs-sydney/",
+        "domain": "facebook.com",
+        "title": "Roof Flashing Repairs Sydney: Costs, Tips & Local ...",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://stormroofingnsw.com/",
+        "domain": "stormroofingnsw.com",
+        "title": "Storm Roofing NSW | Roof Replacement & Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.sydneyroofingcompany.com.au/lead-roofing",
+        "domain": "sydneyroofingcompany.com.au",
+        "title": "Lead Roofing Sydney | Lead Flashing | Lead Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://sydneyroofrepair.net.au/roof-repair/",
+        "domain": "sydneyroofrepair.net.au",
+        "title": "Leaks, Tiles & Flashing - Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://roofingcorp.net.au/services/roof-repairs-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Repairs Sydney | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://rapidserviceplumbing.com.au/services/roof-plumber-sydney/roof-flashing/",
+        "domain": "rapidserviceplumbing.com.au",
+        "title": "Roof Flashing Sydney - Repair & Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://fisherroofingservices.com.au/services",
+        "domain": "fisherroofingservices.com.au",
+        "title": "Roof Repairs, Replacement & Gutters Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://actionroofing.com.au/roof-repairs/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repairs Sydney | Leaking & Storm Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://robertpridmoreroofing.com.au/index.php/roof-components/roof-flashing-repairs/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Roof Flashing Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.highcalibreroofing.com.au/flashing-repair/",
+        "domain": "highcalibreroofing.com.au",
+        "title": "Flashing Repair - Sydney Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.sydneyroofers.net.au/roof-repairs-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Leaking Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.youtube.com/watch?v=w4I8dt-ZnaE",
+        "domain": "youtube.com",
+        "title": "Roof flashings for Australian roofs - which one fails?",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/skylight-and-penetration-flashing-repairs/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Skylight & Penetration Flashing Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.ableroofrestoration.com.au/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Cleaning, Roof Painting & Roof Restoration Sydney Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.roofcentre.com.au/roof-repair/",
+        "domain": "roofcentre.com.au",
+        "title": "Roof Repairs in Sydney | Tile & Metal Roofs - Roof Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://baybrothers.com.au/services/roof-repairs/",
+        "domain": "baybrothers.com.au",
+        "title": "Roof Repairs & Leaks Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://myslateroofing.com.au/lead-flashing-sydney/",
+        "domain": "myslateroofing.com.au",
+        "title": "Lead Flashing Sydney | Replacement & Heritage Leadwork",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.armorroofing.com.au/services/roof-repairs-sydney",
+        "domain": "armorroofing.com.au",
+        "title": "Roof Repairs Sydney | Emergency Roof Leak Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://roofplumbingsydney.com.au/roof-flashing-marrickville/",
+        "domain": "roofplumbingsydney.com.au",
+        "title": "1 ? Roof Flashing Service Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://everestroofrepairs.com.au/roof-flashing-repairs-sydney-winter/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "7 Common Roof Flashing Repairs Needed Before Winter ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://sydneyroofrepairservices.com.au/services/flashing-valley-repairs-sydney",
+        "domain": "sydneyroofrepairservices.com.au",
+        "title": "Flashing and Valley Repairs in Sydney | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.jsjroofing.com.au/service-areas/eastern-suburbs/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.youtube.com/watch?v=4hHlFakY46c",
+        "domain": "youtube.com",
+        "title": "metal flashing leaking on a kliplok roof in Surry Hills",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://dbzcontracting.com.au/services/roof-repairs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Repairs Sydney | Tile & Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://kangaroof.com.au/locations/western-suburbs/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Western Suburbs Sydney | Parramatta Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.mtgroofing.com.au/roof-repairs-sydney",
+        "domain": "mtgroofing.com.au",
+        "title": "Roof Repairs Sydney | Leaks Fixed Fast - MTG Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://networkplumbing.com.au/roofing/roof-repairs/",
+        "domain": "networkplumbing.com.au",
+        "title": "Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://lrrs.com.au/roof-flashing/",
+        "domain": "lrrs.com.au",
+        "title": "Sydney Roof Flashings",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://roofrepairssydney.com.au/about/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Sydney Roofing Company | About ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.sydneywideroofing.com.au/flashing-and-gutter/",
+        "domain": "sydneywideroofing.com.au",
+        "title": "Roof Installation Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://yourlocalroofers.com.au/services/metal-roofing-flashings",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Metal Roofing & Flashings Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://tileandmetalroofing.com.au/valley-flashing-repairs-sydney/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Valley & Flashing Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.amsroofcare.com.au/roof-flashing-sydney/",
+        "domain": "amsroofcare.com.au",
+        "title": "Roof Flashing Repairs, Installation & Replacement in Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://tomkatroofing.com.au/chimney-flashing-repair-in-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Chimney Flashing Repair Sydney: Signs & Fix Options",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/metal-roof-repairs/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Metal & Colorbond Roof Repairs Sydney | Blox",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://metalroofingsydney.com.au/flashing-repair-and-installation-sydney/",
+        "domain": "metalroofingsydney.com.au",
+        "title": "Flashing Repair And Installation Sydney [FREE QUOTES!]",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://sydneywideroofingco.com.au/roofing-city-of-sydney/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair, Restoration & Emergency Leak Detection ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://heartwoodhomes.com.au/gutter-and-flashing/",
+        "domain": "heartwoodhomes.com.au",
+        "title": "Gutter & Flashing Repairs Sydney | Heart Wood",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://fisherroofingservices.com.au/our-work/flashing-repair",
+        "domain": "fisherroofingservices.com.au",
+        "title": "Flashing Repair | Our Work - Fisher Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/flashing-repair-and-replacement/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Flashing Repair & Replacement North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://sydneyroofingandgutters.com.au/roof-flashing/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roof Flashing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://antileakroofing.net.au/flashings",
+        "domain": "antileakroofing.net.au",
+        "title": "Roof Flashings",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://roofplumbingsydney.com.au/roof-flashing/",
+        "domain": "roofplumbingsydney.com.au",
+        "title": "Custom Steel Roof Flashings",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://auscityroofing.com.au/roof-repairs-mortdale/",
+        "domain": "auscityroofing.com.au",
+        "title": "Expert Roof Repairs in Mortdale",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.mrroofer.com.au/roof-repair-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Repair Sydney - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://roofrestorationeasternsuburbs.com.au/services/flashing-installations/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Flashing Installations - Roof Restoration Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneygutterguys.com.au/roof-repairs-sydney/",
+        "domain": "sydneygutterguys.com.au",
+        "title": "Emergency & Leaking Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneytileroofpainting.com.au/roof-flashing-repairs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Flashing and Valley Repairs in Sydney",
+        "kind": "own"
+      },
+      {
+        "position": 77,
+        "url": "https://www.roofingdynamix.com.au/roof-flashing-repairs-sydney/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Expert Roof Flashing Repairs Sydney: Stop Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofrestorationcampbelltown.com.au/flashing-replacement/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Professional Flashing Replacement Services Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://roofrestorationcamden.com.au/flashing-installation/",
+        "domain": "roofrestorationcamden.com.au",
+        "title": "Expert Flashing Installation Services in Camden Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://zenithroofingsydney.com.au/services/flashing-installation/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "Flashing Installation Sydney & Wollongong",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://dbzcontracting.com.au/services/roof-leak-repairs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Leak Repairs Sydney | Leak Detection & Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-repairs/roof-flashing-repairs",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Flashing Repairs — Stop Leaks at the Joins",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.facebook.com/groups/1394606627669359/posts/2517364178726926/",
+        "domain": "facebook.com",
+        "title": "Hey Everyone! Flash Point Roofing is a Sutherland Shire ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://sydneylocalroofers.com.au/how-much-does-it-cost-to-replace-roof-flashing/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "How Much Does It Cost To Replace Roof Flashing",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://everestroofrepairs.com.au/roof-flashing-repair-sydney/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Roof Flashing Repair Sydney | Leak Repair Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://localroofrepairsydney.com.au/",
+        "domain": "localroofrepairsydney.com.au",
+        "title": "Roof Repair Sydney | Local Roofing Specialists | 0485 708 883",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.sydneyroofers.net.au/locations/bondi-roofing-services",
+        "domain": "sydneyroofers.net.au",
+        "title": "Bondi | Roofing Services | Roof Repairs & Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sydneyroofmend.com.au/services/roof-flashing-repairs/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof flashing and penetration repairs in Sydney NSW | Ellis ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://showtimecontracting.com.au/roof-repairs-sydney.html",
+        "domain": "showtimecontracting.com.au",
+        "title": "Roof Repairs Sydney | Licensed Roof Plumbers | Showtime",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.roofmaintenancesydney.com.au/services/roof-flashing-repairs",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roof flashing enquiries in Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://ms1construction.com.au/roof-repairs-sydney/",
+        "domain": "ms1construction.com.au",
+        "title": "Roof Repair Sydney | Quality Leak Repairs - MS1 Construction",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://tileandmetalroofing.com.au/metal-roofing-flashings/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Metal Roofing Flashings Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=v04DMBQDFSQ",
+        "domain": "youtube.com",
+        "title": "Sydney roofing repairs, leaking joint between tile and metal roof",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://fixitfast.trade/services/flashing-repairs/",
+        "domain": "fixitfast.trade",
+        "title": "Flashing Repairs Sydney | FIXITFAST.TRADE",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://roofinginnerwest.com.au/services/flashing-replacement/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Flashing Replacement - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://veltrixpaintersau.com/roofing/roof-repairs/",
+        "domain": "veltrixpaintersau.com",
+        "title": "Roof Repairs North Sydney & Sydney CBD | VELTRIX",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://highclassroofing.com.au/roof-flashing/",
+        "domain": "highclassroofing.com.au",
+        "title": "High-Class Roof Flashing Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://sydneycommercialandstrataroofing.com.au/strata-metal-roofing-flashings/",
+        "domain": "sydneycommercialandstrataroofing.com.au",
+        "title": "Strata Metal Roofing & Flashings Sydney | Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://auscityroofing.com.au/roof-repairs-castle-hill/",
+        "domain": "auscityroofing.com.au",
+        "title": "Expert Roof Repairs in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 76
+  },
+  "chosen": [
+    "https://roofernearme.com.au/",
+    "https://www.innerwestroofrepairs.com.au/services/flashing-valleys-sarking/",
+    "https://nlroofing.com.au/roof-repairs-sydney/",
+    "https://alcoroofing.com.au/services/flashing-leak-repairs/",
+    "https://stormroofingnsw.com/roof-repairs/"
+  ],
+  "chosenAt": "2026-12-28T06:41:48.403Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/roof-flashing-repairs",
+    "ok": true,
+    "title": "Roof Flashing Repairs Sydney | Valleys and Chimney Flashings",
+    "meta": "Roof flashing and valley repairs across Sydney. We replace rusted valley irons and failed chimney, wall and pipe flashings to stop leaks for good. Free quote.",
+    "h1": "Roof Flashing and Valley Repairs in Sydney",
+    "headings": [
+      "H1: Roof Flashing and Valley Repairs in Sydney",
+      "H2: What Roof Flashing Does",
+      "H2: Signs Your Flashing Has Failed",
+      "H2: Flashings We Repair and Replace",
+      "H3: Apron and Step Flashing",
+      "H3: Valley Irons",
+      "H3: Chimney and Wall Flashings",
+      "H3: Pipe and Vent Flashings",
+      "H2: Valley Iron Repairs and Replacement",
+      "H2: Chimney Flashing Repairs",
+      "H2: Roof Flashing FAQs",
+      "H3: How much does roof flashing repairs cost in Sydney?",
+      "H3: What warranty comes with roof flashing repairs?",
+      "H3: Are your roofers licensed and insured for roof flashing repairs?",
+      "H3: Can you just reseal a leaking flashing?",
+      "H3: How do I know if the leak is from a flashing?",
+      "H3: Do you replace valley irons on tile roofs?"
+    ],
+    "words": 765,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://roofernearme.com.au/",
+      "ok": true,
+      "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+      "meta": "Licensed and insured Sydney roofers for roof repairs, leak detection, tile repairs and Colorbond roof replacement across the North Shore and Inner West.",
+      "h1": "Sydney Roof Repairs, Leak Detection & Roof Replacement",
+      "headings": [
+        "H1: Sydney Roof Repairs, Leak Detection & Roof Replacement",
+        "H1: Sydney Roof Repairs, Leak Detection & Roof Replacement",
+        "H2: What do you need help with?",
+        "H3: Roof Leaking",
+        "H3: Broken Tiles or Rusting Roof?",
+        "H3: Thinking about a New Roof?",
+        "H3: Strata or real estate roofing?",
+        "H2: Recent roof repairs and replacements",
+        "H2: Meet the Team",
+        "H3: Simon and Michael",
+        "H3: Keiko",
+        "H3: Jorge",
+        "H3: Isaac",
+        "H3: Andrew",
+        "H3: Bernado",
+        "H3: Eduardo",
+        "H3: Matt",
+        "H3: Tony",
+        "H3: Tina",
+        "H3: Ross",
+        "H3: Bernardo",
+        "H3: Taylor",
+        "H2: Trusted by Sydney Homeowners",
+        "H2: Award Winning Roofers",
+        "H2: What Our Customers Say",
+        "H2: Need a licensed roofer to inspect your roof?"
+      ],
+      "words": 1207,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/services/flashing-valleys-sarking/",
+      "ok": true,
+      "title": "Roof Flashing, Valleys & Sarking Sydney | Inner West Roof Repairs",
+      "meta": "Roof flashing, valley iron and sarking repairs across Sydney&#x27;s Inner West: the junctions where roofs actually leak. Family-run, open 24/7. Call 1300 169 810.",
+      "h1": "Roof flashing, valleys & sarking",
+      "headings": [
+        "H1: Roof flashing, valleys & sarking",
+        "H2: Signs you need this",
+        "H2: Tell us about the roof",
+        "H2: What’s included",
+        "H2: Why roofs leak at the junctions",
+        "H2: Flashing: lead, Colorbond and what gets replaced",
+        "H2: Valleys and valley irons",
+        "H2: Where sarking fits",
+        "H2: Harbour suburbs and older homes",
+        "H2: What decides the cost",
+        "H2: What this looks like on the roof",
+        "H2: What this costs, honestly",
+        "H3: How much of the roof is involved",
+        "H3: What it&#x27;s made of",
+        "H3: How hard it is to get to",
+        "H3: What&#x27;s underneath",
+        "H2: Common questions",
+        "H2: Where we work",
+        "H2: Roof or gutter trouble? Talk to us today."
+      ],
+      "words": 1993,
+      "faqs": 13,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Service",
+        "AdministrativeArea"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://nlroofing.com.au/roof-repairs-sydney/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://alcoroofing.com.au/services/flashing-leak-repairs/",
+      "ok": true,
+      "title": "Roof Leak Repairs and Roof Flashing Sydney | Alco Roofing",
+      "meta": "We find and fix roof leaks across Sydney: roof flashing repairs around chimneys, walls and skylights, valleys and broken tiles. Free fixed-price quote within 24 hours.",
+      "h1": "Roof Leak Repairs and Flashing Replacement in Sydney",
+      "headings": [
+        "H1: Roof Leak Repairs and Flashing Replacement in Sydney",
+        "H2: Common causes of roof leaks",
+        "H2: What are roof flashings?",
+        "H2: How we fix your leak",
+        "H2: Why you should not ignore a leak",
+        "H2: Leak repair questions",
+        "H2: Got a leak? Let us find it.",
+        "H3: We are closed from 24 December to 15 January",
+        "H2: Get your free, fixed-price quote"
+      ],
+      "words": 480,
+      "faqs": 5,
+      "schemaTypes": [
+        "RoofingContractor",
+        "ImageObject",
+        "PostalAddress",
+        "City",
+        "Place",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "ContactPoint",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://stormroofingnsw.com/roof-repairs/",
+      "ok": true,
+      "title": "Roof Repairs Sydney | Leak Detection | Storm Roofing NSW",
+      "meta": "Fast roof repairs across Sydney — leak detection, storm damage, broken tiles & flashings. Emergency service available. Licensed & insured. Free quote.",
+      "h1": "Roof Repairs",
+      "headings": [
+        "H1: Roof Repairs",
+        "H2: Fast, Reliable Roof Repairs in Sydney",
+        "H3: Book a Repair",
+        "H2: Frequently Asked Questions",
+        "H2: Get Your Free Quote",
+        "H2: Got a Leak? Call Us Now."
+      ],
+      "words": 495,
+      "faqs": 1,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "PropertyValue",
+        "City",
+        "AdministrativeArea",
+        "OpeningHoursSpecification",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page covers the core flashing types (apron, step, valley, chimney, pipe) and has a clear valley replacement process, but at 765 words, 6 FAQs and no schema it sits well behind the strongest dedicated competitor (innerwestroofrepairs.com.au: 1,993 words, 13 FAQs, Service, FAQPage and BreadcrumbList schema). The biggest gaps are flashing materials, sarking at junctions, a cost-factors breakdown, Sydney older-home context, visible trust signals and structured data.",
+    "scoreNow": 57,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "Covers 4 flashing types, valley replacement and chimney repairs, but lacks flashing materials (lead vs Colorbond), sarking, cost factors and older-home context, which the strongest competitor covers in 4 extra H2s."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'Roof flashing repairs' appears in the title, an FAQ and the CTA, and Sydney is in the H1, but the exact phrase 'roof flashing repairs sydney' (10/mo) never appears and the H1 leads with 'Roof Flashing and Valley Repairs' rather than the primary term."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "6 FAQs answered compared with 13 on innerwestroofrepairs.com.au and 5 on alcoroofing.com.au, with no questions on timing, materials or sarking."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "765 words compared with 1,993 and 1,207 for the two longest competitors, and well above the 480 and 495 words on Alco and Storm Roofing."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "Uses a clean H2/H3 tree with 11 subheadings and a 5-step process, but has 0 tables and no reseal vs replace or cost factors comparison, which none of the 4 competitors have yet either."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema on the page, while all 4 competitors use structured data and 2 use Service, BreadcrumbList and FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews and promises licence details with quotes, but does not show years in business, a licence number or project examples, while roofernearme.com.au shows a 14-person team, awards and reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "What flashing is and why it fails first",
+        "evidence": "H2: What Roof Flashing Does"
+      },
+      {
+        "topic": "Warning signs of failed flashing",
+        "evidence": "H2: Signs Your Flashing Has Failed (ceiling stains, rust, lifted flashing, cracked sealant)"
+      },
+      {
+        "topic": "Apron and step flashing at wall junctions",
+        "evidence": "H3: Apron and Step Flashing"
+      },
+      {
+        "topic": "Valley irons",
+        "evidence": "H3: Valley Irons and H2: Valley Iron Repairs and Replacement"
+      },
+      {
+        "topic": "Valley replacement process",
+        "evidence": "5 steps: lift the tiles, remove the old iron, fit the new valley, rebed and point, photos"
+      },
+      {
+        "topic": "Chimney flashing repairs on older Sydney homes",
+        "evidence": "H2: Chimney Flashing Repairs, 'Older Sydney homes often have brick chimneys'"
+      },
+      {
+        "topic": "Pipe and vent flashings",
+        "evidence": "H3: Pipe and Vent Flashings"
+      },
+      {
+        "topic": "Reseal vs replace decision",
+        "evidence": "FAQ: Can you just reseal a leaking flashing?"
+      },
+      {
+        "topic": "Written quote, warranty and licence details",
+        "evidence": "FAQs on cost, warranty and licence: 'We quote in writing after an inspection'"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "'5.0 See our 17 Google reviews'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for the service, breadcrumbs and FAQs",
+        "why": "All 4 competitors carry schema, and 2 carry Service, BreadcrumbList and FAQPage. This page has none.",
+        "keywords": [
+          "roof flashing repairs sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Flashing materials: lead, Colorbond and galvanised, and what gets replaced",
+        "why": "innerwestroofrepairs.com.au has a full H2 on this. Material choice is a commercial decision a buyer weighs before quoting.",
+        "keywords": [
+          "lead flashing replacement",
+          "colorbond flashing"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Reseal vs repair vs replace decision table",
+        "why": "The answer is currently buried in a short FAQ. A real table under a question heading is a Nifty rule for money pages, and no competitor has one, so it is an information-gain opportunity.",
+        "keywords": [
+          "roof flashing repairs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "What decides the cost of a flashing repair",
+        "why": "innerwestroofrepairs.com.au has 2 cost H2s and 4 cost-factor H3s. Our page covers cost in one FAQ only. Keep this to factors and link to the cost page.",
+        "keywords": [
+          "roof flashing repairs sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Why roofs leak at junctions",
+        "why": "Covered by innerwestroofrepairs.com.au and alcoroofing.com.au (2 of 4). It supports the decision to repair flashings rather than chase tiles.",
+        "keywords": [
+          "flashing repairs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sarking at valleys and wall junctions",
+        "why": "innerwestroofrepairs.com.au has an H2 'Where sarking fits'. Buyers ask whether sarking is checked when valleys come out.",
+        "keywords": [
+          "valley iron replacement"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sydney older homes and harbour suburbs",
+        "why": "innerwestroofrepairs.com.au adds local housing context. Our page mentions older chimneys only once.",
+        "keywords": [
+          "roof flashing repairs sydney"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "What is included in a flashing repair",
+        "why": "innerwestroofrepairs.com.au lists inclusions. This lowers quote anxiety for commercial-intent visitors.",
+        "keywords": [
+          "flashing repairs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Visible experience and trust",
+        "why": "roofernearme.com.au shows its team, awards and reviews. Our page does not state the 25 years in business recorded for this client.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Areas served across Sydney",
+        "why": "innerwestroofrepairs.com.au has a 'Where we work' H2. Our page only says 'across Sydney'.",
+        "keywords": [
+          "roof flashing repairs sydney"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Expanded commercial FAQ set",
+        "why": "Our page has 6 FAQs and the top dedicated competitor has 13.",
+        "keywords": [
+          "roof flashing repairs"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof flashing repairs sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, H1 and opening paragraph"
+      },
+      {
+        "keyword": "roof flashing repairs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, opening sentence and FAQ"
+      },
+      {
+        "keyword": "flashing repairs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Opening paragraph and 'What is included' section"
+      },
+      {
+        "keyword": "valley iron replacement",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: Valley Iron Repairs and Replacement"
+      },
+      {
+        "keyword": "roof valley repairs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1 support line and valley section"
+      },
+      {
+        "keyword": "chimney flashing repairs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: Chimney Flashing Repairs"
+      },
+      {
+        "keyword": "wall flashing repairs",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Apron and Step Flashing"
+      },
+      {
+        "keyword": "lead flashing replacement",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New H2 on flashing materials"
+      },
+      {
+        "keyword": "pipe flashing repair",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Pipe and Vent Flashings"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Flashing Repairs Sydney | Sydney Tile Roof Painting",
+      "meta": "Roof flashing repairs across Sydney. We replace rusted valley irons and fix failed chimney, wall and pipe flashings, with photos and a free written quote.",
+      "h1": "Roof Flashing Repairs in Sydney: Valleys, Walls and Chimneys"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Flashing and Valley Repairs in Sydney (intro)",
+        "what": "Open with the exact phrase 'roof flashing repairs in Sydney' and a one-sentence definition of roof flashing. State the 25 years in business only if the client confirms it for public use."
+      },
+      {
+        "action": "add",
+        "section": "Why Roofs Leak Where They Meet Walls, Chimneys and Valleys",
+        "what": "Write an answer-first explanation of why junctions concentrate water and fail before the tiles do. Mention leak tracing briefly and link once to /our-services/roof-leak-detection rather than covering detection here."
+      },
+      {
+        "action": "add",
+        "section": "Lead, Colorbond or Galvanised: Which Flashing Should Go Back In?",
+        "what": "Describe each flashing material the client actually uses and when each suits a tile roof. Confirm the materials and brands with the client before publishing."
+      },
+      {
+        "action": "add",
+        "section": "Should a Leaking Flashing Be Resealed, Repaired or Replaced?",
+        "what": "Build a real table with columns for situation, recommended fix and why, drawn from the page's own facts (sound metal with failed sealant gets resealed, rusted or split flashing gets replaced). Add no prices."
+      },
+      {
+        "action": "add",
+        "section": "What Decides the Cost of a Flashing Repair",
+        "what": "Present the factors as a list: which flashing has failed, its length, roof height and access. Mention briefly and link to /roof-repairs-cost-sydney for pricing rather than publishing figures here."
+      },
+      {
+        "action": "improve",
+        "section": "Valley Iron Repairs and Replacement",
+        "what": "Add an H3 on sarking and battens beneath the valley, covering what is checked when the old iron comes out. Only state that sarking is replaced if the client confirms it."
+      },
+      {
+        "action": "improve",
+        "section": "Chimney Flashing Repairs",
+        "what": "Expand on older Sydney brick chimneys and homes with multiple patch repairs. Add a real local job example with a photo if the client supplies one."
+      },
+      {
+        "action": "add",
+        "section": "What Is Included in Your Flashing Repair",
+        "what": "List the inspection, photographed findings, written quote, the repair itself and before and after photos, all of which are already promised on the page."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Flashing FAQs",
+        "what": "Add commercial FAQs on how long a flashing repair takes, whether the business covers the caller's suburb, and whether flashing can be done alongside roof painting. Confirm each answer with the client and keep every answer answer-first."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service with areaServed Sydney, BreadcrumbList (Home / Our Services / Roof Flashing Repairs) and FAQPage mirroring the visible FAQs verbatim. Use no street address and no AggregateRating unless it is sourced from the connected Business Profile."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much do roof flashing repairs cost in Sydney?",
+        "a": "It depends on which flashing has failed, how long it is, the roof height and the access. Resealing a pipe flashing costs far less than replacing a full valley. We inspect the roof first, photograph what we find and then give you a written quote before any work starts."
+      },
+      {
+        "q": "Can you just reseal a leaking flashing?",
+        "a": "Sometimes. If the metal is still sound and only the sealant has failed, resealing works. Flashings that are rusted or split need replacing, because sealant will not hold on failed metal. We confirm which applies on the roof and explain it in your written quote before anything is fixed."
+      },
+      {
+        "q": "How do I know if the leak is coming from a flashing?",
+        "a": "Stains near a chimney, an inside corner, a wall join or a vent pipe often point to a flashing. Rust along a valley iron, or water running down an inside wall after rain, are other common signs. We confirm the source on the roof before any repair is made."
+      },
+      {
+        "q": "Do you replace valley irons on tile roofs?",
+        "a": "Yes. We lift the tiles along the valley and stack them safely, remove the rusted valley and check the battens. A new valley iron, sized for the water it carries, goes in. The tiles are then put back, and cut tiles are rebedded and pointed. You receive photos of the finished valley."
+      },
+      {
+        "q": "Can you repair chimney flashing on an older Sydney home?",
+        "a": "Yes. Older Sydney homes often have brick chimneys whose flashings have been patched more than once. We remove the failed sealant and patches, refit or replace the flashing and seal it properly. If the chimney itself is cracked or leaning, we tell you before we start any work."
+      },
+      {
+        "q": "Are your roofers licensed and insured for roof flashing repairs?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts. The warranty that applies to your flashing repair is also set out in writing with the quote, so you know exactly what is covered before we begin."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "innerwestroofrepairs.com.au",
+        "note": "Its dedicated flashing, valleys and sarking page runs 1,993 words with 13 FAQs, H2s on materials, sarking, older harbour homes and cost factors, plus Service, FAQPage and BreadcrumbList schema."
+      },
+      {
+        "domain": "roofernearme.com.au",
+        "note": "It builds trust with a named 14-person team section, awards, customer reviews and RoofingContractor schema with AggregateRating."
+      },
+      {
+        "domain": "alcoroofing.com.au",
+        "note": "It ties flashing replacement directly to leak causes in its H1 and offers a fixed-price quote, backed by rich RoofingContractor, OfferCatalog and Service schema."
+      },
+      {
+        "domain": "stormroofingnsw.com",
+        "note": "It is a thin page at 495 words, but its schema stack (Service, OfferCatalog, OpeningHours, FAQPage, BreadcrumbList) gives Google more structured signals than our page has."
+      }
+    ]
+  },
+  "aiUsd": 0.1826,
+  "reportAt": "2026-12-28T06:42:49.999Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
