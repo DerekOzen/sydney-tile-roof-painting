@@ -1,0 +1,1140 @@
+{
+  "pageId": "pg-39",
+  "path": "/suburbs",
+  "keyword": "areas we service",
+  "createdAt": "2026-12-28T05:03:17.263Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594811",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://eganfs.com.au/areas-we-service/",
+      "domain": "eganfs.com.au",
+      "title": "Areas We Service Across Victoria",
+      "position": 2
+    },
+    {
+      "url": "https://communityinterlink.org.au/areas-we-cover/",
+      "domain": "communityinterlink.org.au",
+      "title": "areas we cover",
+      "position": 4
+    },
+    {
+      "url": "https://www.arewa.com.au/services",
+      "domain": "arewa.com.au",
+      "title": "SERVICES | areservices",
+      "position": 5
+    },
+    {
+      "url": "https://www.ausnviro.com.au/areas-we-service/",
+      "domain": "ausnviro.com.au",
+      "title": "Areas We Service – Ausnviro",
+      "position": 7
+    },
+    {
+      "url": "https://deadlyconnections.org.au/areas-we-service/",
+      "domain": "deadlyconnections.org.au",
+      "title": "Areas We Service - Deadly Connections Australia",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "areas we service",
+      "volume": 20,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0481,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594811",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:07:08.356Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.reddit.com/r/bigseo/comments/xuing8/areas_we_service_pages_any_examples_of_websites/",
+        "domain": "reddit.com",
+        "title": "'Areas We Service' pages - Any examples of websites that ...",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://eganfs.com.au/areas-we-service/",
+        "domain": "eganfs.com.au",
+        "title": "Areas We Service Across Victoria",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://support.google.com/business/answer/9157481?hl=en",
+        "domain": "support.google.com",
+        "title": "Manage your service areas for service-area & hybrid ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://communityinterlink.org.au/areas-we-cover/",
+        "domain": "communityinterlink.org.au",
+        "title": "areas we cover",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.arewa.com.au/services",
+        "domain": "arewa.com.au",
+        "title": "SERVICES | areservices",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://mfs.sa.gov.au/about-us/areas-we-serve",
+        "domain": "mfs.sa.gov.au",
+        "title": "Areas We Serve",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.ausnviro.com.au/areas-we-service/",
+        "domain": "ausnviro.com.au",
+        "title": "Areas We Service – Ausnviro",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://deadlyconnections.org.au/areas-we-service/",
+        "domain": "deadlyconnections.org.au",
+        "title": "Areas We Service - Deadly Connections Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.futuresupports.com.au/areas-we-service",
+        "domain": "futuresupports.com.au",
+        "title": "Areas we service",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.wa.gov.au/organisation/department-of-justice/corrective-services/service-locations-help-and-support",
+        "domain": "wa.gov.au",
+        "title": "Service locations: Help and Support",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://www.wmq.org.au/community-home-care-assistance/home-care-locations",
+        "domain": "wmq.org.au",
+        "title": "Home Care Service Areas - Brisbane & South East QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://wendyshome.com.au/areas-we-service/",
+        "domain": "wendyshome.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.alwaysthereautomotive.com.au/areas-we-service",
+        "domain": "alwaysthereautomotive.com.au",
+        "title": "Motor mechanic service areas",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.servicesaustralia.gov.au/",
+        "domain": "servicesaustralia.gov.au",
+        "title": "Services Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.careconnect.org.au/service-areas/",
+        "domain": "careconnect.org.au",
+        "title": "Care Connect Service Areas | VIC, NSW and QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.aecs.com.au/areas-we-serve",
+        "domain": "aecs.com.au",
+        "title": "Commercial Cleaning Across Melbourne & Victoria | AECS",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://responseelectricianperth.com.au/areas-we-service/",
+        "domain": "responseelectricianperth.com.au",
+        "title": "Areas We Service | Response Electricians Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/watch?v=PzzeZsaMNrU",
+        "domain": "youtube.com",
+        "title": "Remote Servicing Teams",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.accessue.com.au/areas-we-service/",
+        "domain": "accessue.com.au",
+        "title": "Areas We Service for Utility Locating | Call 1300AUE123",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.asbir.com.au/areas-we-service/",
+        "domain": "asbir.com.au",
+        "title": "Areas we service",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://aweres.com.au/",
+        "domain": "aweres.com.au",
+        "title": "AWE Group: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://nurturenrevive.com.au/service-areas/",
+        "domain": "nurturenrevive.com.au",
+        "title": "Areas We Serve",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.seqlandscapesupplies.com.au/areas-we-service",
+        "domain": "seqlandscapesupplies.com.au",
+        "title": "Areas we service",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://eunoialane.com.au/areas-we-service/",
+        "domain": "eunoialane.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.gulfregionalservices.com.au/service-location",
+        "domain": "gulfregionalservices.com.au",
+        "title": "Areas we service | Gulf of Carpentaria",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://proximityplumbing.com.au/areas-we-serve/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Areas We Serve: Plumbers Across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://buy.nsw.gov.au/supplier/profile/144616",
+        "domain": "buy.nsw.gov.au",
+        "title": "ACCESS ALL AREAS MAINTENANCE SERVICES PTY LIMITED",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://rawstructures.com.au/service-areas/",
+        "domain": "rawstructures.com.au",
+        "title": "Building Services Adelaide | Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://accessservices.net/",
+        "domain": "accessservices.net",
+        "title": "Access Services – Access Equipment Servicing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.apmgservices.com.au/about/areas-we-service",
+        "domain": "apmgservices.com.au",
+        "title": "Melbourne Property Services – Areas We Cover",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://abilitytoachieve.com.au/areas-we-service/",
+        "domain": "abilitytoachieve.com.au",
+        "title": "Disability Support Service Areas",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://fireserviceplus.com.au/areas-we-service-fire-protection-across-nsw-act/",
+        "domain": "fireserviceplus.com.au",
+        "title": "Areas We Service – Fire Protection Across NSW & ACT",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.friendswhocare.com.au/areas-we-service",
+        "domain": "friendswhocare.com.au",
+        "title": "NDIS Disability Support Areas | Friends Who Care Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.facebook.com/AWEResources/",
+        "domain": "facebook.com",
+        "title": "AWE Resources | Forrestdale WA",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://justscapeit.com.au/about/area-we-service/",
+        "domain": "justscapeit.com.au",
+        "title": "Leran More About the Areas we Service in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.anzenviro.com.au/areas-we-service/",
+        "domain": "anzenviro.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://kimberlieco.com.au/service-areas/",
+        "domain": "kimberlieco.com.au",
+        "title": "Areas We Service: Shellharbour to the Shoalhaven",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://auspave.com.au/areas-we-service/",
+        "domain": "auspave.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.4data.com.au/areas-we-service/",
+        "domain": "4data.com.au",
+        "title": "Areas We Service | Canberra & Queanbeyan",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.wmwaste.com.au/areas-we-service",
+        "domain": "wmwaste.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://sageenergy.com.au/areas-we-service/",
+        "domain": "sageenergy.com.au",
+        "title": "Electrician Brisbane Suburbs | Areas We Service - Sage Energy",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://seekandsignal.com.au/locations/",
+        "domain": "seekandsignal.com.au",
+        "title": "Locations We Service - Seek & Signal",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.arewa.com.au/contact",
+        "domain": "arewa.com.au",
+        "title": "CONTACT - areservices",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.sewacareshub.com.au/services-area",
+        "domain": "sewacareshub.com.au",
+        "title": "Service Areas — NDIS & Aged Care Across Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.wyndham.vic.gov.au/whats-on/local-service-navigator",
+        "domain": "wyndham.vic.gov.au",
+        "title": "Local Service Navigator",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://www.benmovesbrisbane.com.au/areas-we-service/",
+        "domain": "benmovesbrisbane.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.otrehab.com.au/areas-we-service",
+        "domain": "otrehab.com.au",
+        "title": "Areas we service — OT Rehab Consulting",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://1300clearout.com.au/areas-we-service/",
+        "domain": "1300clearout.com.au",
+        "title": "Areas We Service » 1300Clearout",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://envirosweep.com.au/regional-locations-we-service/",
+        "domain": "envirosweep.com.au",
+        "title": "Regional Locations We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.savanaenvironmental.com.au/locations/",
+        "domain": "savanaenvironmental.com.au",
+        "title": "Locations We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.surveyworx.com.au/areas-we-serve",
+        "domain": "surveyworx.com.au",
+        "title": "Sydney Land Surveyors: Areas We Serve - SurveyWorx NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.wayss.org.au/",
+        "domain": "wayss.org.au",
+        "title": "wayss: Support for people at risk of or experiencing family ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.servicewest.au/locations/",
+        "domain": "servicewest.au",
+        "title": "Perth & Peel Service Areas - Servicewest",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.nationwidecleaning.com.au/area-we-service/",
+        "domain": "nationwidecleaning.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://we-shift-it.com.au/areas-we-service-south-coast-beyond/",
+        "domain": "we-shift-it.com.au",
+        "title": "Areas We Service – South Coast & Beyond",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.supportingyourlifewa.com.au/service-areas",
+        "domain": "supportingyourlifewa.com.au",
+        "title": "Supporting Your Life Perth | Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://reniergroup.com.au/where-we-service/",
+        "domain": "reniergroup.com.au",
+        "title": "Where We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.refrigwest.com.au/areas/",
+        "domain": "refrigwest.com.au",
+        "title": "Areas We Service Across Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.homecareassistancesunshinecoast.com.au/areas-we-service/",
+        "domain": "homecareassistancesunshinecoast.com.au",
+        "title": "Areas We Service - Home Care Assistance Sunshine Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.gww.com.au/about/our-role/who-we-serve",
+        "domain": "gww.com.au",
+        "title": "Who we serve",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://wabuildinginspections.com.au/areas-we-service-building-inspections-across-perth/",
+        "domain": "wabuildinginspections.com.au",
+        "title": "Areas We Service | Building Inspections Across Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://brilliantsa.com.au/locations-we-service/",
+        "domain": "brilliantsa.com.au",
+        "title": "Locations We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.facebook.com/ServicesAustralia/videos/government-services-on-wheels-did-you-know-thats-a-thing-our-mobile-service-cent/187672244108287/",
+        "domain": "facebook.com",
+        "title": "Government services on wheels – did you know that's a thing? ...",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.weave.org.au/",
+        "domain": "weave.org.au",
+        "title": "Weave Youth & Community Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://arbor-express.com.au/locations.html",
+        "domain": "arbor-express.com.au",
+        "title": "Service Areas | Sydney, Regional NSW & ACT",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://moveworx.com.au/service-area/",
+        "domain": "moveworx.com.au",
+        "title": "What Areas Do We Cover?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://enstructaustralia.com/areas-we-service/",
+        "domain": "enstructaustralia.com",
+        "title": "Area's We Service | Residential | Industrial. - Enstruct",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://pinwisehq.com/tools/service-area/",
+        "domain": "pinwisehq.com",
+        "title": "Service Area Page Planner (No Doorway Pages) - Pinwise",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.ableremovals.net.au/areas/",
+        "domain": "ableremovals.net.au",
+        "title": "Areas We Service - Removalists Perth | Able Removals",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://extremenetworks.com.au/locations/",
+        "domain": "extremenetworks.com.au",
+        "title": "IT Support & MSP Services Across Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.betteraccessqld.com.au/locations",
+        "domain": "betteraccessqld.com.au",
+        "title": "Support Services Near Me in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.aplace2shine.com.au/locations",
+        "domain": "aplace2shine.com.au",
+        "title": "Locations We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://aeobility.com.au/services/aeo/local-business",
+        "domain": "aeobility.com.au",
+        "title": "Local Business AEO & Local Search Optimisation | AEObility",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://scmts.com.au/areas-we-service",
+        "domain": "scmts.com.au",
+        "title": "Sydney & Central Coast Service Areas",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.westbin.com.au/areas-we-service/",
+        "domain": "westbin.com.au",
+        "title": "Skip Bin Hire - Areas We Service | Westbin",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://anythingenvironmental.com.au/locations/",
+        "domain": "anythingenvironmental.com.au",
+        "title": "Recycling Near Me in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://wass.com.au/",
+        "domain": "wass.com.au",
+        "title": "WASS – WA Site Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "http://www.areaps.com.au/services.html",
+        "domain": "areaps.com.au",
+        "title": "Garden Maintenance Sydney Innerwest | Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://authenticcare.com.au/areas-we-service/",
+        "domain": "authenticcare.com.au",
+        "title": "NDIS Service Areas Across Greater Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.cicleaning.com.au/near-me/",
+        "domain": "cicleaning.com.au",
+        "title": "Melbourne Commercial Cleaning Service Areas | CIC",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.premiumacs.com.au/locations",
+        "domain": "premiumacs.com.au",
+        "title": "Veterans Home Care Near Me in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://takingcareoftrees.com.au/locations-we-service/",
+        "domain": "takingcareoftrees.com.au",
+        "title": "Locations We Service in Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.maidtoclean.com.au/where-we-clean/",
+        "domain": "maidtoclean.com.au",
+        "title": "House Cleaning Services Melbourne-Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=61Emh9QzOmA",
+        "domain": "youtube.com",
+        "title": "Services Australia Mobile Service Centres",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://yepiicleaning.com.au/about/service-areas",
+        "domain": "yepiicleaning.com.au",
+        "title": "Service Areas | Yepii Cleaning Darwin & Palmerston",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.awesomewebsite.au/",
+        "domain": "awesomewebsite.au",
+        "title": "https://www.awesomewebsite.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://avenuesaustralia.com/",
+        "domain": "avenuesaustralia.com",
+        "title": "Avenues Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.weview.com.au/",
+        "domain": "weview.com.au",
+        "title": "WeView - Property Inspections, Simplified",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://pinwiselocal.com/tools/service-area/",
+        "domain": "pinwiselocal.com",
+        "title": "Service Area Page Planner (No Doorway Pages) | PinwiseLocal",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://aseescommunitycare.com.au/service/assistance-with-daily-tasks-shared-living/",
+        "domain": "aseescommunitycare.com.au",
+        "title": "Assistance With Daily Tasks & Shared Living",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://oasistreesnorthqueensland.com.au/areas-we-service/",
+        "domain": "oasistreesnorthqueensland.com.au",
+        "title": "Areas We Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://awes.com.au/about/",
+        "domain": "awes.com.au",
+        "title": "About - Aluminium Window Estimating Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://accesswellbeingservices.com.au/",
+        "domain": "accesswellbeingservices.com.au",
+        "title": "Access Wellbeing Services — Closure & Centrecare Handover",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://eganfs.com.au/areas-we-service/",
+    "https://communityinterlink.org.au/areas-we-cover/",
+    "https://www.arewa.com.au/services",
+    "https://www.ausnviro.com.au/areas-we-service/",
+    "https://deadlyconnections.org.au/areas-we-service/"
+  ],
+  "chosenAt": "2026-12-28T05:07:08.809Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs",
+    "ok": true,
+    "title": "Areas We Service | Roofing Across Greater Sydney",
+    "meta": "Find roof painting, repairs, restoration and cleaning in your part of Sydney. Choose your council area to see local services and recent jobs.",
+    "h1": "Areas We Service Across Sydney",
+    "headings": [
+      "H1: Areas We Service Across Sydney",
+      "H2: Inner West and City",
+      "H2: North Shore and Northern Beaches",
+      "H2: Hills, North West and Hawkesbury",
+      "H2: Western Sydney",
+      "H2: South West Sydney",
+      "H2: St George, Bayside and Sutherland",
+      "H2: Eastern Suburbs"
+    ],
+    "words": 572,
+    "faqs": 0,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://eganfs.com.au/areas-we-service/",
+      "ok": true,
+      "title": "Areas We Service Across Victoria | Egan Brothers",
+      "meta": "See the regions across Victoria served by Egan Brothers&#039; comprehensive facility management and trade solutions.",
+      "h1": "Areas We Service",
+      "headings": [
+        "H1: Areas We Service",
+        "H1: Areas We Service",
+        "H1: Servicing All Of Victoria",
+        "H2: Our Office Locations",
+        "H5: Carrum Downs (Head Office)",
+        "H5: Geelong",
+        "H5: Ballarat",
+        "H2: What Our Client Says",
+        "H3: \"Absolutely Recommend Egan Bros For Any Of Your Future Facility Projects!\"",
+        "H6: John"
+      ],
+      "words": 233,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://communityinterlink.org.au/areas-we-cover/",
+      "ok": true,
+      "title": "areas we cover - Community Interlink",
+      "meta": "Community Interlink services the areas of central and northern Victoria and southern New South Wales.",
+      "h1": "",
+      "headings": [
+        "H4: Enter your postcode below to see if you live within our servicing region:",
+        "H3: Sorry, we don't support services in your area.",
+        "H3: Yes! We offer services in your area:",
+        "H2: Community Interlink Office Closure",
+        "H2: Community Interlink Capacity &#8211; We&#8217;re Almost Full"
+      ],
+      "words": 404,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.arewa.com.au/services",
+      "ok": true,
+      "title": "SERVICES | areservices",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: SERVICES"
+      ],
+      "words": 330,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.ausnviro.com.au/areas-we-service/",
+      "ok": true,
+      "title": "Areas We Service &#8211; Ausnviro",
+      "meta": "Ausnviro’s assessors perform NABERS ratings &amp; BEEC certification for Australia. Find out the areas we service and contact us online or call 1300 622 377.",
+      "h1": "Areas We Service",
+      "headings": [
+        "H1: Areas We Service",
+        "H1: Enquire now",
+        "H3: Call 1300 622 377 now for an obligation-free discussion or enter your details in the form below",
+        "H1: A+ Service . No Delays . All Areas"
+      ],
+      "words": 239,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://deadlyconnections.org.au/areas-we-service/",
+      "ok": true,
+      "title": "Areas We Service - Deadly Connections Australia",
+      "meta": "We service two areas in Australia: City of Sydney Local Government Area and Marrickville Local Government Area. See more.",
+      "h1": "Areas We Service",
+      "headings": [
+        "H1: Areas We Service",
+        "H2: CITY OF SYDNEY LGA",
+        "H2: Marrickville LGA"
+      ],
+      "words": 86,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The /suburbs page already outperforms the five ranking pages on substance: 572 words, 7 regional H2 sections and about 24 linked local area pages, against 86 to 404 words and no tables or FAQs from any competitor. Its gaps are structured data (3 of 5 competitors carry BreadcrumbList, WebPage and Organization schema while this page has none), no FAQ, no suburb-to-council table, and trust facts such as the licence and 25 years in business that do not appear on the page.",
+    "scoreNow": 71,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 21,
+        "max": 25,
+        "reason": "Our page covers 7 regions and about 24 council area links, while competitors list only offices (eganfs), a postcode checker (communityinterlink) or 2 LGAs (deadlyconnections); it still lacks a per-area summary of the 3 main services and a suburb lookup."
+      },
+      {
+        "area": "Keywords used",
+        "points": 17,
+        "max": 20,
+        "reason": "The only listed keyword, \"areas we service\" (20 searches, informational), sits in the title and H1, as it does on 3 of 5 competitors, but the body copy never uses the phrase in a sentence."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "Our page has 0 FAQs and so do all 5 competitors, so there is parity, but common questions such as how to check a suburb or whether Hawkesbury is covered go unanswered."
+      },
+      {
+        "area": "Depth and length",
+        "points": 9,
+        "max": 10,
+        "reason": "At 572 words, our page is longer than every competitor (86 to 404 words) and adds housing and roof conditions for each region."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 11,
+        "max": 15,
+        "reason": "Our page has 1 H1 and 7 regional H2s plus a jump menu, while eganfs repeats 3 H1s and ausnviro has 3; neither our page nor any competitor has a table mapping suburbs to council pages."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 2,
+        "max": 10,
+        "reason": "Our page has 0 schema types, while 3 of 5 competitors carry WebPage, BreadcrumbList and Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "Our page shows 5.0 from 17 Google reviews and real job photos, against 1 testimonial on eganfs, but it does not mention the licence or the 25 years in business."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Areas We Service | Roofing Across Greater Sydney; H1: Areas We Service Across Sydney"
+      },
+      {
+        "topic": "Regional grouping of council areas",
+        "evidence": "H2s: Inner West and City, North Shore and Northern Beaches, Hills, North West and Hawkesbury, Western Sydney, South West Sydney, St George, Bayside and Sutherland, Eastern Suburbs"
+      },
+      {
+        "topic": "Down links to local area pages",
+        "evidence": "roofing in Parramatta, roofing in Penrith, roofing in Randwick and about 21 other area links"
+      },
+      {
+        "topic": "Local roof conditions for each region",
+        "evidence": "Brick and tile homes that bake in western summer heat, where faded concrete tiles and cracked ridges are common."
+      },
+      {
+        "topic": "Coastal and salt air conditions",
+        "evidence": "coastal homes in the Shire facing salt spray; homes near the beaches deal with salt air on metal roofs"
+      },
+      {
+        "topic": "Suburb check call to action",
+        "evidence": "Not Sure If We Cover You? Call us with your suburb and we will confirm. Check My Suburb"
+      },
+      {
+        "topic": "Google review rating",
+        "evidence": "5.0 See our 17 Google reviews"
+      },
+      {
+        "topic": "Area map",
+        "evidence": "Animated map of greater Sydney showing the areas Sydney Tile Roof Painting services"
+      },
+      {
+        "topic": "Outlying area coverage",
+        "evidence": "We also travel out to Hawkesbury properties; call us to check your address."
+      },
+      {
+        "topic": "Inspection booking",
+        "evidence": "Book a Roof Inspection in Your Area. Send your suburb and what is happening with your roof."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Page schema (BreadcrumbList, WebPage, LocalBusiness with areaServed)",
+        "why": "3 of 5 competitors carry BreadcrumbList, WebPage and Organization; our page has none. As a service area business, it should use areaServed and no street address.",
+        "keywords": [
+          "areas we service"
+        ],
+        "volume": 20,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Suburb to council page lookup table",
+        "why": "communityinterlink uses a postcode checker and deadlyconnections lists LGAs; a real table gives readers and answer engines a direct way to find a suburb's page.",
+        "keywords": [
+          "areas we service"
+        ],
+        "volume": 20,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Visible FAQ on coverage",
+        "why": "No competitor answers coverage questions, so this is an information gain opportunity on a 20 search keyword.",
+        "keywords": [
+          "areas we service"
+        ],
+        "volume": 20,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Licence and experience trust line",
+        "why": "eganfs shows a client testimonial; our page shows reviews but not the licence or the 25 years in business from the client notes.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Which services are available in every area",
+        "why": "arewa and ausnviro tie their area pages to their services; our page lists areas but not the 3 main services offered across them.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Missing down link to the Cherrybrook page",
+        "why": "/suburbs/roof-repairs-cherrybrook exists but has no contextual link from this hub, which leaves it orphaned (rule 5.4).",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Answer-first opening using the exact phrase",
+        "why": "The keyword appears only in headings; ausnviro opens with a direct all-areas statement.",
+        "keywords": [
+          "areas we service"
+        ],
+        "volume": 20,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "areas we service",
+        "volume": 20,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, and the first sentence of the opening paragraph"
+      }
+    ],
+    "recommended": {
+      "title": "Areas We Service in Sydney | Sydney Tile Roof Painting",
+      "meta": "Areas we service across Greater Sydney: tile roof painting, leak detection and roof repairs in 24 local areas. Find your suburb or call to check your street.",
+      "h1": "Areas We Service Across Greater Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Areas We Service Across Greater Sydney",
+        "what": "Open with a 40 to 60 word answer-first sentence that uses the exact phrase \"areas we service\", says we cover Greater Sydney through 24 local area pages, and states that we come to you."
+      },
+      {
+        "action": "add",
+        "section": "Which local page covers my suburb?",
+        "what": "Add a semantic table with columns for suburb, council area, region and local page link, built only from the suburbs already named on this page and the existing /suburbs pages."
+      },
+      {
+        "action": "add",
+        "section": "Roof painting, leak detection and repairs in every area",
+        "what": "Add a short paragraph on the 3 main services, mentioning each briefly and linking once to /our-services/roof-painting-sydney, /our-services/roof-leak-detection and /our-services/roof-repair with their KET anchors."
+      },
+      {
+        "action": "improve",
+        "section": "North Shore and Northern Beaches",
+        "what": "Add a contextual sentence linking down to /suburbs/roof-repairs-cherrybrook, so every child page in the hub gets an in-body link. Also confirm that the North Shore, Blacktown, Campbelltown, Hills Shire, Northern Beaches and Sutherland targets return 200."
+      },
+      {
+        "action": "add",
+        "section": "Licensed roofers with 25 years on Sydney roofs",
+        "what": "Add a trust block showing the licence (the licence number is a client input, never invented), 25 years in business and the 5.0 rating from 17 Google reviews, linking to /reviews."
+      },
+      {
+        "action": "add",
+        "section": "Questions about our service areas",
+        "what": "Add the FAQ below as visible questions and answers, each answer-first, and mirror it word for word in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema (head)",
+        "what": "Add BreadcrumbList (Home > Areas We Service), WebPage and LocalBusiness with areaServed listing the council areas, with no streetAddress."
+      },
+      {
+        "action": "improve",
+        "section": "Hills, North West and Hawkesbury",
+        "what": "Expand the Hawkesbury travel line into a clear statement that outlying addresses are confirmed by phone, without promising travel times the client has not confirmed."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which areas of Sydney do you service?",
+        "a": "We paint, repair, restore and clean roofs across Greater Sydney, grouped into seven regions: Inner West and City, North Shore and Northern Beaches, Hills and Hawkesbury, Western Sydney, South West Sydney, St George, Bayside and Sutherland, and the Eastern Suburbs. Each council area has its own local page with recent jobs."
+      },
+      {
+        "q": "How do I check if you cover my suburb?",
+        "a": "Find your suburb under its region on this page and open the local area page, which lists the suburbs it covers. If you cannot see your street or suburb, use Check My Suburb or call 0492 000 020, and we will confirm whether we can inspect your roof."
+      },
+      {
+        "q": "Do you travel to Hawkesbury properties?",
+        "a": "Yes, we travel out to Hawkesbury properties as part of our Hills, North West and Hawkesbury coverage. Because addresses there are spread out, please call us on 0492 000 020 with your address so we can confirm it before we book a roof inspection."
+      },
+      {
+        "q": "What roof problems are common in Western Sydney?",
+        "a": "Western Sydney has many brick and tile homes that bake in summer heat, so faded concrete tiles and cracked ridges are common. Our local pages for Parramatta, Blacktown, Penrith, Fairfield, Auburn and Cumberland, and the Blue Mountains show the roofs we work on in each area."
+      },
+      {
+        "q": "Do you work on coastal homes facing salt air?",
+        "a": "Yes. We work on coastal homes in the Northern Beaches, the Eastern Suburbs and the Sutherland Shire, where salt air and salt spray affect roofs. Homes near the beaches deal with salt air on metal roofs, and Eastern Suburbs terraces often have slate and steep pitches that need careful work."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "eganfs.com.au",
+        "note": "Carries WebPage, BreadcrumbList and Organization schema plus a named client testimonial on the area page."
+      },
+      {
+        "domain": "communityinterlink.org.au",
+        "note": "Offers an interactive postcode checker that tells visitors instantly whether their area is covered."
+      },
+      {
+        "domain": "arewa.com.au",
+        "note": "Ties its coverage directly to its list of services, though the page is thin, with one H2 and no schema."
+      },
+      {
+        "domain": "ausnviro.com.au",
+        "note": "Leads with a clear all-areas promise and an enquiry form directly under the heading."
+      },
+      {
+        "domain": "deadlyconnections.org.au",
+        "note": "Names official LGAs (City of Sydney, Marrickville) as headings and carries BreadcrumbList and Organization schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1479,
+  "reportAt": "2026-12-28T05:08:07.210Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
