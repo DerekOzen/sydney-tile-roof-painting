@@ -1,0 +1,2315 @@
+{
+  "pageId": "pg-15",
+  "path": "/our-services/roof-restoration",
+  "keyword": "roof restoration sydney",
+  "createdAt": "2026-12-28T04:12:41.245Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594730",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.sydneyroofrepairsandrestorations.com.au/",
+      "domain": "sydneyroofrepairsandrestorations.com.au",
+      "title": "Sydney Roof Repairs and Restorations | Complete Roof ...",
+      "position": 1
+    },
+    {
+      "url": "https://sydneyreroof.com.au/",
+      "domain": "sydneyreroof.com.au",
+      "title": "Roof Restoration Sydney, No 1 for roof restoration",
+      "position": 2
+    },
+    {
+      "url": "https://www.sydneygrr.com.au/",
+      "domain": "sydneygrr.com.au",
+      "title": "Sydney Gutter & Roof Restoration",
+      "position": 3
+    },
+    {
+      "url": "https://www.sydneyroofpainting.com.au/",
+      "domain": "sydneyroofpainting.com.au",
+      "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+      "position": 5
+    },
+    {
+      "url": "https://roofrepairssydney.com.au/",
+      "domain": "roofrepairssydney.com.au",
+      "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting near me",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter cleaners",
+      "volume": 880,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof painting",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration cost",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration brisbane",
+      "volume": 720,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration gold coast",
+      "volume": 590,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing company",
+      "volume": 480,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company sydney",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing contractors",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter supplier",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replace roof gutters",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replacing roof gutters",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and gutter",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof gutter replacement",
+      "volume": 320,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof guttering replacement",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "square roofing",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "sydney roofing specialists",
+      "volume": 260,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "green frog roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repair sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter repairs sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jsj roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "red roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist sydney",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter repair",
+      "volume": 260,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements sydney",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and building supplies",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repair service co",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof painting reviews",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofer near me roof repair sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter replacement sydney",
+      "volume": 170,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter sydney",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering in sydney",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering replacement sydney",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "guttering sydney",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in sydney",
+      "volume": 170,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney guttering",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutters",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof restoration cost",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gn roof restoration sydney pty ltd",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorations sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers sydney",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration sydney",
+      "volume": 140,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restorations sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter & roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter roof restoration",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof restorations",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cloud9 roofing",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof repair",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof repairs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roofing repairs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration blacktown",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "jsj roofing alexandria",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "red 8 roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "red8 roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumber sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof ranger",
+      "volume": 110,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney local roofers",
+      "volume": 110,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing services",
+      "volume": 110,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration cost per m2",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "tile roof restoration near me",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof 3 solutions",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof maintenance sydney",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof maintenance",
+      "volume": 90,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing and gutters",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "zenith roof restorations and replacements",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dga roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gn roof restoration sydney pty ltd reviews",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "platinum roofing specialists",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration and repairs",
+      "volume": 70,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roofing",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and gutter",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and guttering",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and gutters",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing and guttering",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney top roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney pty ltd",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration campbelltown",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof restoration near me",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "niland roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiler sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tilers sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiling sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof construction pty ltd",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof tilers",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof restoration near me",
+      "volume": 30,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration hornsby",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration sydney cost",
+      "volume": 10,
+      "difficulty": 36,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof restoration sydney",
+      "volume": 10,
+      "difficulty": 44,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof restoration sydney",
+      "volume": 10,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof restoration cost",
+      "volume": 10,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "tin roof restoration cost",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration cost sydney",
+      "volume": 10,
+      "difficulty": 36,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration narellan",
+      "volume": 10,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration near sydney nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "aluminium roof restoration near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration campbelltown prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration campbelltown reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration campbelltown cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap roof restoration campbelltown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration blacktown prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof restoration blacktown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration blacktown cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof restoration blacktown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap roof restoration blacktown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "mobile roof restoration blacktown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tile restoration sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0313,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594730",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "reused": {
+    "at": "2026-12-21T23:00:51.761Z",
+    "parts": [
+      "keyword volumes"
+    ]
+  },
+  "serp": {
+    "at": "2026-12-28T04:16:09.806Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Sydney Roof Repairs and Restorations | Complete Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://sydneyreroof.com.au/",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof Restoration Sydney, No 1 for roof restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.sydneygrr.com.au/",
+        "domain": "sydneygrr.com.au",
+        "title": "Sydney Gutter & Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.localsearch.com.au/find/roof-restorations-repairs/sydney-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roof Restorations & Repairs in Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.sydneyroofpainting.com.au/",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofrepairssydney.com.au/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://omegaroofing.com.au/roofing-services/roof-repairs-sydney/",
+        "domain": "omegaroofing.com.au",
+        "title": "Roof Repairs Sydney & Macarthur | Omega Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://roofrestoration.com.au/",
+        "domain": "roofrestoration.com.au",
+        "title": "Alans Roof Restorations - Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://nlroofing.com.au/roof-restorations-sydney/",
+        "domain": "nlroofing.com.au",
+        "title": "Roof Restorations Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.facebook.com/p/Roof-Restoration-61556590214766/",
+        "domain": "facebook.com",
+        "title": "Roof Restoration | Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.crownroofers.com.au/services/roof-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Repairs Sydney — From $300, NSW Licensed",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://roofranger.com.au/roof-restoration/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Restoration Sydney from $20/m²",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.ableroofrestoration.com.au/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Cleaning, Roof Painting & Roof Restoration Sydney Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "http://gnroofrestoration.com.au/",
+        "domain": "gnroofrestoration.com.au",
+        "title": "Roof Restoration Blacktown NSW | Roof Repairs & Repointing",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://dbzcontracting.com.au/services/roof-restorations",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roof Restoration Sydney | Tile, Terracotta & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.myroofrestoration.com/roof-restoration-sydney/",
+        "domain": "myroofrestoration.com",
+        "title": "Roof Restoration Sydney NSW - Residential & Commercial",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.sydneyroofers.net.au/",
+        "domain": "sydneyroofers.net.au",
+        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://sydneyroofrestorers.com.au/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Restorers | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://sydneyreroof.com.au/western-sydney",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof restoration Campbelltown, Penrith, Sydney West, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://kingg.com.au/what-sydney-homeowners-should-know-about-the-roof-restoration-process/",
+        "domain": "kingg.com.au",
+        "title": "What Sydney Homeowners Should Know About the Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.yellowpages.com.au/sydney-cbd-nsw-2000/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Sydney Cbd, NSW 2000",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://www.sydney-roofing.com.au/roof-restoration-sydney/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Repair & Restoration - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://sydneyroofrevival.com.au/",
+        "domain": "sydneyroofrevival.com.au",
+        "title": "Sydney Roof Revival: Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://actionroofing.com.au/roof-restoration/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Restoration Sydney | Tile & Metal - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://srrm.com.au/",
+        "domain": "srrm.com.au",
+        "title": "Sydney Roof Repairs and Maintenance | Your Trusted Local ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.airtasker.com/au/services/roof-repair/sydney/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://everestroofrepairs.com.au/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Everest Roof Repairs: Roof Repair & Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://sydneyroofrestorationsnsw.com.au/contact-us/",
+        "domain": "sydneyroofrestorationsnsw.com.au",
+        "title": "Contact Us - Sydney Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.topviewroofing.com.au/roof-restoration-sydney/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://sydneyroofrepair.net.au/roof-restoration/",
+        "domain": "sydneyroofrepair.net.au",
+        "title": "Roof Restoration Sydney | Cleaning, Re-bedding & Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://www.truelocal.com.au/sydney-cbd-nsw-2000/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Sydney Cbd, NSW 2000",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://homepulsegroup.com.au/roof-restoration/",
+        "domain": "homepulsegroup.com.au",
+        "title": "Roof Restoration Sydney | Tile & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.roofingandgutteringexperts.com.au/roofing-services/roof-restoration",
+        "domain": "roofingandgutteringexperts.com.au",
+        "title": "Professional Roof Restoration Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://unitedroofrestorations.com.au/where-we-service/sydney-south-west/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Hire the Best Roofers in Your Area",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://aabacusroofing.com.au/roof-restoration-sydney/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Restoration Sydney | Tile & Metal Roof Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://restoreroof.com.au/",
+        "domain": "restoreroof.com.au",
+        "title": "Restoration Services | Restore Roof Restorations | Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://colourelegance.com.au/roof-restoration-sydney/",
+        "domain": "colourelegance.com.au",
+        "title": "Sydney Roof Restoration Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.renovatetoday.com.au/services/roof-renovations-restoration-installation-repair/",
+        "domain": "renovatetoday.com.au",
+        "title": "Roof Restoration Sydney | Renovation, Installation & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.roofcentre.com.au/roof-restoration/",
+        "domain": "roofcentre.com.au",
+        "title": "Roof Restoration in Sydney - Roof Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://sydneywideroofingco.com.au/roof-restoration-sydney/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://sydneyroofingco.au/services/roof-restoration-in-sydney/",
+        "domain": "sydneyroofingco.au",
+        "title": "Roof Restoration In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.sydneyroofpainting.com.au/services/roof-restoration",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Roof Restoration Sydney | Restoration and Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.roofsrestoration.com.au/",
+        "domain": "roofsrestoration.com.au",
+        "title": "Roofs Restoration | Licensed & Insured Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.moderngroup.com.au/roof-restoration-project-for-ages-sydney/",
+        "domain": "moderngroup.com.au",
+        "title": "Sydney Roof Restoration Project: Bringing A Roof Back To ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://affordableroofrestorationsydney.com.au/roof-restorations-and-repairs/",
+        "domain": "affordableroofrestorationsydney.com.au",
+        "title": "Roof Restorations and Repairs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://monolithroofing.com.au/services/roof-restoration/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://yourlocalroofers.com.au/services/roof-restoration",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Roof Restoration Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.sydneygrr.com.au/our-services/roof-restoration/",
+        "domain": "sydneygrr.com.au",
+        "title": "Roof Restoration Sydney All Suburbs Free Quotes 1300 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.ableroofrestoration.com.au/roof-restoration/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Restoration Sydney | Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.yellowpages.com.au/sydney-nsw-2749/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Sydney, NSW 2749",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/roof-restoration",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "The Full Roof Restoration Process",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://roofranger.com.au/locations/roof-restoration-western-sydney/jamisontown/",
+        "domain": "roofranger.com.au",
+        "title": "Jamisontown Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "http://sydneyroofrestoration.com.au/",
+        "domain": "sydneyroofrestoration.com.au",
+        "title": "Sydney Roof Restoration Resources and Information.",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://rooftogutter.com/services/roof-restoration/",
+        "domain": "rooftogutter.com",
+        "title": "Roof Restoration Sydney — Tile & Metal | Roof to Gutter",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.secure.facebook.com/fb-answers/roof-restoration-sydney/",
+        "domain": "secure.facebook.com",
+        "title": "Roof Restoration Sydney: Costs, Services & Local ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://tileandmetalroofing.com.au/roof-restoration/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Restoration Sydney | Professional Roof Renewal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://sydneyroofrestorers.com.au/roofing-repairs/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Repair | #1 Colorbond, Terracotta & Tile Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://localroofrestoration.com.au/services/sydney-nsw-2000/",
+        "domain": "localroofrestoration.com.au",
+        "title": "Sydney Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.truelocal.com.au/sydney-nsw-1297/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Sydney, NSW 1297",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://actionroofing.com.au/re-roofing/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Replacement & Re-Roofing Sydney - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.localbusinessguide.com.au/new-south-wales/sydney/home-repair-and-improvement/roof-repairs/",
+        "domain": "localbusinessguide.com.au",
+        "title": "THE BEST 10 Roof Repairs in Sydney, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://rezroofing.com.au/roofing-services/roof-restoration",
+        "domain": "rezroofing.com.au",
+        "title": "Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.sydneyroofers.net.au/services/roof-restoration",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.rooflines.com.au/roof-restoration-sydney",
+        "domain": "rooflines.com.au",
+        "title": "Roof Restoration in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneyroofingandgutters.com.au/roof-restoration/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://mjroofpainting.com.au/roof-restoration-sydney.html",
+        "domain": "mjroofpainting.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://yourlocalroofers.com.au/services/restoration-remediation",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Roof Restoration & Remediation Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://monolithroofing.com.au/services/roof-repairs/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.sydneygrr.com.au/our-services/roof-repairs-for-tile-metal-roofing/",
+        "domain": "sydneygrr.com.au",
+        "title": "Tile & Metal Roof Repairs Sydney for Damaged & Leaking ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.ableroofrestoration.com.au/roof-restoration-services-sydney/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Restoration Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.mrroofer.com.au/roof-repair-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Repair Sydney - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://blroofingsolutions.com.au/services/roof-restoration-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roof Restoration Sydney | Tile & Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/services",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://roofxpro.com.au/services/roof-restoration-sydney/",
+        "domain": "roofxpro.com.au",
+        "title": "Sydney Roof Restoration | Expert Services by RoofXPro",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.roofingdynamix.com.au/roof-restoration-sydney/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Expert Roof Restoration Sydney: Avoid Damage | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.localbusinessguide.com.au/new-south-wales/sydney/home-repair-and-improvement/roof-repairs/",
+        "domain": "localbusinessguide.com.au",
+        "title": "THE BEST 10 Roof Repairs in Sydney, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.rooflines.com.au/roof-restoration-sydney",
+        "domain": "rooflines.com.au",
+        "title": "Roof Restoration in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://sydneyroofleaks.com.au/roof-restoration-sydney/",
+        "domain": "sydneyroofleaks.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://sprroofing.com.au/services/roof-restoration/",
+        "domain": "sprroofing.com.au",
+        "title": "Roof Restoration Sydney | Clean, Repair & Re-Coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/p/Sydney-Roof-Repairs-and-Restorations-61550547039239/",
+        "domain": "facebook.com",
+        "title": "Sydney Roof Repairs and Restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneylocalroofers.com.au/roof-restoration/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://matadorroofing.com.au/roof-restoration-sydney/",
+        "domain": "matadorroofing.com.au",
+        "title": "Roof Restoration Sydney: Restore or Replace Your Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://roofsure.com.au/roof-restoration-sydney",
+        "domain": "roofsure.com.au",
+        "title": "Roof Restoration Sydney | Storm, Hail and Coastal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.sydneyroofers.net.au/residential-roofing-sydney/roof-restoration-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Restoration Sydney for Terracotta, Concrete and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://primebuildroofingconstruction.com/services/roof-restoration-and-repairs",
+        "domain": "primebuildroofingconstruction.com",
+        "title": "Roof restoration and repairs Sydney | Prime Build",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.mrroofer.com.au/roof-restoration-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Restoration Sydney - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 101,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-restoration/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Restoration Services Sydney | Options & Advice",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.sydneyroofrepairsandrestorations.com.au/",
+    "https://sydneyreroof.com.au/",
+    "https://www.sydneygrr.com.au/",
+    "https://www.sydneyroofpainting.com.au/",
+    "https://roofrepairssydney.com.au/"
+  ],
+  "chosenAt": "2026-12-28T04:16:09.905Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/roof-restoration",
+    "ok": true,
+    "title": "Roof Restoration Sydney | Tile and Metal Roofs Restored",
+    "meta": "Roof restoration in Sydney: repairs, rebedding, pressure cleaning, sealer and membrane coats for tile and metal roofs. Written warranty. Book a free quote.",
+    "h1": "Roof Restoration in Sydney",
+    "headings": [
+      "H1: Roof Restoration in Sydney",
+      "H2: What a Roof Restoration Includes",
+      "H2: Is Your Roof Due for Restoration?",
+      "H2: Our Roof Restoration Process, Step by Step",
+      "H3: Inspection and Report",
+      "H3: Repairs and Tile Replacement",
+      "H3: Rebedding and Repointing",
+      "H3: Pressure Clean",
+      "H3: Sealer and Membrane Coats",
+      "H3: Final Inspection",
+      "H2: Tile Roof Restoration and Metal Roof Restoration",
+      "H3: Tile roof restoration",
+      "H3: Metal roof restoration",
+      "H2: Roof Restoration vs Roof Replacement",
+      "H2: How Much a Roof Restoration Costs in Sydney",
+      "H2: Restoration Warranty and Aftercare",
+      "H2: Roof Restoration FAQs",
+      "H3: What does a roof restoration include?",
+      "H3: How long does a roof restoration take?",
+      "H3: Will a roof restoration increase my home value?",
+      "H3: Does insurance cover a roof restoration?",
+      "H3: How long does a restored roof last?",
+      "H3: Can you restore a roof with solar panels?",
+      "H3: Restoration or replacement: which do I need?"
+    ],
+    "words": 1426,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.sydneyroofrepairsandrestorations.com.au/",
+      "ok": false,
+      "error": "The site answered 500"
+    },
+    {
+      "url": "https://sydneyreroof.com.au/",
+      "ok": true,
+      "title": "Roof Restoration Sydney, No 1 for roof restoration",
+      "meta": "Specialists in Roof Restoration throughout Sydney offering Top Quality, Honest service at Fair Prices with a 10 year service warranty.",
+      "h1": "Roof Restoration Sydney",
+      "headings": [
+        "H1: Roof Restoration Sydney",
+        "H4: Specialists in roof restoration Sydney wide",
+        "H2: Why use us to restore your roof",
+        "H2: The Roof Restoration Process",
+        "H3: Roof Inspection",
+        "H3: Roof repair",
+        "H3: Roof pressure cleaning",
+        "H3: Rebeding & repointing",
+        "H3: Priming roof",
+        "H3: Painting",
+        "H2: Request a FREE quote",
+        "H2: Request a quote",
+        "H2: Our Roofing Services provided Sydney wide",
+        "H3: Why a quality roof restoration makes sense",
+        "H3: Which roof system is the best",
+        "H2: Different Roofs require Different Approaches",
+        "H2: Slide title",
+        "H2: Slide title",
+        "H2: Slide title",
+        "H2: Request a FREE quote",
+        "H2: Request a quote",
+        "H2: We proudly service Sydney wide",
+        "H5: Roof Restoration Sydney",
+        "H5: Roof Restoration Baulkham Hills",
+        "H5: Roof Restoration Blacktown",
+        "H5: Roof Restoration Inner West",
+        "H5: Roof Restoration Epping",
+        "H5: Roof Restoration Sutherland Shire",
+        "H5: Northern Beaches Roofing",
+        "H5: Roof Replacement Sydney",
+        "H5: Roof Restoration Sydney West",
+        "H5: Roof Restoration Penrith",
+        "H5: Roof Restoration Blacktown",
+        "H5: Roof Restoration Hills District",
+        "H5: Roof Restoration Inner West",
+        "H5: Roof Restoration Epping",
+        "H5: Roof Restoration Sutherland Shire",
+        "H5: Northern Beaches Roofing",
+        "H5: Roof Restoration Western Sydney",
+        "H5: Roof Restoration North Shore"
+      ],
+      "words": 2164,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneygrr.com.au/",
+      "ok": true,
+      "title": "Trusted Roofers & Roofing Company in Sydney | SGRR",
+      "meta": "Looking for trusted roofers in Sydney, Australia? Sydney Gutter &amp; Roof Restoration is your reliable roofing company. Call 1300 654 884 for a free inspection and quote!",
+      "h1": "Sydney's Trusted Roof & Gutter Experts for Over 40 Years",
+      "headings": [
+        "H1: Sydney's Trusted Roof & Gutter Experts for Over 40 Years",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Tile Roofing",
+        "H3: Colorbond® Steel Roofing",
+        "H3: Gutter Replacement",
+        "H3: Gutter Protection",
+        "H3: Need help? Talk to us now!",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Tile Roofing",
+        "H3: Colorbond® Steel Roofing",
+        "H3: Gutter Replacement",
+        "H3: Gutter Protection",
+        "H3: Need help? Talk to us now!",
+        "H2: We are very proud member and partners with",
+        "H2: Transformations You Can See",
+        "H2: Don't wait for a disaster, make the smart investment in roof repair today.",
+        "H2: Quality Roofing Services",
+        "H3: Colorbond® Steel Roofing",
+        "H3: Gutter & Downpipe Replacement",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Tile Roofing",
+        "H3: Gutter Protection",
+        "H2: What Will Your Project Cost? Find Out Now.",
+        "H2: Who We Are & How We Started",
+        "H2: Guaranteed Roofing and Guttering Products",
+        "H2: See what our customers are saying"
+      ],
+      "words": 1525,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneyroofpainting.com.au/",
+      "ok": true,
+      "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+      "meta": "Sydney Roof Painting &amp; Restoration. Sydney roof painting specialists with 20+ years of industry experience. Book your free roof inspection today.",
+      "h1": "Sydney Roof Painting & Restoration",
+      "headings": [
+        "H1: Sydney Roof Painting & Restoration",
+        "H2: Urgent roof leak or storm damage?",
+        "H2: What Problem Are You Seeing?",
+        "H2: Complete Roofing & Painting Services",
+        "H3: Roof Painting",
+        "H3: Roof Restoration",
+        "H3: Roof Cleaning",
+        "H3: Gutter & Downpipe Cleaning and Painting",
+        "H3: Roof Leak Repairs",
+        "H3: Pressure Washing",
+        "H3: Driveway Washing & Painting",
+        "H3: Exterior Painting",
+        "H3: Interior Painting",
+        "H2: Project Journey Timeline",
+        "H3: Roof Inspection & Repair",
+        "H3: Pressure Wash & Treatment",
+        "H3: Prime & Membrane Coat",
+        "H3: Final Quality Walkthrough",
+        "H2: Trusted across 1,000 + completed roofs",
+        "H2: See Real Roof Upgrades Across Sydney",
+        "H3: Terracotta Wash and Paint - Seaforth",
+        "H3: Roof Painting & Restoration - Seaforth",
+        "H3: Roof Washing, Painting & Pointing - West Pymble",
+        "H3: Roof Painting & Cleaning - Pymble",
+        "H3: Sarasota Tile Restoration - Concord",
+        "H3: Roof Painting - Naremburn",
+        "H3: Metal Roof Restoration - Coogee",
+        "H3: Roof Painting - Bondi",
+        "H3: Concrete Tile Wash - Berowra",
+        "H3: Roof Washing and Painting - Canley Vale",
+        "H3: Driveway Restoration - Bella Vista",
+        "H3: Roof Repair & Restoration - Seaforth",
+        "H3: Roof Washing and Painting - Ryde",
+        "H3: Roof Painting - Hornsby",
+        "H3: Roof Pressure Washing - Lane Cove",
+        "H3: Metal Roof Wash - Pendle Hill",
+        "H3: Terracotta Wash and Paint - Seaforth",
+        "H3: Roof Painting & Restoration - Seaforth",
+        "H3: Roof Washing, Painting & Pointing - West Pymble",
+        "H3: Roof Painting & Cleaning - Pymble"
+      ],
+      "words": 3210,
+      "faqs": 4,
+      "schemaTypes": [
+        "Organization",
+        "PropertyValue",
+        "City",
+        "AdministrativeArea",
+        "OpeningHoursSpecification",
+        "ContactPoint",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "WebSite",
+        "FAQPage",
+        "Question"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofrepairssydney.com.au/",
+      "ok": true,
+      "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+      "meta": "Family-run roof and gutter repairs across central Sydney: CBD, Eastern Suburbs, North Shore, Inner West. 30+ years, open 24/7. Call 1300 217 113.",
+      "h1": "Roof repairs across Sydney, found at the source and fixed once.",
+      "headings": [
+        "H1: Roof repairs across Sydney, found at the source and fixed once.",
+        "H2: What’s going on with your roof?",
+        "H3: Water coming through the ceiling",
+        "H2: What Sydney customers say on Google",
+        "H2: From the first call to a dry ceiling",
+        "H3: You call or send three answers",
+        "H3: We get up and look properly",
+        "H3: A fixed price in writing, then the work",
+        "H2: Roof and gutter repairs, roof restoration and roof replacement in Sydney",
+        "H2: Recent roofs, photographed by the crew",
+        "H2: Central Sydney, harbour to the Shire",
+        "H3: City & Inner South",
+        "H3: Eastern Suburbs",
+        "H3: Inner West",
+        "H3: Lower North Shore",
+        "H3: Northern Beaches",
+        "H3: Ryde & Hunters Hill",
+        "H3: St George & Sutherland",
+        "H2: Roof repair questions, answered straight",
+        "H2: Roof or gutter trouble? Talk to us today."
+      ],
+      "words": 5492,
+      "faqs": 10,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PropertyValue",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "AdministrativeArea",
+        "Place",
+        "Offer",
+        "Service",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page already covers the core restoration journey (scope table, six step process, tile vs metal, restore vs replace, cost factors, warranty and 7 FAQs) more clearly than any of the four ranking competitors, and it is the only one with a comparison table. It falls behind on schema (0 types against 5 to 12 on every competitor), Sydney area coverage, visible project and review proof, stated experience and depth (1,426 words against a 3,098 word competitor average).",
+    "scoreNow": 64,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 19,
+        "max": 25,
+        "reason": "The page covers scope, signs, process, tile and metal, restore vs replace, cost factors and warranty, but it lacks an areas served section (3 of 4 competitors list Sydney regions or suburbs) and a suburb named project gallery (3 of 4 show transformations or recent roofs)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'Roof restoration sydney' (260), 'roof restorations sydney' (140) and 'roof restorers sydney' (140) appear as close variants, but 'roofing restoration sydney' (140), 'roofing restorations sydney' (140) and 'colorbond roof restoration' (140) are not in copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 FAQs, against 0, 0, 4 and 10 on the competitors, but it has no FAQ on Colorbond restoration, areas served or licensing."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,426 words the page is shorter than every competitor (2,164, 1,525, 3,210 and 5,492), and most of the gap is local and proof content."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 13,
+        "max": 15,
+        "reason": "The page has 1 scope table, a clear H2/H3 tree and a restore vs replace block, while all 4 competitors have 0 tables, but the restore vs replace comparison and the cost factors are not built as semantic tables."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while all 4 competitors carry it (RoofingContractor, Service, Offer, FAQPage and BreadcrumbList among them)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, a written warranty and photo reports, but no licence number, no years in business and no review or project section, while competitors state 40 years, 1,000+ completed roofs and show Google reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Restoration scope with standard vs optional items",
+        "evidence": "H2: What a Roof Restoration Includes (table: Item / Standard in every restoration / Optional extra)"
+      },
+      {
+        "topic": "Signs a roof needs restoration",
+        "evidence": "H2: Is Your Roof Due for Restoration?"
+      },
+      {
+        "topic": "Six step restoration process",
+        "evidence": "H2: Our Roof Restoration Process, Step by Step (Inspection and Report to Final Inspection)"
+      },
+      {
+        "topic": "Ridge rebedding and repointing as part of restoration",
+        "evidence": "H3: Rebedding and Repointing"
+      },
+      {
+        "topic": "Tile and metal roof restoration",
+        "evidence": "H3: Tile roof restoration / H3: Metal roof restoration"
+      },
+      {
+        "topic": "Restoration vs replacement decision",
+        "evidence": "H2: Roof Restoration vs Roof Replacement"
+      },
+      {
+        "topic": "Cost factors without invented prices",
+        "evidence": "H2: How Much a Roof Restoration Costs in Sydney (roof size, ridge work, tile replacement, height and pitch, access, extras)"
+      },
+      {
+        "topic": "Warranty and aftercare",
+        "evidence": "H2: Restoration Warranty and Aftercare"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "H2: Roof Restoration FAQs (7 questions incl. insurance, solar panels, lifespan)"
+      },
+      {
+        "topic": "Google rating",
+        "evidence": "5.0 See our 17 Google reviews"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Page schema (Service, RoofingContractor with areaServed, BreadcrumbList, FAQPage)",
+        "why": "All 4 competitors carry schema. The page has none, so its FAQs and service area are not described in structured data.",
+        "keywords": [
+          "roof restoration sydney"
+        ],
+        "volume": 260,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Areas of Sydney where roofs are restored",
+        "why": "'Roof restoration near me' has 3,600 monthly searches. 3 of 4 competitors list the regions they serve (Inner West, North Shore, Sutherland Shire, Hills, Western Sydney).",
+        "keywords": [
+          "roof restoration near me",
+          "roof restoration near sydney nsw"
+        ],
+        "volume": 3600,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Colorbond roof restoration named explicitly",
+        "why": "'Colorbond roof restoration' has 140 monthly searches. 3 competitors cover Colorbond or metal roof restoration, and the page only says 'Colorbond and metal roofs are cleaned'.",
+        "keywords": [
+          "colorbond roof restoration",
+          "metal roof restoration sydney",
+          "metal roof restoration near me"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Restoration projects with suburb and roof type",
+        "why": "3 of 4 competitors show before and after or recent jobs (for example 'Sarasota Tile Restoration - Concord' and 'Metal Roof Restoration - Coogee'). The page shows one image.",
+        "keywords": [
+          "best roof restoration sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and licence block",
+        "why": "Competitors state 40 years and 1,000+ roofs. The page does not state the 25 years in business or the licence, and the audience is looking to hire a licensed specialist.",
+        "keywords": [
+          "roof restorers sydney",
+          "roofing restoration sydney"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Visible Google reviews section",
+        "why": "2 competitors show customer reviews on page. The page only links to its 17 reviews in the hero.",
+        "keywords": [
+          "roofing restorations sydney"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Problem and scenario answers",
+        "why": "2 competitors open with 'What problem are you seeing?'. The page lists signs but gives no answer for each scenario.",
+        "keywords": [
+          "roof restoration and repairs"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Tile roof restoration for nearby searchers",
+        "why": "'Tile roof restoration near me' has 90 monthly searches. It is served by area coverage and the tile restoration section.",
+        "keywords": [
+          "tile roof restoration near me",
+          "best roof restoration near me"
+        ],
+        "volume": 90,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Which coating system is used",
+        "why": "1 competitor has 'Which roof system is the best'. Mention it briefly and link out, because sealing and priming are owned by other pages.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof restoration sydney",
+        "volume": 260,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 (close variant), opening sentence verbatim"
+      },
+      {
+        "keyword": "roof restoration near me",
+        "volume": 3600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by the areas section and areaServed schema, never written as 'near me'"
+      },
+      {
+        "keyword": "roof restorations sydney",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "What a Roof Restoration Includes section"
+      },
+      {
+        "keyword": "sydney roof restorations",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "areas section"
+      },
+      {
+        "keyword": "roof restorers sydney",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "process section and the new experience block"
+      },
+      {
+        "keyword": "roofing restoration sydney",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new experience and licence section"
+      },
+      {
+        "keyword": "roofing restorations sydney",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "projects section"
+      },
+      {
+        "keyword": "colorbond roof restoration",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 Metal roof restoration and a new FAQ"
+      },
+      {
+        "keyword": "tile roof restoration near me",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, not written as 'near me'"
+      },
+      {
+        "keyword": "roof restoration and repairs",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "scenario section"
+      },
+      {
+        "keyword": "best roof restoration near me",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage and reviews"
+      },
+      {
+        "keyword": "metal roof restoration near me",
+        "volume": 30,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage"
+      },
+      {
+        "keyword": "metal roof restoration sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H3 Metal roof restoration"
+      },
+      {
+        "keyword": "best roof restoration sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "reviews or projects section copy"
+      },
+      {
+        "keyword": "roof restoration near sydney nsw",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Restoration Sydney | Sydney Tile Roof Painting",
+      "meta": "Roof restoration in Sydney for tile and Colorbond roofs: repairs, ridge rebedding, pressure clean, sealer and membrane coats. Photo report and free quote.",
+      "h1": "Roof Restoration in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Page schema",
+        "what": "Add Service (roof restoration, areaServed Sydney, no street address), RoofingContractor, BreadcrumbList (Home, Our Services, Roof Restoration) and FAQPage that mirrors the visible FAQs word for word."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Restoration in Sydney",
+        "what": "Open with the exact phrase 'roof restoration Sydney' in an answer-first sentence that defines a restoration. Add one trust line with the 25 years in business and the licence number (client to supply)."
+      },
+      {
+        "action": "add",
+        "section": "Where We Restore Roofs Across Sydney",
+        "what": "List the Sydney regions and councils actually served, with the roof types common in each, using 'Sydney roof restorations' naturally. Where a suburb has its own page, mention it briefly and link to that suburb page (for example /suburbs/roof-repairs-blacktown) without targeting its keyword."
+      },
+      {
+        "action": "improve",
+        "section": "Tile Roof Restoration and Metal Roof Restoration",
+        "what": "Rename the metal H3 to cover Colorbond roof restoration and describe the rust treatment, screw replacement, sheet and flashing renewal and two top coats. Mention briefly and link to /metal-roof-painting and /colorbond-roof-repair, and for terracotta link to /terracotta-roof-painting."
+      },
+      {
+        "action": "improve",
+        "section": "Is Your Roof Due for Restoration?",
+        "what": "Turn each sign into a scenario block: the problem in the customer's words, a 2 to 4 sentence answer on what it means and how the restoration fixes it, and a quote call to action. Cover at least 4 scenarios, including roof restoration and repairs for slipped tiles and cracked pointing."
+      },
+      {
+        "action": "add",
+        "section": "Recent Roof Restorations in Sydney",
+        "what": "Add real completed jobs with the suburb, roof type, work done and before and after photos supplied by the client, using 'roofing restorations Sydney' once. Do not invent jobs."
+      },
+      {
+        "action": "add",
+        "section": "Why Sydney Homeowners Choose Us",
+        "what": "State the 25 years in business and the licence number (client to supply), plus the photo report and written warranty, using 'roofing restoration Sydney' naturally. Show real Google reviews from the connected profile and link to /reviews."
+      },
+      {
+        "action": "improve",
+        "section": "Our Roof Restoration Process, Step by Step",
+        "what": "Keep the six steps. At the Pressure Clean step, mention briefly and link to /our-services/roof-cleaning. At the Sealer and Membrane Coats step, link to /our-services/roof-sealing and add one line on the coating system used, linking to /is-it-important-to-prime-your-roof-before-painting."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Restoration vs Roof Replacement",
+        "what": "Rebuild the VS block as a semantic table under a question-style heading (condition, what is done, timeframe, when it applies), using only facts already on the page. Link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Restoration FAQs",
+        "what": "Add commercial FAQs on Colorbond roof restoration, which Sydney areas are covered and licensing, each answered first in 40 to 60 words. Keep cost questions brief and link to /roof-restoration-cost-sydney."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does a roof restoration include?",
+        "a": "A roof restoration includes an inspection and photo report, repairs and tile replacement, re-bedding and re-pointing of the ridges, and a high pressure clean. A sealer or primer and membrane top coats in your chosen colour follow, and the job finishes with a final inspection. The exact scope is written into your quote before work starts."
+      },
+      {
+        "q": "How long does a roof restoration take?",
+        "a": "Most homes take a few working days on the roof. Drying time is needed between the clean, the repairs and each coat, and rain adds time because coatings go only onto a clean, dry roof. You receive a timeline with your written quote, so you know what to expect before the work begins."
+      },
+      {
+        "q": "Should I restore or replace my roof?",
+        "a": "If the tiles or sheets are sound, restoration is usually the better value. It renews the ridges, repairs and coatings for a fraction of the cost of a new roof. If tiles are crumbling across the roof, battens are failing or leaks keep coming back after repairs, replacement makes more sense. We explain which after inspecting."
+      },
+      {
+        "q": "Can you restore a roof with solar panels?",
+        "a": "Yes. We work around the panels where possible. If the panels need to come off for full access, a licensed solar installer removes and refits them, and we tell you this before quoting. That way you know the full scope, and who is responsible for each part of the job, before any work begins."
+      },
+      {
+        "q": "Does insurance cover a roof restoration?",
+        "a": "Usually not. Insurers cover sudden damage, such as a storm, not general wear and ageing. If part of your roof was damaged in a storm, that section may be claimable. The rest of the restoration is normally treated as maintenance, so check your policy and keep the photo report from your inspection."
+      },
+      {
+        "q": "How long does a restored roof last?",
+        "a": "A well prepared roof with quality membrane coatings often lasts around 10 to 12 years before it needs recoating. Sun, salt air and maintenance all affect this. Keep gutters and valleys clear, cut back overhanging branches and have the roof checked every couple of years to get the most from the restoration."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "sydneyreroof.com.au",
+        "note": "It targets the exact keyword in its title and H1, lists more than 12 Sydney regions it serves, and carries RoofingContractor schema with geo and opening hours."
+      },
+      {
+        "domain": "sydneygrr.com.au",
+        "note": "It leads with 40 years of experience, shows supplier partner logos, a before and after transformations section and customer reviews on the page."
+      },
+      {
+        "domain": "sydneyroofpainting.com.au",
+        "note": "It shows more than 16 named suburb projects, including a Colorbond metal roof restoration in Coogee, opens with a 'What Problem Are You Seeing?' scenario section, and has Service, OfferCatalog and FAQPage schema."
+      },
+      {
+        "domain": "roofrepairssydney.com.au",
+        "note": "At 5,492 words it covers Sydney regions in separate H3 sections, shows Google reviews, has 10 FAQs and uses Service, Offer and BreadcrumbList schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2541,
+  "reportAt": "2026-12-28T04:17:40.013Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
