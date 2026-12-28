@@ -1,0 +1,1831 @@
+{
+  "pageId": "pg-33",
+  "path": "/portfolio",
+  "keyword": "roof painting before and after",
+  "createdAt": "2026-12-28T04:50:53.478Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594784",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://empireroofing.com.au/gallery",
+      "domain": "empireroofing.com.au",
+      "title": "Roofing Before and After Gallery - Empire Roofing",
+      "position": 2
+    },
+    {
+      "url": "https://www.sydneyroofpainting.com.au/gallery",
+      "domain": "sydneyroofpainting.com.au",
+      "title": "Gallery | Sydney Roof Painting & Restoration",
+      "position": 4
+    },
+    {
+      "url": "https://www.dulux.com.au/projects/roofing/roofing-projects/",
+      "domain": "dulux.com.au",
+      "title": "Roof Restoration & Painting Projects",
+      "position": 7
+    },
+    {
+      "url": "https://roofservices.com.au/roof-restoration-gallery/",
+      "domain": "roofservices.com.au",
+      "title": "Roof Restoration Gallery",
+      "position": 8
+    },
+    {
+      "url": "https://www.paintaroof.com.au/roof-painting-vs-roof-restoration-adelaide/",
+      "domain": "paintaroof.com.au",
+      "title": "Roof Painting vs Roof Restoration: Adelaide Essential Guide",
+      "position": 9
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof restoration",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painted",
+      "volume": 2900,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs painted",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting a tile roof",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile painter",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile painting",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration melbourne",
+      "volume": 1000,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration perth",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration cost",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration adelaide",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint",
+      "volume": 590,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "repaint roof cost",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repaint cost",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint colorbond roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile restoration",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repainting metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dulux roof paint colours",
+      "volume": 320,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sealing roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint colours",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "felting roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting a concrete tile roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting cement roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dulux acratex roof paint",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "tile roof paint colours",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "home roof restoration",
+      "volume": 140,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof spraying",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spraying a roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to repaint roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home roof painting",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof painted",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof painting",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roofs painted",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint a roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint roofs",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repaint a roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint house roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint tile roof cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting house roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting roof tiles cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting tile roof cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "platinum roof coating",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "restore metal roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof detailing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile paint cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile painting cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles painting cost",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile colours australia",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "can you paint a tile roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint a tiled roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint roof tile",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint roofing tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint tile roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint tile roofs",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint a tile roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint a tiled roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted tin roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean and paint",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof spray painting",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tin roof painting",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration dandenong",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint price",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint bunnings",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "cracked roof tile",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "enhanced paint and roof restoration",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "glass tile roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how much does it cost to repaint a roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dulux acratex roof paint bunnings",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux metal roof paint",
+      "volume": 30,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint colours australia",
+      "volume": 30,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux acratex roof paint colours",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof colour visualiser",
+      "volume": 30,
+      "difficulty": 39,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof painting before and after",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof restoration warragul",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint for tiles",
+      "volume": null,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roof paint colours bunnings",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0582,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594784",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:55:56.654Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.reddit.com/r/diynz/comments/196ww4n/before_and_after_photos_of_the_holidays_roof/",
+        "domain": "reddit.com",
+        "title": "Before and after photos of the holidays roof painting project",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://empireroofing.com.au/gallery",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Before and After Gallery - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.facebook.com/4seasonspainting.co.nz/videos/perfect-transformation-before-and-after-roof-painting-have-you-ever-looked-at-yo/746105187509454/",
+        "domain": "facebook.com",
+        "title": "Perfect Transformation: Before and After Roof Painting ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.sydneyroofpainting.com.au/gallery",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Gallery | Sydney Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://au.pinterest.com/baysideroofs/roof-restorations-before-and-after/",
+        "domain": "au.pinterest.com",
+        "title": "13 Roof Restorations Before and After ideas",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.facebook.com/groups/cavannews/posts/2364034634127853/",
+        "domain": "facebook.com",
+        "title": "re-coating job we completed recently. The slate had loat ...",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.dulux.com.au/projects/roofing/roofing-projects/",
+        "domain": "dulux.com.au",
+        "title": "Roof Restoration & Painting Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://roofservices.com.au/roof-restoration-gallery/",
+        "domain": "roofservices.com.au",
+        "title": "Roof Restoration Gallery",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.paintaroof.com.au/roof-painting-vs-roof-restoration-adelaide/",
+        "domain": "paintaroof.com.au",
+        "title": "Roof Painting vs Roof Restoration: Adelaide Essential Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://roofingcorp.net.au/gallery",
+        "domain": "roofingcorp.net.au",
+        "title": "Roofing Gallery: Before and After Photos",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.instagram.com/popular/painted-roof-tiles-before-and-after/",
+        "domain": "instagram.com",
+        "title": "Painted Roof Tiles Before And After",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://hrproofing.com.au/roof-painting-a-cost-effective-way-to-restore-an-old-tired-roof/",
+        "domain": "hrproofing.com.au",
+        "title": "Roof Painting: A Cost-Effective Way to Restore an old tired ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://brisbaneroofingsolutions.com.au/roof-restoration-before-after/",
+        "domain": "brisbaneroofingsolutions.com.au",
+        "title": "Roof Restoration Before and After",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.goatroofing.com.au/before-and-after/",
+        "domain": "goatroofing.com.au",
+        "title": "Roof Restoration Before & After - GOAT Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://topglaze.com.au/roof-restoration-before-and-after-photos/",
+        "domain": "topglaze.com.au",
+        "title": "Roof Restoration Before and After: Real Examples",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.gettyimages.com.au/photos/roof-painting",
+        "domain": "gettyimages.com.au",
+        "title": "7872 Roof Painting Stock Photos and High-Res Images",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.ableroofrestoration.com.au/gallery/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Gallery | Roof Restoration Sydney | Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://dalmandcoroofing.com.au/before-after/",
+        "domain": "dalmandcoroofing.com.au",
+        "title": "Roof Restoration Before & After Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.seasprayrestos.com.au/before-and-after/",
+        "domain": "seasprayrestos.com.au",
+        "title": "Roof Restoration Before & After: Sunshine Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://roofingexpert.co.nz/blog/auckland-roof-painting-before-after-gallery/",
+        "domain": "roofingexpert.co.nz",
+        "title": "Auckland Roof Painting Before & After Gallery 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.ontimepainting.com.au/roof-painting/",
+        "domain": "ontimepainting.com.au",
+        "title": "Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://iroofing.com/gallery/",
+        "domain": "iroofing.com",
+        "title": "Roofing Photo Gallery | Before & After Pictures - iRoofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://westcoat.com.au/roofing/roof-painting-cost-in-perth/",
+        "domain": "westcoat.com.au",
+        "title": "Roof Painting Cost In Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.roofmakeoverspecialist.com/projects",
+        "domain": "roofmakeoverspecialist.com",
+        "title": "Roof Restoration Projects Melbourne | Before & After",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://floortoroof.com.au/gallery/",
+        "domain": "floortoroof.com.au",
+        "title": "Our Painting Projects: Before & After",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://retroroof.com.au/tile-roof-painting/",
+        "domain": "retroroof.com.au",
+        "title": "Tile And Metal Roof Painting Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.facebook.com/azpropainting/videos/-before-after-colorbond-roof-transformation-from-faded-and-weathered-to-fresh-cl/1162219446759872/",
+        "domain": "facebook.com",
+        "title": "Colorbond Roof Transformation Before & After in Hobart ...",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://omalleyroofing.com.au/before-and-after/",
+        "domain": "omalleyroofing.com.au",
+        "title": "Roof Restoration Before and After",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://homesmartroofing.co.nz/before-after/",
+        "domain": "homesmartroofing.co.nz",
+        "title": "Before and After | Auckland Roofing Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.instagram.com/reel/DUACydJEiaf/",
+        "domain": "instagram.com",
+        "title": "I promised you a lovely before and after of the spray on this roof ...",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://www.eprr.com.au/gallery/",
+        "domain": "eprr.com.au",
+        "title": "Gallery",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.rapidroofservices.com.au/the-benefits-of-painting-your-roof",
+        "domain": "rapidroofservices.com.au",
+        "title": "The Benefits of Painting Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofspray.com.au/roof-restoration-before-after/",
+        "domain": "roofspray.com.au",
+        "title": "before and after",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://mcdonaldsroofpainting.com.au/projects/",
+        "domain": "mcdonaldsroofpainting.com.au",
+        "title": "Recent Jobs, Before and After | McDonalds Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://oz-roof.com.au/gallery/",
+        "domain": "oz-roof.com.au",
+        "title": "Gallery",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.pinterest.com/ideas/painted-roof-tiles-before-and-after/933110780434/",
+        "domain": "pinterest.com",
+        "title": "Painted Roof Tiles Before and After",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://www.facebook.com/ecossepaint/videos/is-your-roof-looking-faded-worn-or-in-need-of-a-refresh-a-fresh-roof-coating-can/1823873395507117/",
+        "domain": "facebook.com",
+        "title": "Roof Painting Transformation in Brisbane: Fresh Roof Coating ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://www.milleniumroofing.com.au/blog/before-during--after-roof-restoration",
+        "domain": "milleniumroofing.com.au",
+        "title": "before, during & after roof restoration!",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://gutterpeople.co.za/roof_spray_before_after.html",
+        "domain": "gutterpeople.co.za",
+        "title": "roof before and after spray painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://proroofandgutter.com.au/projects",
+        "domain": "proroofandgutter.com.au",
+        "title": "Adelaide Roofing Projects | Before & After",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.smartroofrestorationbrisbane.com.au/roof-painting/",
+        "domain": "smartroofrestorationbrisbane.com.au",
+        "title": "Roof Painting Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://epspaint.com.au/our-work/",
+        "domain": "epspaint.com.au",
+        "title": "Painting Projects Brisbane | Before & After",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://frankstonpeninsularoofing.com.au/gallery",
+        "domain": "frankstonpeninsularoofing.com.au",
+        "title": "Roof Restoration Gallery | Before & After Photos",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://roofrestorersperth.com.au/gallery/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Roof Restoration Gallery Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.roofprotect.co.nz/our-work",
+        "domain": "roofprotect.co.nz",
+        "title": "Roofing Before & After Gallery",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.instagram.com/p/DgWHJUFo6u2/",
+        "domain": "instagram.com",
+        "title": "More than just a fresh coat of paint 🏠 Swipe through to see ...",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://www.youtube.com/watch?v=-humr4UTq6g",
+        "domain": "youtube.com",
+        "title": "Roof Painting Before & After - Brisbane, Caboolture & Logan",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://www.shutterstock.com/search/roof-before-after",
+        "domain": "shutterstock.com",
+        "title": "Roof Before After royalty-free images",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.facebook.com/airtreeresort/posts/some-before-and-after-pictures-of-our-recent-roof-painting-it-has-made-such-a-di/757015133017633/",
+        "domain": "facebook.com",
+        "title": "Some before and after pictures of our recent roof painting",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://www.roofinginmelbourne.com.au/gallery",
+        "domain": "roofinginmelbourne.com.au",
+        "title": "Roof Restoration Gallery Melbourne | Before & After Photos",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.pinterest.com/ideas/roof-painting-ideas-before-and-after/903812910053/",
+        "domain": "pinterest.com",
+        "title": "Roof Painting Ideas Before and After",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://www.instagram.com/reel/DfZJHzBlK-L/",
+        "domain": "instagram.com",
+        "title": "Now that's a serious change! We've been busy transforming ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://frankstonpeninsularoofing.com.au/blog/roof-painting-benefits-frankston-peninsula",
+        "domain": "frankstonpeninsularoofing.com.au",
+        "title": "7 Benefits of Roof Painting | Frankston & Peninsula",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://hrproofing.com.au/before-and-after-charcoal-colour/",
+        "domain": "hrproofing.com.au",
+        "title": "Before and After Charcoal Colour - HRP Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.facebook.com/evokeroofing/videos/from-terracotta-to-dulux-ironstone-what-a-transformation-and-that-is-just-the-fi/828755417772776/",
+        "domain": "facebook.com",
+        "title": "From terracotta to Dulux Ironstone what a transformation, and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://www.instagram.com/popular/before-and-after-roof-painting/",
+        "domain": "instagram.com",
+        "title": "Before And After Roof Painting",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://www.paintaroof.com.au/roof-painting-case-studies-adelaide/",
+        "domain": "paintaroof.com.au",
+        "title": "Roof Painting Case Studies Adelaide - 3 Stunning Examples",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://oz-roof.com.au/gallery-brisbane/",
+        "domain": "oz-roof.com.au",
+        "title": "Gallery Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.facebook.com/100094623068416/posts/-before-after-roof-transformations-check-out-these-photos-of-two-of-our-recent-r/974791042351656/",
+        "domain": "facebook.com",
+        "title": "Roof restoration before and after transformations",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://paintingservicesydney.com.au/roof-painting-restoration/",
+        "domain": "paintingservicesydney.com.au",
+        "title": "Roof Painting & Restoration - Painting Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://sydneytileroofpainting.com.au/portfolio/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Painting Before and After | Sydney Projects",
+        "kind": "own"
+      },
+      {
+        "position": 62,
+        "url": "https://www.pinterest.com/ideas/painted-roof-before-and-after/906350595694/",
+        "domain": "pinterest.com",
+        "title": "Painted Roof Before and After",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://www.instagram.com/p/DU9vXHhEzY9/",
+        "domain": "instagram.com",
+        "title": "Before & after roof restoration 🏠 This old tile ... - Instagram",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://sevenroofingnorth.com.au/projects/",
+        "domain": "sevenroofingnorth.com.au",
+        "title": "Roofing Projects | Before & After Gallery - Seven Roofing North",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.allcoastroofing.com.au/blog/roof-painting-vs-roof-restoration/",
+        "domain": "allcoastroofing.com.au",
+        "title": "Roof Painting vs Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.facebook.com/groups/234222832128196/posts/1249046263979176/",
+        "domain": "facebook.com",
+        "title": "Before and after roof painting. Follow like and share. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.permacoat.com.au/blog/transform-your-roof-with-a-new-colour/",
+        "domain": "permacoat.com.au",
+        "title": "Roof Colour Transformation Guide Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.instagram.com/p/DNGZZgXuFO2/?hl=en",
+        "domain": "instagram.com",
+        "title": "Before ➡️ After Yes, this is the same roof — just painted, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.facebook.com/fb-answers/roof-painting-before-and-after/",
+        "domain": "facebook.com",
+        "title": "Roof Painting Before and After: Results, Process, and Tips",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.pinterest.com/ideas/painted-metal-roof-before-and-after/954566414434/",
+        "domain": "pinterest.com",
+        "title": "Painted Metal Roof Before and After",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.instagram.com/roofpaintingplus/",
+        "domain": "instagram.com",
+        "title": "RoofPaintingPlus",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://www.facebook.com/fb-answers/paint-roof-tiles-before-and-after/",
+        "domain": "facebook.com",
+        "title": "Paint Roof Tiles Before and After - Facebook",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.instagram.com/p/DWqf4PKDtpf/",
+        "domain": "instagram.com",
+        "title": "Before & After Transformation! 🔥 Take a look ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.instagram.com/reel/DfTQCeLTbWl/",
+        "domain": "instagram.com",
+        "title": "YOUR ROOF MIGHT LOOK PERFECT FROM THE GROUND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.facebook.com/evokeroofing/videos/from-terracotta-to-dulux-ironstone-what-a-transformation-and-that-is-just-the-fi/828755417772776/",
+        "domain": "facebook.com",
+        "title": "From terracotta to Dulux Ironstone what a transformation, and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=hLm7uuqt4zM",
+        "domain": "youtube.com",
+        "title": "Terracotta Roof Painting TIME LAPSE step by step from prep to ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://www.pinterest.com/ideas/painted-roof-before-and-after/906350595694/",
+        "domain": "pinterest.com",
+        "title": "Painted Roof Before and After",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://sevenroofingnorth.com.au/projects/",
+        "domain": "sevenroofingnorth.com.au",
+        "title": "Roofing Projects | Before & After Gallery - Seven Roofing North",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.instagram.com/p/DU9vXHhEzY9/",
+        "domain": "instagram.com",
+        "title": "Before & after roof restoration 🏠 This old tile roof was faded ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.instagram.com/reel/DfoOG1XRZOY/",
+        "domain": "instagram.com",
+        "title": "Another Complete Roof Restoration! What a Transformation ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.allcoastroofing.com.au/blog/roof-painting-vs-roof-restoration/",
+        "domain": "allcoastroofing.com.au",
+        "title": "Roof Painting vs Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.facebook.com/groups/234222832128196/posts/1249046263979176/",
+        "domain": "facebook.com",
+        "title": "Before and after roof painting. Follow like and share. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=hDGWdnkpew8",
+        "domain": "youtube.com",
+        "title": "Tile Roof Painting on the Gold Coast, How to Tell If Your Roof Is ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.instagram.com/p/DXivBmnjhlS/",
+        "domain": "instagram.com",
+        "title": "This roof originally was a different colour and then painted ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.pinterest.com/ideas/roof-before-and-after/918695231248/",
+        "domain": "pinterest.com",
+        "title": "Roof Before and After",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.facebook.com/100063704637147/posts/before-and-after-metal-roof-painting/747098564090291/",
+        "domain": "facebook.com",
+        "title": "Before and after metal roof painting",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.instagram.com/reel/Dg16JFXS4x7/",
+        "domain": "instagram.com",
+        "title": "🏠 Before & After – What a Transformation! 🎨✨ From old ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://www.facebook.com/100055228672936/posts/roof-painting-project-pressure-cleaned-sanded-down-repairs-two-coats-of-paint-an/393103995423181/",
+        "domain": "facebook.com",
+        "title": "Roof painting project. Pressure cleaned, sanded down ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.facebook.com/ryanroofrestorationsandrepairs/posts/before-and-after-pics-using-globalcote-roof-coatings-roof-colour-monument-want-m/1575394730067790/",
+        "domain": "facebook.com",
+        "title": "Before and After pics Using Globalcote Roof coatings ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.instagram.com/p/B801WdPHNFu/",
+        "domain": "instagram.com",
+        "title": "Before and after - spot the difference? A new roof and blue ...",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.facebook.com/VincentPaintingandDecorating/posts/before-and-after-photos-of-a-roof-restoration-done-today/193844818706537/",
+        "domain": "facebook.com",
+        "title": "Before and after photos of a roof restoration done today ☺️",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.facebook.com/allaspectsroofingsydney/posts/what-a-difference-a-couple-of-days-makes-before-and-after-for-a-happy-client-col/299031971660235/",
+        "domain": "facebook.com",
+        "title": "All Aspects Roofing Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.instagram.com/p/DE2SEhTPw7B/?hl=en",
+        "domain": "instagram.com",
+        "title": "Roof transformed ✅ Burgundy is the colour",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 61
+  },
+  "chosen": [
+    "https://empireroofing.com.au/gallery",
+    "https://www.sydneyroofpainting.com.au/gallery",
+    "https://www.dulux.com.au/projects/roofing/roofing-projects/",
+    "https://roofservices.com.au/roof-restoration-gallery/",
+    "https://www.paintaroof.com.au/roof-painting-vs-roof-restoration-adelaide/"
+  ],
+  "chosenAt": "2026-12-28T04:55:57.204Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/portfolio",
+    "ok": true,
+    "title": "Roof Painting Before and After | Sydney Projects",
+    "meta": "Before and after photos of real Sydney roofs we have painted, restored and repaired, with the suburb, roof type and work completed on each job.",
+    "h1": "Our Roofing Projects Across Sydney",
+    "headings": [
+      "H1: Our Roofing Projects Across Sydney",
+      "H2: Recent Tile Roof Painting Projects",
+      "H2: Restoration and Repair Projects",
+      "H2: Before and After Gallery"
+    ],
+    "words": 387,
+    "faqs": 0,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://empireroofing.com.au/gallery",
+      "ok": true,
+      "title": "Roofing Before and After Gallery - Empire Roofing",
+      "meta": "Photos of our own roof painting, tile restoration, Colorbond and metal roofs, ridge repairs and gutters: before, mid-job and finished, each labelled with what changed.",
+      "h1": "Our roofing work, before and after",
+      "headings": [
+        "H1: Our roofing work, before and after",
+        "H2: Request a free quote",
+        "H3: Call or send photos",
+        "H3: We have a look",
+        "H3: You get a free quote",
+        "H2: A leak or broken tile?"
+      ],
+      "words": 727,
+      "faqs": 0,
+      "schemaTypes": [
+        "CollectionPage",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneyroofpainting.com.au/gallery",
+      "ok": true,
+      "title": "Gallery | Sydney Roof Painting & Restoration",
+      "meta": "Before and after photos of roof painting, restoration and cleaning projects across Sydney suburbs.",
+      "h1": "Project Gallery",
+      "headings": [
+        "H1: Project Gallery",
+        "H3: Terracotta Wash and Paint - Seaforth",
+        "H3: Roof Painting & Restoration - Seaforth",
+        "H3: Roof Washing, Painting & Pointing - West Pymble",
+        "H3: Roof Painting & Cleaning - Pymble",
+        "H3: Sarasota Tile Restoration - Concord",
+        "H3: Roof Painting - Naremburn",
+        "H3: Metal Roof Restoration - Coogee",
+        "H3: Roof Painting - Bondi",
+        "H3: Concrete Tile Wash - Berowra",
+        "H3: Roof Washing and Painting - Canley Vale",
+        "H3: Driveway Restoration - Bella Vista",
+        "H3: Roof Repair & Restoration - Seaforth",
+        "H3: Roof Washing and Painting - Ryde",
+        "H3: Roof Painting - Hornsby",
+        "H3: Roof Pressure Washing - Lane Cove",
+        "H3: Metal Roof Wash - Pendle Hill",
+        "H2: Explore the service behind the photos",
+        "H3: Roof Painting",
+        "H3: Roof Restoration",
+        "H3: Roof Cleaning",
+        "H3: Roof Leak Repairs",
+        "H2: Want Results Like These?"
+      ],
+      "words": 715,
+      "faqs": 1,
+      "schemaTypes": [
+        "Organization",
+        "PropertyValue",
+        "City",
+        "AdministrativeArea",
+        "OpeningHoursSpecification",
+        "ContactPoint",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.dulux.com.au/projects/roofing/roofing-projects/",
+      "ok": true,
+      "title": "Roof Restoration & Painting Projects | Dulux",
+      "meta": "",
+      "h1": "Roofing projects",
+      "headings": [
+        "H1: Roofing projects",
+        "H2: Tiled Roof Restorations",
+        "H2: 1. Cottage Colorbond Refresh",
+        "H5: Creating a statement roof",
+        "H2: Get the look",
+        "H2: 2. Residential Roof Restoration",
+        "H2: 3. Warrandyte Roof Repaint",
+        "H2: Tile Roof Restoration Process",
+        "H2: 4. Contemporary Metal Roof Restoration",
+        "H2: Metal Roof Restoration Process",
+        "H2: Looking for an Accredited Roofing Specialist?"
+      ],
+      "words": 852,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Organization",
+        "VideoObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofservices.com.au/roof-restoration-gallery/",
+      "ok": true,
+      "title": "Roof Restoration Gallery - Daves Roof Services",
+      "meta": "Our roof restoration gallery highlights some of the roofs we have restored showing the before and after photographs.",
+      "h1": "",
+      "headings": [
+        "H2: Footer"
+      ],
+      "words": 351,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.paintaroof.com.au/roof-painting-vs-roof-restoration-adelaide/",
+      "ok": true,
+      "title": "Roof Painting vs Roof Restoration: Adelaide Essential Guide",
+      "meta": "Roof Painting vs Roof Restoration Adelaide - Unsure if your roof needs painting or a full restoration? This clear guide explains the differences.",
+      "h1": "Roof Painting vs Roof Restoration Adelaide - What’s the Difference?",
+      "headings": [
+        "H1: Roof Painting vs Roof Restoration Adelaide - What’s the Difference?",
+        "H3: Roof Painting vs Roof Restoration Adelaide - What Painting Alone Means",
+        "H2: What Roof Painting Actually Is",
+        "H3: Roof Painting vs Roof Restoration Adelaide - What's is Added with a Full Restoration",
+        "H2: What a Roof Restoration Includes",
+        "H3: Roof Painting vs Roof Restoration Adelaide - The Differences on a Tile Roof",
+        "H2: Tile Roofs: Painting vs Restoration",
+        "H3: Roof Painting vs Roof Restoration Adelaide - The Differences on a Metal Roof",
+        "H2: ColorBond and Metal Roofs: Painting vs Restoration",
+        "H3: Roof Painting vs Roof Restoration Adelaide - Making your Choice",
+        "H2: How to Choose the Right Option",
+        "H3: Roof Painting vs Roof Restoration Adelaide - External Influencers on your Decision",
+        "H2: Why Some Companies Push Restoration When You Don’t Need It",
+        "H3: Roof Painting vs Roof Restoration Adelaide - Is Restoration more Expensive",
+        "H2: What About Cost?",
+        "H3: Roof Painting vs Roof Restoration Adelaide - Summing Up",
+        "H2: Final Thoughts",
+        "H2: Choosing the Right Roof Restorer",
+        "H2: Get your Free Quote Today",
+        "H2: Frequently Asked Questions",
+        "H2: 1. What’s the main difference between roof painting and roof restoration?",
+        "H2: 2. Is roof painting enough if my roof is leaking?",
+        "H2: 3. How long does roof painting last compared to restoration?",
+        "H2: 4. Is roof restoration worth the extra cost?",
+        "H2: 5. Which option is better for tile roofs in Adelaide?",
+        "H2: 6. Which option is better for Colorbond roofs?",
+        "H2: 7. How do I know whether I need painting or restoration?",
+        "H2: ⭐ Related Roofing Guides for Adelaide Homeowners"
+      ],
+      "words": 1320,
+      "faqs": 1,
+      "schemaTypes": [
+        "Organization",
+        "AggregateRating",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The /portfolio page already carries the exact phrase roof painting before and after in its title, intro and gallery, and its 5.0 rating from 17 Google reviews and own-job photos are real proof, but at 387 words with 4 headings, no FAQs and no schema it is thinner than the ranking galleries, which run 715 to 852 words. Competitors label each project with its suburb, roof type and work done, explain the process behind the photos, link to the service behind each job and mark up their images, while this page shows unlabelled photos and states that suburbs are not shown.",
+    "scoreNow": 42,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers 3 project groups (painting, restoration and repair, before and after), while sydneyroofpainting.com.au names 16 projects by suburb and adds a 4-service 'service behind the photos' block, and Dulux explains the tile and metal process."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "The phrase roof painting before and after (20 per month) appears in the title and in 2 body sentences but not in the H1 ('Our Roofing Projects Across Sydney'), and supporting terms such as house roof painted (110) and tile roof paint colours (140) are absent."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 2,
+        "max": 10,
+        "reason": "The page has 0 FAQs, against 7 questions on paintaroof.com.au and 1 on sydneyroofpainting.com.au, although 3 of the 5 competitors also have none."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "The page has 387 words, against 715 to 852 on the three gallery competitors and 1,320 on the paintaroof guide, and each project caption is one short line."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "The page has 4 headings and 0 tables, while sydneyroofpainting.com.au uses 23 headings with one H3 per project and Dulux uses numbered H2 project sections plus process sections."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of the 5 competitors use BreadcrumbList and 2 of the gallery competitors mark up their photos as CollectionPage or ImageObject."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and states that the photos come from its own jobs, but it does not state the licence or the 25 years in business, and it gives no suburb for any job, while sydneyroofpainting.com.au names a suburb on all 16 projects."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Exact before and after phrase",
+        "evidence": "Title 'Roof Painting Before and After | Sydney Projects' and the text 'see roof painting before and after photos from the same roofs'"
+      },
+      {
+        "topic": "Own photos, not stock",
+        "evidence": "'Every photo here comes from our own jobs, not a stock library.'"
+      },
+      {
+        "topic": "Tile roof painting projects",
+        "evidence": "H2: Recent Tile Roof Painting Projects (single storey, two storey, cottage and hip roof recoats)"
+      },
+      {
+        "topic": "Painting process summary",
+        "evidence": "'Each job follows the same roof painting process: repairs first, then sealer and two top coats.'"
+      },
+      {
+        "topic": "Restoration and repair work",
+        "evidence": "H2: Restoration and Repair Projects (ridge capping repair, ridge repointed, tiles lifted, gutter cleared)"
+      },
+      {
+        "topic": "Before and after pairs on the same roof",
+        "evidence": "H2: Before and After Gallery, 'photographed on the same roofs during the same job'"
+      },
+      {
+        "topic": "Review proof",
+        "evidence": "'5.0 See our 17 Google reviews'"
+      },
+      {
+        "topic": "Free inspection and written quote",
+        "evidence": "'Book a free inspection. We photograph the roof and quote the work in writing.'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Per-project write-ups with suburb, roof type, colour and work done",
+        "why": "sydneyroofpainting.com.au gives each of its 16 projects its own H3 with suburb and work done, and Dulux numbers its projects. Our page says 'Suburbs are not shown', so the client has to confirm suburbs before any are added.",
+        "keywords": [
+          "roof painting before and after",
+          "house roof painted"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "H1 carrying the page's keyword",
+        "why": "The keyword roof painting before and after (20 per month) is missing from the H1. Empire Roofing's H1 is 'Our roofing work, before and after'.",
+        "keywords": [
+          "roof painting before and after"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "What happened between before and after (process per job)",
+        "why": "Dulux has separate tile and metal process sections, and Empire Roofing has a 3-step quote process. Our page gives the process in one sentence only.",
+        "keywords": [
+          "roof clean and paint",
+          "house roofs painted"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Image and gallery schema",
+        "why": "2 gallery competitors mark up photos with CollectionPage or ImageObject, and 4 of the 5 use BreadcrumbList. Our page has none.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Colours used on finished roofs",
+        "why": "Dulux has a 'Get the look' colour section. Tile roof paint colours has 140 searches and roof paint colours 260. Our captions mention grey, charcoal and dark tiles but give no colour section.",
+        "keywords": [
+          "tile roof paint colours",
+          "roof paint colours"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Links to the service behind each photo set",
+        "why": "sydneyroofpainting.com.au has an 'Explore the service behind the photos' section with 4 service links. Our page links only to roof restoration.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Project FAQs",
+        "why": "paintaroof.com.au answers 7 questions and sydneyroofpainting.com.au has 1. Our page has none.",
+        "keywords": [
+          "roof painting before and after"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Licence and experience stated on the page",
+        "why": "Competitors pair their galleries with Organization and AggregateRating signals. The client's licence and 25 years in business are not stated anywhere on the page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Painting versus full restoration in the photos",
+        "why": "paintaroof.com.au builds 1,320 words on this difference. Roof restoration (3,600) is owned by /our-services/roof-restoration, so this page should only mention it briefly and link there.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof painting before and after",
+        "volume": 20,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, intro and the H2 of the before and after gallery"
+      },
+      {
+        "keyword": "house roof painted",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "captions in the project write-ups"
+      },
+      {
+        "keyword": "house roofs painted",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro sentence of Recent Tile Roof Painting Projects"
+      },
+      {
+        "keyword": "roof clean and paint",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section on what happens between before and after"
+      },
+      {
+        "keyword": "tile roof paint colours",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section on colours on finished roofs"
+      },
+      {
+        "keyword": "roof paint colours",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "colour section body and one FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Painting Before and After | Sydney Tile Roof Painting",
+      "meta": "Roof painting before and after photos from real Sydney tile roofs, with the roof type, colour and work done on each job. Book a free roof inspection and quote.",
+      "h1": "Roof Painting Before and After: Our Sydney Tile Roof Projects"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Our Roofing Projects Across Sydney (H1 and intro)",
+        "what": "Change the H1 to the recommended one and open with an answer-first sentence: these are roof painting before and after photos from our own Sydney jobs. Add the licence and the 25 years in business, once the client confirms the exact wording."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Tile Roof Painting Projects",
+        "what": "Give each project its own H3 and a 2 to 3 sentence write-up covering roof type (concrete or terracotta), storeys, colour, repairs done, and sealer plus two top coats. Add the suburb only where the client confirms it."
+      },
+      {
+        "action": "add",
+        "section": "What Happens Between the Before and After Photos",
+        "what": "Explain the job order shown in the photos (clean, repairs, sealer, two top coats) as a short numbered list. Mention briefly and link to /our-services/roof-painting-sydney for the full service and to /our-services/roof-cleaning for the wash stage."
+      },
+      {
+        "action": "add",
+        "section": "Before and After at a Glance",
+        "what": "Add a real table with one row per job and columns for roof type, condition before, work done and finish colour, using only facts from the client's job records."
+      },
+      {
+        "action": "improve",
+        "section": "Before and After Gallery",
+        "what": "Caption each pair with roof type and colour, and add more pairs from the client's own photos. Give every image a unique /uploads/ filename, alt text and width and height."
+      },
+      {
+        "action": "add",
+        "section": "Colours on Our Finished Roofs",
+        "what": "Show the colours used on these jobs (grey, charcoal, dark tones to suit brickwork) so readers can compare tile roof paint colours. Mention briefly and link to /which-roof-tile-colours-reflect-heat-the-best for heat performance."
+      },
+      {
+        "action": "improve",
+        "section": "Restoration and Repair Projects",
+        "what": "Expand each repair caption into a short write-up. Link ridge work to /our-services/roof-repointing, broken tiles to /our-services/roof-repair, and terracotta jobs to /terracotta-roof-painting, mentioning each briefly. Keep the existing roof restoration link to /our-services/roof-restoration."
+      },
+      {
+        "action": "add",
+        "section": "Questions About Our Roof Projects",
+        "what": "Add the FAQs below as visible questions and answers with FAQPage markup that matches them word for word."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add CollectionPage with ImageObject for each photo, plus BreadcrumbList (Home, Portfolio), linked to the Organization. Use no street address, and add a rating only if it comes from the connected Google profile."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are these real before and after photos of your roofs?",
+        "a": "Yes. Every photo on this page comes from our own jobs, not a stock library. Each before and after pair was photographed on the same roof during the same job, so you can see the actual change our roof painting made to faded tiles."
+      },
+      {
+        "q": "What work is done between the before and after photos?",
+        "a": "Each tile roof painting job follows the same process. We complete the repairs first, such as ridge capping and broken tiles, then apply a sealer and two top coats. The before photo shows the roof as we found it, and the after photo shows it finished."
+      },
+      {
+        "q": "Can I see roof painting jobs near my suburb?",
+        "a": "Suburbs are not shown with the photos on this page. Ask us for jobs near you and we can tell you about work in your area. You can also book a free inspection, and we will photograph your roof before quoting."
+      },
+      {
+        "q": "Do you repair the roof before painting it?",
+        "a": "Yes. Repairs come before any coating. Our restoration and repair projects show ridge caps rebedded and pointed in flexible pointing, tiles lifted to fix what sits underneath, and gutters cleared. Most of these repairs are part of a full roof restoration."
+      },
+      {
+        "q": "How do I get a quote for a roof like these?",
+        "a": "Book a free inspection. We photograph your roof and give you a written quote for the work it needs. You can request a quote through the site or call 0492 000 020."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "sydneyroofpainting.com.au",
+        "note": "Labels all 16 projects with an H3 naming the suburb and the work done, and links to 4 services from an 'Explore the service behind the photos' section."
+      },
+      {
+        "domain": "empireroofing.com.au",
+        "note": "Puts the phrase before and after in its H1 and marks up the gallery with CollectionPage and ImageObject schema."
+      },
+      {
+        "domain": "dulux.com.au",
+        "note": "Numbers each project as an H2 and explains the tile and metal restoration process beside the photos, across 852 words."
+      },
+      {
+        "domain": "roofservices.com.au",
+        "note": "Adds ImageObject and BreadcrumbList schema to its gallery, even though its 351-word page has no H1."
+      },
+      {
+        "domain": "paintaroof.com.au",
+        "note": "Answers 7 FAQs with FAQPage schema and explains painting versus restoration across 1,320 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1708,
+  "reportAt": "2026-12-28T04:56:58.337Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
