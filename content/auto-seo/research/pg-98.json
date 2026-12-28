@@ -1,0 +1,1456 @@
+{
+  "pageId": "pg-98",
+  "path": "/does-black-roof-tile-paint-improve-home-energy-efficiency",
+  "keyword": "black roof paint and heat",
+  "createdAt": "2026-12-28T06:56:02.662Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594994",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://renew.org.au/renew-magazine/building-materials/its-not-all-black-and-white-why-roof-colour-matters/",
+      "domain": "renew.org.au",
+      "title": "It's not all black and white: why roof colour matters - Renew",
+      "position": 1
+    },
+    {
+      "url": "https://supertherm.net.au/cool-roof-coatings/",
+      "domain": "supertherm.net.au",
+      "title": "Cool Roof Coatings - Super Therm® Heat Block Coating",
+      "position": 4
+    },
+    {
+      "url": "https://ungrow.com.au/learn/does-a-dark-roof-make-the-house-hotter",
+      "domain": "ungrow.com.au",
+      "title": "Does a dark roof make the house hotter?",
+      "position": 5
+    },
+    {
+      "url": "https://roofranger.com.au/nutech-paints/nxt-cool-zone/",
+      "domain": "roofranger.com.au",
+      "title": "NXT Cool Zone Heat-Reflective Coating",
+      "position": 6
+    },
+    {
+      "url": "https://www.abc.net.au/news/2023-10-21/dark-roofs-raising-the-heat-in-australian-new-suburbs/102990304",
+      "domain": "abc.net.au",
+      "title": "Is the sea of dark roofs raising the heat in Australia's new ...",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cool paints",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective roof coatings",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof",
+      "volume": 170,
+      "difficulty": 31,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roofs",
+      "volume": 170,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooling",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool coat roofing",
+      "volume": 110,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool coating for roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof coatings",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat for roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat roof",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cool coating",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "black roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "light roofs",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool coating",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool paint for roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool paint on roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof paint",
+      "volume": 70,
+      "difficulty": 14,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof painting",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof paints",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roofs paint",
+      "volume": 70,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cool paint",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooler paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooling paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint cooling",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint for cooling",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting for cooling",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop paint for cooling",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solacoat",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0271,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594994",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:00:52.428Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://renew.org.au/renew-magazine/building-materials/its-not-all-black-and-white-why-roof-colour-matters/",
+        "domain": "renew.org.au",
+        "title": "It's not all black and white: why roof colour matters - Renew",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.facebook.com/groups/cairnscommunitygroup/posts/1097799046588356/",
+        "domain": "facebook.com",
+        "title": "Good morning I'm after opinions of anyone who has ...",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/1hj48nj/black_tile_causing_hot_roof_space_insulation_in/",
+        "domain": "reddit.com",
+        "title": "Black tile causing hot roof space. Insulation in crawl ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://supertherm.net.au/cool-roof-coatings/",
+        "domain": "supertherm.net.au",
+        "title": "Cool Roof Coatings - Super Therm® Heat Block Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://ungrow.com.au/learn/does-a-dark-roof-make-the-house-hotter",
+        "domain": "ungrow.com.au",
+        "title": "Does a dark roof make the house hotter?",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofranger.com.au/nutech-paints/nxt-cool-zone/",
+        "domain": "roofranger.com.au",
+        "title": "NXT Cool Zone Heat-Reflective Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.abc.net.au/news/2023-10-21/dark-roofs-raising-the-heat-in-australian-new-suburbs/102990304",
+        "domain": "abc.net.au",
+        "title": "Is the sea of dark roofs raising the heat in Australia's new ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.no1roofing.com.au/best-roof-colour-to-reflect-heat/",
+        "domain": "no1roofing.com.au",
+        "title": "What Colour Metal Roof Is The Coolest? Unveiling ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://energystar.com.au/collections/energy-star-heat-reflective-paint-colours",
+        "domain": "energystar.com.au",
+        "title": "Energy Star® Heat Reflective Colours",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.jmz.net.au/can-heat-reflective-roof-membrane-paint-lower-cooling-bills",
+        "domain": "jmz.net.au",
+        "title": "Heat-reflective roof paint and cooling bills explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://solacoat.com.au/",
+        "domain": "solacoat.com.au",
+        "title": "Home - Solacoat Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://shieldcoat.com.au/university/does-shieldcoat-thermobond-really-reduce-heat/",
+        "domain": "shieldcoat.com.au",
+        "title": "Thermobond Heat-Reflective Roof Coating | Reduce ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.paintaroof.com.au/cool-versus-dark-roofs/",
+        "domain": "paintaroof.com.au",
+        "title": "Cool versus Dark Roofs: A detailed Energy Efficiency Debate",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.colourmepainting.com.au/does-reflective-roof-paint-work-or-just-look-good",
+        "domain": "colourmepainting.com.au",
+        "title": "Does Reflective Roof Paint Work or Just Look Good?",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://industrialroofcoatings.com.au/product/visualise-the-colour/",
+        "domain": "industrialroofcoatings.com.au",
+        "title": "Colour Visualiser",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://roofrestorationadelaide.com.au/which-keeps-your-adelaide-home-cooler-dark-or-light-roofs/",
+        "domain": "roofrestorationadelaide.com.au",
+        "title": "Dark vs. Light Roofs: Which Keeps Your Adelaide Home ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=0o-yN8N-mXM",
+        "domain": "youtube.com",
+        "title": "Black Metal Roof - Dumb Idea?",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.wallmasterpaints.com.au/collections/energy-star-heat-reflective-paint",
+        "domain": "wallmasterpaints.com.au",
+        "title": "Energy Star Heat Reflective Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://roofshield.com.au/benefits-of-heat-reflective-roof-coating/",
+        "domain": "roofshield.com.au",
+        "title": "Benefits of Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://arprofessionalpainting.com.au/does-paint-color-affect-house-temperature/",
+        "domain": "arprofessionalpainting.com.au",
+        "title": "Does Paint Color Affect House Temperature?",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sunbond.com.au/products/heat-reflective-coats/",
+        "domain": "sunbond.com.au",
+        "title": "Sunbond Heatshield – Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.haymespaint.com.au/blogs/painting-colour-tips/cooling-down-with-colour-painting-your-roof",
+        "domain": "haymespaint.com.au",
+        "title": "Cooling Down with Colour: Painting Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://globalcote.com.au/heat-reflective-roof-paint/",
+        "domain": "globalcote.com.au",
+        "title": "Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.suntuffcoatings.com.au/how-to-choose-the-right-roof-paint-colour-for-your-home/",
+        "domain": "suntuffcoatings.com.au",
+        "title": "How to Choose the Right Roof Paint Colour for Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://ahd.csiro.au/if-youve-got-a-dark-roof-youre-spending-almost-700-extra-a-year-to-keep-your-house-cool/",
+        "domain": "ahd.csiro.au",
+        "title": "If you've got a dark roof, you're spending almost $700 extra ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.quickwallrender.com.au/products/cool-roof",
+        "domain": "quickwallrender.com.au",
+        "title": "cool roof heat reflective paint - Quickwall",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.rapidroofservices.com.au/best-roof-colour-to-reflect-heat",
+        "domain": "rapidroofservices.com.au",
+        "title": "Best Roof Colour To Reflect Heat",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://hrproofing.com.au/how-to-choose-the-right-paint-colour-for-your-roof/",
+        "domain": "hrproofing.com.au",
+        "title": "Choose the Right Paint Colour for Your Roof | HRP Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.painted-earth.com.au/exterior-products/heat-reflective-roof-paint/",
+        "domain": "painted-earth.com.au",
+        "title": "heat reflective roof paint - Painted Earth",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.theguardian.com/environment/2025/oct/31/scientists-invent-roof-coating-reduce-indoor-temperatures-hot-days",
+        "domain": "theguardian.com",
+        "title": "Paint me cool: scientists reveal roof coating that can ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://rscentre.com.au/thermal-efficiency",
+        "domain": "rscentre.com.au",
+        "title": "Thermal Efficiency – Roofing & Sheetmetal Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.watermasterroofing.com.au/is-black-right-for-your-metal-roof-installation/",
+        "domain": "watermasterroofing.com.au",
+        "title": "Is black right for your metal roofing installation in Melbourne?",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://neotechcoatings.com/cool-roofs-australia/does-roof-colour-really-make-a-difference/",
+        "domain": "neotechcoatings.com",
+        "title": "Does roof colour really make a difference?",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://unitedroofrestorations.com.au/the-cooling-power-of-reflective-roof-paint-for-hot-australian-summers/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Tips for Cleaning Terracotta Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.solacoatvictoria.com.au/solacoat/",
+        "domain": "solacoatvictoria.com.au",
+        "title": "Heat-reflective roof coating - Solacoat",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://nutech.com.au/the-technology-and-benefits-behind-nxt-cool-zone/",
+        "domain": "nutech.com.au",
+        "title": "Cooler Roofs with NXT CoolZone: The Benefits of Applying ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://empireroofing.com.au/blog/understanding-roof-paint-types-applications",
+        "domain": "empireroofing.com.au",
+        "title": "Understanding Roof Paint Types and Their Applications",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://paintpoint.com.au/heat-reflective-roof-paint-can-it-lower-your-energy-bills/",
+        "domain": "paintpoint.com.au",
+        "title": "Heat-Reflective Roof Paint and Home Energy Bill Savings",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.dulux.com.au/specifier/products/acratex-roofing/acratex-cool-roof-residential/",
+        "domain": "dulux.com.au",
+        "title": "Acratex® Cool Roof Residential",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.rubberized.com/cool-roof-coating-vs-black-roofs-which-is-better-for-your-home/",
+        "domain": "rubberized.com",
+        "title": "Cool Roof Coating Vs. Black Roofs: Which Is Better For ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://briscoroofing.net.au/heat-reflective-paint-brisbane/",
+        "domain": "briscoroofing.net.au",
+        "title": "Heat Reflective Roof Paint - Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.facebook.com/groups/2633963443524616/posts/3516837238570561/",
+        "domain": "facebook.com",
+        "title": "Hi everyone, I can feel the heat radiating down from the ...",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=heat-reflective-roof-coatings-explained",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "Heat Reflective Roof Coatings Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://roofrestorationnowra.com.au/blog/heat-reflective-roof-paint-nowra/",
+        "domain": "roofrestorationnowra.com.au",
+        "title": "Heat Reflective Roof Paint: Is It Worth It in Nowra?",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://likepainting.com.au/heat-reflective-roof-and-wall-paint/",
+        "domain": "likepainting.com.au",
+        "title": "Heat Reflective Paint for Adelaide Summers | Like Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.henley.com.au/home-builder-guide/dispelling-the-7-star-myth-shedding-light-on-dark-coloured-roofs",
+        "domain": "henley.com.au",
+        "title": "Shedding light on dark-coloured roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://thermaguardhrc.com.au/",
+        "domain": "thermaguardhrc.com.au",
+        "title": "ThermaGuard HRC | Roof Cooling & Protection System",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://blackcatcommercialroofing.com.au/heat-reflective-coatings-save-energy-save-money/",
+        "domain": "blackcatcommercialroofing.com.au",
+        "title": "Heat Reflective Roof Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.duluxroofing.com.au/cool-roofs",
+        "domain": "duluxroofing.com.au",
+        "title": "Dulux Acratex Cool Roof System Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.leakyroof.com.au/blog/heat-reflective-roof-coatings",
+        "domain": "leakyroof.com.au",
+        "title": "Heat-Reflective Roof Coatings Canberra - Save on Cooling ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://topglaze.com.au/cool-roof-paint-options-and-costs-for-melbourne-homes/",
+        "domain": "topglaze.com.au",
+        "title": "Cool Roof Paint Options and Costs for Melbourne Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://wmpaintinganddecorating.com.au/blog/reduce-home-heat-roof-painting/",
+        "domain": "wmpaintinganddecorating.com.au",
+        "title": "Can Roof Painting Actually Reduce Heat Inside Your Home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://energystar.com.au/",
+        "domain": "energystar.com.au",
+        "title": "Energy Star Heat Reflective Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://allroofrestorationgoldcoast.com.au/cut-energy-costs-with-heat-reflective-roof-paint/",
+        "domain": "allroofrestorationgoldcoast.com.au",
+        "title": "Heat Reflective Roof Paint: How It Can Cool Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.adelaidehomepainting.com.au/top-roof-colours-for-australian-summers-reflective-stylish-perfect-for-adelaide-homes/",
+        "domain": "adelaidehomepainting.com.au",
+        "title": "Top Roof Colours for Australian Summers: Reflective ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://nationwideintegrated.com.au/ols/products/wakaflex-560mm-x-5m-lead-grey",
+        "domain": "nationwideintegrated.com.au",
+        "title": "Wakaﬂex 560mm x 5m Black",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://solacoat.com.au/solacoat/",
+        "domain": "solacoat.com.au",
+        "title": "Solacoat Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://rubiksroofing.com.au/darker-vs-lighter-roof-colours-whats-the-real-difference/",
+        "domain": "rubiksroofing.com.au",
+        "title": "Darker vs Lighter Roof Colours: What's the Real Difference?",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.thinkingthermal.com.au/",
+        "domain": "thinkingthermal.com.au",
+        "title": "Thinking Thermal: Roof Restoration & Heat Reflective Paint ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://brisbaneroofingsolutions.com.au/heat-proof-your-roof/",
+        "domain": "brisbaneroofingsolutions.com.au",
+        "title": "Heat Proof Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://duravex.com.au/heat-reflective-roof-paint-coating-a-smart-investment-for-commercial-buildings/",
+        "domain": "duravex.com.au",
+        "title": "Heat Reflective Roof Paint Coating for Efficiency",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://roofrestorationnorthernsuburbs.com.au/heat-reflective-roof-paint/",
+        "domain": "roofrestorationnorthernsuburbs.com.au",
+        "title": "Heat Reflective Roof Paint Guide for Melbourne Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://sunshinecoastroofers.au/heat-reflective-roof-paint/",
+        "domain": "sunshinecoastroofers.au",
+        "title": "How to Choose the Right Heat Reflective Roof Paint for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.everythingroofing.com.au/best-roof-colours-to-absorb-heat",
+        "domain": "everythingroofing.com.au",
+        "title": "Best Roof Colours To Absorb Heat",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://frankstonpeninsularoofing.com.au/blog/heat-reflective-roof-paint-frankston",
+        "domain": "frankstonpeninsularoofing.com.au",
+        "title": "Heat Reflective Roof Paint Guide | Frankston & Peninsula",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://brisbaneroofandpaint.com.au/services/coatings/heat-reflectant-coatings/",
+        "domain": "brisbaneroofandpaint.com.au",
+        "title": "Heat Reflectant Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://purepowerroofrestoration.com.au/cool-roof-paint-heat-reflective-guide/",
+        "domain": "purepowerroofrestoration.com.au",
+        "title": "Cool Roof Paint: Can It Keep Homes Cooler in Summer?",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.desertcart.com.au/products/791002009-1kg-solar-reflective-roof-coating-summer-cool-roof-heat-resistance",
+        "domain": "desertcart.com.au",
+        "title": "1kg Heat Reflective Roof Coating | Summer Cool Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.keim.com.au/post/dark-fa%C3%A7ades-in-australia-can-you-use-black-without-overheating",
+        "domain": "keim.com.au",
+        "title": "Dark Façades in Australia: Can You Use Black Without ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.suntuffcoatings.com.au/ultimate-guide-to-heat-reflective-roof-paint/",
+        "domain": "suntuffcoatings.com.au",
+        "title": "Guide to Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.vivifyroofing.com.au/roof-painting/heat-reflective-roof-paint/",
+        "domain": "vivifyroofing.com.au",
+        "title": "Does Heat Reflective Roof Paint Work?",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://thinkingpaint.com.au/what-is-the-best-heat-reflective-paint-in-australia/",
+        "domain": "thinkingpaint.com.au",
+        "title": "Best Heat Reflective Paint in Australia | Roof Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.haymespaint.com.au/products/acryloc-supacool-heat-reflecting-membrane-acr-26160",
+        "domain": "haymespaint.com.au",
+        "title": "Acryloc Roofcote Supacool Heat Reflecting Membrane",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.youtube.com/watch?v=2WYR8SBnHbc",
+        "domain": "youtube.com",
+        "title": "Heat Reflective Roof Paint - Duram RoofKote CoolTech",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.top4.com.au/pressrelease/detail/heat-reflective-roof-paint-everything-you-need-to-know-655720b20b525",
+        "domain": "top4.com.au",
+        "title": "Heat Reflective Roof Paint: Everything You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.painted-earth.com.au/solacoat-heat-reflective-coating.html",
+        "domain": "painted-earth.com.au",
+        "title": "SOLACOAT Heat Reflective Coating - Painted Earth",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.abc.net.au/news/2024-03-26/heat-trapping-dark-roof-cost-extra-electricity/103631672",
+        "domain": "abc.net.au",
+        "title": "Your heat-trapping dark roof costs almost $700 extra a year ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://globalcote.com.au/heat-reflective-paint-for-roof/",
+        "domain": "globalcote.com.au",
+        "title": "Heat Reflective Paint for Roof - Globalcote Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://unitedroofrestorations.com.au/the-advantages-of-heat-reflective-or-cool-roof-tiles-roof-paint/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Advantages of Heat Reflective Roof Tiles & Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.watermasterroofing.com.au/does-colour-matter-choosing-new-metal-roof/",
+        "domain": "watermasterroofing.com.au",
+        "title": "Which COLORBOND roof colour is the most energy-efficient?",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneytileroofpainting.com.au/does-black-roof-tile-paint-improve-home-energy-efficiency/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Does a Black Roof Make Your House Hotter?",
+        "kind": "own"
+      },
+      {
+        "position": 82,
+        "url": "https://arprofessionalpainting.com.au/reflective-roof-coatings-for-hot-australian-climates/",
+        "domain": "arprofessionalpainting.com.au",
+        "title": "Protective Reflective Roof Coatings for Hot Australian Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://energystar.com.au/products/energy-star-charcoal-apa8079",
+        "domain": "energystar.com.au",
+        "title": "Energy Star Roofing - Heat Reflective Paint Colour Charcoal",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.decra.com/blog/why-black-metal-roofing-is-the-top-color-trend-in-residential-roofing",
+        "domain": "decra.com",
+        "title": "Why Black Metal Roofing is the Top Color Trend in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://canberraroofers.au/heat-reflective-roof-paint-traditional-roofing/",
+        "domain": "canberraroofers.au",
+        "title": "Heat Reflective Roof Paint vs. Traditional Roofing: Best Choice?",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://roofmatesolutions.com.au/blog?post=does-roof-paint-reduce-heat",
+        "domain": "roofmatesolutions.com.au",
+        "title": "Does Roof Paint Reduce Heat in Queensland Homes?",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://newcastleroofers.au/heat-reflective-roof-paint-newcastle-roofers/",
+        "domain": "newcastleroofers.au",
+        "title": "DIY Guide: How to Apply Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.surepaint.com.au/locations/painters-brisbane/roof-painting-brisbane/heat-reflective-coating-brisbane/",
+        "domain": "surepaint.com.au",
+        "title": "Heat Reflective Roof Coatings Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://samsimonpainters.com.au/how-roof-paint-lowers-roof-temperatures/",
+        "domain": "samsimonpainters.com.au",
+        "title": "How Roof Paint Lowers Roof Temperatures in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.abc.net.au/news/2024-04-30/black-roofs-10c-warmer-western-sydney-sweltering-cities/103762116",
+        "domain": "abc.net.au",
+        "title": "Dark roofs make homes 10 degrees warmer, Sweltering ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://coolwaterproofroofs.com.au/roof-painting/",
+        "domain": "coolwaterproofroofs.com.au",
+        "title": "Roof Painting Brisbane & Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=3JYtMLIXyXY",
+        "domain": "youtube.com",
+        "title": "Australia's New Roof Paint Stays Cooler Than the Air",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.busseltonair.com.au/blog/do-dark-roofs-make-house-hotter/",
+        "domain": "busseltonair.com.au",
+        "title": "Does A Dark Roof Make Your House Hotter? | Busselton Air",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 81
+  },
+  "chosen": [
+    "https://renew.org.au/renew-magazine/building-materials/its-not-all-black-and-white-why-roof-colour-matters/",
+    "https://supertherm.net.au/cool-roof-coatings/",
+    "https://ungrow.com.au/learn/does-a-dark-roof-make-the-house-hotter",
+    "https://roofranger.com.au/nutech-paints/nxt-cool-zone/",
+    "https://www.abc.net.au/news/2023-10-21/dark-roofs-raising-the-heat-in-australian-new-suburbs/102990304"
+  ],
+  "chosenAt": "2026-12-28T07:00:52.533Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/does-black-roof-tile-paint-improve-home-energy-efficiency",
+    "ok": true,
+    "title": "Black Roof Paint and Heat | What Sydney Owners Should Know",
+    "meta": "Whether a black roof makes a Sydney house hotter, how reflective pigments change that and when a dark roof still makes sense.",
+    "h1": "Does a Black Roof Make Your House Hotter?",
+    "headings": [
+      "H1: Does a Black Roof Make Your House Hotter?",
+      "H2: How Roof Colour Affects Heat",
+      "H2: Black Roofs With Reflective Pigments",
+      "H2: Is a Black Roof Right for You?",
+      "H2: Why Dark Roofs Absorb More Heat",
+      "H2: Black vs Light Roofs Compared",
+      "H2: When to Call a Professional Roofer",
+      "H3: Does a black roof make a house hotter?",
+      "H3: Are cool roof black paints any good?",
+      "H3: What is the coolest roof colour?"
+    ],
+    "words": 347,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://renew.org.au/renew-magazine/building-materials/its-not-all-black-and-white-why-roof-colour-matters/",
+      "ok": true,
+      "title": "It’s not all black and white: why roof colour matters - Renew",
+      "meta": "",
+      "h1": "It’s not all black and white: why roof colour matters",
+      "headings": [
+        "H1: It’s not all black and white: why roof colour matters",
+        "H5: Many houses in the Australian suburbs have dark roofs. But in a land as hot as ours, why is this so? Lance Turner tr",
+        "H4: Cooling options",
+        "H4: Cool roofs",
+        "H4: Doing it yourself",
+        "H3: A roof over your head: Choosing the right roofing materials",
+        "H3: Cooling buyers guide: active cooling",
+        "H3: Keep your cool: External shading buyers guide",
+        "H3: An eco-paint buyers guide"
+      ],
+      "words": 1812,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://supertherm.net.au/cool-roof-coatings/",
+      "ok": true,
+      "title": "Cool Roof Coatings - Super Therm® Heat Block Coating",
+      "meta": "",
+      "h1": "Cool Roof Coatings",
+      "headings": [
+        "H1: Cool Roof Coatings",
+        "H3: Cool Roof Guide",
+        "H3: Cool Roof Articles",
+        "H3: Urban Heat Island effect for the City of Parramatta, NSW",
+        "H3: Urban Heat Island effect for the City of Darwin, NT",
+        "H2: NEOtech Coatings and Cool Roofs",
+        "H3: Super Therm saves equivalent of 72 cars per year with 368 tons of CO 2 reduction in Memphis",
+        "H3: See PDF of the report",
+        "H3: Additional Power Savings",
+        "H3: Australian Government&#8217;s Nationwide House Energy Rating Scheme ( NatHERS )",
+        "H3: 7 Star rating and beyond",
+        "H3: Cool Roof Program Washington DC",
+        "H3: Urban Heat Island (UHI)",
+        "H3: Hotter climates means more power and more discomfort",
+        "H3: High electricity prices cripple Australian manufacturers and consumers",
+        "H3: Summary",
+        "H3: Solution: Next Generation Solar Heat Block: High Performance Super Therm ®",
+        "H4: Japan has covered more than 9,300,000m 2 with Super Therm ® to save energy since 2002!",
+        "H3: Contact us today if you want to be part of the Cool Roof Australia transformation!",
+        "H3: NEOtech Coatings Articles",
+        "H2: NEOtech Coatings the Cool Roof Solutions Provider",
+        "H3: Make a Super Therm ® Enquiry",
+        "H3: PRODUCTS",
+        "H3: SOLUTIONS",
+        "H3: ABOUT NEOTECH"
+      ],
+      "words": 2742,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://ungrow.com.au/learn/does-a-dark-roof-make-the-house-hotter",
+      "ok": true,
+      "title": "Does a dark roof make the house hotter? Roof colour and heat | UNGROW",
+      "meta": "Yes, at the roof: it absorbs more sun and heats the roof space. Why Perth guidance says go light, what cool roof coatings do, and how growth darkens a roof.",
+      "h1": "",
+      "headings": [
+        "H2: Do dark roofs attract more heat?",
+        "H2: Does a dark roof make the house hotter?",
+        "H2: Are black roofs good or bad for a Perth house?",
+        "H2: What is a cool roof coating, and does it reduce heat?",
+        "H2: Growth turns a light roof dark",
+        "H2: What this means for your roof",
+        "H2: Also asked",
+        "H2: On the record",
+        "H2: Related files",
+        "H2: Start with the address.",
+        "H2: Where is the roof?",
+        "H2: Notice served."
+      ],
+      "words": 2538,
+      "faqs": 6,
+      "schemaTypes": [
+        "Article",
+        "Person",
+        "Organization",
+        "ImageObject",
+        "Thing",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofranger.com.au/nutech-paints/nxt-cool-zone/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.abc.net.au/news/2023-10-21/dark-roofs-raising-the-heat-in-australian-new-suburbs/102990304",
+      "ok": true,
+      "title": "Is the sea of dark roofs raising the heat in Australia&#x27;s new suburbs? - ABC News",
+      "meta": "Urban heat islands are known to drive up ambient temperatures, but could light-coloured roofs be the silver bullet in reducing Australia’s suburban swelter?",
+      "h1": "Is the sea of dark roofs raising the heat in Australia&#x27;s new suburbs?",
+      "headings": [
+        "H2: Explore the ABC",
+        "H1: Is the sea of dark roofs raising the heat in Australia&#x27;s new suburbs?",
+        "H2: All hail monument",
+        "H2: Warm versus cool climate",
+        "H3: Do windows hold the answer to rising energy bills?",
+        "H2: Monotonous aesthetic",
+        "H2: ABC Ballarat — local news in your inbox",
+        "H2: Top Stories",
+        "H3: The card or cash dilemma in the cyber attack world",
+        "H3: Scale of Bunnings cyber attack will take a long time to understand, expert warns",
+        "H3: Blundell strikes another century as New Zealand&#x27;s lead passes 100",
+        "H3: First supermaxi reaches River Derwent in sprint for Hobart finish",
+        "H3: David Jones shoppers snap up bargains as several stores open for last time",
+        "H2: Related stories",
+        "H3: A few simple changes could save many Australian households thousands in energy costs",
+        "H3: How to get your power bill down to $60 a month",
+        "H3: Why many Australian homes are colder than living in Chicago, and what some groups are pushing for to change that",
+        "H2: Related topics",
+        "H3: The card or cash dilemma in the cyber attack world",
+        "H3: Scale of Bunnings cyber attack will take a long time to understand, expert warns",
+        "H3: Blundell strikes another century as New Zealand&#x27;s lead passes 100",
+        "H3: First supermaxi reaches River Derwent in sprint for Hobart finish",
+        "H3: David Jones shoppers snap up bargains as several stores open for last time",
+        "H2: Just In",
+        "H3: Salmon protesters urge government to prevent use of florfenicol",
+        "H3: Bangladesh&#x27;s ousted PM Hasina plans risky return despite death sentence",
+        "H3: Residents rebuild sand dune washed away by Christmas storms",
+        "H3: Death in custody CCTV footage not yet seen by SA Police chief"
+      ],
+      "words": 1433,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "NewsArticle",
+        "ImageObject",
+        "Person",
+        "NewsMediaOrganization",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question correctly and has a named author, an updated date and a comparison table, but at 347 words with 3 FAQs and no schema it is far thinner than the ranking pages (1,433 to 2,742 words). Competitors also cover insulation and ventilation, urban heat in new suburbs, energy ratings and running costs, which this page only touches on.",
+    "scoreNow": 41,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 12,
+        "max": 25,
+        "reason": "The page covers absorption, reflective pigments, suitability and a black vs light comparison in 6 H2s. Competitors also cover urban heat island effects (supertherm.net.au, abc.net.au), NatHERS energy ratings (supertherm.net.au), cooling options and dark roofs across a whole state (ungrow.com.au)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "'Black roof' and 'cool roof' appear in the copy, but the owned phrase 'black roof paint and heat' appears only in the title, and 'cool roofs' (170) and 'light roofs' (90) are not used as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 short Quick Answer FAQs, against 6 on ungrow.com.au. Most answers are one sentence, well under 40 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "347 words against 1,433 to 2,742 words on the 4 ranking pages, and each section is only one or two sentences."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has 6 H2s, 3 H3s and 1 comparison table. Two H2s overlap ('How Roof Colour Affects Heat' and 'Why Dark Roofs Absorb More Heat'), and the table has only 3 rows."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema is detected. ungrow.com.au carries Article, Person, FAQPage and BreadcrumbList, and abc.net.au carries NewsArticle with Person."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "A named author, an updated date and a written free quote offer are present. The licence and 25 years in business supplied by the client are not shown, and there is no author credential line."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Direct answer on black roofs and heat",
+        "evidence": "A black roof absorbs much more of the sun's heat than a light one, so it runs hotter. Whether you feel it inside depends on insulation and ventilation."
+      },
+      {
+        "topic": "How roof colour affects heat",
+        "evidence": "H2: How Roof Colour Affects Heat"
+      },
+      {
+        "topic": "Cool roof black paints with reflective pigments",
+        "evidence": "H2: Black Roofs With Reflective Pigments"
+      },
+      {
+        "topic": "Suitability checklist for a black roof",
+        "evidence": "H2: Is a Black Roof Right for You? (good ceiling insulation, ventilated roof space, shade, look)"
+      },
+      {
+        "topic": "Why dark colours absorb more energy",
+        "evidence": "H2: Why Dark Roofs Absorb More Heat"
+      },
+      {
+        "topic": "Black vs light comparison table",
+        "evidence": "H2: Black vs Light Roofs Compared (heat absorbed, look, dirt and moss)"
+      },
+      {
+        "topic": "Coolest roof colour",
+        "evidence": "H3: What is the coolest roof colour? White and off-white."
+      },
+      {
+        "topic": "Professional help and quote",
+        "evidence": "H2: When to Call a Professional Roofer, with a link to roof painting for Sydney homes"
+      },
+      {
+        "topic": "Named author and freshness",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "How insulation, sarking and roof space ventilation change what reaches the rooms",
+        "why": "This is the deciding factor named in the page's own answer but it is not explained. ungrow.com.au answers 'Does a dark roof make the house hotter?' in its own H2.",
+        "keywords": [
+          "black roof",
+          "heat roof"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Dark roofs in Sydney's hotter western suburbs and the urban heat effect",
+        "why": "supertherm.net.au covers urban heat for the City of Parramatta and abc.net.au covers the sea of dark roofs in new suburbs. This is a strong Sydney-specific angle.",
+        "keywords": [
+          "black roof",
+          "cool roofs"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "What a cool roof is and how it compares with standard black",
+        "why": "'cool roof' and 'cool roofs' have 170 monthly searches each, and 3 of 4 competitors define cool roofs. Define the term briefly here and link to the heat reflective paint page for product detail.",
+        "keywords": [
+          "cool roof",
+          "cool roofs"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Energy use, air conditioning and running costs with a dark roof",
+        "why": "abc.net.au covers energy bills, and supertherm.net.au covers power savings and electricity prices. Readers weighing a black roof want to know the cost impact.",
+        "keywords": [
+          "heat roof"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Energy ratings for new homes (NatHERS)",
+        "why": "supertherm.net.au has H3s on NatHERS and 7 star ratings. This is relevant to owners of new builds with dark roofs.",
+        "keywords": [
+          "black roof"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Light roofs vs dark roofs in warm and cool climates",
+        "why": "'light roofs' has 90 monthly searches, and abc.net.au has a 'Warm versus cool climate' section.",
+        "keywords": [
+          "light roofs"
+        ],
+        "volume": 90,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Repainting a black tile roof a lighter colour",
+        "why": "This is the commercial next step for this business. Mention it briefly and link to the roof painting money page rather than targeting its keyword here.",
+        "keywords": [
+          "black roof"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Growth and dirt making a light roof behave like a dark one",
+        "why": "ungrow.com.au has the H2 'Growth turns a light roof dark'. This topic is owned by /can-roof-dirt-affect-home-energy-efficiency, so mention it in one line and link there.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Fuller FAQ set for black roofs and heat",
+        "why": "ungrow.com.au answers 6 questions in an 'Also asked' block, against 3 short answers on this page.",
+        "keywords": [
+          "black roof"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "black roof paint and heat",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H1 and opening paragraph"
+      },
+      {
+        "keyword": "black roof",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Opening answer, H2 'Is a Black Roof Right for You?' and FAQ"
+      },
+      {
+        "keyword": "cool roof",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 'Black Roofs With Reflective Pigments', as a one-sentence definition"
+      },
+      {
+        "keyword": "cool roofs",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "New section on Sydney suburbs and urban heat"
+      },
+      {
+        "keyword": "light roofs",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2 'Black vs Light Roofs Compared' intro sentence"
+      },
+      {
+        "keyword": "heat roof",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Insulation and ventilation section, as a close variant 'heat from the roof'"
+      },
+      {
+        "keyword": "does a black roof make a house hotter",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Black Roof Paint & Heat Sydney | Sydney Tile Roof Painting",
+      "meta": "Does black roof paint make a Sydney home hotter? How dark tiles absorb heat, what cool roof black paints change, and when a black roof still makes sense.",
+      "h1": "Black Roof Paint and Heat: Does a Black Roof Make Your House Hotter?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Does a Black Roof Make Your House Hotter? (opening)",
+        "what": "Open with the phrase 'black roof paint and heat' in an answer-first paragraph of 40 to 60 words. Add a one-sentence definition: a black roof absorbs most sunlight and turns it into heat in the roof space."
+      },
+      {
+        "action": "improve",
+        "section": "How Roof Colour Affects Heat",
+        "what": "Merge in 'Why Dark Roofs Absorb More Heat' so the page has one section on absorption. Explain reflection, absorption and heat moving into the roof space without inventing temperature figures."
+      },
+      {
+        "action": "add",
+        "section": "How Insulation and Ventilation Decide What Reaches Your Rooms",
+        "what": "Explain how ceiling insulation, sarking and a ventilated roof space slow heat from the roof reaching living areas. Explain why the same black roof feels different from one house to the next."
+      },
+      {
+        "action": "improve",
+        "section": "Black Roofs With Reflective Pigments",
+        "what": "Define a cool roof in one sentence and explain that cool versions of dark colours run cooler than standard black but hotter than light colours. Mention product detail briefly and link to /is-solar-reflective-roof-coating-cost-effective-for-cooling."
+      },
+      {
+        "action": "add",
+        "section": "Dark Roofs in Sydney's Western Suburbs",
+        "what": "Cover why rows of dark roofs in newer western Sydney estates add to local heat, and how cool roofs are discussed as a response. Keep it general unless a sourced figure is added."
+      },
+      {
+        "action": "add",
+        "section": "Do Black Roofs Raise Cooling Costs?",
+        "what": "Explain in plain terms that a hotter roof space can mean more air conditioning use where insulation is weak. Do not state savings figures unless they come from a cited source."
+      },
+      {
+        "action": "improve",
+        "section": "Black vs Light Roofs Compared",
+        "what": "Expand the table with rows for roof space heat, cool roof black option, suits poorly insulated homes, and climate fit. Add a sentence on light roofs, and keep the existing link to popular roof colours."
+      },
+      {
+        "action": "add",
+        "section": "Thinking of Going Lighter on a Black Tile Roof?",
+        "what": "Explain that a dark tile roof can be repainted. Link to roof painting for Sydney homes (/our-services/roof-painting-sydney), and mention briefly with a link to /which-roof-tile-colours-reflect-heat-the-best for colour choice."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the client-confirmed trust facts: licensed, 25 years in business, and a written quote with photos. Mention briefly in one line that dirt and moss darken a light roof, and link to /can-roof-dirt-affect-home-energy-efficiency."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer (FAQ)",
+        "what": "Expand to 6 answer-first FAQs of 40 to 60 words each. Add Article, Person, BreadcrumbList and FAQPage schema that matches the visible questions word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a black roof make a house hotter?",
+        "a": "A black roof makes the roof itself and the roof space hotter, because it absorbs much more of the sun's heat than a light roof. How much of that heat reaches your rooms depends mainly on your ceiling insulation and how well the roof space is ventilated."
+      },
+      {
+        "q": "Are cool roof black paints any good?",
+        "a": "Cool roof versions of dark colours use pigments that reflect more infrared heat, so they run cooler than a standard black. They still absorb more heat than a light colour. They suit owners who want the dark look with a little less heat in the roof space."
+      },
+      {
+        "q": "What is the coolest roof colour?",
+        "a": "White and off-white are the coolest roof colours, because light colours reflect much of the sun's energy instead of absorbing it. Dark colours such as black and charcoal absorb most of it. A near black roof can absorb close to all of the sunlight that hits it."
+      },
+      {
+        "q": "When does a black roof still make sense?",
+        "a": "A black roof can still make sense when the home has good ceiling insulation, a ventilated roof space and shade from trees or neighbours. It also suits owners who value a bold, modern look over keeping heat down. Without those conditions, a lighter colour keeps the roof space cooler."
+      },
+      {
+        "q": "Why do dark roofs absorb more heat?",
+        "a": "Colour is how a surface reflects light. Black reflects very little, so more of the sun's energy is absorbed and turned into heat, which then moves into the roof space. Light colours reflect much of that energy, so less heat builds up under the tiles."
+      },
+      {
+        "q": "Do dark roofs hide dirt and moss better?",
+        "a": "Yes. Black and charcoal roofs hide dirt and moss well, while light colours show them sooner. That is one reason many owners choose dark roofs even though they absorb more heat. The trade off is a hotter roof space in exchange for a roof that looks cleaner for longer."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "renew.org.au",
+        "note": "Explains in 1,812 words why Australian suburbs have dark roofs and sets out cooling options and cool roofs in separate sections."
+      },
+      {
+        "domain": "supertherm.net.au",
+        "note": "Ties roof heat to urban heat in the City of Parramatta, NatHERS energy ratings and power savings across 2,742 words, with a table."
+      },
+      {
+        "domain": "ungrow.com.au",
+        "note": "Uses question-style H2s, 6 FAQs and Article, Person and FAQPage schema to answer whether a dark roof makes a house hotter."
+      },
+      {
+        "domain": "abc.net.au",
+        "note": "Gives news-led authority on dark roofs in new suburbs, warm versus cool climates and energy bills, under a named author with NewsArticle schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1704,
+  "reportAt": "2026-12-28T07:02:03.949Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
