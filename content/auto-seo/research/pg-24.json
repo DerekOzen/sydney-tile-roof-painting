@@ -1,0 +1,1687 @@
+{
+  "pageId": "pg-24",
+  "path": "/does-roof-cooling-paint-improve-indoor-comfort",
+  "keyword": "roof cooling paint",
+  "createdAt": "2026-12-28T04:28:26.608Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594757",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.dulux.com.au/specifier/products/acratex-roofing/acratex-cool-roof-residential/",
+      "domain": "dulux.com.au",
+      "title": "Acratex® Cool Roof Residential",
+      "position": 1
+    },
+    {
+      "url": "https://www.inspirationspaint.com.au/125211-dulux-acratex-coolroof-comercial-15l",
+      "domain": "inspirationspaint.com.au",
+      "title": "Dulux Acratex Cool Roof Commercial 15L",
+      "position": 2
+    },
+    {
+      "url": "https://energystar.com.au/collections/energy-star-heat-reflective-paint-colours",
+      "domain": "energystar.com.au",
+      "title": "Energy Star® Heat Reflective Colours",
+      "position": 3
+    },
+    {
+      "url": "https://www.skycool.net.au/",
+      "domain": "skycool.net.au",
+      "title": "Cool Roof Paint | Cool Roof Coating in Australia - Skycool ...",
+      "position": 4
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2025/oct/31/scientists-invent-roof-coating-reduce-indoor-temperatures-hot-days",
+      "domain": "theguardian.com",
+      "title": "Paint me cool: scientists reveal roof coating that can ...",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "rooftop paint",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective paint",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool paints",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective paint",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint that reflects heat",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing paint colors",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective roof coating",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective roof coatings",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective roof paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement roof tile paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "concrete roof tile paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sunlight paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof",
+      "volume": 170,
+      "difficulty": 31,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooling",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool coat roofing",
+      "volume": 110,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool coating for roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof coatings",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cool coating",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool coating",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective roofing paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective paint for roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective paint roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective roof coating",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "reflective roof paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint reflective",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof reflective paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooling paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "seed"
+    },
+    {
+      "keyword": "cool roof paint",
+      "volume": 70,
+      "difficulty": 14,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint bunnings",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "cool paint for roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool paint on roof",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof painting",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roofs paint",
+      "volume": 70,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cool paint",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooler paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint cooling",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint for cooling",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting for cooling",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop paint for cooling",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cool roof paints",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "white reflective paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "white roof paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solar reflective paint",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "heat reflective roof paint bunnings",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux acratex roof paint bunnings",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "solacoat heat reflective paint",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cooling paint colours",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cooling paint price",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof cooling paint",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux cool roof paint price bunnings",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best heat reflective paint australia",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "solar reflective paint bunnings",
+      "volume": 10,
+      "difficulty": 14,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "heat reflective roof paint australia",
+      "volume": 10,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "heat reflective roof paint review",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "heat reflective paint for exterior walls australia",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "dulux roof paint bunnings price",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0584,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594757",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:33:29.680Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.dulux.com.au/specifier/products/acratex-roofing/acratex-cool-roof-residential/",
+        "domain": "dulux.com.au",
+        "title": "Acratex® Cool Roof Residential",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.inspirationspaint.com.au/125211-dulux-acratex-coolroof-comercial-15l",
+        "domain": "inspirationspaint.com.au",
+        "title": "Dulux Acratex Cool Roof Commercial 15L",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://energystar.com.au/collections/energy-star-heat-reflective-paint-colours",
+        "domain": "energystar.com.au",
+        "title": "Energy Star® Heat Reflective Colours",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.skycool.net.au/",
+        "domain": "skycool.net.au",
+        "title": "Cool Roof Paint | Cool Roof Coating in Australia - Skycool ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.reddit.com/r/australia/comments/1okibab/paint_me_cool_scientists_reveal_roof_coating_that/",
+        "domain": "reddit.com",
+        "title": "Paint me cool: scientists reveal roof coating that can reduce ...",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.theguardian.com/environment/2025/oct/31/scientists-invent-roof-coating-reduce-indoor-temperatures-hot-days",
+        "domain": "theguardian.com",
+        "title": "Paint me cool: scientists reveal roof coating that can ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.paintworld.com.au/products/nutech-nxt-cool-zone",
+        "domain": "paintworld.com.au",
+        "title": "Nutech NXT Cool Zone Gloss 15L - Paint World",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://nutech.com.au/the-technology-and-benefits-behind-nxt-cool-zone/",
+        "domain": "nutech.com.au",
+        "title": "Cooler Roofs with NXT CoolZone - NuTech Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://lumincoat.com/blogs/news/best-roof-cooling-paint-for-homes-in-melbourne",
+        "domain": "lumincoat.com",
+        "title": "Best Roof Cooling Paint for Homes in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.youtube.com/watch?v=c45j7MvDcS0",
+        "domain": "youtube.com",
+        "title": "BEST Way to Waterproof Your Terrace with Excel Cool Coat Paint",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://solacoat.com.au/",
+        "domain": "solacoat.com.au",
+        "title": "Home - Solacoat Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://paintprofessionals.com.au/services/heat-reflective-cool-roof-coatings/",
+        "domain": "paintprofessionals.com.au",
+        "title": "Cool Roof Coatings Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.haymespaint.com.au/blogs/painting-colour-tips/cooling-down-with-colour-painting-your-roof",
+        "domain": "haymespaint.com.au",
+        "title": "Cooling Down with Colour: Painting Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://thermoshield.com.au/cool-roof-coating/",
+        "domain": "thermoshield.com.au",
+        "title": "Cool Roof Coating | Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://shieldcoat.com.au/university/does-shieldcoat-thermobond-really-reduce-heat/",
+        "domain": "shieldcoat.com.au",
+        "title": "Thermobond Heat-Reflective Roof Coating | Reduce ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.inspcq.com.au/roof-paint",
+        "domain": "inspcq.com.au",
+        "title": "Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.quickwallrender.com.au/products/cool-roof",
+        "domain": "quickwallrender.com.au",
+        "title": "cool roof heat reflective paint - Quickwall",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.duluxtrade.com.au/products/roofing/membranes/acratex-cool-roof-residential-gloss/",
+        "domain": "duluxtrade.com.au",
+        "title": "Cool Roof Residential Gloss",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://supertherm.net.au/cool-roof-coatings/",
+        "domain": "supertherm.net.au",
+        "title": "Cool Roof Coatings - Super Therm® Heat Block Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.thecoolroof.com.au/",
+        "domain": "thecoolroof.com.au",
+        "title": "The Cool Roof | Logan & Brisbane's Heat-Reflective Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://globalcote.com.au/infracote/",
+        "domain": "globalcote.com.au",
+        "title": "Best Heat Reflective Roof Coating and Paint in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://thermaguardhrc.com.au/",
+        "domain": "thermaguardhrc.com.au",
+        "title": "ThermaGuard HRC | Roof Cooling & Protection System",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://thinkingpaint.com.au/what-is-the-best-heat-reflective-paint-in-australia/",
+        "domain": "thinkingpaint.com.au",
+        "title": "Best Heat Reflective Paint in Australia | Roof Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.coolroofpaint.com/",
+        "domain": "coolroofpaint.com",
+        "title": "Cool Roof Coating & Cool Roof Paint - Coolroof®",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.mrfpaint.com/special-paint-colour-for-home/aquafresh-cool-waterproof-paint-for-terrace/",
+        "domain": "mrfpaint.com",
+        "title": "AquaFresh Cool: Terrace Cooling & Waterproof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.wallmasterpaints.com.au/collections/energy-star-heat-reflective-paint",
+        "domain": "wallmasterpaints.com.au",
+        "title": "Energy Star Heat Reflective Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.duluxroofing.com.au/cool-roofs",
+        "domain": "duluxroofing.com.au",
+        "title": "Dulux Acratex Cool Roof System Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.solacoatvictoria.com.au/solacoat/",
+        "domain": "solacoatvictoria.com.au",
+        "title": "Heat-reflective roof coating - Solacoat",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.skycool.net.au/qut",
+        "domain": "skycool.net.au",
+        "title": "Australia - QUT | Skycool Cool Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://energystar.com.au/",
+        "domain": "energystar.com.au",
+        "title": "Energy Star Heat Reflective Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://roofranger.com.au/nutech-paints/nxt-cool-zone/",
+        "domain": "roofranger.com.au",
+        "title": "NXT Cool Zone Heat-Reflective Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://cocoon.net.au/portfolio-items/best-heat-reflective-paint-for-metal-roof/",
+        "domain": "cocoon.net.au",
+        "title": "Best Heat Reflective Paint For Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.suntuffcoatings.com.au/ultimate-guide-to-heat-reflective-roof-paint/",
+        "domain": "suntuffcoatings.com.au",
+        "title": "Guide to Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://industrialroofcoatings.com.au/",
+        "domain": "industrialroofcoatings.com.au",
+        "title": "Industrial Roof Coatings | Roof Protect | Australia's Best Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://roofrestorersperth.com.au/posts/cool-roof-coatings-perth-heat/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Cool Roof Coatings: Do Heat-Reflective Paints Work?",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://neotechcoatings.com/cool-roof-coatings-paints-checklist/",
+        "domain": "neotechcoatings.com",
+        "title": "Cool Roof Coatings & Paints Checklist",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://coolwaterproofroofs.com.au/roof-painting/",
+        "domain": "coolwaterproofroofs.com.au",
+        "title": "Roof Painting Brisbane & Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://sydneyindustrialcoatings.com.au/product/nutech-nxt-cool-zone-roof-coating-heat-reflective-100-waterproof-15-year-warranty/",
+        "domain": "sydneyindustrialcoatings.com.au",
+        "title": "100% Waterproof Roof Coating Nutech NXT Cool Zone",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://unitedroofrestorations.com.au/the-cooling-power-of-reflective-roof-paint-for-hot-australian-summers/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Tips for Cleaning Terracotta Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://insulationcoatings.com.au/super-therm-and-reflective-paints/",
+        "domain": "insulationcoatings.com.au",
+        "title": "Super Therm® & Reflective Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://topglaze.com.au/cool-roof-paint-options-and-costs-for-melbourne-homes/",
+        "domain": "topglaze.com.au",
+        "title": "Cool Roof Paint Options and Costs for Melbourne Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://southwestroofing.com.au/products-services/heat-reflective-roof-paint.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Heat Reflective Roof Paint - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.youtube.com/watch?v=SMU02R2rkBk",
+        "domain": "youtube.com",
+        "title": "LuminX Cool Roof Coating Is BETTER Than Traditional ...",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://roofseal.com.au/roof-coatings/reflect/",
+        "domain": "roofseal.com.au",
+        "title": "Reflect Roof Coating for Heat-Reflective",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.desertcart.com.au/products/76754370-heat-reflective-cool-roof-paint-20-lit",
+        "domain": "desertcart.com.au",
+        "title": "Heat Reflective Cool Roof Paint 20 Lit",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://shieldcoat.com.au/products/caravan-pack-thermobond-hrc/",
+        "domain": "shieldcoat.com.au",
+        "title": "Caravan Cool Roof Kit | Heat Reflective Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.paintaroof.com.au/heat-reflective-roof-paint-adelaide/",
+        "domain": "paintaroof.com.au",
+        "title": "Heat Reflective Roof Paint Adelaide: 5-Star Quality Results",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://allroofrestorationgoldcoast.com.au/cut-energy-costs-with-heat-reflective-roof-paint/",
+        "domain": "allroofrestorationgoldcoast.com.au",
+        "title": "Heat Reflective Roof Paint: How It Can Cool Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.architectureanddesign.com.au/product/heat-reflective-roof-paint-roof-coatings-that-insu",
+        "domain": "architectureanddesign.com.au",
+        "title": "Heat Reflective Roof Paint. Roof Coatings that insulate ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.leakyroof.com.au/blog/heat-reflective-roof-coatings",
+        "domain": "leakyroof.com.au",
+        "title": "Heat-Reflective Roof Coatings Canberra - Save on Cooling ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.degrootroofpainting.com.au/services/heat-reflective-coating/",
+        "domain": "degrootroofpainting.com.au",
+        "title": "Heat Reflective Coating - Advanced Protection for Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://duravex.com.au/heat-reflective-roof-paint-coating-a-smart-investment-for-commercial-buildings/",
+        "domain": "duravex.com.au",
+        "title": "Heat Reflective Roof Paint Coating for Efficiency",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://sunbond.com.au/products/heat-reflective-coats/",
+        "domain": "sunbond.com.au",
+        "title": "Sunbond Heatshield – Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.facebook.com/brightshardware/videos/things-getting-a-little-heated-in-your-house-brights-has-you-covered-this-summer/1521452993223316/",
+        "domain": "facebook.com",
+        "title": "Guide to Heat-Reducing Roof Paint at Brights Hardware",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://brisbaneroofandpaint.com.au/services/coatings/heat-reflectant-coatings/",
+        "domain": "brisbaneroofandpaint.com.au",
+        "title": "Heat Reflectant Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.anthonyschlotzer.com/single-post/roof-paint-for-cooling",
+        "domain": "anthonyschlotzer.com",
+        "title": "Roof Paint for Cooling",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.painted-earth.com.au/solacoat-heat-reflective-coating.html",
+        "domain": "painted-earth.com.au",
+        "title": "SOLACOAT Heat Reflective Coating - Painted Earth",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://liquidrubberdiy.com.au/products/protective-top-coat",
+        "domain": "liquidrubberdiy.com.au",
+        "title": "Thermal Coating - UV Reflective Top Coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://coolcoatings.net.au/product/cool-coatings-for-roofs/",
+        "domain": "coolcoatings.net.au",
+        "title": "Cool Coatings for Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.top4.com.au/pressrelease/detail/revolutionising-home-cooling-with-heat-reflective-paint",
+        "domain": "top4.com.au",
+        "title": "Revolutionising Home Cooling with Heat Reflective Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://frankstonpeninsularoofing.com.au/blog/heat-reflective-roof-paint-frankston",
+        "domain": "frankstonpeninsularoofing.com.au",
+        "title": "Heat Reflective Roof Paint Guide | Frankston & Peninsula",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.youtube.com/watch?v=KizvZNSIHuU",
+        "domain": "youtube.com",
+        "title": "How to apply LuminX: Cool Roof Paint (Step by Step)",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://supertherm.net.au/super-therm-and-reflective-paints/",
+        "domain": "supertherm.net.au",
+        "title": "Super Therm® and Reflective Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.thinkingthermal.com.au/",
+        "domain": "thinkingthermal.com.au",
+        "title": "Thinking Thermal: Roof Restoration & Heat Reflective Paint ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.spec-net.com.au/c/cocoon-coatings/solar-heat-reflective-coatings",
+        "domain": "spec-net.com.au",
+        "title": "Cocoon Coatings - Solar Heat Reflective ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://globalcote.com.au/heat-reflective-paint-for-roof/",
+        "domain": "globalcote.com.au",
+        "title": "Heat Reflective Paint for Roof - Globalcote Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://solacoat.com.au/solacoat/",
+        "domain": "solacoat.com.au",
+        "title": "Solacoat Heat Reflective Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.solacoatvictoria.com.au/",
+        "domain": "solacoatvictoria.com.au",
+        "title": "Reflective Paint | Solacoat | Heat-reflective roof coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=6DSMHS8Z4zY",
+        "domain": "youtube.com",
+        "title": "Cool Roof Coating vs Covering",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://lumincoat.com/pages/heat-reflective-paint-in-australia",
+        "domain": "lumincoat.com",
+        "title": "Heat Reflective Paint in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://coolwaterproofroofs.com.au/cool-roof-coating/",
+        "domain": "coolwaterproofroofs.com.au",
+        "title": "Cool Roof Coating for Commercial and Industrial Buildings",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://shopastecpaints.com.au/",
+        "domain": "shopastecpaints.com.au",
+        "title": "Paint by Wallmaster Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://energystar.com.au/pages/cool-roof-coating",
+        "domain": "energystar.com.au",
+        "title": "Cool Roof Coating with Energy Star Heat Reflective Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.thecoolroof.com.au/services/heat-reflective-roof-painting",
+        "domain": "thecoolroof.com.au",
+        "title": "Heat-Reflective Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.suntuffcoatings.com.au/shop/thermal-coating-roof-paint/",
+        "domain": "suntuffcoatings.com.au",
+        "title": "Thermal Coating Roof Paint by Suntuff ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.skycool.net.au/csiro-cool-roof-coating",
+        "domain": "skycool.net.au",
+        "title": "Australia - CSIRO | Skycool Cool Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://samsimonpainters.com.au/how-roof-paint-lowers-roof-temperatures/",
+        "domain": "samsimonpainters.com.au",
+        "title": "How Roof Paint Lowers Roof Temperatures in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://shieldcoat.com.au/products/thermobond-hrc/",
+        "domain": "shieldcoat.com.au",
+        "title": "Thermobond HRC | Premium Heat Reflective Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=UGBUtbYB6g8&vl=en",
+        "domain": "youtube.com",
+        "title": "The $7 Roof Coating That Beats Your $20000 Cool ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://energystar.com.au/pages/cool-roof-coatings",
+        "domain": "energystar.com.au",
+        "title": "Cool Roof Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.surepaint.com.au/locations/painters-brisbane/roof-painting-brisbane/heat-reflective-coating-brisbane/",
+        "domain": "surepaint.com.au",
+        "title": "Heat Reflective Roof Coatings Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.permacoat.com.au/blog/cool-smart-roof-paint-technology-how-it-keeps-perth-homes-cooler/",
+        "domain": "permacoat.com.au",
+        "title": "Cool Smart Roof Paint Technology in Perth Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://newcastleroofers.au/heat-reflective-roof-paint-newcastle-roofers/",
+        "domain": "newcastleroofers.au",
+        "title": "DIY Guide: How to Apply Heat Reflective Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=V8dg1ePdJ68",
+        "domain": "youtube.com",
+        "title": "NASA Cool Roof Paints Busted: Real Tests for Europe & USA ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://starshieldpaints.com/blogs/news/cool-roof-coating-in-australia-a-smarter-way-to-beat-the-heat",
+        "domain": "starshieldpaints.com",
+        "title": "Cool Roof Coating in Australia - A Smarter Way to Beat ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=VeZDrFqJcj8",
+        "domain": "youtube.com",
+        "title": "#CoolRoofTechnology | Cool Roof Paint",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://sydneytileroofpainting.com.au/does-roof-cooling-paint-improve-indoor-comfort/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Cooling Paint | Does It Make Your Home Cooler?",
+        "kind": "own"
+      },
+      {
+        "position": 88,
+        "url": "https://ritepriceroofing.com.au/post/best-roof-paint-for-australian-weather--protect--cool-your-home",
+        "domain": "ritepriceroofing.com.au",
+        "title": "Best Roof Paint for Australian Weather | Protect & Cool ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=WC9Hf6GXkkQ",
+        "domain": "youtube.com",
+        "title": "This $40 Paint Cools Any Roof 50°F FOREVER (Science ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://starshieldpaints.com/blogs/news/cool-roof-paint-in-australia-stay-cool-save-energy",
+        "domain": "starshieldpaints.com",
+        "title": "Cool Roof Paint in Australia: Stay Cool, Save Energy",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://energystar.com.au/blogs/news/the-ultimate-guide-to-cool-roof-coatings-for-el-nino-summers",
+        "domain": "energystar.com.au",
+        "title": "The Ultimate Guide to Cool Roof Coatings for El Nino Summers",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=pubzPXG0HNs",
+        "domain": "youtube.com",
+        "title": "Nippon Paint Walltron- Summer Cool Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://budgetroofpainting.com.au/does-roof-cooling-paint-reduce-the-temperature/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Does Roof Cooling Paint Reduce The Temperature? - Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneytileroofpainting.com.au/is-solar-reflective-roof-coating-cost-effective-for-cooling/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Heat Reflective Roof Paint | Does It Cool Sydney Homes?",
+        "kind": "own"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=DXlmuAMqeYk",
+        "domain": "youtube.com",
+        "title": "Excel CoolCoat® - Heat Reflective Cool Roof Paint",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 87
+  },
+  "chosen": [
+    "https://www.dulux.com.au/specifier/products/acratex-roofing/acratex-cool-roof-residential/",
+    "https://www.inspirationspaint.com.au/125211-dulux-acratex-coolroof-comercial-15l",
+    "https://energystar.com.au/collections/energy-star-heat-reflective-paint-colours",
+    "https://www.skycool.net.au/",
+    "https://www.theguardian.com/environment/2025/oct/31/scientists-invent-roof-coating-reduce-indoor-temperatures-hot-days"
+  ],
+  "chosenAt": "2026-12-28T04:35:50.346Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/does-roof-cooling-paint-improve-indoor-comfort",
+    "ok": true,
+    "title": "Roof Cooling Paint | Does It Make Your Home Cooler?",
+    "meta": "What roof cooling paint does, how much cooler a Sydney home can feel, and when a reflective coating is worth it on tile and metal roofs.",
+    "h1": "Does Roof Cooling Paint Improve Indoor Comfort?",
+    "headings": [
+      "H1: Does Roof Cooling Paint Improve Indoor Comfort?",
+      "H2: Short Answer",
+      "H2: What Affects the Result",
+      "H2: Options Compared",
+      "H2: When to Call a Professional",
+      "H3: Does roof cooling paint really work?",
+      "H3: Is a white roof cooler than a dark roof?",
+      "H3: Can I get a cool roof in a dark colour?"
+    ],
+    "words": 374,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.dulux.com.au/specifier/products/acratex-roofing/acratex-cool-roof-residential/",
+      "ok": true,
+      "title": "Acratex® Cool Roof Residential | Dulux",
+      "meta": "Acratex® Cool Roof Residential reflects more of the sun&#x27;s invisible infra-red energy. Available across most colours in our roofing range.",
+      "h1": "Acratex® Cool Roof Residential",
+      "headings": [
+        "H1: Acratex® Cool Roof Residential",
+        "H2: About Acratex® Cool Roof Residential",
+        "H4: Downloads",
+        "H4: Application",
+        "H4: At a glance",
+        "H4: Areas to use",
+        "H4: Previously Painted Surfaces",
+        "H4: Brush, roller",
+        "H4: Unused paint"
+      ],
+      "words": 474,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.inspirationspaint.com.au/125211-dulux-acratex-coolroof-comercial-15l",
+      "ok": true,
+      "title": "Dulux Acratex Cool Roof Commercial 15L - Inspirations Paint",
+      "meta": "Acratex® Cool Roof Membrane with InfraCOOL Technology is a high build, pigmented, water based, 100% acrylic coating providing maximum Solar Reflectance for optimum cooling benefit.",
+      "h1": "Dulux Acratex Cool Roof Commercial 15L",
+      "headings": [
+        "H2: Search for products or advice",
+        "H4: No product results found for your search",
+        "H4: Related Products",
+        "H4: Related Pages",
+        "H4: Popular Products",
+        "H1: Dulux Acratex Cool Roof Commercial 15L",
+        "H4: Product Code: 125211",
+        "H5: EAN",
+        "H5: Special Order Item",
+        "H2: Recently Viewed"
+      ],
+      "words": 374,
+      "faqs": 0,
+      "schemaTypes": [
+        "Product",
+        "Offer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://energystar.com.au/collections/energy-star-heat-reflective-paint-colours",
+      "ok": true,
+      "title": "Energy Star Heat Reflective Roof Paint - Roof Restoration Colours &ndash; Energy Star Heat Reflective Roof Restoration",
+      "meta": "Energy Star Heat Reflective Roof Paint colours reflect 50% of Solar energy by selective reflection of infrared light - result in a cool home and save energy.",
+      "h1": "",
+      "headings": [
+        "H2: Cool Roof Restorations"
+      ],
+      "words": 425,
+      "faqs": 0,
+      "schemaTypes": [
+        "CollectionPage",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.skycool.net.au/",
+      "ok": true,
+      "title": "Cool Roof Paint | Cool Roof Coating in Australia - Skycool System",
+      "meta": "A cool roof coating will protect your roof while keeping you cool. cool roof paint and cool roof coating in Australia from Skycool. Learn more about our Skycool Systems for energy-efficient roofing.",
+      "h1": "",
+      "headings": [
+        "H3: Cut your Air Conditioning energy usage by ​ 50%",
+        "H3: just announced . . . &quot;Best Roof Coating Solutions Provider 2025&quot; - Australian Enterprise Awards 2025",
+        "H4: C.S.I.R.O. - &quot;A Cool Roof Coating that almost defies the conventional laws of physics. SkyCool provides a profo",
+        "H2: ABOUT",
+        "H4: This was filmed using a Flir Infrared Camera, whilst spraying a Sydney roof, showing the spee d of the cooling (blue",
+        "H5: Latest Case Studies",
+        "H2: UNIQUE SOLUTION",
+        "H2: CERTIFIABLE",
+        "H2: RESULTS",
+        "H6: N.S.W. Government - Office of Environment & Heritage",
+        "H6: Awards ESC&#39;s to Major DHL Project",
+        "H6: The solar reflective coating applied to the warehouse roof reduced the energy use by over 25%, saving more than $40,",
+        "H2: PROVEN",
+        "H2: PAYBACK",
+        "H4: Services Provided To",
+        "H6: Shopping Centres",
+        "H6: Clubs",
+        "H6: Airports",
+        "H6: Education",
+        "H6: Warehousing",
+        "H6: Supermarkets",
+        "H6: Agriculture",
+        "H6: Data Centres",
+        "H6: Offices",
+        "H6: Industry",
+        "H6: ​",
+        "H2: What the Government is saying. . .",
+        "H2: Australian Government - Community Energy Efficiency Program",
+        "H2: Dept. of Industry Innovation, Science, Research and Tertiary Education",
+        "H2: What Businesses are saying. . .",
+        "H3: 82",
+        "H6: Tons of CO2 Eliminated each year",
+        "H6: Major Projects Completed",
+        "H3: 206",
+        "H3: 2001",
+        "H6: Year Established",
+        "H3: 925k",
+        "H6: Estimated Savings each year",
+        "H3: $12,944k",
+        "H6: Creating a More Sustainable Earth ​"
+      ],
+      "words": 1043,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2025/oct/31/scientists-invent-roof-coating-reduce-indoor-temperatures-hot-days",
+      "ok": true,
+      "title": "Paint me cool: scientists reveal roof coating that can reduce surface temperatures up to 6C on hot days | Extreme heat | The Guardian",
+      "meta": "Sydney researchers commercialising a product they say can cool indoor spaces and will cost little more than standard premium paints",
+      "h1": "Paint me cool: scientists reveal roof coating that can reduce surface temperatures up to 6C on hot days",
+      "headings": [
+        "H1: Paint me cool: scientists reveal roof coating that can reduce surface temperatures up to 6C on hot days",
+        "H2: Most viewed",
+        "H2: Most viewed"
+      ],
+      "words": 931,
+      "faqs": 1,
+      "schemaTypes": [
+        "NewsArticle",
+        "Organization",
+        "ImageObject",
+        "Person",
+        "WebPage",
+        "ViewAction"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page gives a correct short answer on roof cooling paint, with a named author, an updated date and the only comparison table in the set, but at 374 words with 3 FAQs and no schema it is thinner than the two editorial competitors (SkyCool 1,043 words, The Guardian 931 words). It does not explain how cool roof coatings work, how they are applied to tile roofs, or what evidence and outcomes buyers can expect, and its title and H1 do not include the cool roof and cool roof paint variants that carry most of the cluster's volume.",
+    "scoreNow": 45,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 13,
+        "max": 25,
+        "reason": "The page covers 4 topics (short answer, influencing factors, options, calling a pro), but misses how the coating works, application on tile roofs, measured results and air conditioning savings, which SkyCool, The Guardian and Dulux cover between them."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "The page uses roof cooling paint (70), cool roof (170) and reflective roof coating (90) but not cool roof paint (70), cool roof coatings (110), cool coating for roof (110), cool roof painting (70) or roof painting for cooling (70), and the title and H1 carry only the head term."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page answers 3 FAQs against 1 on The Guardian and 0 elsewhere, but it misses the obvious buyer questions on tile suitability, how long the coating lasts and whether it cuts cooling bills, and the answers run under 40 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 374 words the page ties the shortest competitor and is about 36 percent of SkyCool (1,043) and 40 percent of The Guardian (931)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has 1 comparison table and a clear H2/H3 tree, which no competitor has, but it has only 4 H2s and no question-style heading above the table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types, while 4 of 5 competitors carry schema (NewsArticle and Person on The Guardian, Product and Offer on Inspirations Paint, BreadcrumbList on Dulux)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a named author and an updated date but does not mention the business's 25 years or licence, while SkyCool shows awards, a CSIRO quote, government programme references and case studies."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Direct answer that cooling paint helps comfort",
+        "evidence": "H2: Short Answer, \"Yes, roof cooling paint can make a home more comfortable in summer.\""
+      },
+      {
+        "topic": "Factors that change the result",
+        "evidence": "H2: What Affects the Result (insulation, colour, roof type, ventilation, cleanliness)"
+      },
+      {
+        "topic": "Comparison of cooling options",
+        "evidence": "H2: Options Compared table: light standard coating, solar reflective coating, insulation and ventilation"
+      },
+      {
+        "topic": "Insulation interaction",
+        "evidence": "\"The difference is most noticeable in homes with little ceiling insulation and roofs that take full sun.\""
+      },
+      {
+        "topic": "Tile vs metal behaviour",
+        "evidence": "\"Roof type: metal heats and cools faster than tile\""
+      },
+      {
+        "topic": "Professional preparation and written quote",
+        "evidence": "H2: When to Call a Professional, \"needs the same preparation as any roof coating... quote in writing\""
+      },
+      {
+        "topic": "Dark colour cool roof option",
+        "evidence": "H3: Can I get a cool roof in a dark colour?"
+      },
+      {
+        "topic": "White vs dark roof",
+        "evidence": "H3: Is a white roof cooler than a dark roof?"
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "How cool roof paint works (reflecting sunlight and releasing heat)",
+        "why": "SkyCool and The Guardian both explain the mechanism, and cool roof (170) plus cool roof coatings (110) are the largest terms this page can own",
+        "keywords": [
+          "cool roof",
+          "cool roof coatings",
+          "cool roof paint"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Applying cooling paint to tile roofs (clean, repair, prime, coat)",
+        "why": "Dulux covers application and previously painted surfaces, and this is the business's core service; cool roof painting (70) and roof painting for cooling (70) are not used",
+        "keywords": [
+          "cool roof painting",
+          "roof painting for cooling",
+          "cool coating for roof"
+        ],
+        "volume": 110,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "What results to expect (roof surface, roof space and room temperature)",
+        "why": "The Guardian (surface temperatures up to 6C lower, per its headline) and SkyCool (results and payback) lead with outcomes, while our page gives no evidence",
+        "keywords": [
+          "roof cooling",
+          "roof cooling paint"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Air conditioning and energy use",
+        "why": "SkyCool's main headline is about cutting air conditioning energy use, and comfort searchers weigh running costs",
+        "keywords": [
+          "cool roof paint",
+          "roof paint for cooling"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Types of cooling paint products on the market",
+        "why": "3 of 5 ranking pages are product pages (Dulux Acratex Cool Roof, Inspirations Paint, Energy Star), so searchers compare products",
+        "keywords": [
+          "cool roof paints",
+          "roof cool coating",
+          "best roof cooling paint"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "White roof paint as the coolest option",
+        "why": "white roof paint (70) and white reflective paint (70) fit the existing white vs dark FAQ, which gives a one-line answer only",
+        "keywords": [
+          "white roof paint",
+          "white reflective paint"
+        ],
+        "volume": 70,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How long cooling paint keeps working",
+        "why": "Dulux covers maintenance of previously painted surfaces, and the page notes that dirt reduces reflectance without explaining upkeep",
+        "keywords": [
+          "roof cooler paint",
+          "cool roofs paint"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Schema (Article, FAQPage, BreadcrumbList)",
+        "why": "4 of 5 competitors carry schema, and the page already shows a visible breadcrumb, author and date to mirror",
+        "keywords": [
+          "roof cooling paint"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof cooling paint",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "title, H1, first sentence"
+      },
+      {
+        "keyword": "cool roof",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": true,
+        "where": "new H2 on how cool roof paint works"
+      },
+      {
+        "keyword": "roof cooling",
+        "volume": 170,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "Short Answer section"
+      },
+      {
+        "keyword": "cool roof coatings",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new section on types of cooling paint products"
+      },
+      {
+        "keyword": "cool coating for roof",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "tile application section"
+      },
+      {
+        "keyword": "roof cool coating",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Options Compared table intro"
+      },
+      {
+        "keyword": "cool roof paint",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "meta and how it works section"
+      },
+      {
+        "keyword": "cool roof painting",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "tile application section"
+      },
+      {
+        "keyword": "roof painting for cooling",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "When to Call a Professional"
+      },
+      {
+        "keyword": "roof paint for cooling",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "results to expect section"
+      },
+      {
+        "keyword": "white roof paint",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "FAQ on white vs dark roofs"
+      },
+      {
+        "keyword": "cool roof paints",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "types of products section"
+      },
+      {
+        "keyword": "reflective roof coating",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "intro"
+      },
+      {
+        "keyword": "best roof cooling paint",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Cooling Paint in Sydney | Sydney Tile Roof Painting",
+      "meta": "Does roof cooling paint cool a Sydney home? How a cool roof coating works on tile and metal roofs, what changes the result, and when it is worth applying.",
+      "h1": "Does Roof Cooling Paint Make a Sydney Home Cooler?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Short Answer",
+        "what": "Open with a one-sentence definition of roof cooling paint as a cool roof coating, then a 40 to 60 word answer that also covers roof cooling for both tile and metal roofs."
+      },
+      {
+        "action": "add",
+        "section": "How Cool Roof Paint Works",
+        "what": "Explain in plain terms how a cool roof reflects sunlight and releases absorbed heat, and why less heat then reaches the roof space and ceiling. Cite published research only with its source named, such as the reporting on surface temperature reductions."
+      },
+      {
+        "action": "add",
+        "section": "Cool Roof Painting on Tile Roofs",
+        "what": "Describe how a cool coating for roof tiles goes on: cleaning, repairs, priming and coating, matching the preparation already mentioned. For product choice, mention briefly and link to /which-paint-works-best-for-painting-concrete-roof-tiles."
+      },
+      {
+        "action": "add",
+        "section": "What Results Can You Expect?",
+        "what": "Cover where the change shows up (roof surface, roof space, rooms below) and why results vary with insulation and sun exposure, without promising figures the business has not confirmed."
+      },
+      {
+        "action": "improve",
+        "section": "Options Compared",
+        "what": "Put a question-style heading above the table (Which roof cooling option suits your home?) and add a row for white roof paint. Replace the existing heat reflective link with a brief mention and link to /is-solar-reflective-roof-coating-cost-effective-for-cooling using that page's anchor."
+      },
+      {
+        "action": "add",
+        "section": "Types of Cool Roof Paints",
+        "what": "Summarise the kinds of cool roof coatings sold for homes and what separates them (residential vs commercial, colour range, tile vs metal suitability), without naming prices."
+      },
+      {
+        "action": "improve",
+        "section": "What Affects the Result",
+        "what": "Expand each bullet into an answer-first sentence. For colour, mention briefly and link to /which-roof-tile-colours-reflect-heat-the-best. For dirt, mention briefly and link to /can-roof-dirt-affect-home-energy-efficiency."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional",
+        "what": "Explain roof painting for cooling as a licensed job done by a team with 25 years in tile roof painting. For pricing, mention briefly and link to /roof-painting-cost-sydney. Flag asbestos roofs and link to /why-is-painting-an-asbestos-roof-dangerous."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Grow the FAQ to at least 6 questions with 40 to 60 word answer-first replies, and add FAQPage, Article (author, dateModified) and BreadcrumbList schema that mirror the visible content."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does roof cooling paint really work?",
+        "a": "Yes. Roof cooling paint is a reflective coating that bounces more of the sun's heat off the roof, so less heat builds up in the roof space and less reaches the ceiling below. The effect is biggest in homes with little ceiling insulation and on roofs that take full sun for most of the day."
+      },
+      {
+        "q": "Is a white roof cooler than a dark roof?",
+        "a": "Yes. White and other light colours reflect far more of the sun's heat than dark colours, so a white or light coated roof stays cooler on hot days. Lighter coatings suit most homes, and keeping the roof clean matters, because dirt on the surface reduces how much heat the coating reflects."
+      },
+      {
+        "q": "Can I get a cool roof in a dark colour?",
+        "a": "Yes, to a point. Solar reflective coatings use special pigments that reflect more heat than standard paint of the same colour, so a darker roof can still run cooler than it would with ordinary paint. A light colour will still reflect more heat than a dark reflective coating."
+      },
+      {
+        "q": "Will cooling paint help if my ceiling is already well insulated?",
+        "a": "It still helps, but you will notice less difference. Insulation slows heat moving from the roof space into the rooms, so a well insulated home already blocks much of that heat. Cooling paint makes the biggest difference in homes with little ceiling insulation, and insulation and ventilation help every home, with or without a coating."
+      },
+      {
+        "q": "Does cooling paint work better on tile or metal roofs?",
+        "a": "A reflective coating suits both tile and metal roofs, but they behave differently. Metal heats up and cools down faster than tile, while tile holds heat for longer. Either way, the result also depends on colour, ventilation in the roof space, ceiling insulation and how clean the roof surface is kept."
+      },
+      {
+        "q": "Does roof cooling paint need special preparation?",
+        "a": "A reflective coating needs the same preparation as any roof coating, so the roof must be properly prepared before it goes on. Our roof painting team can show you light colours and reflective options for your roof, explain what suits your home and provide a written quote before any work starts."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "dulux.com.au",
+        "note": "Dulux gives a product-level breakdown of where Acratex Cool Roof can be used, how to apply it and how to treat previously painted surfaces, plus downloads and BreadcrumbList schema."
+      },
+      {
+        "domain": "inspirationspaint.com.au",
+        "note": "Inspirations Paint serves the buy-intent searcher directly with Product and Offer schema on a named cool roof product."
+      },
+      {
+        "domain": "energystar.com.au",
+        "note": "Energy Star ties heat reflective coatings to roof restoration colours in a CollectionPage with image markup, so searchers can browse finishes."
+      },
+      {
+        "domain": "skycool.net.au",
+        "note": "SkyCool backs its claims with 1,043 words of proof: an infrared video of a Sydney roof, case studies, a CSIRO quote, government programme references and payback figures."
+      },
+      {
+        "domain": "theguardian.com",
+        "note": "The Guardian leads with a measured research outcome (surface temperatures up to 6C lower) and carries NewsArticle and Person schema for authority."
+      }
+    ]
+  },
+  "aiUsd": 0.1833,
+  "reportAt": "2026-12-28T04:36:56.240Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
