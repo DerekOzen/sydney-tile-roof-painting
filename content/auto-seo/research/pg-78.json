@@ -1,0 +1,1584 @@
+{
+  "pageId": "pg-78",
+  "path": "/suburbs/roof-repairs-castle-hill",
+  "keyword": "roof repairs castle hill",
+  "createdAt": "2026-12-28T06:17:32.042Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594934",
+  "serpDone": true,
+  "location": {
+    "code": 9198807,
+    "name": "Castle Hill, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.rapidroofservices.com.au/roof-repairs-castle-hill",
+      "domain": "rapidroofservices.com.au",
+      "title": "Roof Restorations & Repairs In Castle Hill",
+      "position": 2
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-castle-hill",
+      "domain": "ivyroofing.com.au",
+      "title": "Roofer in Castle Hill - Roof Repairs",
+      "position": 3
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-castle-hill/",
+      "domain": "spsroofing.com.au",
+      "title": "Roof Repairs Castle Hill | Multi-Award Winning Roofing Service",
+      "position": 4
+    },
+    {
+      "url": "https://hitechmetalroofing.com.au/castle-hill/",
+      "domain": "hitechmetalroofing.com.au",
+      "title": "Roofing Castle Hill | Colorbond Re-Roofs & Repairs",
+      "position": 5
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-castle-hill/",
+      "domain": "topviewroofing.com.au",
+      "title": "Roof Repairs Castle Hill",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "ivy roofing",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "your local roofers",
+      "volume": 590,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing specialists",
+      "volume": 260,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "your local roofers reviews",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing and gutters",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "ivy roofing reviews",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "dodgy roof restoration reviews",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing specialists reviews",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs castle hill",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "ivy roofing specialists",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "your local roofers castle hill",
+      "volume": 50,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing corp reviews",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter replacement sydney cost",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration reviews",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "nu roofing",
+      "volume": 20,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing and gutters reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration cost sydney",
+      "volume": 10,
+      "difficulty": 36,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "abacus roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "tpg roofing",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing and repair guys reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof repairs castle hill",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs castle hill",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "ivy roofing photos",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing corp reviews complaints",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing corp reviews reddit",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing corp reviews australia",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing corp reviews nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "your local roofers near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "your local roofers canberra",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0525,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594934",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:22:23.448Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/Sydney-Roofing-and-Gutters-Castle-Hill",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Sydney Roofing and Gutters Castle Hill",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.rapidroofservices.com.au/roof-repairs-castle-hill",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations & Repairs In Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-castle-hill",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Castle Hill - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://spsroofing.com.au/roof-repairs-castle-hill/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Castle Hill | Multi-Award Winning Roofing Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://hitechmetalroofing.com.au/castle-hill/",
+        "domain": "hitechmetalroofing.com.au",
+        "title": "Roofing Castle Hill | Colorbond Re-Roofs & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.yellowpages.com.au/castle-hill-nsw-2154/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Castle Hill, NSW 2154",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-castle-hill/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/castle_hill",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Castle Hill NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/castle-hill",
+        "domain": "roofingcorp.net.au",
+        "title": "Castle Hill - Roof Leak Detection & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://roofranger.com.au/locations/hills-district/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Repairs & Restoration Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.bark.com/en/au/roof-repair/new-south-wales/castle-hill/",
+        "domain": "bark.com",
+        "title": "Find Local Roofers in Castle Hill | Roof Repair Near You",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://duravex.com.au/roof-repair-services-castle-hill/",
+        "domain": "duravex.com.au",
+        "title": "Roof Repair Services Castle Hill You Can Trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://hillsdistrictroofrepairs.com.au/",
+        "domain": "hillsdistrictroofrepairs.com.au",
+        "title": "Hills District Roof Repairs & Restorations | Affordable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://empireroofing.com.au/locations/castle-hill-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Castle Hill | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://swiftscope.com.au/directory/kangaroo-roof-restoration-the-hills-castle-hill-0de07b",
+        "domain": "swiftscope.com.au",
+        "title": "Kangaroo Roof Restoration The hills | Roofer in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Castle-Hill.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Castle Hill - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://stevensroofingandbuilding.com.au/areas/castle-hill/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Castle Hill | Roof Repairs & Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.advancedroofrestoration.com.au/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Cleaning and Roof Restoration near Castle Hill ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://yourlocalroofers.com.au/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Your Local Roofers Sydney | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://actionroofing.com.au/re-roofing/castle-hill/",
+        "domain": "actionroofing.com.au",
+        "title": "Re-Roofing Services in Castle Hill - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.thehills.nsw.gov.au/Business-Building/Business/Council-Business-Support/Local-Business-Directory-for-MyCity/Your-Local-Roofers-Castle-Hill",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Your Local Roofers Castle Hill",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://hiroof.com.au/suburbs/castle-hill",
+        "domain": "hiroof.com.au",
+        "title": "Roof Repairs & Restoration Castle Hill | HiRoof",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://kangarooroofrestorationthehills.com.au/",
+        "domain": "kangarooroofrestorationthehills.com.au",
+        "title": "Roof Restoration & Repairs in The Hills | Kangaroo Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://brarroofingsolutionptyltd.com/roofing-castle-hill/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Roof repairs and restoration in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://aussieroofrepairs.com.au/roof-repairs-hills-district/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof repairs Hills District: licensed local roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://topnotchrestorations.com/roof-restoration-castle-hill/",
+        "domain": "topnotchrestorations.com",
+        "title": "Roof Restoration Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/castle-hill-nsw-2154",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Castle Hill NSW 2154",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://silverleafroofing.com.au/service/roof-repair-castle-hill/",
+        "domain": "silverleafroofing.com.au",
+        "title": "Roof Repair Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://kangaroof.com.au/locations/castle-hill-baulkham-hills/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Castle Hill & Baulkham Hills | Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/castle-hill/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roofing Contractor Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://sydneyreroof.com.au/hills-district",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof restoration, Hills District, Baulkham Hills, Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://awesomeguttercleaners.com.au/service-areas/castle-hill/",
+        "domain": "awesomeguttercleaners.com.au",
+        "title": "Gutter Cleaning & Roof Repairs Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://dbzcontracting.com.au/service-areas/the-hills-district",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Hills District | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://roofinghillsdistrict.com.au/services/castle-hill-nsw-2154/",
+        "domain": "roofinghillsdistrict.com.au",
+        "title": "Castle Hill Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-castle-hill/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.abcseamless.com.au/hills-district/castle-hill",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.airtasker.com/au/services/roof-repair/castle-hill-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Castle Hill NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://roofrepairscastlehill.com.au/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "Roof Repairs Castle Hill – Best Roofing Company in Castle ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://roofingcorp.net.au/roof-painting/castle-hill",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Painting Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://yourlocalroofers.com.au/locations/castle-hill-2/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Roofing Services Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://tileroofinghillsdistrict.com.au/location/tile-roofing-castle-hill",
+        "domain": "tileroofinghillsdistrict.com.au",
+        "title": "Tile Roofing Castle Hill | Hills District Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://promptroofingsydney.com.au/roofer-castle-hill/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Expert Roofer Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://localroofingcompany.com.au/areas/castle-hill/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Castle Hill - Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://topknotchroofing.com.au/service-areas/hills-district/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Metal Roofing Hills District | Castle Hill Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://www.localbusinessguide.com.au/new-south-wales/castle-hill/home-repair-and-improvement/roofing-contractors/",
+        "domain": "localbusinessguide.com.au",
+        "title": "THE BEST 10 Roofing Contractors in Castle Hill, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://duravex.com.au/castle-hill-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Expert Roofing Services Castle Hill 2154",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.rooflines.com.au/areas-we-serve/castle-hill",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/roof-repairs-maintenance/location/nsw/sydney-region/hills-district/castle-hill/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roof Repair & Maintenance Services in Castle Hill (2154)",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.advancedroofrestoration.com.au/roofing-services/roof-restoration-castle-hill/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Restoration Castle Hill NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-castle-hill/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers in Castle Hill NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://aboveallroofrestoration.com.au/roof-repairs/new-south-wales/castle-hill/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof repairs - Castle Hill, NSW - Aboveallroofrestoration.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://roofrestorationhillsdistrict.com.au/",
+        "domain": "roofrestorationhillsdistrict.com.au",
+        "title": "Roof Restoration Hills District | Comprehensive Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://thehillsdistrictroofers.com.au/roofers-castle-hill/",
+        "domain": "thehillsdistrictroofers.com.au",
+        "title": "Roofers Castle Hill | Trusted Local Roofing Experts #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://tomkatroofing.com.au/roof-installation/castle-hill/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Installation Castle Hill | Expert ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.airtasker.com/au/services/roofing/castle-hill-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Castle Hill NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://auscityroofing.com.au/roof-repairs-castle-hill/",
+        "domain": "auscityroofing.com.au",
+        "title": "Expert Roof Repairs in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.amsroofcare.com.au/gutter-cleaning-repairs-castle-hill/",
+        "domain": "amsroofcare.com.au",
+        "title": "Gutter Cleaning Castle Hill | Gutter Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://taniosroofinggroup.com.au/castle-hill",
+        "domain": "taniosroofinggroup.com.au",
+        "title": "Re-Roofing Castle Hill | Tile to Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-castle-hill/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.mrroofer.com.au/castle-hill-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Castle Hill Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.donsgutteringandroofingservices.com.au/roofing-castle-hill/",
+        "domain": "donsgutteringandroofingservices.com.au",
+        "title": "Roofing Castle Hill – Roof Repairs, Replacement & New ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://duravex.com.au/roofing-services-castle-hill/",
+        "domain": "duravex.com.au",
+        "title": "Best Roofing Services in Castle Hill | Duravex Roofing Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://roofrestorationhillsdistrict.com.au/locations/roofing-castle-hill/",
+        "domain": "roofrestorationhillsdistrict.com.au",
+        "title": "Roofing Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://kangarooroofrestorationthehills.com.au/contact-us/",
+        "domain": "kangarooroofrestorationthehills.com.au",
+        "title": "Contact Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofrepairscastlehill.com.au/services/emergency-roof-repairs/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "Emergency Roof Repairs Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://aboveallroofrestoration.com.au/guttering/new-south-wales/castle-hill/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Guttering - Castle Hill, NSW - Aboveallroofrestoration.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.advancedroofrestoration.com.au/service-areas/roof-restoration-services-castle-hill/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Restoration Services Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.roofingguttersolar.com.au/locations/castle-hill",
+        "domain": "roofingguttersolar.com.au",
+        "title": "Castle Hill - Roofing. Gutter. Solar",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://hillsdistrictroofers.com.au/service-areas/castle-hill/",
+        "domain": "hillsdistrictroofers.com.au",
+        "title": "Castle Hill Roofers | Repairs, Restoration, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://sydneyroofmend.com.au/areas/castle-hill/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Castle Hill NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneyroofleaks.com.au/roof-repairs-castle-hill/",
+        "domain": "sydneyroofleaks.com.au",
+        "title": "Roof Repairs Castle Hill - Sydney Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.castlehillroofrepairs.xyz/",
+        "domain": "castlehillroofrepairs.xyz",
+        "title": "Castle Hill Roof Repairs | Roof Leaks & Storm Damage Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://jandssonsroofing.com.au/roofers-castle-hill.php",
+        "domain": "jandssonsroofing.com.au",
+        "title": "Roofing Services in Castle Hill | J&S Sons Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.facebook.com/sunshineroofing/videos/another-roof-restoration-done-by-sunshine-roofing-using-shieldcoats-roof-membran/3961038664033560/",
+        "domain": "facebook.com",
+        "title": "Another roof restoration done by Sunshine Roofing! Using ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://matadorroofing.com.au/roofing-contractor-castle-hill/",
+        "domain": "matadorroofing.com.au",
+        "title": "Roofing Contractor in Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://roofrepairsbaulkhamhills.com.au/in/castle-hill/",
+        "domain": "roofrepairsbaulkhamhills.com.au",
+        "title": "Gutter & Roof Restoration Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://roofingexpert.com.au/roofing-castle-hill",
+        "domain": "roofingexpert.com.au",
+        "title": "Roofer Castle Hill | Roof Repairs, Restoration & Re-roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.rooflines.com.au/",
+        "domain": "rooflines.com.au",
+        "title": "Roofline Sydney | Experts in Roof Restoration, Repair & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://roofingcastlehill.com.au/",
+        "domain": "roofingcastlehill.com.au",
+        "title": "roofingcastlehill.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://roofrepairscastlehill.com.au/about-us/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "About Us – Sydney Discount Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://roofrepairschatswood.com.au/in/castle-cove/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Roof Repairs Castle Cove",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://aboveallroofrestoration.com.au/roof-leak-repair/new-south-wales/castle-hill/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof leak repair - Castle Hill, NSW - Above All Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://roofrepairscastlehill.com.au/services/roofing/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "Roofing Castle Hill – Sydney Discount Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.rapidroofservices.com.au/roof-repairs-castle-hill",
+    "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-castle-hill",
+    "https://spsroofing.com.au/roof-repairs-castle-hill/",
+    "https://hitechmetalroofing.com.au/castle-hill/",
+    "https://www.topviewroofing.com.au/roof-repairs-castle-hill/"
+  ],
+  "chosenAt": "2026-12-28T06:22:24.710Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-castle-hill",
+    "ok": true,
+    "title": "Roof Repairs Castle Hill | Concrete Tile Roof Specialists",
+    "meta": "Cracked concrete tiles, tired ridge capping and blocked valleys on Castle Hill homes repaired by local Hills District roofers. Free quote.",
+    "h1": "Roof Repairs in Castle Hill",
+    "headings": [
+      "H1: Roof Repairs in Castle Hill",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Concrete Tile Roofs From the 1980s and 1990s",
+      "H2: Ridge Capping and Valley Repairs on Two Storey Homes",
+      "H2: Recent Jobs in Castle Hill",
+      "H3: Are your roofers licensed and insured for work in Castle Hill?",
+      "H3: Is it worth recoating a Castle Hill concrete tile roof?",
+      "H3: How soon can you inspect a roof in Castle Hill?",
+      "H3: What does roof work typically cost in Castle Hill?",
+      "H3: What warranty comes with roof work in Castle Hill?",
+      "H3: What happens on the day of a roof job in Castle Hill?",
+      "H3: What maintenance keeps a roof in Castle Hill in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 838,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.rapidroofservices.com.au/roof-repairs-castle-hill",
+      "ok": true,
+      "title": "Roof Repairs Castle Hill | Roof Restoration Castle Hill",
+      "meta": "At Rapid Roof Services, we provide roof restorations and repairs in Castle Hill. We’re licensed, insured and have 15+ years’ experience in Castle Hill.",
+      "h1": "Reliable roof repairs in Castle Hill",
+      "headings": [
+        "H1: Reliable roof repairs in Castle Hill",
+        "H3: Contact Us",
+        "H2: Roof Restorations & Repairs In Castle Hill",
+        "H2: Our Castle Hill Roof Restoration Services",
+        "H2: The Castle Hill Roof Restoration Process",
+        "H2: Fully Licensed & Insured Roofers In Castle Hill",
+        "H2: Castle Hill Roof Restoration Before & Afters",
+        "H2: Why Choose Rapid Roof Services In Castle Hill?",
+        "H2: Meet Ryan",
+        "H2: Insurance Roof Restorations & Repairs Castle Hill",
+        "H2: Best brands.",
+        "H2: Top quality .",
+        "H2: Hear From Our Castle Hill Roofing Clients .",
+        "H2: Check Out A Few Castle Hill",
+        "H2: Roof Restorations On Our Instagram",
+        "H2: Castle Hill Roof Restoration FAQs",
+        "H5: How do I know if my roof in Castle Hill needs restoration or repairs?",
+        "H5: How long does a roof restoration take in Castle Hill?",
+        "H5: Are roof restorations in Castle Hill covered by insurance?",
+        "H2: Check Out Our Roof Restoration Blog",
+        "H3: Should You Paint Your Roof Before Selling?",
+        "H3: Can You Paint Terracotta Roof Tiles?",
+        "H3: How To Remove Moss And Lichen From Roof Tiles"
+      ],
+      "words": 1389,
+      "faqs": 1,
+      "schemaTypes": [
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-castle-hill",
+      "ok": true,
+      "title": "Roofer in Castle Hill - Roof Repairs – Ivy Roofing Specialists",
+      "meta": "Looking for a professional roofer in Castle Hill? Ivy Roofing offers expert roof repair services, including tile and metal roof repairs, leak investigations, and maintenance. With over 20 years of experience, our licensed team ensures your roof stays secure and compliant. Get expert service &amp; a ",
+      "h1": "Expert Roofer in Castle Hill",
+      "headings": [
+        "H1: Expert Roofer in Castle Hill",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing in Castle Hill: What Local Homeowners Need to Know",
+        "H3: Castle Hill at a Glance",
+        "H2: Roofing Services in Castle Hill",
+        "H3: Roof Leak Investigation",
+        "H3: Tile Roof Repairs",
+        "H3: Metal Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Reroofing",
+        "H3: Gutters and Downpipes",
+        "H3: Strata and Commercial Roof Maintenance",
+        "H3: Emergency Repairs",
+        "H2: Need a Roofing Service?",
+        "H2: What Homeowners Say",
+        "H3: T B",
+        "H3: Ti Tan",
+        "H2: Why Castle Hill Property Owners Choose Ivy Roofing Over the Rest",
+        "H2: Frequently Asked Questions About Roofing in Castle Hill",
+        "H3: What are the most common roof problems in Castle Hill?",
+        "H3: Do I need council approval for roof repairs in Castle Hill?",
+        "H3: Do you work with strata committees on the newer apartment buildings in Castle Hill?",
+        "H3: How much does a roof inspection cost in Castle Hill?",
+        "H3: How often should flat roofs on newer Castle Hill buildings be inspected?",
+        "H3: Can you help with insurance claims for storm damage in Castle Hill?",
+        "H2: Get Your Free Roof Inspection in Castle Hill",
+        "H2: We’re Local to Castle Hill",
+        "H3: Nearby Suburbs We Service",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 2647,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-castle-hill/",
+      "ok": true,
+      "title": "Roof Repairs Castle Hill | Multi-Award Winning Roofing Service",
+      "meta": "SPS Roofing provides professional roof repairs in Castle Hill, delivering reliable, long-lasting solutions for homes and businesses. Click here to learn more about our services!",
+      "h1": "Roof Repairs Castle hill",
+      "headings": [
+        "H1: Roof Repairs Castle hill",
+        "H5: Same Day Service Guaranteed!",
+        "H5: Lifetime Workmanship Guarantee",
+        "H5: Emergency Roofing Repairs",
+        "H2: Roofing Services in Castle Hill",
+        "H2: Why You Need to Hire A Professional",
+        "H2: Why Choose Us",
+        "H3: Fast & Reliable Service",
+        "H3: Warranty You Can Trust",
+        "H3: Clear & Fair Pricing",
+        "H3: All-in-One Roofing Partner",
+        "H3: Advanced Solutions",
+        "H3: Built on Integrity",
+        "H2: Our Range of Roofing Services",
+        "H2: SPS Sydney have been delivering an unparalleled service for over 15 years",
+        "H4: Box Gutter Replacement",
+        "H4: Gutter Cleaning",
+        "H4: Gutter & Downpipe Replacement",
+        "H4: Leaf Guard",
+        "H4: Roof Cleaning",
+        "H4: Roof Repairs",
+        "H4: Emergency Roof Repairs",
+        "H4: Roof Leak Detection",
+        "H4: Roof Replacements",
+        "H4: Roof Painting",
+        "H4: Roof Restorations",
+        "H4: Metal Roofing",
+        "H4: Gutter Services",
+        "H4: Strata Roofing",
+        "H4: Commercial Roofing",
+        "H2: SPS Roofing: Experienced Roofing Professionals You Can Rely On",
+        "H2: What Our Clients Say",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan",
+        "H5: Daniel Scavone",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan",
+        "H5: Daniel Scavone"
+      ],
+      "words": 1497,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://hitechmetalroofing.com.au/castle-hill/",
+      "ok": true,
+      "title": "Roofing Castle Hill | Colorbond Re-Roofs & Repairs | Hi-Tech Metal Roofing",
+      "meta": "Roofing Castle Hill homes and builders can rely on: Colorbond re-roofs, tiles to metal, roof repairs, gutters and skylights from a local Penrith team. Call 0410 416 746.",
+      "h1": "Roofing Castle Hill",
+      "headings": [
+        "H1: Roofing Castle Hill",
+        "H2: Local Roofing Castle Hill services",
+        "H3: Why Castle Hill homeowners choose Hi-Tech",
+        "H3: Our roofing services in Castle Hill",
+        "H3: Skylights",
+        "H3: Roof Replacement",
+        "H3: Roof Maintenance",
+        "H3: Gutters & Fascias",
+        "H3: Downpipes",
+        "H3: Leaf Guard",
+        "H3: Recent projects near Castle Hill",
+        "H3: Metal roof with skylight",
+        "H3: Metal roof on timber cottage",
+        "H3: Colorbond wall cladding",
+        "H3: Colorbond roof on brick home",
+        "H3: New home Colorbond roof",
+        "H3: Commercial shopfront cladding",
+        "H3: Colorbond roof sheeting & gutter",
+        "H3: Colorbond hip roof & ridge capping",
+        "H2: Roofing Castle Hill questions",
+        "H3: Still have a question?",
+        "H3: Do you service Castle Hill?",
+        "H3: Can I get a free quote in Castle Hill?",
+        "H3: What roofing services do you offer in Castle Hill?",
+        "H3: Do you work with builders and businesses in Castle Hill?",
+        "H3: Nearby suburbs we service"
+      ],
+      "words": 1575,
+      "faqs": 5,
+      "schemaTypes": [
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-castle-hill/",
+      "ok": true,
+      "title": "Roof Repairs Castle Hill - 24hrs/7days Roof Repair - Top View Roofing",
+      "meta": "Our team is experts in tile roof repairs, roof fixes, and all types of metal roofing in Castle Hill. Contact us for any of your roof leak repair needs!",
+      "h1": "Roof Repairs Castle Hill",
+      "headings": [
+        "H1: Roof Repairs Castle Hill",
+        "H4: Professional Roof Repairs",
+        "H2: Roofing Repair Experts in Castle Hill, NSW 2154",
+        "H2: What is Our Roof Repair Castle Hill Service?",
+        "H2: Our Roof Repair Castle Hill Process",
+        "H3: Comprehensive Inspection",
+        "H2: Roof Repair types in Castle Hill?",
+        "H3: Roof Repairs",
+        "H3: Cleaning and Prep Work",
+        "H3: Tile Repointing and Replacement",
+        "H3: Gutter Repairs",
+        "H3: Roof Sealing and Waterproofing",
+        "H3: Structural Assessments and Load-Bearing Support:",
+        "H2: Why Choose Our Roof Repair Castle Hill Service Providers?",
+        "H2: Contact Us for all your Castle Hill Roof Repairs",
+        "H4: Our Roof Repair Service in Castle Hill - FAQ’S",
+        "H4: List of Our Service Locations for Roofing services"
+      ],
+      "words": 1626,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets roof repairs in Castle Hill with genuine local angles (1980s and 1990s concrete tile homes, two storey ridge and valley leaks) and has more FAQs than any competitor, 7 against a best of 5. It falls behind on depth (838 words against a competitor average of about 1,750), has no schema, no comparison table, no repair process section, and its Recent Jobs block is still a placeholder.",
+    "scoreNow": 52,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers tile repairs, ridges, valleys, leak detection, painting, restoration and cleaning, but lacks the repair process (3 of 5 competitors), storm and insurance repairs (2 of 5) and tile repointing detail (2 of 5)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The exact phrase 'Roof Repairs Castle Hill' appears only in the title, and the H1 and opening sentence use close variants. Supporting terms such as leaking roof repairs and tile repointing are not yet in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 commercial FAQs against 0 to 5 for competitors, but it misses common Castle Hill roof problems and storm damage claims, which Ivy and Rapid answer."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 838 words the page is the shortest in the set, against 1,389 to 2,647 words for the five competitors."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 0 tables against 1 each for Ivy and SPS, no process or decision section, and its service card H3s sit above the first H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors carry FAQPage, BreadcrumbList or Organization markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and offers licence details in writing, but it has no years of experience, no licence section and four empty job placeholders, while Rapid and SPS have dedicated licensed, experience and testimonial sections."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local housing stock and roof age",
+        "evidence": "H2: Concrete Tile Roofs From the 1980s and 1990s"
+      },
+      {
+        "topic": "Ridge capping and valley leaks on two storey homes",
+        "evidence": "H2: Ridge Capping and Valley Repairs on Two Storey Homes"
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "Leak detection from $98, We find the source before anything is fixed"
+      },
+      {
+        "topic": "Related services overview",
+        "evidence": "H3: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Licence and insurance answer",
+        "evidence": "H3: Are your roofers licensed and insured for work in Castle Hill?"
+      },
+      {
+        "topic": "Cost guidance",
+        "evidence": "H3: What does roof work typically cost in Castle Hill?"
+      },
+      {
+        "topic": "What happens on the job day",
+        "evidence": "H3: What happens on the day of a roof job in Castle Hill?"
+      },
+      {
+        "topic": "Recoat versus replace reasoning",
+        "evidence": "H3: Is it worth recoating a Castle Hill concrete tile roof?"
+      },
+      {
+        "topic": "Link up to the Hills hub",
+        "evidence": "Castle Hill is part of our roofing in The Hills Shire coverage"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Step by step roof repair process",
+        "why": "3 of 5 competitors (Rapid, Top View, Ivy) walk through inspection to handover. It supports commercial decision making for the 50 searches a month on the head term.",
+        "keywords": [
+          "roof repairs castle hill"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, recoat or restore decision table",
+        "why": "2 of 5 competitors carry a table, and Nifty rules require at least one comparison table on every money page.",
+        "keywords": [
+          "roof repairs castle hill"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real Castle Hill job write-ups with photos",
+        "why": "Rapid (before and afters) and Hi-Tech (8 named projects) show local proof. Our page still shows four 'Job details to add' placeholders.",
+        "keywords": [
+          "roof repairs castle hill"
+        ],
+        "volume": 50,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licensed, insured and experienced section",
+        "why": "Rapid and SPS have dedicated licence and experience sections. Our page has no visible years in business or licence section.",
+        "keywords": [
+          "best roof repairs castle hill"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Leaking roof repairs in Castle Hill",
+        "why": "'leaking roof repairs near me' has 1,300 monthly searches with local intent. Our page mentions leaks only in passing.",
+        "keywords": [
+          "leaking roof repairs near me"
+        ],
+        "volume": 1300,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Cracked tile replacement and ridge repointing detail",
+        "why": "Top View and Ivy have dedicated tile repair and repointing sections. Ours names the problem but not how it is fixed.",
+        "keywords": [
+          "roof repairs castle hill"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Storm damage and insurance claim repairs",
+        "why": "Rapid and Ivy both cover insurance claims for Castle Hill storm damage.",
+        "keywords": [
+          "roof repairs castle hill"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Common roof problems in Castle Hill FAQ",
+        "why": "Ivy answers this question directly, and it matches the scenario set a money page should carry.",
+        "keywords": [
+          "roof repairs castle hill"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Nearby suburbs we also repair",
+        "why": "Ivy and Hi-Tech list nearby suburbs. Our page only links to the Hills hub.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Structured data (LocalBusiness, Service, FAQPage, BreadcrumbList)",
+        "why": "4 of 5 competitors carry schema. Our page carries none.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Metal roof repairs mention",
+        "why": "Ivy, SPS and Hi-Tech cover metal roofs, but another page owns this topic, so mention it briefly and link only.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Council approval for roof repairs",
+        "why": "Ivy answers this question. The answer must be confirmed with the client before it is written.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs castle hill",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, opening paragraph verbatim, process H2"
+      },
+      {
+        "keyword": "leaking roof repairs near me",
+        "volume": 1300,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, via a new H2 on leaking roof repairs in Castle Hill"
+      },
+      {
+        "keyword": "best roof repairs castle hill",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "licensed and experienced section, as a close variant only"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Castle Hill | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Castle Hill for cracked concrete tiles, ridge capping and blocked valleys. Leak detection from $98, photos and a written quote first. Book now.",
+      "h1": "Roof Repairs in Castle Hill"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Castle Hill (opening)",
+        "what": "Open answer first with the exact phrase 'roof repairs Castle Hill' plus the core offer: cracked tiles, ridge capping, valleys and leak detection from $98. Add one plain sentence defining what the service covers."
+      },
+      {
+        "action": "add",
+        "section": "Leaking Roof Repairs in Castle Hill Homes",
+        "what": "Write a scenario-led section (water on the ceiling, stains after storms, drips near valleys) that explains what each usually means and how it is fixed. Mention leak detection briefly and link to /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "How a Castle Hill Roof Repair Works",
+        "what": "Lay out the steps from the page's own facts: booking, inspection, photos of what we find, written quote with warranty, safe access, repair, clean up and finished photos."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Recoat or Restore Your Castle Hill Roof?",
+        "what": "Add a semantic table comparing tile repair, repair plus recoat, and full restoration by roof condition and when each applies. Use only confirmed prices, mark them as a guide only, and link to /our-services/roof-restoration."
+      },
+      {
+        "action": "add",
+        "section": "Cracked Tiles and Ridge Repointing",
+        "what": "Explain how cracked concrete tiles are replaced and how ridge capping is rebedded or repointed on 1980s and 1990s roofs. Confirm the materials used with the client before writing."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Castle Hill",
+        "what": "Replace the four placeholders with real Castle Hill jobs (problem, fix and photo) supplied by the client. If none are supplied, remove the block rather than ship empty cards."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Roofers With 25 Years on Sydney Roofs",
+        "what": "State the 25 years in business, show the licence number once the client supplies it, and cover insurance and written warranty terms. Link to /about-us."
+      },
+      {
+        "action": "add",
+        "section": "Storm Damage on Castle Hill Roofs",
+        "what": "Briefly cover storm related tile and ridge damage. Mention urgent call-outs briefly and link to /emergency-roof-repairs, and only describe insurance claim help if the client confirms it."
+      },
+      {
+        "action": "improve",
+        "section": "Coverage Around Castle Hill",
+        "what": "Name nearby suburbs in a sentence and link sideways to /suburbs/roof-repairs-baulkham-hills, /suburbs/roof-repairs-kellyville and /suburbs/roof-repairs-cherrybrook. Keep the up link to /suburbs/roofing-the-hills-shire. Mention metal roofs briefly and link to /colorbond-roof-repair."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add LocalBusiness with areaServed and no street address, plus Service for roof repairs in Castle Hill, BreadcrumbList, and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in Castle Hill?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts on your Castle Hill roof. The warranty for your job is also set out in writing at the same time, so you know exactly what is covered before you agree to anything."
+      },
+      {
+        "q": "What do roof repairs cost in Castle Hill?",
+        "a": "Leak detection starts from $98 and roof painting from $999*. Every other repair is priced on what we find on your roof. We inspect first, photograph the problem areas and send a written quote before any work begins, so there are no surprises. *Terms and conditions apply, please call for further information."
+      },
+      {
+        "q": "Is it worth recoating a Castle Hill concrete tile roof?",
+        "a": "Usually, yes, if the tiles are sound. Many Castle Hill roofs from the 1980s and 1990s have lost their factory coating, leaving the tiles faded and porous. Repairing cracked tiles and ridge pointing and then recoating is far cheaper than replacing the roof, and it saves a much bigger bill later."
+      },
+      {
+        "q": "How soon can you inspect a roof in Castle Hill?",
+        "a": "Call us and we will book the earliest time we have in Castle Hill. If water is coming in now, tell us when you call so we can plan around it. On the inspection we photograph what we find and send you a written quote before anything is fixed."
+      },
+      {
+        "q": "Why do two storey homes in Castle Hill leak at the ridges and valleys?",
+        "a": "Two storey homes have more ridges, hips and valleys, and they are harder to check from the ground. Cracked ridge pointing and leaf filled valleys are the usual cause of leaks. We find the source first, then repair the ridges or clear and fix the valleys so water stops getting in."
+      },
+      {
+        "q": "What happens on the day of a roof repair in Castle Hill?",
+        "a": "We arrive at the agreed time and set up safe access. We protect your gardens and paths, complete the repair and clean up afterwards. Once the job is done, we send you photos of the finished roof, so you can see the work without climbing up there yourself."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "Ivy has the deepest page at 2,647 words, with a Castle Hill at a Glance local section, a table, a nearby suburbs list and 6 locally specific FAQs, including council approval and storm insurance."
+      },
+      {
+        "domain": "rapidroofservices.com.au",
+        "note": "Rapid builds trust with a step by step process, a licensed and insured section, a named owner (Meet Ryan), before and after photos and FAQPage schema."
+      },
+      {
+        "domain": "spsroofing.com.au",
+        "note": "SPS shows its experience (over 15 years), guarantees and named client testimonials, and backs them with a table and BreadcrumbList schema."
+      },
+      {
+        "domain": "hitechmetalroofing.com.au",
+        "note": "Hi-Tech lists 8 real projects near Castle Hill and 5 FAQs with FAQPage schema."
+      },
+      {
+        "domain": "topviewroofing.com.au",
+        "note": "Top View explains its repair process and gives dedicated sections to tile repointing, replacement and waterproofing across 1,626 words."
+      }
+    ]
+  },
+  "aiUsd": 0.198,
+  "reportAt": "2026-12-28T06:23:45.493Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
