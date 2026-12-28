@@ -2,9 +2,9 @@
   "pageId": "pg-4",
   "path": "/suburbs/roof-repairs-blacktown",
   "keyword": "roof repairs blacktown",
-  "createdAt": "2026-12-21T22:21:13.314Z",
+  "createdAt": "2026-12-28T03:51:40.619Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585706",
+  "serpTaskId": "se:249594688",
   "serpDone": true,
   "location": {
     "code": 9198233,
@@ -12,34 +12,34 @@
   },
   "competitors": [
     {
-      "url": "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
-      "domain": "topviewroofing.com.au",
-      "title": "Roof Repairs Blacktown",
-      "position": 2
-    },
-    {
       "url": "https://brarroofingsolutionptyltd.com/",
       "domain": "brarroofingsolutionptyltd.com",
       "title": "Brar Roofing Solution: Roof Restoration & Repairs Blacktown",
-      "position": 3
-    },
-    {
-      "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
-      "domain": "jsjroofing.com.au",
-      "title": "Roof repairs in the Blacktown area",
-      "position": 4
-    },
-    {
-      "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Blacktown.htm",
-      "domain": "southwestroofing.com.au",
-      "title": "Blacktown - Southwest Roofing",
-      "position": 6
+      "position": 1
     },
     {
       "url": "https://actionroofing.com.au/roof-repairs/blacktown/",
       "domain": "actionroofing.com.au",
       "title": "Roof Repairs Blacktown | Roof Restoration - Action Roofing",
-      "position": 8
+      "position": 3
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
+      "domain": "topviewroofing.com.au",
+      "title": "Roof Repairs Blacktown",
+      "position": 4
+    },
+    {
+      "url": "https://duravex.com.au/blacktown-roofing/",
+      "domain": "duravex.com.au",
+      "title": "Blacktown Roofing Services You Can Trust",
+      "position": 6
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-blacktown",
+      "domain": "ivyroofing.com.au",
+      "title": "Roof Repairs Blacktown - Expert Local Roofers",
+      "position": 7
     }
   ],
   "keywords": [
@@ -170,44 +170,50 @@
       "source": "related"
     }
   ],
-  "costUsd": 0.0509,
+  "costUsd": 0.0125,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585706",
+  "seTaskId": "249594688",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
+  "reused": {
+    "at": "2026-12-21T22:21:12.745Z",
+    "parts": [
+      "keyword volumes"
+    ]
+  },
   "serp": {
-    "at": "2026-12-21T22:25:52.600Z",
+    "at": "2026-12-28T03:56:06.598Z",
     "rows": [
       {
         "position": 1,
-        "url": "https://hipages.com.au/find/roof_repairs/nsw/blacktown",
-        "domain": "hipages.com.au",
-        "title": "Top Rated Roof Repairs & Restoration in Blacktown NSW",
-        "kind": "directory"
-      },
-      {
-        "position": 2,
-        "url": "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
-        "domain": "topviewroofing.com.au",
-        "title": "Roof Repairs Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 3,
         "url": "https://brarroofingsolutionptyltd.com/",
         "domain": "brarroofingsolutionptyltd.com",
         "title": "Brar Roofing Solution: Roof Restoration & Repairs Blacktown",
         "kind": "competitor"
       },
       {
+        "position": 2,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/blacktown",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Blacktown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://actionroofing.com.au/roof-repairs/blacktown/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repairs Blacktown | Roof Restoration - Action Roofing",
+        "kind": "competitor"
+      },
+      {
         "position": 4,
-        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
-        "domain": "jsjroofing.com.au",
-        "title": "Roof repairs in the Blacktown area",
+        "url": "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Blacktown",
         "kind": "competitor"
       },
       {
@@ -219,23 +225,23 @@
       },
       {
         "position": 6,
-        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Blacktown.htm",
-        "domain": "southwestroofing.com.au",
-        "title": "Blacktown - Southwest Roofing",
+        "url": "https://duravex.com.au/blacktown-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Blacktown Roofing Services You Can Trust",
         "kind": "competitor"
       },
       {
         "position": 7,
-        "url": "https://www.localsearch.com.au/find/roofing-contractors/blacktown-nsw-2148",
-        "domain": "localsearch.com.au",
-        "title": "10 BEST Roofing Contractors in Blacktown NSW 2148",
-        "kind": "directory"
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-blacktown",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Blacktown - Expert Local Roofers",
+        "kind": "competitor"
       },
       {
         "position": 8,
-        "url": "https://actionroofing.com.au/roof-repairs/blacktown/",
-        "domain": "actionroofing.com.au",
-        "title": "Roof Repairs Blacktown | Roof Restoration - Action Roofing",
+        "url": "https://spsroofing.com.au/roof-repairs-blacktown/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Blacktown - SPS Roofing",
         "kind": "competitor"
       },
       {
@@ -247,9 +253,9 @@
       },
       {
         "position": 13,
-        "url": "https://duravex.com.au/blacktown-roofing/",
-        "domain": "duravex.com.au",
-        "title": "Blacktown Roofing Services You Can Trust",
+        "url": "https://aussieservices.com.au/roofing-service-areas/roofing-blacktown/",
+        "domain": "aussieservices.com.au",
+        "title": "Roof Repairs Blacktown | Leaks and Storm Damage",
         "kind": "competitor"
       },
       {
@@ -261,16 +267,16 @@
       },
       {
         "position": 15,
-        "url": "https://aussieservices.com.au/roofing-service-areas/roofing-blacktown/",
-        "domain": "aussieservices.com.au",
-        "title": "Roof Repairs Blacktown | Leaks and Storm Damage",
+        "url": "https://www.crownroofers.com.au/suburbs/blacktown/roof-replacement",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Replacement Blacktown",
         "kind": "competitor"
       },
       {
         "position": 16,
-        "url": "https://www.crownroofers.com.au/suburbs/blacktown/roof-replacement",
-        "domain": "crownroofers.com.au",
-        "title": "Roof Replacement Blacktown",
+        "url": "https://roofingwesternsydney.com.au/services/blacktown-nsw-2148/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Blacktown Roof Restoration | Repair, Repointing, Gutters ...",
         "kind": "competitor"
       },
       {
@@ -282,38 +288,38 @@
       },
       {
         "position": 18,
-        "url": "https://roofingwesternsydney.com.au/services/blacktown-nsw-2148/",
-        "domain": "roofingwesternsydney.com.au",
-        "title": "Blacktown Roof Restoration | Repair, Repointing, Gutters ...",
+        "url": "https://blacktownroofing.com.au/",
+        "domain": "blacktownroofing.com.au",
+        "title": "Blacktown Roofing & Roof Repairs: Home",
         "kind": "competitor"
       },
       {
         "position": 19,
-        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
-        "domain": "jsjroofing.com.au",
-        "title": "Roof repairs in the Blacktown area",
-        "kind": "competitor"
-      },
-      {
-        "position": 20,
-        "url": "http://gnroofrestoration.com.au/",
-        "domain": "gnroofrestoration.com.au",
-        "title": "Roof Restoration Blacktown NSW | Roof Repairs & Repointing",
-        "kind": "competitor"
-      },
-      {
-        "position": 21,
         "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Blacktown.htm",
         "domain": "southwestroofing.com.au",
         "title": "Blacktown - Southwest Roofing",
         "kind": "competitor"
       },
       {
+        "position": 20,
+        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in the Blacktown area",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "http://gnroofrestoration.com.au/",
+        "domain": "gnroofrestoration.com.au",
+        "title": "Roof Restoration Blacktown NSW | Roof Repairs & Repointing",
+        "kind": "competitor"
+      },
+      {
         "position": 22,
-        "url": "https://www.facebook.com/p/Brar-Roofing-Solutions-Pty-Ltd-100082937242066/",
-        "domain": "facebook.com",
-        "title": "Brar Roofing Solutions Pty. Ltd. | Blacktown NSW",
-        "kind": "directory"
+        "url": "https://roofrepairblacktown.com.au/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Roof Repairs Blacktown | Free Quotes from a Local Roofer",
+        "kind": "competitor"
       },
       {
         "position": 23,
@@ -324,561 +330,547 @@
       },
       {
         "position": 24,
-        "url": "https://roofrepairblacktown.com.au/",
-        "domain": "roofrepairblacktown.com.au",
-        "title": "Roof Repairs Blacktown | Free Quotes from a Local Roofer",
-        "kind": "competitor"
+        "url": "https://www.facebook.com/p/Brar-Roofing-Solutions-Pty-Ltd-100082937242066/",
+        "domain": "facebook.com",
+        "title": "Brar Roofing Solutions Pty. Ltd. | Blacktown NSW",
+        "kind": "directory"
       },
       {
         "position": 25,
-        "url": "https://alcoroofing.com.au/roofing-blacktown/",
-        "domain": "alcoroofing.com.au",
-        "title": "Roofing Blacktown | Local Roofers",
-        "kind": "competitor"
-      },
-      {
-        "position": 26,
-        "url": "https://roofranger.com.au/locations/roof-restoration-western-sydney/blacktown/",
-        "domain": "roofranger.com.au",
-        "title": "Roof Repairs, Restoration & Painting Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 27,
         "url": "https://stevensroofingandbuilding.com.au/areas/blacktown/",
         "domain": "stevensroofingandbuilding.com.au",
         "title": "Roofers Blacktown | Roof Repairs & Colorbond ...",
         "kind": "competitor"
       },
       {
-        "position": 28,
-        "url": "https://www.service.com.au/find/roof-repairs-cleaning/blacktown-nsw?page=8",
-        "domain": "service.com.au",
-        "title": "The 10 Best Roof Repairs in Blacktown, NSW",
-        "kind": "directory"
-      },
-      {
-        "position": 29,
+        "position": 26,
         "url": "https://dbzcontracting.com.au/service-areas/blacktown",
         "domain": "dbzcontracting.com.au",
         "title": "Roofing Blacktown | Repairs & Re-roofs",
         "kind": "competitor"
       },
       {
-        "position": 30,
-        "url": "https://www.roofingcontractor-nsw.com/",
-        "domain": "roofingcontractor-nsw.com",
-        "title": "Affordable NSW Roofing Solution Pty Ltd",
-        "kind": "competitor"
-      },
-      {
-        "position": 31,
+        "position": 27,
         "url": "https://tomkatroofing.com.au/roof-repair-blacktown/",
         "domain": "tomkatroofing.com.au",
         "title": "Roof Repair Blacktown - Licensed Roofer",
         "kind": "competitor"
       },
       {
-        "position": 32,
-        "url": "https://affordablewesternsydneyroofing.com.au/",
-        "domain": "affordablewesternsydneyroofing.com.au",
-        "title": "Affordable Western Sydney Roofing: Roofing Services In Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 33,
-        "url": "https://www.sydneyroofrepairsandrestorations.com.au/blacktown",
-        "domain": "sydneyroofrepairsandrestorations.com.au",
-        "title": "Roof Repairs, Painting & Restore Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 34,
-        "url": "https://www.abcseamless.com.au/blacktown/blacktown",
-        "domain": "abcseamless.com.au",
-        "title": "Roofing and Guttering in Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 35,
-        "url": "https://highroofing.com.au/roof-repairs-blacktown-nsw-2148/",
-        "domain": "highroofing.com.au",
-        "title": "Roof Repairs Blacktown NSW 2148",
-        "kind": "competitor"
-      },
-      {
-        "position": 36,
-        "url": "https://servicetasker.com.au/find/roofing/nsw/blacktown-2148",
-        "domain": "servicetasker.com.au",
-        "title": "Roofers in Blacktown, NSW | 32 Local Pros, Free Quotes",
-        "kind": "competitor"
-      },
-      {
-        "position": 37,
-        "url": "https://tqnconstruct.com/services/roof-replacement/nsw/blacktown/",
-        "domain": "tqnconstruct.com",
-        "title": "Roof Replacement Blacktown | Tile to Colorbond",
-        "kind": "competitor"
-      },
-      {
-        "position": 38,
+        "position": 28,
         "url": "https://www.blacktowntradies.com.au/roofer",
         "domain": "blacktowntradies.com.au",
         "title": "Roof Repairs Blacktown | Roofers for Leaks, Tiles & Metal",
         "kind": "competitor"
       },
       {
-        "position": 39,
-        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-blacktown/",
-        "domain": "fairdinkumroofing.com.au",
-        "title": "Roof Repairs & Maintenance in Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 40,
-        "url": "https://silverleafroofing.com.au/location/roofing-blacktown/",
-        "domain": "silverleafroofing.com.au",
-        "title": "Roofing Blacktown | Silverleaf Roofing | Trusted by Locals",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
-        "url": "https://www.skibosouthwestroofing.com.au/roof-restoration-blacktown",
-        "domain": "skibosouthwestroofing.com.au",
-        "title": "Roof Restorations Blacktown - Skibo Southwest Roofing",
-        "kind": "competitor"
-      },
-      {
-        "position": 42,
-        "url": "https://roofleakrepairsydney.com.au/nsw/roof-leak-repair-blacktown/",
-        "domain": "roofleakrepairsydney.com.au",
-        "title": "Roof Leak Repair Blacktown NSW | 24/7 Emergency Service",
-        "kind": "competitor"
-      },
-      {
-        "position": 43,
-        "url": "https://www.rapidroofservices.com.au/roof-restoration-blacktown",
-        "domain": "rapidroofservices.com.au",
-        "title": "Roof Restoration Blacktown | Roof Painting ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 44,
-        "url": "https://topnotchrestorations.com/blacktown/",
-        "domain": "topnotchrestorations.com",
-        "title": "Roof Repairs Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 45,
-        "url": "https://djroofingandrestoration.com.au/roof-restoration-blacktown/",
-        "domain": "djroofingandrestoration.com.au",
-        "title": "Expert Roof Repair & Roof Restoration In Blacktown City",
-        "kind": "competitor"
-      },
-      {
-        "position": 46,
-        "url": "https://uptoproofrestoration.com.au/roof-repair/new-south-wales/blacktown/",
-        "domain": "uptoproofrestoration.com.au",
-        "title": "Roof Repair - Blacktown, NSW - Uptoproofrestoration.com.au",
-        "kind": "competitor"
-      },
-      {
-        "position": 47,
-        "url": "https://blacktownroofers.com.au/roof-maintenance/",
-        "domain": "blacktownroofers.com.au",
-        "title": "Roof Maintenance - Roofers Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 48,
-        "url": "https://actionroofing.com.au/roof-restoration/blacktown/",
-        "domain": "actionroofing.com.au",
-        "title": "Roof Restoration Blacktown - Action Roofing",
-        "kind": "competitor"
-      },
-      {
-        "position": 49,
-        "url": "https://www.onixroofing.com.au/blacktown-roofing",
-        "domain": "onixroofing.com.au",
-        "title": "Roof Repairs & Restoration in Blacktown NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 50,
-        "url": "https://awesomeguttercleaners.com.au/service-areas/blacktown/",
-        "domain": "awesomeguttercleaners.com.au",
-        "title": "Gutter Cleaning & Roof Repairs Blacktown Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 51,
-        "url": "https://brarroofingsolutionptyltd.com/roof-repairs/",
-        "domain": "brarroofingsolutionptyltd.com",
-        "title": "Roof repairs Blacktown & Western Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 52,
-        "url": "https://roofrestorationblacktown.com.au/",
-        "domain": "roofrestorationblacktown.com.au",
-        "title": "Roof Restoration Blacktown | Repairs & Painting",
-        "kind": "competitor"
-      },
-      {
-        "position": 53,
-        "url": "https://jsiuroofing.com/",
-        "domain": "jsiuroofing.com",
-        "title": "JSIU.roofing",
-        "kind": "competitor"
-      },
-      {
-        "position": 54,
-        "url": "https://roofrepairblacktown.com.au/roof-repairs-st-marys/",
-        "domain": "roofrepairblacktown.com.au",
-        "title": "Roof Repairs St Marys | Restoration & Gutter Quotes",
-        "kind": "competitor"
-      },
-      {
-        "position": 55,
-        "url": "https://www.topviewroofing.com.au/roof-restoration-blacktown/",
-        "domain": "topviewroofing.com.au",
-        "title": "Roof Restoration Blacktown, NSW 2148 - Free Quote",
-        "kind": "competitor"
-      },
-      {
-        "position": 56,
-        "url": "https://www.yellowpages.com.au/blacktown-nsw/roof-restoration-repairs?page=3",
-        "domain": "yellowpages.com.au",
-        "title": "Roof Restoration Repairs in Blacktown, NSW",
-        "kind": "directory"
-      },
-      {
-        "position": 57,
-        "url": "https://www.roofingcontractor-nsw.com/roof-repair-services",
+        "position": 29,
+        "url": "https://www.roofingcontractor-nsw.com/",
         "domain": "roofingcontractor-nsw.com",
-        "title": "Professional Roof Repair Solutions | Blacktown, NSW",
+        "title": "Affordable NSW Roofing Solution Pty Ltd",
         "kind": "competitor"
       },
       {
-        "position": 58,
-        "url": "https://aboveallroofrestoration.com.au/roof-restoration/new-south-wales/blacktown/",
-        "domain": "aboveallroofrestoration.com.au",
-        "title": "Roof restoration - Blacktown, NSW - Above All Roof Restoration",
+        "position": 30,
+        "url": "https://highroofing.com.au/roof-repairs-blacktown-nsw-2148/",
+        "domain": "highroofing.com.au",
+        "title": "Roof Repairs Blacktown NSW 2148",
         "kind": "competitor"
       },
       {
-        "position": 59,
-        "url": "https://uptoproofrestoration.com.au/roof-leak-repair/new-south-wales/blacktown/",
-        "domain": "uptoproofrestoration.com.au",
-        "title": "Roof Leak Repair - Blacktown, NSW - Up Top Roof Restoration",
+        "position": 31,
+        "url": "https://www.abcseamless.com.au/blacktown/blacktown",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 60,
-        "url": "https://everythingmetalroofing.com.au/roof-replacement-blacktown/",
-        "domain": "everythingmetalroofing.com.au",
-        "title": "Roof replacement Blacktown",
+        "position": 32,
+        "url": "https://tqnconstruct.com/services/roof-restoration/nsw/blacktown/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Restoration Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 61,
-        "url": "https://www.mrroofer.com.au/blacktown-roof-repair/",
-        "domain": "mrroofer.com.au",
-        "title": "Blacktown Roof Repair - Mr Roofer",
+        "position": 33,
+        "url": "https://servicetasker.com.au/find/roofing/nsw/blacktown-2148",
+        "domain": "servicetasker.com.au",
+        "title": "Roofers in Blacktown, NSW | 32 Local Pros, Free Quotes",
         "kind": "competitor"
       },
       {
-        "position": 62,
-        "url": "https://pinpointplumbing.com.au/services/roof-plumbing/blacktown/",
-        "domain": "pinpointplumbing.com.au",
-        "title": "Roof Repairs Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 63,
-        "url": "https://blacktownroofers.com.au/re-roofing-replacement/",
-        "domain": "blacktownroofers.com.au",
-        "title": "Re-Roofing & Replacement Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 64,
-        "url": "https://mjroofpainting.com.au/roof-painting-blacktown.php",
-        "domain": "mjroofpainting.com.au",
-        "title": "Roof Painting Blacktown",
-        "kind": "competitor"
-      },
-      {
-        "position": 65,
-        "url": "https://www.airtasker.com/au/services/roofing/blacktown/",
-        "domain": "airtasker.com",
-        "title": "Find Roofing Contractors in Blacktown",
-        "kind": "directory"
-      },
-      {
-        "position": 66,
+        "position": 34,
         "url": "https://actionroofing.com.au/roofers-in-blacktown/",
         "domain": "actionroofing.com.au",
         "title": "Roofers in Blacktown | Roof Repairs & Restorations",
         "kind": "competitor"
       },
       {
-        "position": 67,
-        "url": "https://brarroofingsolutionptyltd.com/roofing-blacktown/",
-        "domain": "brarroofingsolutionptyltd.com",
-        "title": "Roofing Blacktown | Roof Repairs & Restoration",
+        "position": 35,
+        "url": "https://www.skibosouthwestroofing.com.au/roof-restoration-blacktown",
+        "domain": "skibosouthwestroofing.com.au",
+        "title": "Roof Restorations Blacktown - Skibo Southwest Roofing",
         "kind": "competitor"
       },
       {
-        "position": 68,
-        "url": "https://blacktownroofing.com.au/locations/",
-        "domain": "blacktownroofing.com.au",
-        "title": "Locations - Blacktown Roofing & Roof Repairs",
+        "position": 36,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-blacktown/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Roof Repairs & Maintenance in Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 69,
-        "url": "https://roofrepairblacktown.com.au/blacktown-roof-restoration/",
-        "domain": "roofrepairblacktown.com.au",
-        "title": "Your Professional Blacktown Roof Restoration Team",
+        "position": 37,
+        "url": "https://djroofingandrestoration.com.au/roof-restoration-blacktown/",
+        "domain": "djroofingandrestoration.com.au",
+        "title": "Expert Roof Repair & Roof Restoration In Blacktown City",
         "kind": "competitor"
       },
       {
-        "position": 70,
-        "url": "https://hiroof.com.au/suburbs/blacktown",
-        "domain": "hiroof.com.au",
-        "title": "Roof Repairs & Restoration Blacktown | HiRoof",
+        "position": 38,
+        "url": "https://www.rapidroofservices.com.au/roof-restoration-blacktown",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restoration Blacktown | Roof Painting ...",
         "kind": "competitor"
       },
       {
-        "position": 71,
-        "url": "https://casamova.com/en/au/new-south-wales/city-of-blacktown/roofing/roof-repairs",
-        "domain": "casamova.com",
-        "title": "Roof Repairs & Leak Detection in City of Blacktown",
+        "position": 39,
+        "url": "https://topnotchrestorations.com/blacktown/",
+        "domain": "topnotchrestorations.com",
+        "title": "Roof Repairs Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 72,
-        "url": "https://abpmservices.com.au/",
-        "domain": "abpmservices.com.au",
-        "title": "Local Roof Plumbers Near Me",
+        "position": 40,
+        "url": "https://uptoproofrestoration.com.au/roof-repair/new-south-wales/blacktown/",
+        "domain": "uptoproofrestoration.com.au",
+        "title": "Roof Repair - Blacktown, NSW - Uptoproofrestoration.com.au",
         "kind": "competitor"
       },
       {
-        "position": 73,
-        "url": "https://www.yellowpages.com.au/blacktown-nsw-2148-nsw-2148/roofing-contractors",
-        "domain": "yellowpages.com.au",
+        "position": 41,
+        "url": "https://silverleafroofing.com.au/location/roofing-blacktown/",
+        "domain": "silverleafroofing.com.au",
+        "title": "Roofing Blacktown | Silverleaf Roofing | Trusted by Locals",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.truelocal.com.au/blacktown-nsw-2148-nsw-2148/roofing-contractors",
+        "domain": "truelocal.com.au",
         "title": "Roofing Contractors in Blacktown Nsw 2148, NSW 2148",
         "kind": "directory"
       },
       {
-        "position": 74,
-        "url": "https://sites.google.com/view/sydneydiscountroofrepair/blacktown-sydney-discount-roof-repair",
-        "domain": "sites.google.com",
-        "title": "Blacktown Sydney Discount Roof Repair",
-        "kind": "directory"
-      },
-      {
-        "position": 75,
-        "url": "https://sydneytileroofpainting.com.au/suburbs/roof-repairs-blacktown/",
-        "domain": "sydneytileroofpainting.com.au",
-        "title": "Roof Repairs Blacktown | Roofers for Concrete Tile Roofs",
-        "kind": "own"
-      },
-      {
-        "position": 76,
-        "url": "https://roofingexpert.com.au/roofing-blacktown",
-        "domain": "roofingexpert.com.au",
-        "title": "Roofer Blacktown | Roof Repairs, Leaks & Restoration",
+        "position": 43,
+        "url": "https://blacktownroofers.com.au/roof-restoration-recoating/",
+        "domain": "blacktownroofers.com.au",
+        "title": "Roof Restoration & Recoating - Roofers Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 77,
-        "url": "https://www.rooflines.com.au/areas-we-serve/blacktown",
-        "domain": "rooflines.com.au",
-        "title": "Roof Repair & Restoration in Blacktown",
+        "position": 44,
+        "url": "https://www.topviewroofing.com.au/roof-restoration-blacktown/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Restoration Blacktown, NSW 2148 - Free Quote",
         "kind": "competitor"
       },
       {
-        "position": 78,
-        "url": "https://babafaridroofing.com/",
-        "domain": "babafaridroofing.com",
-        "title": "Baba Farid Roofing",
+        "position": 45,
+        "url": "https://brarroofingsolutionptyltd.com/roofing-blacktown/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Roof repairs and restoration in Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 79,
-        "url": "https://www.bingleytrades.com.au/suburbs/blacktown",
-        "domain": "bingleytrades.com.au",
-        "title": "Roof Leak Repairs in Blacktown | Bingley Trade Services",
+        "position": 46,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
         "kind": "competitor"
       },
       {
-        "position": 80,
-        "url": "https://aboveallroofrestoration.com.au/roof-repairs/new-south-wales/blacktown/",
-        "domain": "aboveallroofrestoration.com.au",
-        "title": "Roof repairs - Blacktown, NSW - Aboveallroofrestoration.com.au",
+        "position": 47,
+        "url": "https://roofrestorationblacktown.com.au/",
+        "domain": "roofrestorationblacktown.com.au",
+        "title": "Roof Restoration Blacktown | Repairs & Painting",
         "kind": "competitor"
       },
       {
-        "position": 81,
-        "url": "https://www.reddit.com/r/Holden/comments/1xjq377/black_roof_lining_replacement_sydney/",
-        "domain": "reddit.com",
-        "title": "Black roof lining replacement Sydney? : r/Holden",
-        "kind": "directory"
+        "position": 48,
+        "url": "https://tqnconstruct.com/services/roof-replacement/nsw/blacktown/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Replacement Blacktown | Tile to Colorbond",
+        "kind": "competitor"
       },
       {
-        "position": 82,
+        "position": 49,
+        "url": "https://www.roofingcontractor-nsw.com/roof-repair-services",
+        "domain": "roofingcontractor-nsw.com",
+        "title": "Professional Roof Repair Solutions | Blacktown, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.mrroofer.com.au/blacktown-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Blacktown Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
         "url": "https://blacktownroofers.com.au/roof-repairs/",
         "domain": "blacktownroofers.com.au",
         "title": "Blacktown Roofers #1 Solution - Roof Repairs Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 83,
-        "url": "https://roofersblacktown.com.au/",
-        "domain": "roofersblacktown.com.au",
-        "title": "Blacktown Roofers | Roof Repairs and Restoration NSW",
-        "kind": "competitor"
-      },
-      {
-        "position": 84,
-        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-blacktown",
-        "domain": "roofmaintenancesydney.com.au",
-        "title": "Roofing services in Blacktown, Sydney | Mel One",
-        "kind": "competitor"
-      },
-      {
-        "position": 85,
-        "url": "https://sydneylocalroofers.com.au/roofers-blacktown/",
-        "domain": "sydneylocalroofers.com.au",
-        "title": "Roofers Blacktown | Roof Repairs",
-        "kind": "competitor"
-      },
-      {
-        "position": 86,
-        "url": "https://sydneyroofleaks.com.au/roof-repairs-blacktown/",
-        "domain": "sydneyroofleaks.com.au",
-        "title": "Roof Repairs Blacktown - Sydney Roof Leaks",
-        "kind": "competitor"
-      },
-      {
-        "position": 87,
-        "url": "https://hipages.com.au/find/roof_repairs_metal_and_colorbond/nsw/blacktown",
-        "domain": "hipages.com.au",
-        "title": "Best Colorbond & Metal Roof Repairs in Blacktown NSW (3 ...",
+        "position": 52,
+        "url": "https://www.airtasker.com/au/services/roofing/blacktown/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Blacktown",
         "kind": "directory"
       },
       {
-        "position": 88,
-        "url": "https://roofrestorationblacktown.com.au/services/roof-repairs/",
-        "domain": "roofrestorationblacktown.com.au",
-        "title": "Roof Repairs",
+        "position": 53,
+        "url": "https://roofrepairblacktown.com.au/blacktown-roof-restoration/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Your Professional Blacktown Roof Restoration Team",
         "kind": "competitor"
       },
       {
-        "position": 89,
-        "url": "https://www.mrroofer.com.au/blacktown-roof-restoration/",
-        "domain": "mrroofer.com.au",
-        "title": "Blacktown Roof Restoration - Mr Roofer",
+        "position": 54,
+        "url": "https://aboveallroofrestoration.com.au/roof-repairs/new-south-wales/blacktown/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof repairs - Blacktown, NSW - Aboveallroofrestoration.com.au",
         "kind": "competitor"
       },
       {
-        "position": 90,
-        "url": "https://www.service.nsw.gov.au/",
-        "domain": "service.nsw.gov.au",
-        "title": "Service NSW: Home",
-        "kind": "directory"
-      },
-      {
-        "position": 91,
-        "url": "https://sydneyroofmend.com.au/areas/blacktown/",
-        "domain": "sydneyroofmend.com.au",
-        "title": "Roof Repairs Blacktown NSW | Ellis Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
-        "url": "https://brarroofingsolutionptyltd.com/roof-leak-repairs/",
-        "domain": "brarroofingsolutionptyltd.com",
-        "title": "Roof leak repairs Blacktown & Western Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 93,
-        "url": "https://www.yellowpages.com.au/blacktown-nsw-2148/roofing-roof-restoration-repairs",
+        "position": 55,
+        "url": "https://www.yellowpages.com.au/blacktown-nsw/roof-restoration-repairs?page=3",
         "domain": "yellowpages.com.au",
-        "title": "Roofing Roof Restoration Repairs in Blacktown, NSW 2148",
+        "title": "Roof Restoration Repairs in Blacktown, NSW",
         "kind": "directory"
       },
       {
-        "position": 94,
-        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
-        "domain": "youtube.com",
-        "title": "Are there any good roof roofers in the roof restoration industry",
+        "position": 56,
+        "url": "https://actionroofing.com.au/roof-restoration/blacktown/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Restoration Blacktown - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.reddit.com/r/Holden/comments/1xjq377/black_roof_lining_replacement_sydney/",
+        "domain": "reddit.com",
+        "title": "Black roof lining replacement Sydney? : r/Holden",
         "kind": "directory"
       },
       {
-        "position": 95,
+        "position": 58,
+        "url": "https://www.rooflines.com.au/areas-we-serve/blacktown",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repairs, Restorations, Painting & More | Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
         "url": "https://www.service.com.au/listing/roof-restoration-blacktown-2148-nsw-grr",
         "domain": "service.com.au",
         "title": "Roof Restoration, Blacktown, 2148, NSW, Grr",
         "kind": "directory"
       },
       {
-        "position": 96,
-        "url": "https://roofrepairblacktown.com.au/roof-repairs-seven-hills/",
-        "domain": "roofrepairblacktown.com.au",
-        "title": "Roof Repairs Seven Hills | Roofers for Doonside Too",
+        "position": 60,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://hiroof.com.au/suburbs/blacktown",
+        "domain": "hiroof.com.au",
+        "title": "Roof Repairs & Restoration Blacktown | HiRoof",
         "kind": "competitor"
       },
       {
-        "position": 97,
+        "position": 62,
+        "url": "https://blacktownroofers.com.au/roof-restoration/",
+        "domain": "blacktownroofers.com.au",
+        "title": "Roof Restoration Blacktown | Blacktown Roofers #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://roofrestorationblacktown.com.au/services/roof-repairs/",
+        "domain": "roofrestorationblacktown.com.au",
+        "title": "Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://roofrepairblacktown.com.au/roof-restoration/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Roof Restoration Blacktown | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://roofersblacktown.com.au/",
+        "domain": "roofersblacktown.com.au",
+        "title": "Blacktown Roofers | Roof Repairs and Restoration NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roof-repairs-blacktown/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repairs Blacktown | Roofers for Concrete Tile Roofs",
+        "kind": "own"
+      },
+      {
+        "position": 67,
+        "url": "https://aboveallroofrestoration.com.au/roof-restoration/new-south-wales/blacktown/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof restoration - Blacktown, NSW - Above All Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.yellowpages.com.au/blacktown-nsw-2148/roofing-roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Roof Restoration Repairs in Blacktown, NSW 2148",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.mrroofer.com.au/blacktown-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Blacktown Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://blacktownroofing.com.au/locations/blackett/",
+        "domain": "blacktownroofing.com.au",
+        "title": "Expert Roof Repairs in Blackett NSW 2770 – 24/7 Availability",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://sydneyroofmend.com.au/areas/blacktown/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Blacktown NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-blacktown",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Blacktown, Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://sydneylocalroofers.com.au/roofers-blacktown/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Roofers Blacktown | Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://sydneyroofleaks.com.au/roof-repairs-blacktown/",
+        "domain": "sydneyroofleaks.com.au",
+        "title": "Roof Repairs Blacktown - Sydney Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://blacktownroofers.com.au/re-roofing-replacement/",
+        "domain": "blacktownroofers.com.au",
+        "title": "Re-Roofing & Replacement Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://roofrepairblacktown.com.au/roof-replacement/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Roof Replacement Blacktown | Tile to Metal Re-roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.yellowpages.com.au/blacktown-nsw-2148-nsw-2148-nsw-2148-nsw-2148/roof-cleaning?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Cleaning in Blacktown Nsw 2148 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://roofcontractorsydney.com/locations/blacktown",
+        "domain": "roofcontractorsydney.com",
+        "title": "Roofing Services in Blacktown | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
         "url": "https://www.quora.com/Where-can-I-get-the-best-roof-repairing-services-in-Sydney",
         "domain": "quora.com",
         "title": "Where can I get the best roof repairing services in Sydney?",
         "kind": "directory"
       },
       {
-        "position": 98,
-        "url": "https://blacktownroofers.com.au/roofing-blacktown/",
-        "domain": "blacktownroofers.com.au",
-        "title": "Roofing Blacktown NSW | Expert Roof Repairs & Roofing ...",
+        "position": 82,
+        "url": "https://roofersblacktown.com.au/roof-restoration-blacktown/",
+        "domain": "roofersblacktown.com.au",
+        "title": "Roof Restoration Blacktown | Repoint and Recoat",
         "kind": "competitor"
       },
       {
-        "position": 99,
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://aboveallroofrestoration.com.au/roof-leak-repair/new-south-wales/blacktown/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof leak repair - Blacktown, NSW - Above All Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://roofrestorationblacktown.com.au/services/",
+        "domain": "roofrestorationblacktown.com.au",
+        "title": "Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://roofrepairblacktown.com.au/services/",
+        "domain": "roofrepairblacktown.com.au",
+        "title": "Roofing Services Blacktown | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://blacktownroofers.com.au/roof-painting/",
+        "domain": "blacktownroofers.com.au",
+        "title": "Roof Painting Services Blacktown NSW Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.yellowpages.com.au/blacktown-nsw-2148/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Blacktown, NSW 2148",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.propertychat.com.au/community/threads/roof-repairs-ripped-off.79405/",
+        "domain": "propertychat.com.au",
+        "title": "Roof Repairs - Ripped off",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
         "url": "https://roofersblacktown.com.au/roof-repairs-blacktown/",
         "domain": "roofersblacktown.com.au",
         "title": "Roof Repairs Blacktown | Leaks and Tile Repairs",
         "kind": "competitor"
       },
       {
-        "position": 100,
-        "url": "https://aboveallroofrestoration.com.au/guttering/new-south-wales/blacktown/",
-        "domain": "aboveallroofrestoration.com.au",
-        "title": "Guttering - Blacktown, NSW - Aboveallroofrestoration.com.au",
+        "position": 93,
+        "url": "https://roofrestorationblacktown.com.au/services/roof-restoration/",
+        "domain": "roofrestorationblacktown.com.au",
+        "title": "Roof Restoration Services in Blacktown",
         "kind": "competitor"
       },
       {
-        "position": 101,
-        "url": "https://roofrestorationblacktown.com.au/services/metal-roof-repairs/",
-        "domain": "roofrestorationblacktown.com.au",
-        "title": "Metal Roof Repairs",
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.yellowpages.com.au/blacktown-nsw-2148-nsw-2148/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Blacktown Nsw 2148, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://blacktownroofers.com.au/roofing-blacktown/",
+        "domain": "blacktownroofers.com.au",
+        "title": "Expert Roof Repairs & Roofing Services - Roofers Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/16oto70/roof_restoration/",
+        "domain": "reddit.com",
+        "title": "r/AusRenovation - Roof restoration",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://roofersblacktown.com.au/roof-replacement-blacktown/",
+        "domain": "roofersblacktown.com.au",
+        "title": "Roof Replacement Blacktown | Re-Roofing Tile or Metal",
         "kind": "competitor"
       }
     ],
-    "ownPosition": 75
+    "ownPosition": 66
   },
   "chosen": [
-    "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
     "https://brarroofingsolutionptyltd.com/",
-    "https://www.jsjroofing.com.au/service-areas/blacktown/",
-    "https://southwestroofing.com.au/about-us/areas-we-serve/Blacktown.htm",
-    "https://actionroofing.com.au/roof-repairs/blacktown/"
+    "https://actionroofing.com.au/roof-repairs/blacktown/",
+    "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
+    "https://duravex.com.au/blacktown-roofing/",
+    "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-blacktown"
   ],
-  "chosenAt": "2026-12-21T22:25:52.710Z",
+  "chosenAt": "2026-12-28T03:56:08.062Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/suburbs/roof-repairs-blacktown",
@@ -913,45 +905,6 @@
     "tables": 1
   },
   "outlines": [
-    {
-      "url": "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
-      "ok": true,
-      "title": "Roof Repairs Blacktown - Emergenct Roof Repairs - Top View Roofing",
-      "meta": "Our roof repair expert offers top-notch roof restorations, tile roof repairs, and metal roofing services in Blacktown. Contact us for the best prices on all roof repairs!",
-      "h1": "Roof Repairs Blacktown",
-      "headings": [
-        "H1: Roof Repairs Blacktown",
-        "H4: Professional Roof Repairs",
-        "H2: Roofing Repair Experts in Blacktown, NSW 2148",
-        "H2: What is Our Roof Repair Blacktown Service?",
-        "H2: Our Roof Repair Blacktown Process",
-        "H3: Comprehensive Inspection",
-        "H2: Roof Repair types in Blacktown?",
-        "H3: Roof Repairs",
-        "H3: Cleaning and Prep Work",
-        "H3: Tile Repointing and Replacement",
-        "H3: Gutter Repairs",
-        "H3: Roof Sealing and Waterproofing",
-        "H3: Structural Assessments and Load-Bearing Support:",
-        "H2: Why Choose Our Roof Repair Blacktown Service Providers?",
-        "H2: Contact Us for all your Blacktown Roof Repairs",
-        "H4: Our Roof Repair Service in Blacktown - FAQ’S",
-        "H4: List of Our Service Locations for Roofing services"
-      ],
-      "words": 1441,
-      "faqs": 0,
-      "schemaTypes": [
-        "WebPage",
-        "ReadAction",
-        "ImageObject",
-        "WebSite",
-        "SearchAction",
-        "EntryPoint",
-        "PropertyValueSpecification",
-        "Organization"
-      ],
-      "tables": 0
-    },
     {
       "url": "https://brarroofingsolutionptyltd.com/",
       "ok": true,
@@ -1000,72 +953,6 @@
         "Question",
         "Answer"
       ],
-      "tables": 0
-    },
-    {
-      "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
-      "ok": true,
-      "title": "Roof Repairs Blacktown | Blacktown Roofers | JSJ Roofing",
-      "meta": "Roofers for roof repairs and replacements in the Blacktown area: Blacktown, Quakers Hill and Seven Hills and nearby. Free inspection for home owners.",
-      "h1": "Roof repairs in the Blacktown area",
-      "headings": [
-        "H1: Roof repairs in the Blacktown area",
-        "H2: Where we work in the Blacktown area",
-        "H2: What we’ve been fixing in the Blacktown area",
-        "H2: The work we do most here",
-        "H2: Serving the Blacktown area",
-        "H2: Recent work in the Blacktown area",
-        "H2: Case studies from the Blacktown area",
-        "H3: Roof leak repair in Blacktown: wind-driven rain under a flashing into the laundry",
-        "H3: Roof leak repair in Schofields: leak at a kitchen skylight, tiles and vent flashing fixed",
-        "H2: What happens on inspection day",
-        "H2: Strata buildings in the Blacktown area",
-        "H2: Blacktown: common questions",
-        "H3: Which suburbs in the Blacktown area do you cover?",
-        "H3: What roof work do you do most in the Blacktown area?",
-        "H3: Is the inspection free?",
-        "H3: Do I need to be home for the inspection?",
-        "H3: How soon will I get a quote?",
-        "H3: Are you licensed and insured?",
-        "H2: Get a quote in the Blacktown area",
-        "H2: Book a free roof inspection"
-      ],
-      "words": 1388,
-      "faqs": 3,
-      "schemaTypes": [
-        "RoofingContractor",
-        "PropertyValue",
-        "EducationalOccupationalCredential",
-        "GovernmentOrganization",
-        "PostalAddress",
-        "City",
-        "State",
-        "Place",
-        "OpeningHoursSpecification",
-        "Action",
-        "EntryPoint",
-        "WebSite"
-      ],
-      "tables": 0
-    },
-    {
-      "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Blacktown.htm",
-      "ok": true,
-      "title": "Roof Restoration & Painting Blacktown | Southwest Roofing",
-      "meta": "Roof repairs, full restorations and roof painting in Blacktown. Lift your home",
-      "h1": "Blacktown",
-      "headings": [
-        "H3: 1300 600 322",
-        "H3: 0407 693 575",
-        "H1: Blacktown",
-        "H2: Blacktown",
-        "H3: All Services",
-        "H3: Download Brochures",
-        "H3: Gallery"
-      ],
-      "words": 441,
-      "faqs": 0,
-      "schemaTypes": [],
       "tables": 0
     },
     {
@@ -1133,79 +1020,218 @@
         "Article"
       ],
       "tables": 0
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-blacktown/",
+      "ok": true,
+      "title": "Roof Repairs Blacktown - Emergenct Roof Repairs - Top View Roofing",
+      "meta": "Our roof repair expert offers top-notch roof restorations, tile roof repairs, and metal roofing services in Blacktown. Contact us for the best prices on all roof repairs!",
+      "h1": "Roof Repairs Blacktown",
+      "headings": [
+        "H1: Roof Repairs Blacktown",
+        "H4: Professional Roof Repairs",
+        "H2: Roofing Repair Experts in Blacktown, NSW 2148",
+        "H2: What is Our Roof Repair Blacktown Service?",
+        "H2: Our Roof Repair Blacktown Process",
+        "H3: Comprehensive Inspection",
+        "H2: Roof Repair types in Blacktown?",
+        "H3: Roof Repairs",
+        "H3: Cleaning and Prep Work",
+        "H3: Tile Repointing and Replacement",
+        "H3: Gutter Repairs",
+        "H3: Roof Sealing and Waterproofing",
+        "H3: Structural Assessments and Load-Bearing Support:",
+        "H2: Why Choose Our Roof Repair Blacktown Service Providers?",
+        "H2: Contact Us for all your Blacktown Roof Repairs",
+        "H4: Our Roof Repair Service in Blacktown - FAQ’S",
+        "H4: List of Our Service Locations for Roofing services"
+      ],
+      "words": 1441,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://duravex.com.au/blacktown-roofing/",
+      "ok": true,
+      "title": "Blacktown Roofing Services You Can Trust",
+      "meta": "Looking for Blacktown roofing solutions? Discover expert roof restoration and painting services with a 10-year warranty.",
+      "h1": "BLACKTOWN",
+      "headings": [
+        "H1: BLACKTOWN",
+        "H2: BLACKTOWN Roof Restoration Company",
+        "H2: Blacktown Roof Restoration",
+        "H2: Blacktown Roof Repairs",
+        "H2: Roofing services Blacktown",
+        "H2: Most Affordable Roof Repair Blacktown",
+        "H3: Expert & Professionals",
+        "H3: High Quality Work",
+        "H3: Ontime Finishing",
+        "H3: 24x7 Emergency",
+        "H3: Flexible Solutions",
+        "H3: Trusted Brands",
+        "H2: With Our Skills We Guarantee Project Success!",
+        "H5: Let's Talk About Your Upcoming Project"
+      ],
+      "words": 417,
+      "faqs": 0,
+      "schemaTypes": [
+        "SiteNavigationElement",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "Review",
+        "Product",
+        "AggregateRating",
+        "Person",
+        "Rating",
+        "CreativeWork",
+        "ImageObject",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-blacktown",
+      "ok": true,
+      "title": "Roof Repairs Blacktown - Expert Local Roofers - Ivy Roofing Specialists",
+      "meta": "Looking for a reliable roofer in Blacktown? Ivy Roofing provides roof repairs, leak detection, gutter repairs and roof replacements. Book your free inspection and quote today!",
+      "h1": "Expert Roofer in Blacktown",
+      "headings": [
+        "H1: Expert Roofer in Blacktown",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing Services Built for Blacktown Homes and Businesses",
+        "H3: Blacktown at a Glance",
+        "H2: Our Roofing Services in Blacktown",
+        "H3: Roof Repairs",
+        "H3: Roof Replacement",
+        "H3: Gutter Repair & Replacement",
+        "H3: Skylights",
+        "H3: Leak Detection",
+        "H3: Commercial Roofing",
+        "H2: Need a Roofing Service?",
+        "H2: What Blacktown Homeowners and Businesses Say",
+        "H3: Karen W.",
+        "H3: Sam R.",
+        "H3: Daniel P.",
+        "H2: Why Blacktown Homeowners and Businesses Choose Ivy Roofing",
+        "H2: Blacktown Roofing FAQs",
+        "H3: How do I know if my older Blacktown roof needs replacing?",
+        "H3: What happens if my older Blacktown roof might contain asbestos?",
+        "H3: Can a new roof help keep my Blacktown home cooler in summer?",
+        "H3: Do I need council approval for a re-roof in Blacktown?",
+        "H3: How quickly can Ivy respond to a leaking roof in Blacktown?",
+        "H3: Do you handle commercial and industrial roofing in Blacktown?",
+        "H3: Do you replace gutters and downpipes after storm damage in Blacktown?",
+        "H2: Get a Free Roofing Quote in Blacktown",
+        "H2: Areas We Also Service Near Blacktown",
+        "H3: Nearby Suburbs",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 3112,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "RoofingContractor",
+        "Place",
+        "OpeningHoursSpecification",
+        "EducationalOccupationalCredential",
+        "ProgramMembership",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
     }
   ],
   "report": {
-    "summary": "The Blacktown page already beats most ranking competitors on local specifics, with a concrete tile problem table, a North West Growth Area section, 24 named suburbs and 7 FAQs. It falls behind on repair-type depth, on proof (four empty job slots, no licence or experience shown) and on schema, where it has none while 4 of 5 competitors carry structured data.",
-    "scoreNow": 63,
+    "summary": "The page is a solid local page for roof repairs Blacktown, with real local angles (1970s to 2000s concrete tile estates, North West Growth Area new builds), 24 named suburbs, 7 FAQs and the only problem and fix table besides Ivy Roofing. It trails the ranking pages on repair-type depth, process, trust proof and schema: it has 1,220 words against a competitor average of about 1,750, empty Recent Jobs placeholders and no structured data, while 4 of 5 competitors carry business schema.",
+    "scoreNow": 57,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
-        "points": 17,
+        "points": 16,
         "max": 25,
-        "reason": "The page groups work into 4 jobs, while Action Roofing lists 9 separate repair types and Brar 15 services, so tile replacement, valley irons, flashings and storm damage get only a line each here."
+        "reason": "The page covers 4 broad jobs (painting, repairs and leaks, restoration, cleaning and gutters), while Action Roofing breaks repairs into 9 specific types and Brar lists 15 services, so tiles, ridges, valleys, flashings and storm damage get no section of their own here."
       },
       {
         "area": "Keywords used",
-        "points": 14,
+        "points": 12,
         "max": 20,
-        "reason": "'roof repairs blacktown' (110) is in the title and the H1 is a close variant, but 'roof repair blacktown' (110) and 'roof restoration blacktown' (110) never appear with Blacktown in the same sentence or heading."
+        "reason": "The title has the exact phrase roof repairs blacktown and the H1 is a close variant, but the body never uses roof repair blacktown (110) or roof restoration blacktown (110) as phrases, while 3 of 5 competitors put the exact phrase in both title and H1."
       },
       {
         "area": "Questions answered (FAQs)",
-        "points": 9,
+        "points": 8,
         "max": 10,
-        "reason": "7 FAQs matches the best competitor (Brar 7) and beats JSJ (3), Action (1) and Top View (0), but there is no licence or insurance question, which JSJ answers."
+        "reason": "There are 7 visible FAQs, matching Brar (7) and Ivy (7 question headings) and ahead of Action (1), TopView (0) and Duravex (0), but none covers signs of damage, storm damage or repair versus restore."
       },
       {
         "area": "Depth and length",
-        "points": 7,
+        "points": 6,
         "max": 10,
-        "reason": "1,220 words sits below Top View (1,441), JSJ (1,388) and Action (2,626), mainly because the repair types and the job case studies are thin or empty."
+        "reason": "At 1,220 words the page is shorter than Ivy (3,112), Action (2,626) and TopView (1,441), and the Recent Jobs section adds no words because it holds 4 empty placeholders."
       },
       {
         "area": "Structure (headings, tables, comparison)",
-        "points": 12,
+        "points": 11,
         "max": 15,
-        "reason": "The page has 1 real problem and fix table, while none of the 5 competitors has a table, but it lacks a process H2 (4 of 5 competitors have one) and a signs-of-damage section (Action has 6 signs)."
+        "reason": "The page has 9 H2s and 1 real problem and fix table, which only Ivy also has, but it has no step by step process section (Brar, Action and TopView have 4 steps each) and no repair, restore or replace decision table."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "The page has no schema at all, while Brar carries RoofingContractor plus FAQPage, JSJ carries RoofingContractor with credentials, and Action carries BreadcrumbList and Organization."
+        "reason": "No schema was detected, while Brar and Ivy use RoofingContractor plus FAQPage, Action uses BreadcrumbList and Organization, and Duravex uses Service with AggregateRating."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 4,
         "max": 10,
-        "reason": "5.0 from 17 Google reviews and photos before any work are shown, but the 4 job cards are placeholders and no licence or experience is shown, while JSJ shows case studies with credentials and Action shows licence and warranty terms."
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and a photos-before-work promise, but no licence number, insurance, years in business or filled job examples, while Action shows licensed and insured plus 2 warranty terms and Ivy shows credentials and 3 named reviews."
       }
     ],
     "have": [
       {
-        "topic": "Primary keyword in title and H1",
+        "topic": "Local primary keyword in title and H1",
         "evidence": "Title: Roof Repairs Blacktown | Roofers for Concrete Tile Roofs; H1: Roof Repairs and Roofing in Blacktown"
       },
       {
-        "topic": "Local housing stock and roof conditions",
+        "topic": "Repair scope overview",
+        "evidence": "H3: Roof Repairs and Leaks, covering cracked tiles, ridge capping, valleys, flashings and tracing leaks"
+      },
+      {
+        "topic": "Local housing stock angle",
         "evidence": "H2: Concrete Tile Estates From the 1970s to 2000s"
       },
       {
-        "topic": "New estate roofs and builder warranty guidance",
-        "evidence": "H2: New Estate Roofs in the North West Growth Area; FAQ: My home is in a new estate. Should I call my builder first?"
+        "topic": "New estate roofs and builder warranty advice",
+        "evidence": "H2: New Estate Roofs in the North West Growth Area, with the Still under builder warranty? note"
       },
       {
         "topic": "Problem and fix comparison table",
-        "evidence": "Table: What We Check / Where You See It / Common Problems / What Fixes It (concrete tile, ridge capping, valleys and gutters, metal sheet)"
+        "evidence": "Table: What We Check, Where You See It, Common Problems, What Fixes It"
       },
       {
-        "topic": "Full suburb coverage list",
-        "evidence": "H2: Suburbs We Cover in Blacktown (24 suburbs from Acacia Gardens to Woodcroft)"
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Blacktown, listing 24 suburbs from Acacia Gardens to Woodcroft"
       },
       {
         "topic": "Starting prices",
-        "evidence": "Leak detection from $98, roof painting from $999* with terms note"
+        "evidence": "Leak detection from $98 and roof painting from $999* with terms note"
       },
       {
         "topic": "Free inspection with photos and written quote",
@@ -1216,21 +1242,17 @@
         "evidence": "H2: Reviews From Local Customers, Rated 5.0 from 17 Google reviews"
       },
       {
-        "topic": "Commercial FAQ set",
-        "evidence": "7 H3 FAQs on coverage, timing, cost, warranty, the day of the job, builders and free inspections"
-      },
-      {
-        "topic": "Map and local landmarks",
-        "evidence": "Map of Blacktown City showing M7, M4, Richmond Line and North West Growth Area"
+        "topic": "Local FAQs",
+        "evidence": "7 questions under Blacktown Roofing Questions, including cost, warranty and new estates"
       }
     ],
     "missing": [
       {
-        "topic": "Individual roof repair types in Blacktown",
-        "why": "Action Roofing (9 repair H3s), Top View (6) and Brar (repairs, leak repairs, repointing and rebedding) all break out each repair; our page covers repairs in one 20-word card.",
+        "topic": "Individual repair types as their own sections",
+        "why": "Action Roofing (9 repair H3s), Brar and TopView split repairs into tiles, ridge rebedding and repointing, valleys and flashings; our page groups them into one short paragraph",
         "keywords": [
-          "roof repairs blacktown",
-          "roof repair blacktown"
+          "roof repair blacktown",
+          "roof repairs blacktown"
         ],
         "volume": 110,
         "intent": "commercial",
@@ -1238,30 +1260,52 @@
         "priority": "high"
       },
       {
-        "topic": "Real Blacktown job case studies",
-        "why": "The 4 job cards read 'Job details to add'; JSJ shows 2 named case studies (Blacktown, Schofields) and Brar shows recent jobs.",
+        "topic": "Step by step repair process",
+        "why": "Brar, Action and TopView each show a 4 step process from first call to clean up; ours only mentions it in the booking text and one FAQ",
+        "keywords": [
+          "roof repairs blacktown"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence, insurance and experience proof",
+        "why": "Action, Ivy, TopView and Duravex all have a why choose us section; ours shows reviews only, with no licence number or years in business",
+        "keywords": [
+          "roof repairs blacktown"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent Blacktown jobs",
+        "why": "Brar shows recent roofing jobs; our 4 job cards are empty placeholders, which is the main local proof gap",
         "keywords": [
           "roof repairs blacktown"
         ],
         "volume": 110,
         "intent": "local",
-        "competitorsHaving": 2,
+        "competitorsHaving": 1,
         "priority": "high"
       },
       {
-        "topic": "Licence, insurance and experience",
-        "why": "JSJ answers 'Are you licensed and insured?' with credential schema and Action has a licensed and insured H3; our page shows neither, though the client holds a licence and has 25 years in business.",
+        "topic": "Roof restoration in Blacktown in more depth",
+        "why": "110 monthly searches; Brar and Duravex have restoration sections and Action has it in its title, while ours is one sentence",
         "keywords": [
-          "roof repairs blacktown nsw"
+          "roof restoration blacktown"
         ],
-        "volume": 10,
+        "volume": 110,
         "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 3,
         "priority": "high"
       },
       {
-        "topic": "Schema: RoofingContractor service area, FAQPage and BreadcrumbList",
-        "why": "4 of 5 competitors carry schema; Brar uses RoofingContractor plus FAQPage, which our 7 visible FAQs could mirror.",
+        "topic": "Structured data",
+        "why": "4 of 5 competitors carry business, breadcrumb or FAQ schema; ours has none",
         "keywords": [
           "roof repairs blacktown"
         ],
@@ -1271,19 +1315,31 @@
         "priority": "high"
       },
       {
-        "topic": "Signs your Blacktown roof needs a repair (scenario set)",
-        "why": "Action Roofing has 6 sign H3s (ceiling stains, slipped tiles, crumbling pointing, rusted valleys, overflowing gutters, damp roof space); our page has no symptom-led scenarios.",
+        "topic": "Signs your Blacktown roof needs repair",
+        "why": "Action gives 6 signs (ceiling stains, slipped tiles, crumbling pointing, rusty valleys, overflowing gutters, damp roof space) as decision support",
         "keywords": [
           "roof repair blacktown"
         ],
         "volume": 110,
         "intent": "commercial",
         "competitorsHaving": 1,
-        "priority": "high"
+        "priority": "medium"
       },
       {
-        "topic": "Step-by-step repair process",
-        "why": "Brar, Action, Top View and JSJ each have a process or inspection-day H2; ours sits only inside one FAQ.",
+        "topic": "Price guidance for Blacktown repairs",
+        "why": "Action answers how much a roof repair costs in Blacktown and Duravex leads with affordable repairs; we have 2 starting prices only",
+        "keywords": [
+          "roof repairs blacktown prices",
+          "cheap roof repairs blacktown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutter, fascia and barge repairs",
+        "why": "Action, Brar, TopView and Ivy cover gutters and related repairs; we cover gutter cleaning only",
         "keywords": [
           "roof repairs blacktown"
         ],
@@ -1293,36 +1349,37 @@
         "priority": "medium"
       },
       {
-        "topic": "Roof restoration in Blacktown",
-        "why": "110 searches a month; Brar and Southwest Roofing put it in their titles and our page only has a short H3 card without Blacktown in the copy.",
+        "topic": "Repair, restore or replace decision",
+        "why": "Ivy answers when an older Blacktown roof needs replacing; we have no decision guidance between the three",
         "keywords": [
+          "roof repair blacktown",
           "roof restoration blacktown"
         ],
         "volume": 110,
-        "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "What drives roof repair prices in Blacktown",
-        "why": "Action answers 'How much does a roof repair cost in Blacktown?'; our cost FAQ gives two starting prices but no cost factors.",
-        "keywords": [
-          "roof repairs blacktown prices"
-        ],
-        "volume": null,
         "intent": "commercial",
         "competitorsHaving": 1,
         "priority": "medium"
       },
       {
+        "topic": "Storm damage repairs",
+        "why": "Action has a storm damage section and Ivy has a storm damage FAQ; this topic is owned by /emergency-roof-repairs, so we should mention it briefly and link",
+        "keywords": [
+          "roof repairs blacktown"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
         "topic": "We come to you across Blacktown City",
-        "why": "Service-area searches such as 'mobile roof repairs blacktown' show people want a roofer who comes to the home; no competitor states it clearly.",
+        "why": "Mobile intent search exists, and competitors stress local response; we can state the service-area model plainly",
         "keywords": [
           "mobile roof repairs blacktown"
         ],
         "volume": null,
         "intent": "local",
-        "competitorsHaving": 0,
+        "competitorsHaving": 2,
         "priority": "low"
       }
     ],
@@ -1332,159 +1389,159 @@
         "volume": 110,
         "intent": "commercial",
         "inPage": true,
-        "where": "title, H1, opening sentence"
+        "where": "Title, H1 and opening sentence, verbatim"
       },
       {
         "keyword": "roof repair blacktown",
         "volume": 110,
         "intent": "commercial",
         "inPage": false,
-        "where": "new H2 on repair types and its first sentence"
+        "where": "New H2 on repair types or signs section, and one FAQ"
       },
       {
         "keyword": "roof restoration blacktown",
         "volume": 110,
         "intent": "commercial",
         "inPage": false,
-        "where": "Roof Restoration H3 card copy"
+        "where": "Expanded Roof Restoration section and repair, restore or replace table"
       },
       {
         "keyword": "roof repairs blacktown nsw",
         "volume": 10,
         "intent": "commercial",
         "inPage": false,
-        "where": "licence and experience section sentence"
+        "where": "Suburbs We Cover section sentence"
       },
       {
         "keyword": "roof repairs blacktown prices",
         "volume": null,
         "intent": "commercial",
         "inPage": false,
-        "where": "cost FAQ and cost factors table heading"
+        "where": "Pricing FAQ and price guidance section"
+      },
+      {
+        "keyword": "cheap roof repairs blacktown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Price guidance section, framed as catching small repairs early"
       },
       {
         "keyword": "mobile roof repairs blacktown",
         "volume": null,
         "intent": "commercial",
         "inPage": false,
-        "where": "coverage section, as a we come to you sentence"
+        "where": "Process section, we come to your home"
       }
     ],
     "recommended": {
       "title": "Roof Repairs Blacktown | Sydney Tile Roof Painting",
-      "meta": "Roof repairs in Blacktown for cracked tiles, ridge capping, valleys and leaks. Free inspection, photos of what we find and a written quote. Call 0492 000 020.",
+      "meta": "Roof repairs in Blacktown for cracked tiles, ridge capping, valleys and leaks. Free inspection with photos and a written quote. Leak detection from $98.",
       "h1": "Roof Repairs in Blacktown for Tile and Metal Roofs"
     },
     "contentPlan": [
       {
         "action": "improve",
-        "section": "Roof Repairs and Roofing in Blacktown (opening)",
-        "what": "Open with an answer-first sentence naming roof repairs in Blacktown, the main fixes (cracked tiles, ridge capping, valleys, flashings) and the free photo-backed written quote, then keep the Seven Hills to Riverstone angle."
+        "section": "Roof Repairs in Blacktown for Tile and Metal Roofs (opening paragraph)",
+        "what": "Open with the exact phrase roof repairs Blacktown, define the core offer in one sentence, then the free inspection with photos and written quote. Keep the Seven Hills to Schofields angle after the service lead."
       },
       {
         "action": "add",
-        "section": "Roof Repair Jobs We Handle in Blacktown",
-        "what": "Give each repair its own H3 (cracked and slipped tiles, ridge capping re-bedding and re-pointing, valleys, flashings and penetrations, metal sheet patches) with what goes wrong on Blacktown roofs and how it is fixed. Use 'roof repair Blacktown' naturally in the lead, mention leaks briefly and link to /our-services/roof-leak-detection, and mention metal roofs briefly and link to /colorbond-roof-repair."
+        "section": "Roof Repair Blacktown Jobs We Fix Most",
+        "what": "Give tiles, ridge rebedding and repointing, valleys, flashings, and gutters, fascia and barges their own H3s with a short answer-first paragraph each. Mention Colorbond and metal briefly and link to /colorbond-roof-repair, and link leak tracing to /our-services/roof-leak-detection."
       },
       {
         "action": "add",
-        "section": "Is This What Your Blacktown Roof Is Doing?",
-        "what": "Write at least 4 scenarios (water stain under the ridge line, tiles slipping after wind, valley overflowing in heavy rain, leak around a solar panel on a new estate home), each with a 2 to 4 sentence answer and a call to book."
-      },
-      {
-        "action": "improve",
-        "section": "Recent Jobs in Blacktown",
-        "what": "Replace the 4 placeholder cards with real client jobs showing the suburb, problem found, fix and photos. If no verified jobs exist yet, remove the slots rather than publish placeholders."
+        "section": "Is Your Roof Telling You It Needs a Repair?",
+        "what": "Write at least 4 scenarios in the customer's words, such as a ceiling stain after rain, crumbling ridge pointing or an overflowing valley. Say what each usually means and how we fix it, using only problems already in the table."
       },
       {
         "action": "add",
-        "section": "Licensed Roofers With 25 Years on Sydney Roofs",
-        "what": "State the licence with its number once the client supplies it, and the 25 years in business. Do not state insurance cover until the client confirms it."
-      },
-      {
-        "action": "add",
-        "section": "How a Blacktown Roof Repair Works",
-        "what": "Turn the existing 'what happens on the day' answer into a 4 step H2: call or form, free inspection with photos, written quote with warranty terms, repair and clean up."
+        "section": "From Your Call to a Finished Roof",
+        "what": "Add a 4 step process: call or form, on-roof inspection with photos, written quote, then the work and clean up. Use list markup for the steps and the phrase mobile roof repairs Blacktown where it reads naturally."
       },
       {
         "action": "improve",
         "section": "Roof Restoration",
-        "what": "Expand the card to 2 or 3 sentences on when a tired Blacktown concrete tile roof suits roof restoration rather than spot repairs, then mention briefly and link to /our-services/roof-restoration."
+        "what": "Expand into a proper section on roof restoration Blacktown for tired concrete tile estates. Follow it with a semantic repair, restore or replace table under a question heading, and mention replacement briefly with a link to /our-services/roof-replacement."
       },
       {
         "action": "add",
-        "section": "What Affects Roof Repair Prices in Blacktown?",
-        "what": "Add a cost factors table (roof pitch and access, number of broken tiles, length of ridge to re-point, valley condition) with no invented figures beyond the stated $98 and $999* starting prices and a guide-only note, then mention briefly and link to /roof-repairs-cost-sydney."
+        "section": "What Roof Repairs in Blacktown Cost",
+        "what": "Give indicative pricing drivers (number of tiles, ridge length, access, valley condition) with the $98 and $999* starting points and a guide only, not a quote note. Link to /roof-repairs-cost-sydney for the full Sydney breakdown, and add no new figures."
       },
       {
         "action": "improve",
-        "section": "Suburbs We Cover in Blacktown",
-        "what": "Add one sentence that we come to you anywhere in Blacktown City with no showroom, and a brief storm damage line that links to /emergency-roof-repairs."
+        "section": "Recent Jobs in Blacktown",
+        "what": "Replace the 4 placeholders with real jobs from the client: the suburb, what was found and what was fixed, each with its own photo. Leave the section out until real jobs are supplied, never filler."
       },
       {
         "action": "add",
-        "section": "Schema (no visible heading)",
-        "what": "Add RoofingContractor with areaServed Blacktown City suburbs and no streetAddress, a Service for roof repairs, BreadcrumbList (Home, Areas, Blacktown) and FAQPage mirroring the 7 visible FAQs verbatim."
+        "section": "Why Blacktown Homeowners Call Us",
+        "what": "Add trust proof: licence number and insurance (client to supply), 25 years in business (confirm wording with the client), the 5.0 rating from 17 Google reviews and the written warranty with each quote."
+      },
+      {
+        "action": "improve",
+        "section": "Concrete Tile Estates From the 1970s to 2000s",
+        "what": "Add one line on storm damage to older ridges, mention it briefly and link to /emergency-roof-repairs for urgent storm work. Do not build a storm section here."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor with areaServed Blacktown City and no streetAddress, a Service for roof repairs, BreadcrumbList (Home, Areas, Blacktown) and FAQPage that mirrors the visible FAQs word for word. The page should link up to the areas hub in body copy."
       }
     ],
     "faq": [
       {
-        "q": "Do you cover every suburb in Blacktown City?",
-        "a": "Yes. We work right across the Blacktown City Council area, from Seven Hills and Lalor Park to Schofields, The Ponds and Riverstone. The full list of 24 suburbs is on this page. If your street is close to the council boundary, call us on 0492 000 020 and we will confirm before booking."
+        "q": "Can you repair cracked tiles and loose ridge capping on a Blacktown roof?",
+        "a": "Yes. Cracked tiles are replaced with a matching profile, and ridges are re-bedded and re-pointed so the caps sit firm again. On older concrete tile roofs across Blacktown City, cracked ridge pointing is usually the first thing to fail, and fixing it early is far cheaper than chasing a leak through the ceiling later."
       },
       {
-        "q": "How much do roof repairs cost in Blacktown?",
-        "a": "Leak detection starts from $98 and roof painting starts from $999*, with terms and conditions applying. Other repairs, such as cracked tiles, ridge capping or valleys, are priced on what we find. You get photos of your roof and a written quote before any work starts, so you know the cost upfront."
+        "q": "What do roof repairs in Blacktown cost?",
+        "a": "Leak detection starts from $98 and roof painting starts from $999*. Other repairs are priced on what we find on your roof. We photograph the problem and send you a written quote before any work starts, so you know the cost upfront. *Terms and conditions apply. Please call for further information."
       },
       {
-        "q": "Do you offer free roof inspections in Blacktown?",
-        "a": "Yes. We get on the roof, photograph what we find and send you a written quote at no cost. The photos show you exactly where the problem is, whether that is ridge pointing, cracked tiles or a blocked valley, so you can decide on the work with the full picture in front of you."
+        "q": "Water is showing on my ceiling. Can you find where it gets in?",
+        "a": "Yes. Our roof leak detection traces the water back to where it actually enters the roof, which is often a cracked tile, failed ridge pointing, a blocked valley or a flashing. Once we find the source, we photograph it and quote the repair in writing. If water is coming in now, tell us when you call."
       },
       {
-        "q": "How soon can you inspect a roof in Blacktown?",
-        "a": "Call us and we will book the earliest time we have. Booking times depend on the weather and the week. If water is coming into your home now, tell us when you call and we will do what we can to get to your Blacktown property sooner."
+        "q": "Do you repair metal roofs as well as tiles in Blacktown?",
+        "a": "Yes. Metal sheet is common on patios, carports and rear additions in Blacktown City, and on many newer homes in the North West Growth Area. Typical problems are rust at laps and fixings and loose screws, which we repair, prime and recoat after inspecting the roof and quoting in writing."
       },
       {
-        "q": "My home is in a new estate. Should I call my builder first?",
-        "a": "If your home is still inside its builder warranty period and the problem looks like a building defect, speak to your builder first. For cleaning, blocked gutters, storm damage or work added after handover, such as solar panels or air conditioning penetrations, call us directly for an inspection and quote."
+        "q": "Should I repair or restore my older Blacktown tile roof?",
+        "a": "It depends on the roof. If the tiles are sound but faded and porous with cracked pointing, a restoration cleans, re-beds, re-points, repairs and recoats the whole roof. Isolated cracked tiles or a blocked valley can be repaired on their own. We confirm which your roof needs on inspection."
       },
       {
-        "q": "What warranty comes with roof repairs in Blacktown?",
-        "a": "It depends on the work being done. The warranty that applies to your job is set out in writing with your quote, before anything starts. That way you know exactly what is covered for your ridge, tile, valley or leak repair before you agree to go ahead."
+        "q": "Do you cover roof repairs in every Blacktown suburb?",
+        "a": "Yes. We work right across the Blacktown City Council area, from Seven Hills and Lalor Park to Schofields, The Ponds and Riverstone, 24 suburbs in all. If your street is close to the council boundary, call us and we will confirm we can get to you before booking an inspection."
       }
     ],
     "competitorNotes": [
       {
         "domain": "actionroofing.com.au",
-        "note": "Breaks roof repairs into 9 named repair H3s plus 6 warning signs and states licence and warranty terms, giving 2,626 words of decision support."
+        "note": "Breaks repairs into 9 named repair types, gives 6 signs of damage and states licence, insurance and 2 warranty terms in a why choose us section across 2,626 words."
       },
       {
-        "domain": "jsjroofing.com.au",
-        "note": "Shows 2 real named case studies from Blacktown and Schofields and backs its licence claim with credential schema."
+        "domain": "ivyroofing.com.au",
+        "note": "Has the deepest page (3,112 words) with 7 Blacktown specific FAQs, including replacement and asbestos, named reviews and RoofingContractor plus FAQPage schema with credentials."
       },
       {
         "domain": "brarroofingsolutionptyltd.com",
-        "note": "Carries RoofingContractor and FAQPage schema and covers roof restoration and repairs together in its title and H1."
+        "note": "Puts roof restoration and repairs Blacktown in the title and H1, lists 15 services with a 4 step process and backs its 7 FAQs with FAQPage schema."
       },
       {
         "domain": "topviewroofing.com.au",
-        "note": "Uses a clear process H2 and 6 repair type H3s, including tile repointing and sealing, all with Blacktown in the headings."
+        "note": "Uses the exact phrase Roof Repairs Blacktown as its H1 and repeats it through H2s about the service, process and repair types."
       },
       {
-        "domain": "southwestroofing.com.au",
-        "note": "Thin at 441 words, it does little better apart from targeting roof restoration in Blacktown in its title."
-      }
-    ],
-    "ownedElsewhere": [
-      {
-        "keyword": "Storm damage repairs",
-        "path": "/what-to-document-after-storm-damage-roof",
-        "owner": "storm damage to your"
+        "domain": "duravex.com.au",
+        "note": "Thin at 417 words but carries Service, AggregateRating and Review schema that can show rating stars, which our page lacks."
       }
     ]
   },
-  "aiUsd": 0.2079,
-  "reportAt": "2026-12-21T22:27:11.357Z",
+  "aiUsd": 0.2252,
+  "reportAt": "2026-12-28T03:57:38.201Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
