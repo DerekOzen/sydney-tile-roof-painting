@@ -1,0 +1,1676 @@
+{
+  "pageId": "pg-26",
+  "path": "/how-do-you-deal-with-bubbling-or-blistering-in-the-roof-paint",
+  "keyword": "roof paint bubbling or blistering causes and fixes",
+  "createdAt": "2026-12-28T04:33:36.384Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594763",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.dulux.com.au/how-to/paint-problem-solver/exterior-paint-blistering/",
+      "domain": "dulux.com.au",
+      "title": "Exterior paint blistering",
+      "position": 1
+    },
+    {
+      "url": "https://www.duluxtrade.com.au/technical-advice/performance/blistering-of-exterior-decorative-paints/",
+      "domain": "duluxtrade.com.au",
+      "title": "How to Fix Blistering of Exterior Decorative Paints",
+      "position": 2
+    },
+    {
+      "url": "https://www.haymespaint.com.au/blogs/painting-colour-tips/how-to-stop-paint-cracking-flaking-blistering-bubbling",
+      "domain": "haymespaint.com.au",
+      "title": "How to Stop Paint Cracking, Flaking, Blistering & Bubbling",
+      "position": 3
+    },
+    {
+      "url": "https://modernizesolutions.com.au/blog/how-to-fix-paint-bubbling/",
+      "domain": "modernizesolutions.com.au",
+      "title": "How to Fix Paint Bubbling: Causes & Repair (2026)",
+      "position": 5
+    },
+    {
+      "url": "https://wollongongpainterdecorator.com.au/paint-bubbling-after-rain-heres-what-wollongong-homeowners-should-check-first/",
+      "domain": "wollongongpainterdecorator.com.au",
+      "title": "Paint Bubbling After Rain: Causes & Fixes | Wollongong",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "bubbling paint",
+      "volume": 720,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbling",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbles paint",
+      "volume": 720,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubble in ceiling paint",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubble on ceiling paint",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling ceiling paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling paint on ceiling",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling paint bubbling",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blistering on ceiling",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "walls bubbling",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling wall",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbles in paint on wall",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbles painting wall",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbles when painting walls",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling of paint on walls",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling paint on wall",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling paint on walls",
+      "volume": 140,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blistering on wall",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blisters on walls",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbles on wall",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on wall bubbling",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "wall paint bubble",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "wall paint bubbling",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubble paint wall",
+      "volume": 140,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbles on walls",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "granite grip bubbling",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbles in paint car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling paint on car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "car paint bubbling",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blistering on car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blisters on car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbles on car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbling car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbling on car",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "blistering in paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "blistering paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling in paint",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bubbling of paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blistering",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint blisters",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbles",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "flashing paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cracked paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cracks paint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint cracking",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "why does paint bubble",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint bubbling on wall",
+      "volume": 40,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.058,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594763",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:37:16.476Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.dulux.com.au/how-to/paint-problem-solver/exterior-paint-blistering/",
+        "domain": "dulux.com.au",
+        "title": "Exterior paint blistering",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.duluxtrade.com.au/technical-advice/performance/blistering-of-exterior-decorative-paints/",
+        "domain": "duluxtrade.com.au",
+        "title": "How to Fix Blistering of Exterior Decorative Paints",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.haymespaint.com.au/blogs/painting-colour-tips/how-to-stop-paint-cracking-flaking-blistering-bubbling",
+        "domain": "haymespaint.com.au",
+        "title": "How to Stop Paint Cracking, Flaking, Blistering & Bubbling",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.youtube.com/watch?v=fBv3lHiLvKg",
+        "domain": "youtube.com",
+        "title": "Why Is My Paint Bubbling and How to Fix It?",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://modernizesolutions.com.au/blog/how-to-fix-paint-bubbling/",
+        "domain": "modernizesolutions.com.au",
+        "title": "How to Fix Paint Bubbling: Causes & Repair (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://wollongongpainterdecorator.com.au/paint-bubbling-after-rain-heres-what-wollongong-homeowners-should-check-first/",
+        "domain": "wollongongpainterdecorator.com.au",
+        "title": "Paint Bubbling After Rain: Causes & Fixes | Wollongong",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.wattyl.com.au/articles/paint-peeling-bubbling-blistering-causes-fixes/",
+        "domain": "wattyl.com.au",
+        "title": "Why Is Paint Peeling, Bubbling or Blistering?",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.dunnedwards.com/explore/how-to/paint-problem-solver/blistering/",
+        "domain": "dunnedwards.com",
+        "title": "How to Fix Paint Blistering & Bubbling",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.familyhandyman.com/article/paint-bubbling-how-to-fix/",
+        "domain": "familyhandyman.com",
+        "title": "Why Is My Paint Bubbling and How Do I Fix It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.facebook.com/groups/173750747824373/posts/1079438290588943/",
+        "domain": "facebook.com",
+        "title": "How would you remove old paint bubbles from a metal roof ...",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://pridal.com.au/how-to-fix-bubbling-or-blistering-exterior-paint/",
+        "domain": "pridal.com.au",
+        "title": "Fix Blistering Exterior Paint: 2026 Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.aicoatings.com.au/why-does-my-paint-have-bubbles/",
+        "domain": "aicoatings.com.au",
+        "title": "Why does my Paint have Bubbles? | AI Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://mertico.com.au/blog/blog-bubbling-blistering-paint",
+        "domain": "mertico.com.au",
+        "title": "Bubbling and Blistering Paint: Causes and How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.valspar.com/en/professionals/solving-common-problems/blistering",
+        "domain": "valspar.com",
+        "title": "Blistering",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.youtube.com/watch?v=DiurC6JvBFs",
+        "domain": "youtube.com",
+        "title": "What is causing paint to bubble off my soffit?",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://www.aroundthebendpaint.com/new-blog-1?post=why-does-paint-blister",
+        "domain": "aroundthebendpaint.com",
+        "title": "Why Does Paint Blister? Causes and Lasting Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.general.com.sg/what-are-the-underlying-causes-of-paint-blistering-and-how-to-fix-them/",
+        "domain": "general.com.sg",
+        "title": "Paint Blistering: Its Underlying Causes and How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://bgcoatings.com.au/blog/how-to-stop-paint-blistering/",
+        "domain": "bgcoatings.com.au",
+        "title": "How to Stop Paint Blistering Before It Starts",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.housebeautiful.com/home-remodeling/renovation/a45255362/bubbling-paint-solutions/",
+        "domain": "housebeautiful.com",
+        "title": "What Causes Bubbling Paint on Walls: Easy Ways to Fix",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://floridapaints.com/blog/common-paint-problems-blistering-2/",
+        "domain": "floridapaints.com",
+        "title": "Common Paint Problems: Blistering",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://petethepainter.com.au/paint-bubbling-heres-why-it-happens-how-can-you-resolve-it/",
+        "domain": "petethepainter.com.au",
+        "title": "Paint Bubbling? Here's Why It Happens & How Can You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://painterslink.com.au/paint-bubbling-blistering/",
+        "domain": "painterslink.com.au",
+        "title": "Paint Bubbling and Blistering: Causes and Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://painters.edu.au/Articles/why-does-paint-blister-timber-weatherboards.htm",
+        "domain": "painters.edu.au",
+        "title": "Why Does Paint Blister on Timber Weatherboards?",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.resene.com.au/homeown/problem-solver/blistering.htm",
+        "domain": "resene.com.au",
+        "title": "How to avoid paint blistering",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://likepainting.com.au/why-paint-blisters/",
+        "domain": "likepainting.com.au",
+        "title": "Paint Blistering: What Causes It and How to Fix It - Like Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.youtube.com/watch?v=q0_aDAanbjE",
+        "domain": "youtube.com",
+        "title": "Paint Blistering After Painting ? - Learn Why",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://harbourpaintingsolutions.com.au/what-causes-paint-blistering/",
+        "domain": "harbourpaintingsolutions.com.au",
+        "title": "What Causes Paint Blistering on Your Home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.duluxtrade.co.nz/technical-advice/performance/blistering-caused-by-hydrostatic-pressure/",
+        "domain": "duluxtrade.co.nz",
+        "title": "How to Fix Paint Blistering caused by Hydrostatic Pressure",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.sherwin-williams.com/en-us/project-center/maintenance-repair/how-to-fix-paint-blistering",
+        "domain": "sherwin-williams.com",
+        "title": "How to Fix Paint Blistering",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://paintpricing.com/how-to-fix-bubbling-paint/",
+        "domain": "paintpricing.com",
+        "title": "How to Fix Bubbling Paint: Causes and Repair Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.seaviewpaintingservices.com.au/2026/11/paint-bubbling-causes-repairs-prevention",
+        "domain": "seaviewpaintingservices.com.au",
+        "title": "Why Paint Bubbling Happens and How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://quinnspainting.com.au/why-paint-bubbles-or-peels-and-how-to-fix-it/",
+        "domain": "quinnspainting.com.au",
+        "title": "Why Paint Bubbles Or Peels And How To Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.promisteel.com/info/paint-blistering-on-pre-painted-steel-your-co-103088432.html",
+        "domain": "promisteel.com",
+        "title": "Paint Blistering on Pre-Painted Steel? Your Complete ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://sfwpainting.com/what-does-it-mean-if-your-paint-is-bubbling-or-peeling/",
+        "domain": "sfwpainting.com",
+        "title": "Understanding And Repairing Bubbling And Peeling Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://elgatopainting.com/why-is-my-paint-bubbling/",
+        "domain": "elgatopainting.com",
+        "title": "Why Is My Paint Bubbling and Blistering? How Do I Repair It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.benjaminmoore.com/en-us/contractors/job-solutions/troubleshooting/paint-blistering",
+        "domain": "benjaminmoore.com",
+        "title": "Blistering Paint Bubbling Paint Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://jagpaintingsolutions.com/why-paint-bubbles-appear/",
+        "domain": "jagpaintingsolutions.com",
+        "title": "Why Paint Bubbles Appear and How to Fix Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.screwfix.com/guides/painting-decorating/paint/how-to-fix-paint-bubbling-on-walls",
+        "domain": "screwfix.com",
+        "title": "How to Fix Paint Bubbling on Walls: Causes & Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.sanvochemicals.com/why-is-my-paint-bubbling/",
+        "domain": "sanvochemicals.com",
+        "title": "Why is My Paint Bubbling?",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.youtube.com/watch?v=2LJ_9wLBg-0",
+        "domain": "youtube.com",
+        "title": "How To Fix Peeling Flaking And Bubbling Paint Like A Pro!",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://www.facebook.com/kris.devos.750/posts/how-to-fix-paint-blisters-painting-decorating-diy-peeling-foxy/3006245059561685/",
+        "domain": "facebook.com",
+        "title": "How to fix paint blisters",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://shinepaintersadelaide.com.au/paint-blistering-causes-how-to-fix/",
+        "domain": "shinepaintersadelaide.com.au",
+        "title": "Paint Blistering Causes and How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.amplifypainting.com.au/blog?post=what-causes-paint-to-bubble",
+        "domain": "amplifypainting.com.au",
+        "title": "What Causes Paint to Bubble on Walls?",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://paintman.co.uk/help-and-info/paint-blistering-microbubbling-causes-and-prevention/",
+        "domain": "paintman.co.uk",
+        "title": "Paint blistering /microbubbling – causes and prevention",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.rust.co.uk/rustys-tips-bubbles-or-blistering-in-your-paint/",
+        "domain": "rust.co.uk",
+        "title": "RUSTY'S TIPS, BUBBLES OR BLISTERING IN YOUR PAINT",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.ultrimaxstore.com/blogs/news/paint-cracking-bubbling-blistering-and-orange-peel-42-paint-problems-solved-no1-10",
+        "domain": "ultrimaxstore.com",
+        "title": "Paint Cracking, Bubbling, Blistering - Paint Problems Solved",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://gdpd.nz/blistering-paint",
+        "domain": "gdpd.nz",
+        "title": "Blistering Paint: Causes and Repairs | GDPD",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.toolstation.com/help-and-advice/how-to-guides/how-to-fix-paint-bubbling",
+        "domain": "toolstation.com",
+        "title": "How To Fix Paint Bubbling",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.youtube.com/watch?v=AIwiicCUs4s",
+        "domain": "youtube.com",
+        "title": "How To Repair Bubble In Paint",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://www.thepandw.com/2019/04/22/why-paint-bubbles-and-how-to-fix-it/",
+        "domain": "thepandw.com",
+        "title": "Why Paint Bubbles and How to Fix it",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://rochele.com.au/blog/paint-blistering-causes-solutions/",
+        "domain": "rochele.com.au",
+        "title": "Paint Blistering Causes & Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.cloverdalepaint.com/for-your-home/how-to-paint-stain/interior/interior-blistering",
+        "domain": "cloverdalepaint.com",
+        "title": "Paint Blistering Causes & Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://paintx.au/painting-problems/paint-bubbling-blistering/",
+        "domain": "paintx.au",
+        "title": "Paint Bubbling or Blistering: Causes and Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.tikkurila.co.uk/faqs/blistering-and-bubbling",
+        "domain": "tikkurila.co.uk",
+        "title": "What Causes Blistering or Bubbling?",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.paintinganddecoratingexperts.com.au/post/what-causes-paint-blistering-outdoors-on-walls",
+        "domain": "paintinganddecoratingexperts.com.au",
+        "title": "What Causes Paint Blistering Outdoors on Walls?",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.housepaintingguide.org/why-paint-blisters-and-what-to-do-about-it/",
+        "domain": "housepaintingguide.org",
+        "title": "Why Paint Blisters, and What to Do About It",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://expertpaint.com.au/paint-bubbling-and-failures/",
+        "domain": "expertpaint.com.au",
+        "title": "Paint Bubbling, Peeling & Cracking | What Each Means",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.sherwin-williams.com/painting-contractors/products/resources/SW-ARTICLE-PRO-BLISTERING",
+        "domain": "sherwin-williams.com",
+        "title": "Blistering",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://waterproofing.com.sg/why-paint-blisters-and-what-to-do-about-it/",
+        "domain": "waterproofing.com.sg",
+        "title": "Understanding and Solving Paint Bubbling: Causes, Fixes ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://jagpaintingsolutions.com/what-causes-paint-to-bubble/",
+        "domain": "jagpaintingsolutions.com",
+        "title": "What Causes Paint to Bubble? Causes and Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://brushstrokesdecorators.com/blog/why-does-your-paint-bubbles-or-peels-and-how-to-fix-it",
+        "domain": "brushstrokesdecorators.com",
+        "title": "Why Does Paint Bubble Or Peel? Causes & How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.homebuilding.co.uk/advice/why-is-paint-bubbling",
+        "domain": "homebuilding.co.uk",
+        "title": "Why is paint bubbling? We have the answers and how to fix it",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://randalls.ca/blogs/faq/why-is-my-paint-bubbling-or-blistering-causes-and-fixes",
+        "domain": "randalls.ca",
+        "title": "Why Is My Paint Bubbling or Blistering? Causes and Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.localsearch.com.au/guides/painters/what-is-blistering-in-paint",
+        "domain": "localsearch.com.au",
+        "title": "What is Blistering in Paint? - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=43tmMOCY4Y0",
+        "domain": "youtube.com",
+        "title": "What Causes Blistering Peeling Paint and HOW TO FIX IT - Part 1",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://www.wattyl.com.au/articles/paint-peeling-bubbling-blistering-causes-fixes-2/",
+        "domain": "wattyl.com.au",
+        "title": "Why Is Paint Peeling, Bubbling or Blistering?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.lefong.sg/what-are-paint-blisters-bubbles-and-what-to-do-about-it/",
+        "domain": "lefong.sg",
+        "title": "What are Paint Blisters/Bubbles, and What to Do About It",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://shinecoating.com.au/how-to-prevent-paint-blistering-and-bubbling/",
+        "domain": "shinecoating.com.au",
+        "title": "How to Prevent Paint Blistering and Bubbling in Hot Weather",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://martiniroofing.com/the-link-between-bubbling-paint-and-roof-leaks/",
+        "domain": "martiniroofing.com",
+        "title": "The Link Between Bubbling Paint and Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.stripespaintingco.com/blog/what-causes-paint-bubbles-blisters",
+        "domain": "stripespaintingco.com",
+        "title": "What Causes Paint to Bubble or Blister",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.lgcdecorators.co.uk/why-is-my-paint-bubbling-and-should-i-call-a-professional/",
+        "domain": "lgcdecorators.co.uk",
+        "title": "Why is My Paint Bubbling, and Should I Call a Professional?",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://bcsautopaints.com.au/blogs/news/why-paint-bubbles-after-repair",
+        "domain": "bcsautopaints.com.au",
+        "title": "Why Paint Bubbles After Repair and How to Stop It",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://kraudeltpainting.com.au/why-does-paint-blisters/",
+        "domain": "kraudeltpainting.com.au",
+        "title": "The Causes of Paint Blisters",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://shorelineproservices.com/blog/why-does-paint-bubble/",
+        "domain": "shorelineproservices.com",
+        "title": "Why Does Paint Bubble and Blister? The Three Usual Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneytileroofpainting.com.au/how-do-you-deal-with-bubbling-or-blistering-in-the-roof-paint/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Paint Bubbling or Blistering? Causes and Fixes",
+        "kind": "own"
+      },
+      {
+        "position": 76,
+        "url": "https://phoenixpropainters.com/how-to-fix-blistering-exterior-paint/",
+        "domain": "phoenixpropainters.com",
+        "title": "How to Fix Paint Blistering on Phoenix Exteriors",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.resene.com.au/homeown/problem-solver/blistering_back.htm",
+        "domain": "resene.com.au",
+        "title": "What to do when paint blisters back to the substrate",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=j3ryLzdIxf0",
+        "domain": "youtube.com",
+        "title": "Why Your Paint Is Bubbling — And How to Stop It This Rainy ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://cal-pacpainting.com/blog/why-your-exterior-paint-is-bubbling-and-how-to-fix-it/",
+        "domain": "cal-pacpainting.com",
+        "title": "Why your exterior paint is bubbling and how to fix it",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://alextrendpainters.ie/how-to-deal-with-blistering-or-bubbling-paint/",
+        "domain": "alextrendpainters.ie",
+        "title": "The Ultimate Guide to Fixing Blistering or Bubbling Paint ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.ajbluntpaint.com.au/articles/why-paint-bubbles-and-how-to-fix-it",
+        "domain": "ajbluntpaint.com.au",
+        "title": "Why Paint Bubbles & How to Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://coloradopainting.com/what-causes-paint-to-blister/",
+        "domain": "coloradopainting.com",
+        "title": "What Causes Paint to Blister?",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.painterssutherlandshire.com.au/bubbling-or-blistering-paint-what-it-means-and-why-you-shouldnt-ignore-it/",
+        "domain": "painterssutherlandshire.com.au",
+        "title": "Bubbling or Blistering Paint? Painters Sutherland Shire",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.paintlab.ie/blogs/guide/why-does-paint-blister",
+        "domain": "paintlab.ie",
+        "title": "Why Does Paint Blister? Causes and Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.general.com.sg/understanding-and-solving-paint-bubbling-beyond-the-surface/",
+        "domain": "general.com.sg",
+        "title": "Understanding and Solving Paint Bubbling: Beyond the Surface",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://pantherpainter.com.au/why-is-paint-bubbling-on-walls/",
+        "domain": "pantherpainter.com.au",
+        "title": "Why Is Paint Bubbling on Walls? Causes and Fixes ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://budgetroofpainting.com.au/why-does-roof-paint-blister-or-bubble-and-how-do-you-fix-it/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Flat Roof Bubble Repair - Expert Tips for Fixing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.arclineworks.com.au/trade-guides/bubbling-exterior-paint/",
+        "domain": "arclineworks.com.au",
+        "title": "Why Is Exterior Paint Bubbling? - Arcline Works",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.redecorating.co.nz/blog/what-causes-exterior-paint-to-bubble",
+        "domain": "redecorating.co.nz",
+        "title": "What Really Causes Exterior Paint to Bubble and Blister",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.amplifypainting.com.au/blog?post=how-to-repair-bubbling-paint",
+        "domain": "amplifypainting.com.au",
+        "title": "How to Repair Bubbling Paint Properly",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=MsNQSKB1Tpg",
+        "domain": "youtube.com",
+        "title": "How to fix bubbles in paint.",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://universalroofs.ca/metal-roof-repair/what-causes-blistering-or-bubbling-paint-on-metal-roofs/",
+        "domain": "universalroofs.ca",
+        "title": "What Causes Blistering or Bubbling Paint on Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.paintingnewcastle.com.au/blistering-bubbling-paint-newcastle",
+        "domain": "paintingnewcastle.com.au",
+        "title": "Blistering or Bubbling Paint | Newcastle Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.oahupropainters.com/blog/common-exterior-paint-problems-and-solutions",
+        "domain": "oahupropainters.com",
+        "title": "22 Common Exterior Paint Problems and Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://tamasii.com.au/guides/peeling-paint-and-moisture",
+        "domain": "tamasii.com.au",
+        "title": "Why Paint Peels and Blisters: Moisture and Adhesion | Tamasi'i",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=WHhvXHh2JtQ",
+        "domain": "youtube.com",
+        "title": "Why Paint Bubbles & Peels — Professional Painting Mistakes",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=XZBmkEbYPcY",
+        "domain": "youtube.com",
+        "title": "Why is My Paint Bubbling On Walls? How To Repair, Re-Paint",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=lm3rdiRpEn0",
+        "domain": "youtube.com",
+        "title": "Fix Peeling Cracking Blistering Bubbling Paint For Good",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 75
+  },
+  "chosen": [
+    "https://www.dulux.com.au/how-to/paint-problem-solver/exterior-paint-blistering/",
+    "https://www.duluxtrade.com.au/technical-advice/performance/blistering-of-exterior-decorative-paints/",
+    "https://www.haymespaint.com.au/blogs/painting-colour-tips/how-to-stop-paint-cracking-flaking-blistering-bubbling",
+    "https://modernizesolutions.com.au/blog/how-to-fix-paint-bubbling/",
+    "https://wollongongpainterdecorator.com.au/paint-bubbling-after-rain-heres-what-wollongong-homeowners-should-check-first/"
+  ],
+  "chosenAt": "2026-12-28T04:37:16.984Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/how-do-you-deal-with-bubbling-or-blistering-in-the-roof-paint",
+    "ok": true,
+    "title": "Roof Paint Bubbling or Blistering? Causes and Fixes",
+    "meta": "Why roof paint bubbles or blisters, how damaged areas are repaired and the prep that stops it happening again.",
+    "h1": "Roof Paint Bubbling or Blistering: Causes and Fixes",
+    "headings": [
+      "H1: Roof Paint Bubbling or Blistering: Causes and Fixes",
+      "H2: Why Roof Paint Blisters",
+      "H2: Fixing Blistered Areas",
+      "H2: Preventing It Next Time",
+      "H2: When to Call a Professional Roofer",
+      "H3: Why is my new roof paint bubbling?",
+      "H3: Will roof paint blisters go away?",
+      "H3: Can I paint over blisters?"
+    ],
+    "words": 427,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.dulux.com.au/how-to/paint-problem-solver/exterior-paint-blistering/",
+      "ok": true,
+      "title": "Exterior paint blistering | Dulux",
+      "meta": "Have you noticed bubbles in your paint film? It’s called blistering and results from the loss of adhesion between the paint and its underlying surface.  For each problem you’ll find a guide to identifying it, its causes and solutions.",
+      "h1": "Blistering",
+      "headings": [
+        "H4: How To Guides",
+        "H4: How To Guides",
+        "H1: Blistering",
+        "H2: Find out more on how to…​",
+        "H3: How to choose an exterior colour scheme",
+        "H3: How to choose a sheen level",
+        "H3: How to pick the perfect front door colour",
+        "H2: Help & Advice"
+      ],
+      "words": 1039,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Article",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.duluxtrade.com.au/technical-advice/performance/blistering-of-exterior-decorative-paints/",
+      "ok": true,
+      "title": "How to Fix Blistering of Exterior Decorative Paints | Dulux",
+      "meta": "Prevent blistering of exterior decorative paints with Dulux. Discover tips and solutions to avoid bubble formation in your paint film. Learn more now.",
+      "h1": "What is blistering?",
+      "headings": [
+        "H1: What is blistering?",
+        "H2: Why?",
+        "H2: How does it occur?",
+        "H2: Solution",
+        "H2: Prevention",
+        "H2: More paint problem solutions",
+        "H3: Efflorescence",
+        "H3: Paint touch up",
+        "H3: Water-based versus oil-based enamel paints",
+        "H3: Drying and hardening of water-based paints",
+        "H4: Safety Data Sheets",
+        "H4: Technical advice",
+        "H4: DuSpec+"
+      ],
+      "words": 1290,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ImageObject",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.haymespaint.com.au/blogs/painting-colour-tips/how-to-stop-paint-cracking-flaking-blistering-bubbling",
+      "ok": true,
+      "title": "How to Stop Paint Cracking, Flaking, Blistering & Bubbling &ndash; Haymes Paint",
+      "meta": "How do you stop paint cracking, flaking, blistering, bubbling &amp; peeling? Find out from the paint experts! Find your nearest Haymes Paint stockist today.",
+      "h1": "How to Stop Paint Cracking, Flaking, Blistering & Bubbling",
+      "headings": [
+        "H2: Your cart is empty",
+        "H1: How to Stop Paint Cracking, Flaking, Blistering & Bubbling",
+        "H2: How To Stop Paint Cracking",
+        "H2: How To Stop Paint Blistering",
+        "H2: How To Stop Paint Bubbling",
+        "H2: How To Prevent Paint Peeling From Walls",
+        "H2: Talk To The Experts",
+        "H3: Shop Online",
+        "H3: Sign Up",
+        "H2: News & Stories Related Posts",
+        "H3: Restoring a Historic Residence with Haymes Paint",
+        "H3: Restoring a Historic Residence with Haymes Paint",
+        "H3: Colour, light and place take centre stage at Ha...",
+        "H3: Colour, light and place take centre stage at Haymes Paint...",
+        "H3: Top tips for getting your deck summer ready",
+        "H3: Top tips for getting your deck summer ready",
+        "H3: Five kitchen upgrades on a budget",
+        "H3: Five kitchen upgrades on a budget",
+        "H3: Online Colour Consultation Service",
+        "H3: Online Colour Consultation Service",
+        "H3: How a Queenslander couple transformed their hum...",
+        "H3: How a Queenslander couple transformed their humble weathe...",
+        "H3: Woodcare Tips",
+        "H3: Woodcare Tips",
+        "H3: 50 Shades of White",
+        "H3: 50 Shades of White",
+        "H3: From the 90’s to the now",
+        "H3: From the 90’s to the now",
+        "H3: Coast Meets Colour",
+        "H3: Coast Meets Colour",
+        "H3: Bring old furniture back to life with Haymes Paint",
+        "H3: Bring old furniture back to life with Haymes Paint",
+        "H3: The Romantic Side of Paint",
+        "H3: The Romantic Side of Paint",
+        "H3: Elevate Your Home&#39;s Entrance: A Palette of Invi...",
+        "H3: Elevate Your Home&#39;s Entrance: A Palette of Inviting Front...",
+        "H3: Colour sampling made easy with curated sample p...",
+        "H3: Colour sampling made easy with curated sample packs",
+        "H3: Signs your deck needs some TLC",
+        "H3: Signs your deck needs some TLC"
+      ],
+      "words": 1754,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://modernizesolutions.com.au/blog/how-to-fix-paint-bubbling/",
+      "ok": true,
+      "title": "How to Fix Paint Bubbling: Causes & Repair (2026)",
+      "meta": "Fix paint bubbling with this step-by-step guide. Identify causes, repair blistered surfaces, and prevent future bubbling for a flawless finish.",
+      "h1": "How to fix paint bubbling (2026)",
+      "headings": [
+        "H1: How to fix paint bubbling (2026)",
+        "H2: Is blistering paint the same as bubbling?",
+        "H2: What is the difference between blistering, peeling, and alligatoring?",
+        "H2: Why is moisture the most common cause of paint bubbling in Melbourne?",
+        "H2: What tools do you need to fix paint bubbling?",
+        "H2: How do you repair paint bubbling step by step?",
+        "H2: Why is my ceiling paint bubbling?",
+        "H2: Why does your primer choice matter for preventing future bubbling?",
+        "H2: How long should you wait between coats to prevent bubbling?",
+        "H2: How do you fix exterior paint blistering caused by sun and heat?",
+        "H2: How do you stop paint from bubbling for good?",
+        "H2: What are the most common mistakes when fixing paint bubbling?",
+        "H2: When should you call a professional for paint bubbling?",
+        "H2: Frequently asked questions",
+        "H3: What causes paint bubbling on interior walls?",
+        "H3: Can you paint over bubbling paint?",
+        "H3: How do you fix paint bubbling on exterior walls?",
+        "H3: When should you call a professional for paint bubbling?",
+        "H2: More articles",
+        "H3: How to fix peeling paint in Melbourne homes (interior and exterior)",
+        "H3: How to Repaint a Weatherboard House in Melbourne: Prep, Sanding & Process (2026)",
+        "H3: Basalt Colour Guide: What Goes With Colorbond Basalt (2026)",
+        "H2: Common questions",
+        "H2: Same family. Same standard. Every job."
+      ],
+      "words": 3357,
+      "faqs": 1,
+      "schemaTypes": [
+        "ImageObject",
+        "Place",
+        "QuantitativeValue",
+        "PostalAddress",
+        "GeoCoordinates",
+        "ContactPoint",
+        "City",
+        "State",
+        "Country",
+        "Brand",
+        "OpeningHoursSpecification",
+        "GeoCircle"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://wollongongpainterdecorator.com.au/paint-bubbling-after-rain-heres-what-wollongong-homeowners-should-check-first/",
+      "ok": true,
+      "title": "Paint Bubbling After Rain: Causes & Fixes | Wollongong",
+      "meta": "Paint Bubbling After Rain can indicate moisture, poor adhesion or water entry. Learn what Wollongong homeowners should check and how to fix it.",
+      "h1": "",
+      "headings": [],
+      "words": 0,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Organization",
+        "WebPage"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question correctly but thinly. At 427 words, with 3 short FAQs, no tables and no schema, it trails the ranking pages (1,039 to 3,357 words, up to 13 H2s and 3 tables), which explain the difference between bubbling and blistering, step-by-step repair, primer choice and recoat timing in far more depth.",
+    "scoreNow": 45,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers 4 topics (causes, fixing, prevention, calling a pro), while modernizesolutions.com.au covers 12 H2 topics, including bubbling vs blistering, peeling and alligatoring, tools, primer choice and recoat timing."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "'paint bubbling' appears in the H1 and 'paint blisters' in body copy, but 'paint blistering', 'blistering paint', 'paint bubbles' and 'why does paint bubble' (50 to 90 searches each) are not in the copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page has 3 FAQs against 0 to 1 for competitors, but each answer is 1 to 2 sentences, well short of a 40 to 60 word answer-first standard, and there are fewer than the 6-question Nifty floor."
+      },
+      {
+        "area": "Depth and length",
+        "points": 3,
+        "max": 10,
+        "reason": "427 words against 1,039 (Dulux), 1,290 (Dulux Trade), 1,754 (Haymes) and 3,357 (Modernize)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 4 H2s, 3 H3s and key takeaways but 0 tables, while Modernize uses 13 question-style H2s and 3 tables."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while both Dulux pages carry Article, BreadcrumbList and Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a named author and an updated date, but no author credential, licence or years of experience, which are trust facts the business holds."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Core causes of blistering",
+        "evidence": "H2: Why Roof Paint Blisters (moisture in porous tiles, dirt, moss, loose paint, hot surface)"
+      },
+      {
+        "topic": "Cause checklist",
+        "evidence": "Painting soon after rain or on a dewy morning, poor cleaning, no sealer, coating too thick, roof too hot to touch"
+      },
+      {
+        "topic": "Repair method",
+        "evidence": "H2: Fixing Blistered Areas (scrape back to sound paint, wash, dry, seal or prime, recoat)"
+      },
+      {
+        "topic": "Widespread blistering",
+        "evidence": "If blistering is widespread, the whole roof may need stripping back and a full recoat"
+      },
+      {
+        "topic": "Prevention steps",
+        "evidence": "H2: Preventing It Next Time (clean and dry, seal porous tiles, two even coats, mild weather)"
+      },
+      {
+        "topic": "When to hire a professional",
+        "evidence": "H2: When to Call a Professional Roofer (steep, two storey, fragile or wet roofs; free written quote with photos)"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways block near the top"
+      },
+      {
+        "topic": "Short FAQs",
+        "evidence": "H3: Why is my new roof paint bubbling? / Will roof paint blisters go away? / Can I paint over blisters?"
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Bubbling vs blistering vs peeling vs cracking",
+        "why": "Modernize has 2 H2s on this and Haymes builds the whole page around it; 'paint cracking' has 70 searches.",
+        "keywords": [
+          "paint cracking",
+          "cracked paint",
+          "paint blistering"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How to tell the cause from the blister (moisture vs heat vs contamination)",
+        "why": "The Dulux Trade 'How does it occur?' section and Modernize's moisture H2 both diagnose the cause; this matches the 'why does paint bubble' question.",
+        "keywords": [
+          "why does paint bubble",
+          "paint bubbling"
+        ],
+        "volume": 720,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Step-by-step repair of blistered roof paint",
+        "why": "Modernize has a dedicated step-by-step H2 and a tools H2, and Dulux Trade has a Solution H2; our fix is a single paragraph.",
+        "keywords": [
+          "bubbling paint",
+          "paint blisters"
+        ],
+        "volume": 720,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Patch repair vs full strip and recoat decision table",
+        "why": "Modernize uses 3 tables and we have 0; this is a repair vs replace decision that suits a table.",
+        "keywords": [
+          "blistering paint",
+          "paint bubbles"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Sun and heat blistering on Sydney roofs",
+        "why": "Modernize has a dedicated H2 on exterior blistering from sun and heat; our page has only one line on hot surfaces.",
+        "keywords": [
+          "blistering in paint",
+          "bubbling in paint"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Bubbling after rain or dew",
+        "why": "The Wollongong competitor's title targets bubbling after rain, and Haymes and Dulux link blistering to moisture.",
+        "keywords": [
+          "paint bubbling"
+        ],
+        "volume": 720,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why sealer or primer choice matters",
+        "why": "Modernize has a dedicated primer H2; our page says 'no sealer on porous tiles' without explaining why.",
+        "keywords": [
+          "paint blistering"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Waiting time between coats",
+        "why": "Modernize has a dedicated H2 on wait times; our page says 'two even coats' but gives no timing guidance.",
+        "keywords": [
+          "paint bubbles"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Common mistakes when fixing blisters",
+        "why": "Modernize has a dedicated mistakes H2; this answers the follow-up question 'can I paint over blisters'.",
+        "keywords": [
+          "blistering paint"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Article, BreadcrumbList and FAQPage schema",
+        "why": "Both Dulux pages carry Article and BreadcrumbList; our page has no schema.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "paint bubbling",
+        "volume": 720,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and the opening paragraph"
+      },
+      {
+        "keyword": "bubbling paint",
+        "volume": 720,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Fixing Blistered Areas section"
+      },
+      {
+        "keyword": "paint blistering",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "New H2 on bubbling vs blistering"
+      },
+      {
+        "keyword": "paint blisters",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Why Roof Paint Blisters section"
+      },
+      {
+        "keyword": "blistering paint",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Patch repair vs full recoat table heading"
+      },
+      {
+        "keyword": "paint bubbles",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Diagnosis section"
+      },
+      {
+        "keyword": "bubbling in paint",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Sun and heat section"
+      },
+      {
+        "keyword": "blistering in paint",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Why Roof Paint Blisters section"
+      },
+      {
+        "keyword": "why does paint bubble",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "paint cracking",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Bubbling vs blistering vs cracking table"
+      },
+      {
+        "keyword": "cracked paint",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Bubbling vs blistering vs cracking table"
+      }
+    ],
+    "recommended": {
+      "title": "Paint Bubbling Causes and Fixes | Sydney Tile Roof Painting",
+      "meta": "Why roof paint bubbles or blisters on Sydney tile roofs, how blistered areas are scraped back, sealed and recoated, and the prep that stops paint bubbling.",
+      "h1": "Roof Paint Bubbling or Blistering: Causes and Fixes"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Bubbling, Blistering, Peeling or Cracking: What Is the Difference?",
+        "what": "Open with a one-sentence definition of roof paint blistering. Follow with a table comparing bubbling, blistering, peeling and cracked paint by what you see, the usual cause and the fix. For chalking, mention it briefly and link to /why-do-some-roof-paints-exhibit-chalking."
+      },
+      {
+        "action": "improve",
+        "section": "Why Roof Paint Blisters",
+        "what": "Lead with a 40 to 60 word direct answer. Then expand each cause (trapped moisture, dirt or moss, no sealer, thick coats, hot surface) into 2 to 3 sentences. For moss, mention it briefly and link to /why-is-your-painted-roof-tiles-attracting-more-moss-and-algae."
+      },
+      {
+        "action": "add",
+        "section": "How to Tell What Caused the Blisters",
+        "what": "Explain how the timing (soon after rain, or on a hot day) and the surface under the blister (wet tile, dirt, old paint) point to the cause. If water is coming from beneath the tiles, mention leaks briefly and link to /what-are-the-causes-of-a-roof-leak."
+      },
+      {
+        "action": "improve",
+        "section": "Fixing Blistered Areas",
+        "what": "Turn the paragraph into a numbered sequence: scrape back to sound paint, wash, dry, seal or prime, then apply two matching coats. Use the phrase 'bubbling paint' naturally. For washing, mention it briefly and link to /which-roof-cleaning-method-is-safest-for-tiles."
+      },
+      {
+        "action": "add",
+        "section": "Patch Repair or Full Recoat?",
+        "what": "Add a semantic table comparing isolated blisters with widespread blistering: what each looks like, the method (patch and recoat vs strip back and full recoat) and when each applies. Use no prices."
+      },
+      {
+        "action": "add",
+        "section": "Sun, Heat and Rain on Sydney Roofs",
+        "what": "Explain why a roof that is too hot to touch can skin over, and why rain or dew soon after painting can trap moisture under the coating. For recoat and drying timing, mention it briefly and link to /when-can-you-safely-walk-on-a-freshly-painted-roof."
+      },
+      {
+        "action": "improve",
+        "section": "Preventing It Next Time",
+        "what": "Explain why sealing porous tiles matters before the top coats. For product choice, mention it briefly and link to /which-paint-works-best-for-painting-concrete-roof-tiles. For recoating over existing coatings, link to /can-you-paint-over-old-roof-paint."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the author's credential line and the business's licence and 25 years of experience, once the client confirms the wording. Link the service mention to /our-services/concrete-tile-roof-painting with its KET anchor instead of the current generic 'book roof painting team' phrasing."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Expand the FAQs to 6, each with a 40 to 60 word answer-first reply, and mirror them exactly in FAQPage schema. Add Article (with dateModified and a Person author) and BreadcrumbList schema."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why is my new roof paint bubbling?",
+        "a": "New roof paint usually bubbles because something stopped the coating from bonding to the tile. The common causes are moisture trapped in porous tiles that turns to vapour in the sun, dirt, moss or loose old paint left on the surface, and painting on a roof so hot that the top skins over before the coat underneath dries."
+      },
+      {
+        "q": "Will roof paint blisters go away on their own?",
+        "a": "No. A blister means the coating has lost its grip on the surface underneath, and it will not settle back down. The loose paint has to be scraped or cleaned back to sound paint. The area is then washed, dried, sealed or primed, and recoated to match the rest of the roof."
+      },
+      {
+        "q": "Can I paint over blisters on my roof?",
+        "a": "No. New paint applied over a blister is bonded to coating that has already failed, so it lifts and fails along with it. The loose coating must be removed first, back to paint that is still firmly attached. The area is then cleaned, dried, sealed or primed, and given matching coats."
+      },
+      {
+        "q": "Does widespread blistering mean the whole roof needs repainting?",
+        "a": "Often, yes. Small, isolated blisters can be scraped back, sealed and recoated to match. If blistering covers much of the roof, the coating has lost adhesion over a wide area, and the whole roof may need stripping back and a full recoat so the new system bonds properly."
+      },
+      {
+        "q": "How do you stop roof paint blistering next time?",
+        "a": "Clean the roof thoroughly and let it dry completely. Seal porous tiles before the top coats, and apply two even coats rather than one thick coat. Paint in dry, mild weather, not in full midday heat, soon after rain or on a dewy morning."
+      },
+      {
+        "q": "When should I call a professional about blistered roof paint?",
+        "a": "Call a professional when the roof is steep, two storeys, fragile or wet, when you can see damage you cannot reach safely, or when you want the job done once and done properly. Sydney Tile Roof Painting inspects the roof, photographs what it finds and provides a free written quote."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "modernizesolutions.com.au",
+        "note": "It uses 13 question-style H2s, 3 tables and 3,357 words, covering the bubbling vs blistering difference, tools, step-by-step repair, primer choice and wait times between coats."
+      },
+      {
+        "domain": "duluxtrade.com.au",
+        "note": "It uses a clear Why, How does it occur, Solution and Prevention structure across 1,290 words, backed by Article, WebPage and BreadcrumbList schema."
+      },
+      {
+        "domain": "dulux.com.au",
+        "note": "Its paint problem solver page carries brand authority, Article and BreadcrumbList schema, and 1,039 words on exterior blistering."
+      },
+      {
+        "domain": "haymespaint.com.au",
+        "note": "It covers cracking, blistering, bubbling and peeling on one 1,754-word page, capturing the related defect searches our page ignores."
+      },
+      {
+        "domain": "wollongongpainterdecorator.com.au",
+        "note": "Its title targets the specific 'bubbling after rain' scenario, with BlogPosting schema, an angle our page mentions only in one bullet."
+      }
+    ]
+  },
+  "aiUsd": 0.1964,
+  "reportAt": "2026-12-28T04:38:24.234Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
