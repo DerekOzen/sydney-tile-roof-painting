@@ -1,0 +1,2238 @@
+{
+  "pageId": "pg-25",
+  "path": "/emergency-roof-repairs",
+  "keyword": "emergency roof repairs sydney",
+  "createdAt": "2026-12-28T04:33:08.852Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594760",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofrepairssydney.com.au/",
+      "domain": "roofrepairssydney.com.au",
+      "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+      "position": 1
+    },
+    {
+      "url": "https://everestroofrepairs.com.au/emergency-roof-repair-sydney-rightrepair/",
+      "domain": "everestroofrepairs.com.au",
+      "title": "Emergency Roof Repair Sydney: 24/7 Same-Day Leak Fix",
+      "position": 2
+    },
+    {
+      "url": "https://ivyroofing.com.au/services/residential-roofing/emergency-roof-repairs",
+      "domain": "ivyroofing.com.au",
+      "title": "Emergency Roof Repairs - Residential Leaking ...",
+      "position": 3
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/services/emergency-storm-damage/",
+      "domain": "innerwestroofrepairs.com.au",
+      "title": "Emergency Roof Repairs Sydney, 24/7",
+      "position": 4
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/lansvale/emergency-repairs",
+      "domain": "crownroofers.com.au",
+      "title": "24/7 Emergency Roof Repairs Lansvale — Same Day",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "bunnings powerpass",
+      "volume": 18100,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "repair roof near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair near me",
+      "volume": 5400,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and repair",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair",
+      "volume": 4400,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof plumber near me",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leak repairs",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair leak in roof",
+      "volume": 3600,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair",
+      "volume": 2900,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repairs near me",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs perth",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leaks repairs near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak repair near me",
+      "volume": 1300,
+      "difficulty": 36,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bunnings discount",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing company sydney",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repairs adelaide",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs contractors",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "iron roof repairs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fix",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixed",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing fix",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roof repairs near me",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs melbourne",
+      "volume": 260,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leaking repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist sydney",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialists sydney",
+      "volume": 260,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing specialists",
+      "volume": 260,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leak repairs perth",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements sydney",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof leak repairs",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repair service co",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof repair",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair emergency",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing emergency repairs",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "urgent roof repairs",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof repair near me",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof repairs near me",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair inner west",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof servicing",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me roof repair sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in sydney",
+      "volume": 170,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof repairs near me",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs brisbane",
+      "volume": 140,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leak repair brisbane",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repair service",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair services",
+      "volume": 140,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorations sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers sydney",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair service",
+      "volume": 140,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration sydney",
+      "volume": 140,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restorations sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "services for roof repair",
+      "volume": 140,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney affordable roofing services",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter roof restoration",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof restorations",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof repair near me",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roofing repair near me",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair bunnings",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leaks in heavy rain",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof plumber sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof specialists",
+      "volume": 110,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof work",
+      "volume": 110,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney local roofers",
+      "volume": 110,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing services",
+      "volume": 110,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof repairs",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof leak repair",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "trade assist bunnings",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof and ceiling repair",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency leaking roof repair",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof leak fix",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "emergency roof leak repairs",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof emergency repair",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof ceiling repair",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair emergency leak",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney pty ltd",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings cutting service near me",
+      "volume": 70,
+      "difficulty": 10,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof water damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage in roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water in roof damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak in roof who to call",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof who to call",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak who to call",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking who to call",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "who fixes leaking roofs",
+      "volume": 50,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bunnings handyman services prices",
+      "volume": 40,
+      "difficulty": 19,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "who to call for a leaky roof",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "who to call for leaking roof",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak sydney",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leak repair cost australia",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency roof repairs perth",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency roof repairs adelaide",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "emergency roof repairs sydney",
+      "volume": 20,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "bunnings installation cost",
+      "volume": 20,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "who to call for a leaking roof",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "24 hour emergency roof repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best emergency roof repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof leak repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs cost",
+      "volume": null,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to become a bunnings installer",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0439,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594760",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:37:22.720Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofrepairssydney.com.au/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://everestroofrepairs.com.au/emergency-roof-repair-sydney-rightrepair/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Emergency Roof Repair Sydney: 24/7 Same-Day Leak Fix",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://ivyroofing.com.au/services/residential-roofing/emergency-roof-repairs",
+        "domain": "ivyroofing.com.au",
+        "title": "Emergency Roof Repairs - Residential Leaking ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.innerwestroofrepairs.com.au/services/emergency-storm-damage/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Emergency Roof Repairs Sydney, 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.crownroofers.com.au/suburbs/lansvale/emergency-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Lansvale — Same Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://alcoroofing.com.au/services/emergency-roof-repairs/",
+        "domain": "alcoroofing.com.au",
+        "title": "Emergency Roof Repairs Sydney | Alco Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://austoplineroofing.com.au/emergency-roof-repairs-sydney-how-to-handle-storm-damage-and-leaks-fast/",
+        "domain": "austoplineroofing.com.au",
+        "title": "How To Handle Storm Damage And Leaks Fast",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.mremergency.com.au/service-areas/nsw/roofer-sydney/",
+        "domain": "mremergency.com.au",
+        "title": "Emergency Roofing Plumbers in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://samsroofing.com.au/services/emergency-roof-repairs/",
+        "domain": "samsroofing.com.au",
+        "title": "Emergency & Storm Damage Roof Repairs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.aimlocal.com.au/services/roofing-services/emergency-roofing-services/",
+        "domain": "aimlocal.com.au",
+        "title": "Emergency Roofing Services Sydney, Central Coast and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://spsroofing.com.au/services/emergency-roof-repairs/",
+        "domain": "spsroofing.com.au",
+        "title": "Emergency Roof Repairs Sydney | 24/7 Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://roofrepairssutherlandshire.com.au/services/emergency-roof-repairs",
+        "domain": "roofrepairssutherlandshire.com.au",
+        "title": "24/7 emergency roof repairs in the Sutherland Shire",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://aussieroofrepairs.com.au/emergency-roof-repairs-sydney/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Emergency Roof Repairs Sydney | Make-Safe, Tarping, 7 Days",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.trp-pro.com.au/emergency-roofing-services",
+        "domain": "trp-pro.com.au",
+        "title": "Emergency Roofing & Repair Services | Sydney, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://dbzcontracting.com.au/services/emergency-roof-repairs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Emergency Roof Repairs Sydney | 24/7 Phone Line",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.swrp.com.au/emergency-repairs",
+        "domain": "swrp.com.au",
+        "title": "Emergency Roof Repairs 24/7, NSW & ACT",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.sal-roofing.com.au/emergency",
+        "domain": "sal-roofing.com.au",
+        "title": "Emergency Roof Repairs Sydney | 24/7 - SAL Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://yourlocalroofers.com.au/services/24-7-emergency-repairs-make-safes/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://qaco.com.au/roofing-service/emergency-roofing/",
+        "domain": "qaco.com.au",
+        "title": "Emergency Roofing - QACO",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://ivyroofing.com.au/services/commercial-roofing/commercial-emergency-roof-repairs/",
+        "domain": "ivyroofing.com.au",
+        "title": "Emergency Roof Repairs - Commercial Leaking ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://adko.localchoice.com.au/emergency-roofing/",
+        "domain": "adko.localchoice.com.au",
+        "title": "Storm Damage & Roof Leak Repairs | ADKO",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofrepairssydney.com.au/emergency-roof-repairs-sydney-2/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Emergency roof repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.crownroofers.com.au/suburbs/sans-souci/emergency-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Sans Souci — Same Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.roofingandgutteringexperts.com.au/roofing-services/roof-repairs",
+        "domain": "roofingandgutteringexperts.com.au",
+        "title": "Fast & Reliable Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.youtube.com/watch?v=BWoNaS3TPO8",
+        "domain": "youtube.com",
+        "title": "Emergency Roof Leaks: What to Do After a Sydney Storm",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://roofleakrepairsydney.com.au/emergency-roof-leak-repairs/",
+        "domain": "roofleakrepairsydney.com.au",
+        "title": "Emergency Roof Leak Repairs | 24/7 Fast Response",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://sydneywidemetalroofing.com.au/emergerncy-roof-repair/",
+        "domain": "sydneywidemetalroofing.com.au",
+        "title": "24 Hrs Emergency Roof Repairs Services & Specialists in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://redleafroofrepairs.com.au/emergency-roof-repairs-sydney/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Emergency Roof Repairs Sydney | 24/7 Rapid Response",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.ontra.com.au/services/emergency-repairs",
+        "domain": "ontra.com.au",
+        "title": "Emergency Repairs Sydney — ONTRA Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofingcorp.net.au/services/emergency-roof-repairs-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Emergency Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-potts-point/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Emergency Roof Leak Repair Potts Point, 2011",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/emergency-roof-repairs/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Emergency Roof Repairs Sydney | Blox Maintenance Worx",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://repairmyroof.com.au/emergency",
+        "domain": "repairmyroof.com.au",
+        "title": "Emergency Roof Repairs, Sydney, Roof Leak Repair Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://sydneyroofsrepair.com.au/services/emergency-roof-replacement/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Emergency Roof Repairs Sydney | Storm & Hail Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.aptroofing.com.au/roofing-services-in-sydney-what-to-do-when-disaster-strikes/",
+        "domain": "aptroofing.com.au",
+        "title": "Roofing Services in Sydney: What to Do When Disaster ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://robertpridmoreroofing.com.au/emergency-roofing/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Emergency Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://austoplineroofing.com.au/roof-repairs-sydney/",
+        "domain": "austoplineroofing.com.au",
+        "title": "Roof Leak & Repair Sydney | Fast, Reliable Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://laurentshomecare.com.au/services/emergency-roof-reapir/",
+        "domain": "laurentshomecare.com.au",
+        "title": "Emergency Roof Reapir - Laurent's Home Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://localroofingcompany.com.au/services/emergency-roof-repairs/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Emergency Roof Repairs - Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.armorroofing.com.au/services/roof-repairs-sydney",
+        "domain": "armorroofing.com.au",
+        "title": "Roof Repairs Sydney | Emergency Roof Leak Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://roofrepairssydney.com.au/services/emergency-storm-damage/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Emergency Roof Repairs Sydney: 24/7 Storm Damage Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://spsroofing.com.au/services/roof-repairs/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Sydney | Same Day Service | $0 Call Out*",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.roofgroup.com.au/repair",
+        "domain": "roofgroup.com.au",
+        "title": "Roof Repairs Sydney - 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://tileandmetalroofing.com.au/24-7-emergency-repairs-make-safes/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "24/7 Emergency Roof Repairs & Make Safes Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://leichhardtlocalroofers.com.au/emergency-roof-repairs/",
+        "domain": "leichhardtlocalroofers.com.au",
+        "title": "Emergency Roof Repairs Leichhardt | 24/7 Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.crownroofers.com.au/suburbs/strathfield/emergency-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Strathfield — Same Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://everestroofrepairs.com.au/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Everest Roof Repairs: Roof Repair & Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://crmroof.com.au/what-we-do/emergency-roof-repairs/",
+        "domain": "crmroof.com.au",
+        "title": "Emergency Roof Repairs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://ontimetradie.com.au/services/roofing-services/emergency-roofing-services/",
+        "domain": "ontimetradie.com.au",
+        "title": "Emergency Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://24hourservice.com.au/roof-repairs/",
+        "domain": "24hourservice.com.au",
+        "title": "24 Hour Service Roof Plumber Sydney, Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://groupofroofers.com.au/emergency-roof-repairs-24-7/",
+        "domain": "groupofroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs | Urgent Roofing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.austechbuilding.com.au/now-offering-24-7-emergency-roof-repair-services/",
+        "domain": "austechbuilding.com.au",
+        "title": "24/7 Emergency Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://emergencyroofrepair.com.au/",
+        "domain": "emergencyroofrepair.com.au",
+        "title": "Emergency Roof Repair – Your emergency roofing contractor ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://blroofingsolutions.com.au/services/emergency-roof-repairs-sydney/petersham",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Emergency Roof Repairs Petersham",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://zenithroofingsydney.com.au/services/emergency-roof-repairs/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "24/7 Emergency Roof Repairs Sydney | Urgent Roof Fixing",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-leichhardt/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Leichhardt | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://repairmyroof.com.au/services",
+        "domain": "repairmyroof.com.au",
+        "title": "Roof repairs, Sydney, Services, Roof leak repair Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://sydneycrownroofinggutters.com.au/blog/emergency-roof-repairs-in-west-hoxton-what-to-do-when-a-leak-hits",
+        "domain": "sydneycrownroofinggutters.com.au",
+        "title": "Emergency Roof Repairs West Hoxton",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://completeroofs.com.au/emergency-roof-repair-sydney/",
+        "domain": "completeroofs.com.au",
+        "title": "Emergency Roof Leak Repair Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.crownroofers.com.au/suburbs/wetherill-park/emergency-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Wetherill Park — Same Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://northshoreroofrepairs.com.au/emergency-roof-repairs/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Urgent Roof Repairs North Shore | 7AM–8PM Daily",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.aptroofing.com.au/sydneys-emergency-roof-repairs-quick-reliable/",
+        "domain": "aptroofing.com.au",
+        "title": "Sydney's Emergency Roof Repairs: Quick & Reliable",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=ACYFjv-WWLI",
+        "domain": "youtube.com",
+        "title": "How to Handle Roof Emergencies Swiftly and Safely",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://vertecroofing.com.au/what-is-an-emergency-roof-repair/",
+        "domain": "vertecroofing.com.au",
+        "title": "What Is an Emergency Roof Repair?",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://emergencyhomeservices.com.au/roofing/",
+        "domain": "emergencyhomeservices.com.au",
+        "title": "Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.roofingdynamix.com.au/emergency-roof-repairs-sydney/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Fast Emergency Roof Repairs Sydney: Avoid Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.facebook.com/7NEWSsydney/videos/roof-repair-scam-targeting-elderly-homeowners-in-sydneys-inner-west/1680841933157329/",
+        "domain": "facebook.com",
+        "title": "Sydney police want help to find a fake tradie trying to scam ...",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://www.wsggroup.com.au/roofing-services/emergency-roof-repairs-services/",
+        "domain": "wsggroup.com.au",
+        "title": "Emergency Roof Repairs & Roof Leaks Sydney | WSG Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://everestroofrepairs.com.au/24-hour-roof-repair-sydney/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "24 Hour Roof Repair Sydney – Same Day Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://blroofingsolutions.com.au/services/emergency-roof-repairs-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Emergency Roof Repairs Sydney | Leak & Storm Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://roofrepairscastlehill.com.au/services/emergency-roof-repairs/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "Emergency Roof Repairs Castle Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.sewersurgeon.com.au/roofing",
+        "domain": "sewersurgeon.com.au",
+        "title": "Roof Plumber Sydney | Emergency Leaking Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-carlton/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Carlton | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://sydneygutterguys.com.au/roof-repairs-sydney/",
+        "domain": "sydneygutterguys.com.au",
+        "title": "Emergency & Leaking Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://sydneyroofleaks.com.au/emergency-roof-repair-sydney/",
+        "domain": "sydneyroofleaks.com.au",
+        "title": "Emergency Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.austechbuilding.com.au/our-services/roof-repairing/",
+        "domain": "austechbuilding.com.au",
+        "title": "Expert Roof Repairing",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.roofmaintenancesydney.com.au/services/emergency-roof-repairs",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Emergency roof repairs in Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.crownroofers.com.au/suburbs/oatley/emergency-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "24/7 Emergency Roof Repairs Oatley — Same Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://sydneyroofingdirect.com.au/emergency-roof-repairs/",
+        "domain": "sydneyroofingdirect.com.au",
+        "title": "Guttering Sydney & Surrounding Areas - Sydney Roofing Direct",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://hardlineroofing.au/services/emergency-roof-repairs/",
+        "domain": "hardlineroofing.au",
+        "title": "24/7 emergency roof repairs in Sydney | Hardline Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=sjowEvHmaE4",
+        "domain": "youtube.com",
+        "title": "What to do if the ceiling is dripping from a leaking roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://response-roofing.com.au/",
+        "domain": "response-roofing.com.au",
+        "title": "Response Roofing 247 | 24/7 Roof Leak Repairs & Roofers ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://urgenttradie.com.au/emergency-roof-repair/",
+        "domain": "urgenttradie.com.au",
+        "title": "Emergency Roof Repair in Sydney - UrgenTTradie",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://sydneylocalroofers.com.au/emergency-roof-repairs/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Emergency Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://roofrepairschatswood.com.au/services/emergency-roof-repairs/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Emergency Roof Repairs Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.roofgroup.com.au/blog/emergency-roof-repairs-sydney-after-storm-damage-what-homeowners-should-do-immediately",
+        "domain": "roofgroup.com.au",
+        "title": "Emergency Roof Repairs Sydney After Storm Damage ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://southsydneyroofing.com.au/24-7-emergency-roof-repair/",
+        "domain": "southsydneyroofing.com.au",
+        "title": "24/7 Emergency Roof Repair Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/emergency-roofing/emergency-roof-repairs/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Emergency Roof Repairs, Sydney Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneycommercialandstrataroofing.com.au/24-7-emergency-repairs/",
+        "domain": "sydneycommercialandstrataroofing.com.au",
+        "title": "24/7 Emergency Repairs - Sydney Commercial and Strata ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://budgetroofpainting.com.au/emergency-roof-leak-repairs/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Emergency Roof Leak Repairs | $0 Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://innerwestlocalroofing.com.au/emergency-roof-repairs/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Emergency Roof Repairs Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://sydneytileroofpainting.com.au/emergency-roof-repairs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Emergency Roof Repairs Sydney | Fast Storm Damage ...",
+        "kind": "own"
+      },
+      {
+        "position": 98,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-revesby/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Revesby | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://everestroofrepairs.com.au/storm-damaged-roof-repair-sydney-fast-reliable-help/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Storm Damaged Roof Repair Sydney: Complete Guide 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 101,
+        "url": "https://blroofingsolutions.com.au/services/commercial-roof-repairs-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Commercial Roof Repairs Sydney | Leaks, Flat Roofs & ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 97
+  },
+  "chosen": [
+    "https://roofrepairssydney.com.au/",
+    "https://everestroofrepairs.com.au/emergency-roof-repair-sydney-rightrepair/",
+    "https://ivyroofing.com.au/services/residential-roofing/emergency-roof-repairs",
+    "https://www.innerwestroofrepairs.com.au/services/emergency-storm-damage/",
+    "https://www.crownroofers.com.au/suburbs/lansvale/emergency-repairs"
+  ],
+  "chosenAt": "2026-12-28T04:37:23.227Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/emergency-roof-repairs",
+    "ok": true,
+    "title": "Emergency Roof Repairs Sydney | Fast Storm Damage Response",
+    "meta": "Emergency roof repairs in Sydney for storm damage, fallen branches and sudden leaks. We make the roof safe and watertight, then fix it properly. Call now.",
+    "h1": "Emergency Roof Repairs in Sydney",
+    "headings": [
+      "H1: Emergency Roof Repairs in Sydney",
+      "H2: What Counts as a Roof Emergency",
+      "H3: Storm and Wind Damage",
+      "H3: Fallen Trees and Branches",
+      "H3: Sudden Leaks Through the Ceiling",
+      "H2: What to Do Before We Arrive",
+      "H2: How Fast We Respond",
+      "H2: Making the Roof Watertight",
+      "H2: Permanent Repairs After the Storm",
+      "H2: Insurance Paperwork and Photos",
+      "H2: Emergency Roof Repair FAQs",
+      "H3: How quickly can you get to an emergency roof repair?",
+      "H3: Can you help outside business hours or on weekends?",
+      "H3: Can you tarp a roof in the rain?",
+      "H3: Will insurance pay for emergency repairs?",
+      "H3: What should I do if water is coming through the ceiling?",
+      "H3: How much does an emergency call out cost?",
+      "H3: What warranty comes with emergency roof repairs?",
+      "H3: Repair or replace: when is emergency roof repairs not the right fix?",
+      "H3: Which parts of Sydney do you cover for emergency roof repairs?",
+      "H3: Which roof types and materials do you work on for emergency roof repairs?",
+      "H3: What maintenance keeps the roof right after emergency roof repairs?"
+    ],
+    "words": 1450,
+    "faqs": 11,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://roofrepairssydney.com.au/",
+      "ok": true,
+      "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+      "meta": "Family-run roof and gutter repairs across central Sydney: CBD, Eastern Suburbs, North Shore, Inner West. 30+ years, open 24/7. Call 1300 217 113.",
+      "h1": "Roof repairs across Sydney, found at the source and fixed once.",
+      "headings": [
+        "H1: Roof repairs across Sydney, found at the source and fixed once.",
+        "H2: What’s going on with your roof?",
+        "H3: Water coming through the ceiling",
+        "H2: What Sydney customers say on Google",
+        "H2: From the first call to a dry ceiling",
+        "H3: You call or send three answers",
+        "H3: We get up and look properly",
+        "H3: A fixed price in writing, then the work",
+        "H2: Roof and gutter repairs, roof restoration and roof replacement in Sydney",
+        "H2: Recent roofs, photographed by the crew",
+        "H2: Central Sydney, harbour to the Shire",
+        "H3: City & Inner South",
+        "H3: Eastern Suburbs",
+        "H3: Inner West",
+        "H3: Lower North Shore",
+        "H3: Northern Beaches",
+        "H3: Ryde & Hunters Hill",
+        "H3: St George & Sutherland",
+        "H2: Roof repair questions, answered straight",
+        "H2: Roof or gutter trouble? Talk to us today."
+      ],
+      "words": 5492,
+      "faqs": 10,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PropertyValue",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "AdministrativeArea",
+        "Place",
+        "Offer",
+        "Service",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://everestroofrepairs.com.au/emergency-roof-repair-sydney-rightrepair/",
+      "ok": true,
+      "title": "Emergency Roof Repair Sydney | Get Help with Roof Damage",
+      "meta": "Looking for emergency roof repair Sydney services? Get professional help with sudden roof leaks, storm damage, and broken tiles. Request a free quote today.",
+      "h1": "Emergency Roof Repair Sydney: 24/7 Same-Day Leak Fix",
+      "headings": [
+        "H1: Emergency Roof Repair Sydney: 24/7 Same-Day Leak Fix",
+        "H1: Emergency Roof Repair Sydney: 24/7 Same-Day Leak Fix",
+        "H2: What Is Emergency Roof Repair in Sydney?",
+        "H3: When Do You Need Emergency Roof Repairs?",
+        "H3: Common Causes of Emergency Roof Damage",
+        "H4: Fallen Tree Branches and Storm Debris",
+        "H4: Warning Signs You Need Emergency Roof Repair",
+        "H3: Our Emergency Roof Repair Process",
+        "H3: Our Roofing Services Across Sydney",
+        "H3: Roof Restoration and Roof Painting",
+        "H3: Valley Repairs and Replacement",
+        "H3: Rebedding and Repointing Ridge Caps",
+        "H3: Roof Gutter and Driveway Cleaning",
+        "H3: Make Safe Roof Reports and Inspections",
+        "H3: Flashing and Dektite Installations",
+        "H3: Whirlybird and Roof Vent Installations",
+        "H3: Roof Sarking and Insulation",
+        "H3: Skylight Repairs and Replacements",
+        "H3: Roof Repairs and Maintenance",
+        "H4: Emergency Roof Repair Costs in Sydney",
+        "H4: Areas We Service Across Sydney",
+        "H4: Why Choose Everest Roof Repairs Sydney?",
+        "H3: Why Homeowners Call Us During Heavy Rain",
+        "H4: Frequently Asked Questions",
+        "H4: Contact Everest Roof Repairs, Sydney.",
+        "H2: Leave a Reply Cancel reply",
+        "H2: Pages",
+        "H2: Services",
+        "H2: Social Links",
+        "H2: Member Badge"
+      ],
+      "words": 1599,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/services/residential-roofing/emergency-roof-repairs",
+      "ok": true,
+      "title": "Emergency Roof Repairs - Residential Leaking Roof Repairs | Ivy Roofing Specialists",
+      "meta": "Facing a roof emergency? Ivy Roofing provides 24/7 emergency roof repairs across Sydney. Fast, reliable service for leaks, storm damage &amp; more. Call now!",
+      "h1": "Emergency Roofing Repairs",
+      "headings": [
+        "H1: Emergency Roofing Repairs",
+        "H2: When You Need Us Most, We’re Here",
+        "H2: Accredited and Associated",
+        "H2: Comprehensive Emergency Roof Leak Repair",
+        "H2: Emergency Roof Repairs Sydney – Local Experts at Your Service",
+        "H2: Need a Roofing Service?",
+        "H2: Emergency Roof Tile Repair – Keeping Your Home Safe and Dry",
+        "H2: Dedicated to Excellence in Emergency Roofing Repairs",
+        "H2: Emergency Roofing Repairs – Safety and Prevention Tips",
+        "H2: Why Choose Ivy Roofing for Your Emergency Roof Repairs?",
+        "H2: Contact Us for Emergency Roof Repairs",
+        "H2: Why Choose Ivy Roofing",
+        "H3: Fully Licensed & Insured",
+        "H3: We answer our phones",
+        "H3: Trusted upfront pricing",
+        "H3: We’re always on time",
+        "H3: Fully Licensed & Insured",
+        "H2: See some of our Work",
+        "H3: Aged Care Facility",
+        "H3: Aged Care & Retirement Village",
+        "H2: Frequently Asked Questions",
+        "H2: We’re local to your location",
+        "H3: Our locations we service",
+        "H3: Roof Repairs Millers Point",
+        "H3: Roof Repairs Dawes Point",
+        "H3: Roof Repairs Ultimo",
+        "H3: Roof Repairs Naremburn",
+        "H3: Roof Repairs Normanhurst",
+        "H3: Roof Repairs Pymble",
+        "H3: Roof Repairs St Ives",
+        "H3: Roof Repairs McMahons Point",
+        "H3: Roof Repairs Gordon",
+        "H3: Roof Repairs Waverton",
+        "H2: 100% Satisfaction Guaranteed",
+        "H2: 30,000+ Satisfied Clients",
+        "H2: 20+ Years Experience",
+        "H2: Accredited and Associated",
+        "H2: What our happy customers say",
+        "H2: Related Blog posts",
+        "H3: Roof Maintenance Checklist for Sydney Summers: Protecting Your Home from Heat and Storms"
+      ],
+      "words": 3988,
+      "faqs": 5,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/services/emergency-storm-damage/",
+      "ok": true,
+      "title": "Emergency Roof Repairs Sydney, 24/7 | Inner West Roof Repairs",
+      "meta": "Emergency roof repairs and roof leak repairs across Sydney, 24/7: tarping and make-safe after storms. The phone is answered day and night: 1300 169 810.",
+      "h1": "Emergency roof repairs in Sydney, 24/7: leaks & storm damage",
+      "headings": [
+        "H1: Emergency roof repairs in Sydney, 24/7: leaks & storm damage",
+        "H2: Signs you need this",
+        "H2: Tell us about the roof",
+        "H2: What’s included",
+        "H2: How an emergency roof leak repair works",
+        "H2: Storm damage roof repair and your insurer",
+        "H2: Urgent roof repairs across the Inner West and Greater Sydney",
+        "H2: What this looks like on the roof",
+        "H2: What this costs, honestly",
+        "H3: How much of the roof is involved",
+        "H3: What it&#x27;s made of",
+        "H3: How hard it is to get to",
+        "H3: What&#x27;s underneath",
+        "H2: Common questions",
+        "H2: Where we work",
+        "H2: Roof or gutter trouble? Talk to us today."
+      ],
+      "words": 1268,
+      "faqs": 10,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Service",
+        "AdministrativeArea"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/lansvale/emergency-repairs",
+      "ok": true,
+      "title": "24/7 Emergency Roof Repairs Lansvale — Same Day",
+      "meta": "Active leak in Lansvale? Crown Roofers attends emergencies the same day. NSW licensed (471250C), $20M insured. Call 0480 086 787.",
+      "h1": "Emergency Roof Repairs in Lansvale",
+      "headings": [
+        "H1: Emergency Roof Repairs in Lansvale",
+        "H2: Expert Emergency Roof Repairs in Lansvale",
+        "H2: Emergency roof repairs across Greater Sydney",
+        "H2: What happens after the call",
+        "H2: Storm and insurance documentation",
+        "H2: Emergency repair cost",
+        "H3: Why Lansvale Homeowners Choose Crown Roofers",
+        "H3: Frequently Asked Questions — Emergency Roof Repairs in Lansvale",
+        "H2: Other Roofing Services Available in Lansvale",
+        "H3: Roof Repairs in Lansvale",
+        "H3: Roof Replacement in Lansvale",
+        "H3: Colorbond Roofing in Lansvale",
+        "H3: Tile Roofing in Lansvale",
+        "H3: Gutters & Downpipes in Lansvale",
+        "H2: Tell us what&#x27;s happening",
+        "H2: Related Reading",
+        "H3: Sydney Homeowner&#x27;s Complete Gutter Maintenance Guide",
+        "H3: Does Home Insurance Cover Roof Damage in NSW? (2025 Guide)",
+        "H3: Do You Need a Roof Inspection Report for Insurance in Sydney?"
+      ],
+      "words": 1070,
+      "faqs": 6,
+      "schemaTypes": [
+        "ImageObject",
+        "PostalAddress",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "Place",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "OfferCatalog",
+        "Offer",
+        "Service"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a focused, well-structured emergency page with 11 answer-first FAQs and the only safety table in the set, but it carries no schema at all, while Inner West Roof Repairs and Crown Roofers ship Service, FAQPage and business markup. It also trails on proof and trust (no licence or insurance detail, no years in business, no emergency job examples) and on depth against the longest rankers (1,450 words vs 5,492 and 3,988).",
+    "scoreNow": 64,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 19,
+        "max": 25,
+        "reason": "The page covers storms, fallen branches, ceiling leaks, safety steps, response, make-safe, permanent repairs and insurance. It lacks the cost factor section that 3 of 5 competitors run and the warning signs and photographed emergency jobs that 3 of 5 show."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'Emergency roof repairs' (110), 'emergency roof repair' (210) and 'urgent roof repairs' (210) are in copy. The emergency leak cluster ('emergency roof leak repair' and 'emergency leaking roof repair', 90 each) and 'roof and ceiling repair' (90) are not used."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 9,
+        "max": 10,
+        "reason": "The page has 11 FAQs against 10, 10, 6, 5 and 0 for competitors. Its cost answer gives no factors, while Inner West Roof Repairs breaks cost into 4 drivers."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 1,450 words the page beats Inner West (1,268) and Crown (1,070) but sits well below roofrepairssydney.com.au (5,492), Ivy Roofing (3,988) and Everest (1,599)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "It has a clear H2/H3 tree, a jump menu and 1 situation table, where all 5 competitors have 0 tables. It still lacks a make-safe vs permanent repair decision table and a cost factors table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types. Inner West has Service and FAQPage, Crown has Organization, Service and OfferCatalog, and roofrepairssydney.com.au has RoofingContractor, Service and BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, but no licence or insurance statement, no 25 years in business, no review quotes and no emergency job write-ups. Ivy shows 'Fully Licensed and Insured' and 20+ years, and 2 competitors show photographed jobs."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of a roof emergency",
+        "evidence": "H2: What Counts as a Roof Emergency (answer-first definition)"
+      },
+      {
+        "topic": "Storm, wind and hail damage",
+        "evidence": "H3: Storm and Wind Damage"
+      },
+      {
+        "topic": "Fallen trees and branches",
+        "evidence": "H3: Fallen Trees and Branches"
+      },
+      {
+        "topic": "Water through the ceiling scenario",
+        "evidence": "H3: Sudden Leaks Through the Ceiling"
+      },
+      {
+        "topic": "Safety steps before arrival",
+        "evidence": "H2: What to Do Before We Arrive, with a situation / safety step / what we do table"
+      },
+      {
+        "topic": "Honest response times",
+        "evidence": "H2: How Fast We Respond"
+      },
+      {
+        "topic": "Make safe and tarping",
+        "evidence": "H2: Making the Roof Watertight"
+      },
+      {
+        "topic": "Permanent repair process",
+        "evidence": "H2: Permanent Repairs After the Storm, 4 numbered steps"
+      },
+      {
+        "topic": "Insurance documentation",
+        "evidence": "H2: Insurance Paperwork and Photos"
+      },
+      {
+        "topic": "Commercial FAQ set",
+        "evidence": "H2: Emergency Roof Repair FAQs, 11 questions"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What drives the cost of an emergency call out",
+        "why": "Inner West, Crown and Everest all have a cost section. The current FAQ answer gives no factors.",
+        "keywords": [
+          "emergency roof repairs",
+          "emergency roof repair"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Emergency roof leak repair section",
+        "why": "This is a 90/month cluster repeated across 6 variants, and Ivy and Inner West both have an emergency leak H2. The page has no emergency leak heading.",
+        "keywords": [
+          "emergency roof leak repair",
+          "emergency leaking roof repair",
+          "emergency roof leak repairs",
+          "emergency roof leak fix"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence, insurance and experience",
+        "why": "Ivy and Crown show licences or credentials and years of experience. The client holds a licence and has 25 years in business, but neither appears on the page.",
+        "keywords": [
+          "emergency roof repairs"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Recent emergency jobs with photos",
+        "why": "roofrepairssydney.com.au, Ivy and Inner West show photographed work. Our page has 2 captioned images but no job write-ups.",
+        "keywords": [
+          "urgent roof repairs"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Customer reviews on the page",
+        "why": "roofrepairssydney.com.au and Ivy run review sections. Our page only links to 17 Google reviews.",
+        "keywords": [
+          "emergency roof repair"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Warning signs that need urgent attention",
+        "why": "Everest and Inner West both have a signs section, which supports the 'roof repair emergency' (210) query.",
+        "keywords": [
+          "roof repair emergency",
+          "urgent roof repairs"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof and ceiling damage after a storm leak",
+        "why": "'Roof and ceiling repair' and 'roof ceiling repair' are 90/month each, and the page discusses ceiling water without naming the combined damage.",
+        "keywords": [
+          "roof and ceiling repair",
+          "roof ceiling repair"
+        ],
+        "volume": 90,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "emergency roof repair",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "opening paragraph and H2: What Counts as a Roof Emergency"
+      },
+      {
+        "keyword": "urgent roof repairs",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2: What Counts as a Roof Emergency"
+      },
+      {
+        "keyword": "roof repair emergency",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new warning signs section"
+      },
+      {
+        "keyword": "roofing emergency repairs",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: How Fast We Respond"
+      },
+      {
+        "keyword": "emergency roof repairs",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1 and FAQ"
+      },
+      {
+        "keyword": "emergency roof leak repair",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 on emergency leaks"
+      },
+      {
+        "keyword": "emergency leaking roof repair",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 on emergency leaks"
+      },
+      {
+        "keyword": "emergency roof leak fix",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: Making the Roof Watertight"
+      },
+      {
+        "keyword": "roof and ceiling repair",
+        "volume": 90,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Sudden Leaks Through the Ceiling"
+      },
+      {
+        "keyword": "emergency roof repairs near me",
+        "volume": 140,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "served by area coverage and the Business Profile, not written as 'near me'"
+      }
+    ],
+    "recommended": {
+      "title": "Emergency Roof Repairs Sydney | Sydney Tile Roof Painting",
+      "meta": "Emergency roof repairs in Sydney for storm damage, fallen branches and sudden leaks. We make your roof safe and watertight, then fix it properly. Call us now.",
+      "h1": "Emergency Roof Repairs in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Emergency Roof Leak Repair When Water Is Coming In",
+        "what": "Explain answer-first what an emergency roof leak repair involves: covering the entry point, then tracing the source once dry. Mention the leak tracing briefly and link to /our-services/roof-leak-detection rather than covering detection here."
+      },
+      {
+        "action": "add",
+        "section": "What Affects the Cost of an Emergency Call Out",
+        "what": "Add a table of the cost drivers already named on the page (time of call, access, what is needed to make safe), with a 'guide only, not a quote' note and no prices. Mention briefly and link to /roof-repairs-cost-sydney for permanent repair pricing."
+      },
+      {
+        "action": "add",
+        "section": "Make Safe or Permanent Repair: What Happens on Each Visit",
+        "what": "Add a comparison table setting out the make-safe visit (tarps, reset or spare tiles, sealing) against the permanent repair (matched tiles, re-bedded ridges, new flashings). Use only the methods already listed on the page."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Roof Needs Urgent Repairs",
+        "what": "List the symptoms customers report (slipped or missing tiles, sagging ceiling, water running down walls, flashings torn from walls), each with whether it is an emergency or can wait for a booked repair."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Roofers With 25 Years on Sydney Roofs",
+        "what": "State the licence (client to supply the number) and the 25 years in business, and quote real Google reviews from the connected profile. Do not add insurance or 24 hour claims until the client confirms them."
+      },
+      {
+        "action": "improve",
+        "section": "Sudden Leaks Through the Ceiling",
+        "what": "Work in 'roof and ceiling repair' naturally, explaining that stopping roof water first protects the ceiling. Do not promise ceiling replastering unless the client confirms they offer it."
+      },
+      {
+        "action": "improve",
+        "section": "Which parts of Sydney do you cover for emergency roof repairs?",
+        "what": "Name the main regions served and link in the prose to the existing hubs, such as /inner-west-roofing-repairs and /suburbs/roofing-north-shore. Mention them briefly without targeting their keywords."
+      },
+      {
+        "action": "improve",
+        "section": "Permanent Repairs After the Storm",
+        "what": "Add one or two real emergency job write-ups with photos once the client supplies them. Link the ridge and valley work in the prose to /our-services/roof-repointing and /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Schema (no visible heading)",
+        "what": "Add Service with areaServed Sydney and no street address, FAQPage mirroring the visible FAQs verbatim, and BreadcrumbList for Home, Our Services and Emergency Roof Repairs."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does an emergency roof leak repair involve?",
+        "a": "The first visit is about stopping the water. Depending on the damage, we reset slipped tiles, fit spare tiles, seal gaps or fit a weighted tarp over the area. Once the roof is dry, we come back, trace the source and fix the cause properly with matched materials, and give you a written quote first."
+      },
+      {
+        "q": "Is a slow ceiling stain a roof emergency?",
+        "a": "Usually not. A roof emergency is damage that lets water in now or puts people at risk, such as tiles torn off in a storm, a branch through the roof or water pouring through the ceiling. A slow stain that appears after heavy rain can usually wait for a booked repair."
+      },
+      {
+        "q": "Do I need a roof plumber or a roofer for a storm leak?",
+        "a": "Many people search for an emergency roof plumber when the fault is really in the roof itself, such as a cracked tile or a failed valley. That is the work our emergency roofing service covers. We make the roof watertight first, then find and fix the cause once it is safe."
+      },
+      {
+        "q": "Do you check the rest of the roof after a storm?",
+        "a": "Yes. Storms often damage more than the obvious spot, so before any permanent work we inspect every plane of the roof. You get photos and a written quote showing every fault, then we repair the damage with matched materials and take final photos for your records and your insurer."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofrepairssydney.com.au",
+        "note": "At 5,492 words it pairs a Google reviews section and crew-photographed recent roofs with RoofingContractor, Service and BreadcrumbList schema."
+      },
+      {
+        "domain": "everestroofrepairs.com.au",
+        "note": "It names the emergency service in a definition H2 and adds separate warning signs, causes and cost sections."
+      },
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "It shows licensed and insured status, 20+ years experience, accreditation badges and named project examples throughout 3,988 words."
+      },
+      {
+        "domain": "innerwestroofrepairs.com.au",
+        "note": "It explains cost honestly through 4 factor H3s and marks up its 10 FAQs with FAQPage and Service schema."
+      },
+      {
+        "domain": "crownroofers.com.au",
+        "note": "It runs dedicated cost and insurance documentation H2s, backed by Organization, Service and credential schema."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "emergency roof repairs sydney",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "Structured data for the page",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "Areas covered across Sydney",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "recommended title: Emergency Roof Repairs Sydney | Sydney Tile Roof Painting",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      },
+      {
+        "keyword": "recommended H1: Emergency Roof Repairs in Sydney",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.201,
+  "reportAt": "2026-12-28T04:38:26.510Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
