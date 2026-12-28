@@ -1,0 +1,1714 @@
+{
+  "pageId": "pg-70",
+  "path": "/suburbs/roof-repairs-campbelltown",
+  "keyword": "roof repairs campbelltown",
+  "createdAt": "2026-12-28T06:01:05.643Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594910",
+  "serpDone": true,
+  "location": {
+    "code": 9192237,
+    "name": "Campbelltown, SA"
+  },
+  "competitors": [
+    {
+      "url": "https://southwestroofing.com.au/",
+      "domain": "southwestroofing.com.au",
+      "title": "Southwest Roofing: Roof Restoration Sydney & Campbelltown",
+      "position": 1
+    },
+    {
+      "url": "https://campbelltownroofrepairs.com.au/",
+      "domain": "campbelltownroofrepairs.com.au",
+      "title": "Campbelltown Roof Restoration & Repairs | Affordable ...",
+      "position": 2
+    },
+    {
+      "url": "https://spotonroofing.com.au/",
+      "domain": "spotonroofing.com.au",
+      "title": "Spoton Roofing",
+      "position": 3
+    },
+    {
+      "url": "https://www.relianceroof.com.au/location/campbelltown/",
+      "domain": "relianceroof.com.au",
+      "title": "Reliance Roof Restoration Campbelltown",
+      "position": 5
+    },
+    {
+      "url": "https://campbelltownmacarthurgutteringservices.com.au/",
+      "domain": "campbelltownmacarthurgutteringservices.com.au",
+      "title": "CAMPBELLTOWN MACARTHUR GUTTERING & ROOFING",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofing",
+      "volume": 6600,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "painter roofing",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration melbourne",
+      "volume": 1000,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration cost",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration brisbane",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration gold coast",
+      "volume": 590,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofs near me",
+      "volume": 480,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing service near me",
+      "volume": 170,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paddington roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers sydney",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration sydney",
+      "volume": 140,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "anderson roof plumbing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gn roof restoration sydney pty ltd",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "peaton roofing services",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "south west roofing",
+      "volume": 110,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "southwest roof",
+      "volume": 110,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "southwest roofing",
+      "volume": 110,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair blacktown",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs blacktown",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration blacktown",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "on point roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "onpoint roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rapid roof services",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sutton roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof restoration near me",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof maintenance sydney",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs campbelltown",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "roofing campbelltown",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs campbelltown nsw",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repair campbelltown",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney inner west roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "turret roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning campbelltown nsw",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spot on roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spoton roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter cleaning campbelltown",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "oz pix discount roof restore",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing carlton",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "best roof restoration near me",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration campbelltown",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "southwest automotive campbelltown",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "southwest panels",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof tilers",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiler campbelltown",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "campbelltown macarthur guttering & roofing",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof restoration near me",
+      "volume": 30,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies campbelltown",
+      "volume": 20,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration narellan",
+      "volume": 10,
+      "difficulty": 36,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing campbelltown prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap roofing campbelltown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roofing campbelltown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing campbelltown reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing campbelltown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration near sydney nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "aluminium roof restoration near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0571,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594910",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:05:54.174Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://southwestroofing.com.au/",
+        "domain": "southwestroofing.com.au",
+        "title": "Southwest Roofing: Roof Restoration Sydney & Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://campbelltownroofrepairs.com.au/",
+        "domain": "campbelltownroofrepairs.com.au",
+        "title": "Campbelltown Roof Restoration & Repairs | Affordable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://spotonroofing.com.au/",
+        "domain": "spotonroofing.com.au",
+        "title": "Spoton Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://hipages.com.au/find/roofing/nsw/campbelltown",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Campbelltown NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.relianceroof.com.au/location/campbelltown/",
+        "domain": "relianceroof.com.au",
+        "title": "Reliance Roof Restoration Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://campbelltownmacarthurgutteringservices.com.au/",
+        "domain": "campbelltownmacarthurgutteringservices.com.au",
+        "title": "CAMPBELLTOWN MACARTHUR GUTTERING & ROOFING",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://cmroofingservices.com.au/",
+        "domain": "cmroofingservices.com.au",
+        "title": "Campbelltown Macarthur Guttering Services | Call For Your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://omegaroofing.com.au/roofing-services/roof-repairs-campbelltown/",
+        "domain": "omegaroofing.com.au",
+        "title": "Roof Repairs & Restoration Campbelltown | Omega Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.crownroofers.com.au/suburbs/campbelltown/roof-replacement",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Replacement Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.facebook.com/p/New-Roofing-Revival-100077107532580/",
+        "domain": "facebook.com",
+        "title": "New Roofing Revival | Campbelltown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://ozpixdiscountroofrestore.com.au/areas/campbelltown/",
+        "domain": "ozpixdiscountroofrestore.com.au",
+        "title": "Roof Repairs Campbelltown | Roof Restoration & Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.yellowpages.com.au/campbelltown-council-nsw-1871/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration in Campbelltown Council, NSW 1871",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-campbelltown/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Campbelltown | Red Leaf Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://duravex.com.au/campbelltown-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Best Campbelltown Roofing Services In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://sydneyreroof.com.au/western-sydney",
+        "domain": "sydneyreroof.com.au",
+        "title": "Roof restoration Campbelltown, Penrith, Sydney West, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://stormroofingnsw.com/areas/campbelltown/",
+        "domain": "stormroofingnsw.com",
+        "title": "Campbelltown Roof Replacement & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://djroofingandrestoration.com.au/roof-repair-in-campbelltown/",
+        "domain": "djroofingandrestoration.com.au",
+        "title": "Best Roof Restoration & Roof Repair In Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/campbelltown-nsw-2560",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Campbelltown NSW 2560",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://omegaroofing.com.au/",
+        "domain": "omegaroofing.com.au",
+        "title": "Omega Roofing: Roof Repairs Campbelltown, Macarthur ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://roofingwesternsydney.com.au/services/campbelltown-nsw-2560/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Campbelltown Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.topviewroofing.com.au/roof-restoration-campbelltown/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Restoration Campbelltown, NSW 2560 - Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://tomkatroofing.com.au/roof-repair-campbelltown/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repair Campbelltown - Licensed Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://roofrestorationcampbelltown.com.au/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Restoration Campbelltown | Restorations & Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.roofdoctors.com.au/roof-leak-repairs-campbelltown/",
+        "domain": "roofdoctors.com.au",
+        "title": "Roof Leak Repairs Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://campbelltownroofrepairs.com.au/services/",
+        "domain": "campbelltownroofrepairs.com.au",
+        "title": "Services | Roof Restoration & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/campbelltown",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Roof Repairs, Painting & Restore Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-campbelltown/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Roof Repairs & Maintenance in Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://stevensroofingandbuilding.com.au/areas/campbelltown/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Campbelltown | Roof Repairs & Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/campbelltown",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Campbelltown NSW (3 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://tqnconstruct.com/services/roof-restoration/nsw/campbelltown/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Restoration Campbelltown | Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://dbzcontracting.com.au/service-areas/campbelltown",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Campbelltown | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.airtasker.com/au/services/roofing/campbelltown-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Campbelltown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://hiroof.com.au/suburbs/campbelltown",
+        "domain": "hiroof.com.au",
+        "title": "Roof Repairs & Restoration Campbelltown | HiRoof",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://primelineroofing.com.au/locations/campbelltown",
+        "domain": "primelineroofing.com.au",
+        "title": "Roof Repairs Campbelltown NSW | Local Roofer You Can Trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://zenithroofingsydney.com.au/roofing-company-campbelltown/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "Roofing Campbelltown | Roof Restoration & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.abcseamless.com.au/campbelltown/campbelltown",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://www.truelocal.com.au/campbelltown-nsw-2566/roof-restoration-repairs?page=5",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Campbelltown, NSW 2566",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://roofranger.com.au/locations/roof-restoration-macarthur/campbelltown/",
+        "domain": "roofranger.com.au",
+        "title": "Professional Roof Restoration Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Campbelltown.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Campbelltown - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.yellowpages.com.au/campbelltown-nsw-2560/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Campbelltown, NSW 2560",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://www.facebook.com/p/Roof-Restoration-Campbelltown-100070375055794/",
+        "domain": "facebook.com",
+        "title": "Roof Restoration Campbelltown",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://campbelltownroofrestoration.com.au/",
+        "domain": "campbelltownroofrestoration.com.au",
+        "title": "Roof Restoration & Repairs Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://campbelltownroofrepairs.com.au/services/roof-replacement/",
+        "domain": "campbelltownroofrepairs.com.au",
+        "title": "Roof Replacement - Campbelltown Roof Restoration & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://mrwhirlybird.com.au/roof-repairs-campbelltown/",
+        "domain": "mrwhirlybird.com.au",
+        "title": "Roof Repairs Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://www.donsgutteringandroofingservices.com.au/roofing-campbelltown/",
+        "domain": "donsgutteringandroofingservices.com.au",
+        "title": "Roof Replacement Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.airtasker.com/au/services/gutter-repair/campbelltown-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Gutter Repairers in Campbelltown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://roofrestorationcampbelltown.com.au/roof-repairs/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.triedgehomesolutions.com.au/locations/campbellfield/",
+        "domain": "triedgehomesolutions.com.au",
+        "title": "Roof Restoration & Repair Campbellfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/campbelltown",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Campbelltown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://sevenroofing.com.au/areas-we-serve/campbellfield/",
+        "domain": "sevenroofing.com.au",
+        "title": "Roof Repairs & Restoration Campbellfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://campbelltownroofrepairs.com.au/contact/",
+        "domain": "campbelltownroofrepairs.com.au",
+        "title": "Contact Us | Free Quote | 1800 768 563",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.mrroofer.com.au/campbelltown-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Campbelltown Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.yellowpages.com.au/campbelltown-nsw-2566/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Campbelltown, NSW 2566",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.yelp.com/search?find_desc=Roofing&find_loc=Campbelltown+New+South+Wales+2560",
+        "domain": "yelp.com",
+        "title": "Best Roofing near Campbelltown New South Wales 2560 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.facebook.com/CampbelltownMacarthurGutteringServices/",
+        "domain": "facebook.com",
+        "title": "Campbelltown/Macarthur Guttering & Roofing Services",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roof-repairs-campbelltown/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repairs Campbelltown | Local Roofers and Restoration",
+        "kind": "own"
+      },
+      {
+        "position": 65,
+        "url": "https://roofingguyssydney.com.au/sydney/roof-repairs-campbelltown-2560/",
+        "domain": "roofingguyssydney.com.au",
+        "title": "Roofer Campbelltown - Roof Repairs & Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://campbelltownroofrestoration.com.au/contact/",
+        "domain": "campbelltownroofrestoration.com.au",
+        "title": "Contact - Campbelltown Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://roofrestorationcampbelltown.com.au/services/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roofing Services Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://sydneyroofmend.com.au/areas/campbelltown/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Campbelltown NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://macarthurroofrestoration.com.au/",
+        "domain": "macarthurroofrestoration.com.au",
+        "title": "Roof restoration Campbelltown | Camden and Macarthur",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://campbelltownroofing.com.au/",
+        "domain": "campbelltownroofing.com.au",
+        "title": "Campbelltown Roofing | Roof Repairs, Restoration ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://hipages.com.au/find/roofing_roofing_contractors/nsw/campbelltown",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Contractors in Campbelltown NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://roofrestorationcampbelltown.com.au/roof-restoration/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Restoration Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.mrroofer.com.au/campbelltown-roof-painting/",
+        "domain": "mrroofer.com.au",
+        "title": "Campbelltown Roof Painting - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://campbelltownroofrestoration.com.au/services/",
+        "domain": "campbelltownroofrestoration.com.au",
+        "title": "Services - Campbelltown Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://roofrestorationcampbelltown.com.au/contact-us/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Restoration Campbelltown | Contact Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://campbelltownroofrestoration.com.au/about/",
+        "domain": "campbelltownroofrestoration.com.au",
+        "title": "About - Campbelltown Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=0JGk9LQKqKw",
+        "domain": "youtube.com",
+        "title": "are Google reviews reliable for finding good roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.localbusinessguide.com.au/access/report/1731717",
+        "domain": "localbusinessguide.com.au",
+        "title": "Update or Report a Local Business Guide Listing",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://roofrestorationcampbelltown.com.au/roof-replacements-new-roofs/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Replacements & New Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://k-09.weebly.com/",
+        "domain": "k-09.weebly.com",
+        "title": "New Page",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=f0L7SzHqB3Y",
+        "domain": "youtube.com",
+        "title": "Repairing hidden leaks on new metal skillion roof part 1",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=izvs4MWLYnA",
+        "domain": "youtube.com",
+        "title": "An Australian roof leak case study: underestimating foam wall ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://roofrestorationcampbelltown.com.au/roof-painting/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrestorationcampbelltown.com.au/roof-cleaning/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.localbusinessguide.com.au/access/report/1730642",
+        "domain": "localbusinessguide.com.au",
+        "title": "Update or Report a Local Business Guide Listing",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=TkPzK49c_BE",
+        "domain": "youtube.com",
+        "title": "Roofing story 2 when you think you know everything",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://roofrestorationcampbelltown.com.au/locations/roofing-campbelltown/",
+        "domain": "roofrestorationcampbelltown.com.au",
+        "title": "Roofing Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 64
+  },
+  "chosen": [
+    "https://southwestroofing.com.au/",
+    "https://campbelltownroofrepairs.com.au/",
+    "https://spotonroofing.com.au/",
+    "https://www.relianceroof.com.au/location/campbelltown/",
+    "https://campbelltownmacarthurgutteringservices.com.au/"
+  ],
+  "chosenAt": "2026-12-28T06:05:54.437Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-campbelltown",
+    "ok": true,
+    "title": "Roof Repairs Campbelltown | Local Roofers and Restoration",
+    "meta": "Campbelltown roofers restoring and repainting the concrete tile roofs found across Macarthur. Repairs, repointing and new coatings.",
+    "h1": "Roof Repairs and Roofing in Campbelltown",
+    "headings": [
+      "H1: Roof Repairs and Roofing in Campbelltown",
+      "H2: Roofing Across Campbelltown and Macarthur",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: 1970s and 1980s Concrete Tile Roofs Due for Restoration",
+      "H2: Hot Summers and Fading Roof Colour",
+      "H2: Recent Jobs in Campbelltown",
+      "H2: Suburbs We Cover in Campbelltown",
+      "H2: Reviews From Local Customers",
+      "H3: Why do 1970s concrete tile roofs need restoring?",
+      "H3: How soon can you inspect a roof in Campbelltown?",
+      "H3: What does roof work typically cost in Campbelltown?",
+      "H3: What warranty comes with roof work in Campbelltown?",
+      "H3: What happens on the day of a roof job in Campbelltown?",
+      "H3: What maintenance keeps a roof in Campbelltown in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 741,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://southwestroofing.com.au/",
+      "ok": true,
+      "title": "Roof Restoration Sydney & Campbelltown – Southwest Roofing",
+      "meta": "Roof restoration in Sydney and Campbelltown since 2003. Dulux coatings, a 10-year guarantee and a 5.0 Google rating from 80+ reviews. Call 1300 600 322.",
+      "h1": "",
+      "headings": [
+        "H3: 1300 600 322",
+        "H3: 0407 693 575",
+        "H4: Obligation Free Quote",
+        "H2: Rated 5.0 on Google by Sydney Homeowners",
+        "H3: Why Choose US",
+        "H3: Heat Reflective Roof Paint",
+        "H3: Roof Restoration",
+        "H2: Who We Are",
+        "H3: 20+ Years Delivering Quality Roofing Services in Sydney",
+        "H3: Are You Ready to Update Your Roof?",
+        "H4: Hands-On Management You Can Trust",
+        "H4: Local Knowledge, Quality Results",
+        "H2: Our Latest News",
+        "H3: The History Of Roofing",
+        "H3: Welcome to the Southwest Roofing Blog",
+        "H3: Roof Restoration, Why Restore Your Roof?",
+        "H3: Beware of cheap roof restorations"
+      ],
+      "words": 1010,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://campbelltownroofrepairs.com.au/",
+      "ok": true,
+      "title": "Campbelltown Roof Restoration & Repairs | Affordable, Reliable & Professional Roofers",
+      "meta": "Phone: 1800 768 563. Leading roof repair, restoration &amp; replacement solutions for commercial, residential and industrial customers in Campbelltown.",
+      "h1": "Campbelltown Roof Restoration & Repairs",
+      "headings": [
+        "H6: Your Local Campbelltown Roofing Services",
+        "H1: Campbelltown Roof Restoration & Repairs",
+        "H2: We Do Roofing Campbelltown Like No One Else",
+        "H3: Professional Commercial, Residential & Industrial Roofing Solutions",
+        "H3: Superior Roofing Solutions",
+        "H3: Roof That Was Damaged In Weather?",
+        "H3: Reroofing That Will Save You Money In The Long Run",
+        "H3: Call 1800 768 563 Campbelltown Roof Restoration & Repairs For Your Free Estimate!",
+        "H3: Complete Roof Restoration Repair & Replacement Services",
+        "H4: Roof Maintenance & Repair",
+        "H4: Roof Replacement",
+        "H4: Roof Restoration",
+        "H4: Residential Roofing",
+        "H4: Commercial Roofing",
+        "H4: Gutter Repair & Replacement",
+        "H4: Roof Insulation Repair & Replacement",
+        "H4: Servicing All Types Of Roofing Materials",
+        "H4: 24/7 Emergency Roofing Repairs",
+        "H4: Before & After Gallery",
+        "H3: Why Choose Our Team Of Roofers Campbelltown",
+        "H3: Happy Client Reviews!",
+        "H3: Give Us A Call Today For Quality Roofing Services"
+      ],
+      "words": 1108,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://spotonroofing.com.au/",
+      "ok": false,
+      "error": "The site answered 530"
+    },
+    {
+      "url": "https://www.relianceroof.com.au/location/campbelltown/",
+      "ok": true,
+      "title": "Reliance Roof Restoration Campbelltown",
+      "meta": "Reliance Roof Restoration Campbelltown branch provides roofing and roof restoration services to homeowners.",
+      "h1": "Reliance Roof Restoration Campbelltown",
+      "headings": [
+        "H2: Campbelltown",
+        "H1: Reliance Roof Restoration Campbelltown",
+        "H3: Meet Your Local Campbelltown Reliance Roofer To Make Your Old Roof New!",
+        "H2: Free eBook",
+        "H4: What We Offer",
+        "H3: Terms and Conditions of Reliance Roof Restoration Campbelltown Pty Ltd &#8211; restorations",
+        "H3: Terms and Conditions of Reliance Roof Restoration Campbelltown Pty Ltd – Colourbond roofing work",
+        "H5: Marisa Bruce",
+        "H5: Ryan Bruce",
+        "H6: Quick FREE Quote Most Quotes Responded To In 15 Minutes"
+      ],
+      "words": 1545,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://campbelltownmacarthurgutteringservices.com.au/",
+      "ok": true,
+      "title": "CAMPBELLTOWN MACARTHUR GUTTERING & ROOFING",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: CAMPBELLTOWN MACARTHUR GUTTERING & ROOFING",
+        "H3: Family Business. 25 Years Experience. All Work Guaranteed. Free Quotes. All Types Of Roof Restorations & Leaf Screen",
+        "H2: CAMPBELLTOWN MACARTHUR GUTTERING & ROOFING",
+        "H2: Our Products & Services",
+        "H3: Pergolas",
+        "H3: Roof Tile Replacement",
+        "H3: Repointing",
+        "H3: Metal & Colorbond",
+        "H3: Rainwater Tank Setup",
+        "H3: Gutter Installation",
+        "H3: Repairs",
+        "H3: Metal Roofing",
+        "H3: Guttering",
+        "H3: Carports",
+        "H3: Restoration Seal & Paint",
+        "H3: General Maintenance",
+        "H3: Roof Repairs",
+        "H3: Steel Gutter Installation",
+        "H3: Downpipe Installation",
+        "H3: Gutter Guards",
+        "H3: Roof Restoration & Repair",
+        "H2: Get started now",
+        "H2: Contact Us",
+        "H2: Directory of our Services",
+        "H3: Roof Restoration",
+        "H3: Roof Repair",
+        "H3: Pergolas",
+        "H3: Gutter Replacement"
+      ],
+      "words": 434,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "BreadcrumbList",
+        "ListItem",
+        "Thing"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page already targets roof repairs campbelltown in its H1 and is the only page in this set with a FAQ (6 questions vs 0 for all 4 competitors). It falls behind on schema (none vs 3 of 4 competitors), named repair types, local job proof (4 empty job slots), visible licence and experience, and decision tables, and at 741 words it is lighter than the 1,010 to 1,545 word competitor pages.",
+    "scoreNow": 63,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers painting, repairs and leaks, restoration, and cleaning in 4 H3s. Competitors list 10 to 17 services, including tile replacement, repointing, weather damage and replacement, as their own headings."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "roof repairs campbelltown (70) is in the H1 and title, and roofing campbelltown is a close variant in the H1. The page does not contain roof repairs campbelltown nsw (70) or roof restoration campbelltown (50)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 0 on all 4 competitors, but most answers are 1 or 2 sentences and well short of a 40 to 60 word answer-first lead."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "741 words against a competitor range of 434 to 1,545 words (average about 1,024), with the repairs section reduced to one line."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "There is a clean H1 to H3 tree with 7 H2s, but no tables. No competitor has a table either, so a repair vs restore or cost factors table is an open gap to win."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 2,
+        "max": 10,
+        "reason": "The page has no schema types. 3 of 4 competitors carry schema, including Organization, BreadcrumbList and LocalBusiness."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews, but no licence and no years in business. Its 4 recent job slots still read 'Job details to add', while competitors show 20+ and 25 years of experience."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in H1 and title",
+        "evidence": "H1: Roof Repairs and Roofing in Campbelltown"
+      },
+      {
+        "topic": "Roof repairs and leaks service",
+        "evidence": "H3: Roof Repairs and Leaks, 'Cracked ridges, tiles and valleys repaired.'"
+      },
+      {
+        "topic": "Local housing angle",
+        "evidence": "H2: 1970s and 1980s Concrete Tile Roofs Due for Restoration"
+      },
+      {
+        "topic": "Local climate angle",
+        "evidence": "H2: Hot Summers and Fading Roof Colour"
+      },
+      {
+        "topic": "Ridge rebedding and repointing",
+        "evidence": "'Ridges are rebedded and repointed through our roof repointing service.'"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Campbelltown, with 8 suburbs from Ambarvale to Minto"
+      },
+      {
+        "topic": "Google review rating",
+        "evidence": "'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Entry pricing",
+        "evidence": "'Leak detection from $98' and 'Roof painting from $999*'"
+      },
+      {
+        "topic": "Local FAQ set",
+        "evidence": "6 H3 questions under Campbelltown Roofing Questions"
+      },
+      {
+        "topic": "Photo and written quote process",
+        "evidence": "'inspect the roof, photograph what we find and send a written quote'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Specific roof repair types as their own sections",
+        "why": "This is the primary commercial term (70/mo). 2 of 4 competitors give tile replacement, repointing and repairs their own headings, while our page gives repairs one line.",
+        "keywords": [
+          "roof repairs campbelltown",
+          "roof repair campbelltown"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "NSW qualifier in copy",
+        "why": "roof repairs campbelltown nsw has 70 searches a month and the phrase does not appear anywhere on the page.",
+        "keywords": [
+          "roof repairs campbelltown nsw"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair vs restore decision table",
+        "why": "No competitor has a table, so this is open information gain. It also answers the repair or restore decision that owners of local 1970s and 1980s roofs face.",
+        "keywords": [
+          "roof repairs campbelltown",
+          "roof restoration campbelltown"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness, Service, BreadcrumbList and FAQPage schema",
+        "why": "3 of 4 competitors carry schema and this page carries none.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local job proof",
+        "why": "All 4 job slots are empty placeholders. campbelltownroofrepairs.com.au shows a before and after gallery.",
+        "keywords": [
+          "roofing campbelltown reviews",
+          "best roofing campbelltown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and years in business shown on the page",
+        "why": "2 competitors lead with 20+ and 25 years of experience. Client notes confirm 25 years and a licence, but the page shows neither.",
+        "keywords": [
+          "best roofing campbelltown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof restoration in Campbelltown, linked to the restoration page",
+        "why": "roof restoration campbelltown has 50 searches a month, and 4 of 4 competitors lead with restoration. The page should name it locally and link to the main restoration page rather than compete with it.",
+        "keywords": [
+          "roof restoration campbelltown"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Weather and storm damage repairs",
+        "why": "campbelltownroofrepairs.com.au has an H3 on weather damaged roofs. The page should cover this briefly and link to the emergency page.",
+        "keywords": [
+          "roof repairs campbelltown"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cost factors for roof work in Campbelltown",
+        "why": "roofing campbelltown prices has search interest (volume not available), and the current cost FAQ is one line.",
+        "keywords": [
+          "roofing campbelltown prices",
+          "cheap roofing campbelltown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutter cleaning before coating",
+        "why": "gutter cleaning campbelltown has 70 searches a month, and 2 competitors list gutter services. Confirm with the client that gutter cleaning sits within their roof work before expanding this.",
+        "keywords": [
+          "gutter cleaning campbelltown",
+          "gutter cleaning campbelltown nsw"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs campbelltown",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "roof repairs campbelltown nsw",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title, meta, opening paragraph"
+      },
+      {
+        "keyword": "roof repair campbelltown",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair types section"
+      },
+      {
+        "keyword": "roofing campbelltown",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H2 Roofing Across Campbelltown and Macarthur"
+      },
+      {
+        "keyword": "roof restoration campbelltown",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair vs restore table and the 1970s roofs section"
+      },
+      {
+        "keyword": "gutter cleaning campbelltown",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Cleaning and Gutters section, if the client confirms"
+      },
+      {
+        "keyword": "roofing campbelltown prices",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost factors section and FAQ"
+      },
+      {
+        "keyword": "best roofing campbelltown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "reviews section"
+      },
+      {
+        "keyword": "roofing campbelltown reviews",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 Reviews From Local Customers"
+      },
+      {
+        "keyword": "cheap roofing campbelltown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost factors section, framed as value and repair vs restore"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Campbelltown NSW | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Campbelltown NSW for cracked tiles, ridge pointing and leaks on 1970s and 1980s concrete tile roofs. Photos and a written quote before any work.",
+      "h1": "Roof Repairs in Campbelltown and Macarthur"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Campbelltown and Macarthur (opening)",
+        "what": "Open with an answer-first sentence: roof repairs in Campbelltown NSW for cracked tiles, ridges and valleys, with photos and a written quote. Make the wording distinct from the Blacktown page so the two read as separate pages."
+      },
+      {
+        "action": "add",
+        "section": "Roof Repairs We Do on Campbelltown Homes",
+        "what": "Add H3s for cracked and broken tile replacement, ridge capping rebedding and repointing, and valley repairs, each with what goes wrong on local concrete tile roofs and how it is fixed. Mention leak detection briefly from $98 and link to /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "Repair or Restore Your Campbelltown Roof?",
+        "what": "Add a semantic table comparing spot repair, full restoration and replacement by when each applies and what is included. Link restoration to /our-services/roof-restoration and replacement to /our-services/roof-replacement, with no invented prices."
+      },
+      {
+        "action": "improve",
+        "section": "1970s and 1980s Concrete Tile Roofs Due for Restoration",
+        "what": "Explain porous tiles and cracked pointing as repair triggers, and work in roof restoration campbelltown in one natural sentence."
+      },
+      {
+        "action": "add",
+        "section": "Storm and Weather Damage in Campbelltown",
+        "what": "Add a short scenario: tiles lifted or cracked after a storm, what to do now, and how the roof is made watertight. Mention briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "What Affects the Cost of Roof Repairs in Campbelltown",
+        "what": "Add a table of cost drivers such as roof size, pitch, access, tile type and the extent of ridge work. Use only the confirmed from $98 and from $999* figures with the terms note, plus a guide only, not a quote line."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Campbelltown",
+        "what": "Replace the 4 placeholders with real jobs from client records, each giving suburb, problem, fix and photo. Leave this as a client input until they are supplied."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Add the licence number and 25 years in business once the client confirms the licence details. Show real Google reviews from Macarthur customers only."
+      },
+      {
+        "action": "improve",
+        "section": "Campbelltown Roofing Questions",
+        "what": "Expand each answer to a 40 to 60 word answer-first reply and add FAQPage schema that mirrors the visible questions verbatim."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add LocalBusiness with areaServed for the Campbelltown suburbs and no street address, plus Service, BreadcrumbList and FAQPage."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why do 1970s concrete tile roofs in Campbelltown need restoring?",
+        "a": "Homes built in Campbelltown's growth years have concrete tile roofs that are now decades old. The original factory coating has worn away, leaving the tiles porous, and the ridge pointing is cracking. A restoration cleans, repairs and recoats the whole roof, and the ridges are rebedded and repointed so the roof sheds water properly again."
+      },
+      {
+        "q": "How soon can you inspect a roof in Campbelltown?",
+        "a": "We book Campbelltown inspections at the earliest time we have, and urgent leaks get priority, so mention it when you call. Tell us your suburb and what you are seeing. We inspect the roof, photograph what we find and send you a written quote before any work starts."
+      },
+      {
+        "q": "How much do roof repairs cost in Campbelltown?",
+        "a": "It depends on the roof and what is wrong with it. Leak detection starts from $98 and roof painting from $999*. For any other work you get photos of the problem and a written quote before anything starts, so you know the scope and the price first. *Terms and conditions apply, please call for further information."
+      },
+      {
+        "q": "What warranty comes with roof work in Campbelltown?",
+        "a": "Each job carries its own warranty terms, set out in writing on the quote before we start. You see exactly what is covered for your roof before you agree to the work, and you also receive photos of the finished result once the job is complete."
+      },
+      {
+        "q": "What happens on the day of a roof job in Campbelltown?",
+        "a": "Access and safety gear go up first, and plants and paths are protected before work begins. The repair, restoration or painting is then completed and the site is cleaned up afterwards. You receive photos of the result, so you can see the finished roof without climbing up yourself."
+      },
+      {
+        "q": "Which Campbelltown suburbs do you cover for roof repairs?",
+        "a": "We work across the Campbelltown council area, including Ambarvale, Campbelltown, Eagle Vale, Glenfield, Ingleburn, Leumeah, Macquarie Fields and Minto. Roof repairs, painting, restoration and cleaning are available throughout Campbelltown and Macarthur, so tell us your suburb when you book an inspection."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "campbelltownroofrepairs.com.au",
+        "note": "Lists 10 services as their own headings, including weather damage, gutters and a before and after gallery, and carries BreadcrumbList and Organization schema."
+      },
+      {
+        "domain": "relianceroof.com.au",
+        "note": "Its Campbelltown page runs to 1,545 words and names the local team members, which gives it more depth and a visible human trust signal."
+      },
+      {
+        "domain": "southwestroofing.com.au",
+        "note": "Puts 20+ years of experience and heat reflective roof paint in headings and supports the page with blog articles on restoration."
+      },
+      {
+        "domain": "campbelltownmacarthurguttering.com.au",
+        "note": "Leads with 25 years of experience and all work guaranteed, gives tile replacement and repointing their own headings, and uses LocalBusiness schema."
+      }
+    ]
+  },
+  "aiUsd": 0.3193,
+  "reportAt": "2026-12-28T06:07:06.635Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
