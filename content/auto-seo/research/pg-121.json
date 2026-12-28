@@ -1,0 +1,2035 @@
+{
+  "pageId": "pg-121",
+  "path": "/monier-roof-tiles-guide",
+  "keyword": "monier roof tiles",
+  "createdAt": "2026-12-28T07:38:33.463Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595072",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.monier.com.au/roof-tiles/",
+      "domain": "monier.com.au",
+      "title": "ROOF TILES - Monier",
+      "position": 1
+    },
+    {
+      "url": "https://roycebuildingsupplies.com.au/collections/monier-roof-tiles",
+      "domain": "roycebuildingsupplies.com.au",
+      "title": "Monier Roof Tiles Melbourne | New and Replacement",
+      "position": 5
+    },
+    {
+      "url": "https://rooftopindustries.com.au/wp-content/uploads/2016/10/Monier-Prime-Roofing_Tile-Range_WA.compressed.pdf",
+      "domain": "rooftopindustries.com.au",
+      "title": "monierprime™ ROOFING COLLECTION",
+      "position": 6
+    },
+    {
+      "url": "https://higginsroofing.com.au/are-monier-concrete-roof-tiles-the-most-economical-roofing/",
+      "domain": "higginsroofing.com.au",
+      "title": "Monier Concrete Roof Tiles: Cost and Value Explained",
+      "position": 7
+    },
+    {
+      "url": "https://roofbros.com.au/brand/monier/",
+      "domain": "roofbros.com.au",
+      "title": "Monier",
+      "position": 11
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof tiles",
+      "volume": 6600,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop tile",
+      "volume": 6600,
+      "difficulty": 10,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile a roof",
+      "volume": 6600,
+      "difficulty": 12,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile for roofing",
+      "volume": 6600,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof tiles",
+      "volume": 6600,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiles for roof",
+      "volume": 6600,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "indoor roof tiles",
+      "volume": 2400,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof tiles monier",
+      "volume": 1300,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bristile roof",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof",
+      "volume": 720,
+      "difficulty": 1,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roofing",
+      "volume": 720,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof slate tile",
+      "volume": 590,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles and slates",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to buy roof tiles",
+      "volume": 590,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to.buy roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "boral roof tile",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "boral roof tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "boral roofing tile",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "boral roofing tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "canterbury roof tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles solar",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop solar tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solar roof tiles",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solar tiles for roof",
+      "volume": 480,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solar tiles roof",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "csr monier",
+      "volume": 480,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "csr monier roofing",
+      "volume": 480,
+      "difficulty": 20,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "csr monier springvale",
+      "volume": 480,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile types",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof type tile",
+      "volume": 320,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof types tiles",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tile types",
+      "volume": 320,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solar tiles",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "solartile",
+      "volume": 320,
+      "difficulty": 29,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofing colors",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile types roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "types of tile roofs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "second hand roof tiles perth",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier centurion roof tiles",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier tiles",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles monier centurion",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles bunnings",
+      "volume": 210,
+      "difficulty": 16,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "brisbane roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal tiles roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles with vents",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof metal",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier 100 roof tiles",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tiles adelaide",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "battens for roof tiles",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "buy roof tile",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof tiles",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "essendon tiles",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile buy",
+      "volume": 170,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile price",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile prices",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles buy",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles canberra",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles prices",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spanish tile roof",
+      "volume": 170,
+      "difficulty": 10,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile spanish roof",
+      "volume": 170,
+      "difficulty": 15,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof price",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier 100 roof tile",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier terracotta roof tiles",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles monier 100",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof ceramic tiles",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "white roof",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "concrete roof tiles monier",
+      "volume": 140,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "discontinued monier roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "brick roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "harmony roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monument roof tile",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monument roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replacement roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof bricks",
+      "volume": 110,
+      "difficulty": 15,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cap tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier homestead roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "homestead monier roof tile",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier atura roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "the monier",
+      "volume": 90,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles price list",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles near me",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "where to buy monier roof tiles",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "boral roof tiles near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "monier atura",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier horizon roof tiles",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles catalogue",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "where to buy boral roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "atura roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roman roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier 100",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles perth",
+      "volume": 40,
+      "difficulty": 1,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tiles lonsdale",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tile colours",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles colors",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles colours",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "monier roof tiles bunnings price",
+      "volume": 30,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "where to buy monier roof tiles near me",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles colour chart",
+      "volume": 20,
+      "difficulty": 51,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "monier homestead roof tiles for sale",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "pgh roof tiles",
+      "volume": 20,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles catalogue pdf",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tile suppliers adelaide",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "wunderlich roof tiles adelaide",
+      "volume": 10,
+      "difficulty": 44,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "monier adelaide",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "discontinued monier roof tiles australia",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "discontinued monier roof tiles near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "discontinued monier roof tiles for sale",
+      "volume": null,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "discontinued monier roof tiles for sale near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles perth price list",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles perth prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles perth cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles near melbourne vic",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier roof tiles near sydney nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "monier strake",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0641,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595072",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:42:17.440Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.monier.com.au/roof-tiles/",
+        "domain": "monier.com.au",
+        "title": "ROOF TILES - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.monier.com.au/",
+        "domain": "monier.com.au",
+        "title": "Monier Roofing: Roof Tiles, Materials and Supplies",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.monier.com.au/about-monier/",
+        "domain": "monier.com.au",
+        "title": "About Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.facebook.com/CSRMonier/",
+        "domain": "facebook.com",
+        "title": "Monier Roofing (@CSRMonier)",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://roycebuildingsupplies.com.au/collections/monier-roof-tiles",
+        "domain": "roycebuildingsupplies.com.au",
+        "title": "Monier Roof Tiles Melbourne | New and Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://rooftopindustries.com.au/wp-content/uploads/2016/10/Monier-Prime-Roofing_Tile-Range_WA.compressed.pdf",
+        "domain": "rooftopindustries.com.au",
+        "title": "monierprime™ ROOFING COLLECTION",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://higginsroofing.com.au/are-monier-concrete-roof-tiles-the-most-economical-roofing/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Concrete Roof Tiles: Cost and Value Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.productreview.com.au/listings/monier",
+        "domain": "productreview.com.au",
+        "title": "Monier Roofing reviews",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://roofbros.com.au/brand/monier/",
+        "domain": "roofbros.com.au",
+        "title": "Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.monier.com.au/resources/",
+        "domain": "monier.com.au",
+        "title": "RESOURCES - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://newcastleroofingsupplies.com.au/roof-tiles/",
+        "domain": "newcastleroofingsupplies.com.au",
+        "title": "Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.monier.com.au/find-a-selection-centre/",
+        "domain": "monier.com.au",
+        "title": "Find a selection centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.mrrooftiles.com/monier",
+        "domain": "mrrooftiles.com",
+        "title": "Monier in Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://singhroofingsupplies.com.au/product/monier-concrete-roof-tiles-barramundi/?attribute_pa_profile=atura",
+        "domain": "singhroofingsupplies.com.au",
+        "title": "Monier Concrete Roof Tiles in Barramundi | Buy by the Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.pinterest.com/ideas/monier-roofing-tiles/953746136035/",
+        "domain": "pinterest.com",
+        "title": "Monier Roofing Tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://onestoproofing.com.au/tiles-tiling-supplies/",
+        "domain": "onestoproofing.com.au",
+        "title": "Roofing Tiles Supplies",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://rooftilerecyclers.net/product-category/new-roof-tiles/monier-concrete-roof-tiles/",
+        "domain": "rooftilerecyclers.net",
+        "title": "Monier Concrete Roof Tiles | Full Range Sydney NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.monier.com.au/order-a-sample/",
+        "domain": "monier.com.au",
+        "title": "Roof Tile Samples | Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.no1roofing.com.au/roof-tiles/",
+        "domain": "no1roofing.com.au",
+        "title": "Roof Tiles - Sydney's Leading Supplier of Concrete ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.pinterest.com/ideas/monier-roof-tiles/918531157574/",
+        "domain": "pinterest.com",
+        "title": "Monier Roof Tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://recyclingrooftiles.com.au/monier-roof-tiles/",
+        "domain": "recyclingrooftiles.com.au",
+        "title": "Monier Roof Tiles | Second-Hand & Discontinued NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://platinumroofingspecialists.com.au/monier-tiles/",
+        "domain": "platinumroofingspecialists.com.au",
+        "title": "Monier Roof Tiles by Platinum Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.youtube.com/@MonierTheCat/videos",
+        "domain": "youtube.com",
+        "title": "Monier",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.monier.com.au/inspiration/gallery/",
+        "domain": "monier.com.au",
+        "title": "Gallery",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.ravingroofing.com.au/monier-roof-tiles/",
+        "domain": "ravingroofing.com.au",
+        "title": "Monier Roof Tiles | Raving Roofing, Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://unitedrooftiling.com.au/roof-tile-products/",
+        "domain": "unitedrooftiling.com.au",
+        "title": "Roof Tile Products",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.monier.com.au/roof-replacement-and-re-roofing/",
+        "domain": "monier.com.au",
+        "title": "Roof Replacement and Re-roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.therooftilespecialist.com.au/products/moneir-100-concrete-tiles-1",
+        "domain": "therooftilespecialist.com.au",
+        "title": "Moneir 100 - Concrete Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://roofbros.com.au/monier-roof-tiles/",
+        "domain": "roofbros.com.au",
+        "title": "Monier Roof Tiles | Terracotta and Concrete | Roof Bros",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://maroondahroofing.com.au/tiles/",
+        "domain": "maroondahroofing.com.au",
+        "title": "Monier Tiles preferred tile installers",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.midlandroofing.com.au/monier-roofing.php",
+        "domain": "midlandroofing.com.au",
+        "title": "Monier Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://duravex.com.au/monier-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Monier Roofing Guide: Terracotta & Concrete Tiles ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://narellanroofingsupplies.com.au/shop/all/monier-atura-recycled-tiles/",
+        "domain": "narellanroofingsupplies.com.au",
+        "title": "Monier Atura - Recycled Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://adelaideroofingsupplies.com.au/products/monier-100",
+        "domain": "adelaideroofingsupplies.com.au",
+        "title": "Monier 100",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://rooftopindustries.com.au/monier-roof-tiles/",
+        "domain": "rooftopindustries.com.au",
+        "title": "Monier Prime Roof Tiles | Wangara, Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://rooftopindustries.com.au/monier-roof-tiles/",
+        "domain": "rooftopindustries.com.au",
+        "title": "Monier Prime Roof Tiles | Wangara, Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://monier-melbourne-2.homeone.com.au/",
+        "domain": "monier-melbourne-2.homeone.com.au",
+        "title": "Monier Roofing : Roof Construction Melbourne VIC",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://bbmsupplies.com.au/product/roof-tile-monier/",
+        "domain": "bbmsupplies.com.au",
+        "title": "Roof Tile Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://rooftilerecyclers.net/monier-concrete-tiles/",
+        "domain": "rooftilerecyclers.net",
+        "title": "Monier Concrete Roof Tiles | Elabana, Horizon, Atura",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.architectureanddesign.com.au/product/monier-terracotta-roof-tiles",
+        "domain": "architectureanddesign.com.au",
+        "title": "Monier Terracotta Roof Tiles: Enduring Beauty",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.greenfrogroofing.com.au/roofing/monier-roof-tiles/",
+        "domain": "greenfrogroofing.com.au",
+        "title": "Monier roof tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://jsiuroofing.com/online-store/ols/products/monier-concrete-roof-tiles-x10pack",
+        "domain": "jsiuroofing.com",
+        "title": "Monier Concrete Roof Tiles x10pack",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://fivestarroofing.com.au/product/monier-concrete-roof-tiles/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Monier Concrete Roof Tiles | C-LOC Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.facebook.com/fb-answers/monier-roof-tiles-colour-chart/",
+        "domain": "facebook.com",
+        "title": "Monier Roof Tiles Colour Chart",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://www.monier.com.au/roof-restoration/",
+        "domain": "monier.com.au",
+        "title": "Roof Restoration - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.youtube.com/watch?v=9Lu6OfaaiVw",
+        "domain": "youtube.com",
+        "title": "7 Reasons Why You Should Choose Monier Tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://higginsroofing.com.au/products/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Roof Tiles Melbourne - Higgins Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.therooftilespecialist.com.au/products/monier-roman-concrete-tiles-1",
+        "domain": "therooftilespecialist.com.au",
+        "title": "Monier Roman - Concrete Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.monier.com.au/inspiration/",
+        "domain": "monier.com.au",
+        "title": "Inspiration - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://monier-darwin-2.homeone.com.au/",
+        "domain": "monier-darwin-2.homeone.com.au",
+        "title": "Monier Roofing : Roof Construction Darwin NT",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.architectureanddesign.com.au/editorial/product-news/the-many-advantages-of-monier-roofing",
+        "domain": "architectureanddesign.com.au",
+        "title": "The many advantages of Monier Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.pinterest.com/pin/532691462196701454/",
+        "domain": "pinterest.com",
+        "title": "Roof Tiles, Materials and Supplies | Monier Roofing",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://kirumba.com.au/products/",
+        "domain": "kirumba.com.au",
+        "title": "Monier Roof Tile Range",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://fivestarroofing.com.au/product/monier-terracotta-roof-tiles/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Monier Terracotta Roof Tiles | 50-Year Colour Guarantee",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.monier.com.au/inspiration/building-essentials/",
+        "domain": "monier.com.au",
+        "title": "Building Essentials - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.facebook.com/fb-answers/monier-roof-tile-catalogue/",
+        "domain": "facebook.com",
+        "title": "Monier Roof Tile Catalogue",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=dxa0jrTtSTw",
+        "domain": "youtube.com",
+        "title": "MONIER Terracotta Roof Tiles | The Home Team S3 E33",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://higginsroofing.com.au/terracotta-roof-tiles-monier-classic-styles/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Terracotta Roof Tiles: Classic Styles and Design",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.monier.com.au/inspiration/why-tiles/",
+        "domain": "monier.com.au",
+        "title": "Why Tiles - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.architectureanddesign.com.au/product/monier-innovative-concrete-roof-tiles",
+        "domain": "architectureanddesign.com.au",
+        "title": "Monier innovative concrete roof tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.csr.com.au/brands/monier/terracotta-roof-tiles",
+        "domain": "csr.com.au",
+        "title": "https://www.csr.com.au/brands/monier/terracotta-ro...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://singhroofingsupplies.com.au/brand/monier/",
+        "domain": "singhroofingsupplies.com.au",
+        "title": "Monier Archives",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://staging.rooftopindustries.com.au/roof-tiles/monier-roof-tiles",
+        "domain": "staging.rooftopindustries.com.au",
+        "title": "Monier Roof Tiles in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.facebook.com/fb-answers/monier-contour-roof-tile-catalogue/",
+        "domain": "facebook.com",
+        "title": "Monier Contour Roof Tile Catalogue",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.architectureanddesign.com.au/supplier/monier-roofing",
+        "domain": "architectureanddesign.com.au",
+        "title": "Monier Roofing: Australian-Made, Durable & Innovative ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://higginsroofing.com.au/monier-roofing-tiles-for-roof-extension-projects-choose-the-best-for-beauty-and-longevity/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Tiles for Roof Extension Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://recyclingrooftiles.com.au/2020/11/23/everything-you-need-to-know-about-monier-roof-tiles/",
+        "domain": "recyclingrooftiles.com.au",
+        "title": "Everything You Need to Know About Monier Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.facebook.com/fb-answers/monier-roof-tiles-images/",
+        "domain": "facebook.com",
+        "title": "Monier Roof Tiles Images and Styles",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://higginsroofing.com.au/increasing-your-home-value-through-quality-roofing-tiles-by-monier/",
+        "domain": "higginsroofing.com.au",
+        "title": "Increasing Your Home Value through Quality Roofing Tiles by ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.facebook.com/fb-answers/monier-roof-tile-colours-options/",
+        "domain": "facebook.com",
+        "title": "Monier Roof Tile Colours Options",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.architectureanddesign.com.au/editorial/product-news/all-about-terracotta-concrete-and-composite-roof-t",
+        "domain": "architectureanddesign.com.au",
+        "title": "All about terracotta, concrete and composite roof tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://higginsroofing.com.au/what-makes-monier-tiles-an-ideal-roofing-material-for-australias-modern-and-contemporary-homes/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Roof Tiles for Contemporary Australian Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://higginsroofing.com.au/what-makes-monier-elemental-composite-and-lightweight-roof-tiles-ideal-for-roofing/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Elemental Lightweight Roof Tiles: An Overview",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://higginsroofing.com.au/roofing-for-home-extensions-why-monier-tile-roofing-is-the-best-choice/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Tile Roofing for Home Extensions",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://higginsroofing.com.au/monier-concrete-roof-tiles-what-makes-them-ideal-for-australian-climate/",
+        "domain": "higginsroofing.com.au",
+        "title": "Monier Concrete Roof Tiles and Australia's Climate",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.monier.com.au/roof-tiles/",
+    "https://roycebuildingsupplies.com.au/collections/monier-roof-tiles",
+    "https://rooftopindustries.com.au/wp-content/uploads/2016/10/Monier-Prime-Roofing_Tile-Range_WA.compressed.pdf",
+    "https://higginsroofing.com.au/are-monier-concrete-roof-tiles-the-most-economical-roofing/",
+    "https://roofbros.com.au/brand/monier/"
+  ],
+  "chosenAt": "2026-12-28T07:42:17.702Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/monier-roof-tiles-guide",
+    "ok": true,
+    "title": "Monier Roof Tiles | Repair, Restore or Replace",
+    "meta": "How to identify Monier roof tile profiles, find matching tiles for repairs and restore or paint an older Monier roof.",
+    "h1": "Monier Roof Tiles: Repair, Restore or Replace",
+    "headings": [
+      "H1: Monier Roof Tiles: Repair, Restore or Replace",
+      "H2: Identifying Monier Profiles",
+      "H2: Finding Matching Tiles",
+      "H2: Restoring and Painting Monier Roofs",
+      "H2: Signs a Monier Roof Needs Work",
+      "H2: Why Older Concrete Tiles Lose Their Surface",
+      "H2: Restore vs Replace Costs",
+      "H2: When to Call a Professional Roofer",
+      "H3: Can old Monier tiles be painted?",
+      "H3: Can I still get matching Monier tiles?",
+      "H3: Should I restore or replace my concrete tile roof?"
+    ],
+    "words": 370,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.monier.com.au/roof-tiles/",
+      "ok": true,
+      "title": "ROOF TILES - Monier",
+      "meta": "",
+      "h1": "Products",
+      "headings": [
+        "H1: Products",
+        "H5: By Material",
+        "H5: By Collection",
+        "H5: By Colour",
+        "H5: By Profile",
+        "H5: All Tiles",
+        "H2: All Tiles",
+        "H3: Atura",
+        "H4: Sambuca",
+        "H4: Barramundi",
+        "H4: Babylon",
+        "H4: Aniseed",
+        "H4: Wild Rice",
+        "H4: Salt Spray",
+        "H4: Chilli",
+        "H4: Mist Grey",
+        "H4: Seashell",
+        "H4: Silver Perch",
+        "H4: Caraway",
+        "H4: Wollemi",
+        "H4: Camelot",
+        "H3: Cambridge",
+        "H4: Soho Night"
+      ],
+      "words": 193,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roycebuildingsupplies.com.au/collections/monier-roof-tiles",
+      "ok": true,
+      "title": "Monier Roof Tiles Melbourne | New and Replacement",
+      "meta": "Monier roof tiles in Melbourne: Elabana, Marseille, Swiss, Centurion, Homestead and more. New and replacement tiles from our Doveton and Mulgrave yards.",
+      "h1": "Monier Roof Tiles",
+      "headings": [
+        "H1: Monier Roof Tiles",
+        "H4: Filter products",
+        "H3: Monier 100&#39;s",
+        "H3: Monier Elabana",
+        "H3: Monier Roman",
+        "H3: New Monier Atura",
+        "H3: Monier Homestead",
+        "H3: Monier Continental",
+        "H3: New Monier Marseille",
+        "H3: Monier Marseille",
+        "H3: New Monier Shingle",
+        "H3: New Monier Centurion",
+        "H3: Monier Swiss",
+        "H3: New Monier Flat / Shingle",
+        "H3: New Monier Nouveau",
+        "H3: Monier Shingle Lines",
+        "H3: New Monier 100",
+        "H3: New Monier Elabana",
+        "H3: New Monier Wunderlich",
+        "H3: Monier Swiss Small",
+        "H3: Monier Wunderlich",
+        "H3: Monier Strake",
+        "H3: Monier Shingle",
+        "H3: Monier Centurion",
+        "H2: Monier roof tiles in Melbourne",
+        "H3: Monier profiles we stock",
+        "H2: Related guides"
+      ],
+      "words": 564,
+      "faqs": 0,
+      "schemaTypes": [
+        "ItemList",
+        "ListItem",
+        "BreadcrumbList"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://rooftopindustries.com.au/wp-content/uploads/2016/10/Monier-Prime-Roofing_Tile-Range_WA.compressed.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 21838,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://higginsroofing.com.au/are-monier-concrete-roof-tiles-the-most-economical-roofing/",
+      "ok": true,
+      "title": "Monier Concrete Roof Tiles: Cost and Value Explained",
+      "meta": "Explore the cost and value considerations of Monier concrete roof tiles, including durability and performance when comparing roofing materials.",
+      "h1": "Are Monier Concrete Roof Tiles the Most Economical Roofing Option? Here Are the Key Reasons",
+      "headings": [
+        "H1: Are Monier Concrete Roof Tiles the Most Economical Roofing Option? Here Are the Key Reasons",
+        "H2: Are Monier Concrete Roof Tiles the Most Economical Roofing Option? Here Are the Key Reasons",
+        "H3: Why Monier Concrete Roof Tiles Are Economical",
+        "H3: Comparing Monier Concrete Tiles with Other Roofing Materials",
+        "H3: Experience Lasting Value with Higgins Roofing and Monier Roof Tiles",
+        "H2: Recent Posts",
+        "H3: Monier Cambridge Roof Tiles: A Concrete Alternative to Slate",
+        "H3: Re-Roofing Quote in Melbourne: Prepare These Details Before You Enquire",
+        "H3: New Tile Roof Installation Melbourne: Build-Stage Timing",
+        "H3: Monier Roof Tile Guarantees: Product Cover vs Workmanship",
+        "H3: Roof Tiling Quotes from Plans for Melbourne Builders",
+        "H3: Tile Roof Restoration Before Solar Panel Installation in Melbourne",
+        "H2: All Tags"
+      ],
+      "words": 697,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://roofbros.com.au/brand/monier/",
+      "ok": true,
+      "title": "Monier | RoofBros",
+      "meta": "Shop Monier products at RoofBros. Explore our range online with Australia-wide delivery.",
+      "h1": "Monier",
+      "headings": [
+        "H1: Monier",
+        "H2: Categories",
+        "H2: Brands",
+        "H2: Filter",
+        "H4: Atura",
+        "H4: Cambridge",
+        "H4: Elabana",
+        "H4: Horizon",
+        "H4: Madison",
+        "H4: Marseille",
+        "H4: Nouveau",
+        "H4: Private: Nullarbor",
+        "H4: Urban Shingle",
+        "H3: Try Our Tile Colour Visualiser",
+        "H3: Discover what tile you have",
+        "H4: Need More Information?",
+        "H2: Categories",
+        "H2: Brands"
+      ],
+      "words": 441,
+      "faqs": 2,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "CollectionPage",
+        "Product"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The guide answers the right repair and restoration questions for Monier owners, but at 370 words, with no profile names, no table and no schema, it is the thinnest page in a set where competitors list 9 to 23 named Monier profiles. Ranking competitors are mostly suppliers and the manufacturer, so the realistic win is to be the most useful Sydney page for identifying, matching, repairing and painting Monier tiles, not to outrank tile retailers on buying intent.",
+    "scoreNow": 40,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 12,
+        "max": 25,
+        "reason": "The page covers identification, matching, restoration, signs of wear, surface loss and costs (7 H2s), but names 0 Monier profiles where roycebuildingsupplies.com.au names 23, roofbros.com.au 9 and monier.com.au several collections, and it has no colours or discontinued tile section."
+      },
+      {
+        "area": "Keywords used",
+        "points": 9,
+        "max": 20,
+        "reason": "Monier roof tiles, monier roof and monier tiles appear, but 0 profile terms (monier centurion roof tiles 260, monier 100 roof tiles 170, monier terracotta roof tiles 170) and not discontinued monier roof tiles (110) are used."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "3 short FAQs answered in one line each, ahead of competitors (0 to 2 FAQs) on count but far below the 40-60 word answer-first standard and the 6 question floor."
+      },
+      {
+        "area": "Depth and length",
+        "points": 3,
+        "max": 10,
+        "reason": "370 words against 697 (higginsroofing.com.au), 564 (roycebuildingsupplies.com.au) and 441 (roofbros.com.au), with each section only 1 to 2 sentences."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "A clear 7 H2 and 3 H3 tree with a table of contents, but 0 tables while higginsroofing.com.au uses 1 comparison table and the restore vs replace section is prose only."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while 4 of 5 competitors use BreadcrumbList and higginsroofing.com.au adds BlogPosting, Person and Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "A named author and updated date are shown, but the licence and 25 years in business are not on the page and there is no review or project evidence."
+      }
+    ],
+    "have": [
+      {
+        "topic": "How to identify a Monier profile",
+        "evidence": "H2: Identifying Monier Profiles (maker's mark on the underside)"
+      },
+      {
+        "topic": "Matching tiles for repairs",
+        "evidence": "H2: Finding Matching Tiles (salvaged stock, spares from hidden areas)"
+      },
+      {
+        "topic": "Restoring and painting Monier roofs",
+        "evidence": "H2: Restoring and Painting Monier Roofs (repairs, rebed and repoint, clean, sealer and two coats)"
+      },
+      {
+        "topic": "Signs a Monier roof needs work",
+        "evidence": "H2: Signs a Monier Roof Needs Work (faded tiles, moss, cracked pointing, slipped tiles)"
+      },
+      {
+        "topic": "Why older tiles lose their surface",
+        "evidence": "H2: Why Older Concrete Tiles Lose Their Surface (UV and rain wear the coloured coat)"
+      },
+      {
+        "topic": "Price factors for restore vs replace",
+        "evidence": "H2: Restore vs Replace Costs (tiles to replace, battens and ridges, size and pitch)"
+      },
+      {
+        "topic": "When to call a professional",
+        "evidence": "H2: When to Call a Professional Roofer (steep, high, fragile or wet roofs; free written quote)"
+      },
+      {
+        "topic": "Quick answer FAQs",
+        "evidence": "H3: Can old Monier tiles be painted? / Can I still get matching Monier tiles? / Should I restore or replace"
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Named Monier profiles and how to tell them apart",
+        "why": "Profile searches carry real volume and 3 of 5 competitors list profiles by name (roycebuildingsupplies.com.au 23, roofbros.com.au 9, monier.com.au collections)",
+        "keywords": [
+          "monier centurion roof tiles",
+          "monier 100 roof tiles",
+          "monier homestead roof tiles",
+          "monier atura roof tiles",
+          "monier roman roof tiles",
+          "monier horizon roof tiles"
+        ],
+        "volume": 260,
+        "intent": "transactional",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Discontinued Monier tiles and how they are sourced for repairs",
+        "why": "discontinued monier roof tiles has 110 searches and is the core problem for older Sydney roofs; competitors only list stock, none explain matching",
+        "keywords": [
+          "discontinued monier roof tiles",
+          "replacement roof tiles"
+        ],
+        "volume": 110,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Profile identification table",
+        "why": "No competitor offers an identify-your-profile table, which is clear information gain and an extractable format",
+        "keywords": [
+          "monier tiles",
+          "monier roof tiles"
+        ],
+        "volume": 1300,
+        "intent": "transactional",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Article, FAQPage and BreadcrumbList schema",
+        "why": "4 of 5 competitors carry BreadcrumbList, higginsroofing.com.au carries BlogPosting and Person; our page has none",
+        "keywords": [
+          "monier roof tiles"
+        ],
+        "volume": 1300,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Monier tile colours and recolouring an existing roof",
+        "why": "Colour terms total 40 each and monier.com.au and roofbros.com.au organise by colour; painting lets owners change a faded colour",
+        "keywords": [
+          "monier roof tile colours",
+          "monier roof tiles colours"
+        ],
+        "volume": 40,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Monier terracotta vs concrete tiles",
+        "why": "monier terracotta roof tiles has 170 searches and monier.com.au filters by material; care differs by material",
+        "keywords": [
+          "monier terracotta roof tiles"
+        ],
+        "volume": 170,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Where Sydney owners get Monier tiles for repairs",
+        "why": "where to buy monier roof tiles (70) and monier roof tiles near me (70) show buying intent; we do not sell tiles, so explain sourcing within a repair job",
+        "keywords": [
+          "where to buy monier roof tiles",
+          "monier roof tiles near sydney nsw"
+        ],
+        "volume": 70,
+        "intent": "transactional",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Trust block with licence and experience",
+        "why": "higginsroofing.com.au shows Organization and Person; our page hides the licence and 25 years in business",
+        "keywords": [
+          "monier roofing"
+        ],
+        "volume": 720,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Value of Monier tiles compared with other roofs",
+        "why": "higginsroofing.com.au ranks with a cost and value comparison table; metal comparison is owned by another page so only summarise and link",
+        "keywords": [
+          "monier roof"
+        ],
+        "volume": 720,
+        "intent": "navigational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Monier brand name background (CSR Monier)",
+        "why": "csr monier has 480 searches; owners see older names on tiles; only include facts the client verifies",
+        "keywords": [
+          "csr monier"
+        ],
+        "volume": 480,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "monier tiles",
+        "volume": 260,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "opening sentence and H2 Identifying Monier Profiles"
+      },
+      {
+        "keyword": "monier roof tiles",
+        "volume": 1300,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "title, H1 and first paragraph"
+      },
+      {
+        "keyword": "roof tiles monier",
+        "volume": 1300,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "close variant in the profile table intro"
+      },
+      {
+        "keyword": "monier roof",
+        "volume": 720,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "H2 Signs a Monier Roof Needs Work"
+      },
+      {
+        "keyword": "monier roofing",
+        "volume": 720,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "trust section sentence"
+      },
+      {
+        "keyword": "discontinued monier roof tiles",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new H2 on discontinued tiles and FAQ"
+      },
+      {
+        "keyword": "monier centurion roof tiles",
+        "volume": 260,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "profile table row and H3"
+      },
+      {
+        "keyword": "monier 100 roof tiles",
+        "volume": 170,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "profile table row"
+      },
+      {
+        "keyword": "monier terracotta roof tiles",
+        "volume": 170,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new H2 on terracotta vs concrete Monier tiles"
+      },
+      {
+        "keyword": "replacement roof tiles",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2 Finding Matching Tiles"
+      },
+      {
+        "keyword": "monier homestead roof tiles",
+        "volume": 90,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "profile table row"
+      },
+      {
+        "keyword": "monier atura roof tiles",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "profile table row"
+      },
+      {
+        "keyword": "monier horizon roof tiles",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "profile table row"
+      },
+      {
+        "keyword": "where to buy monier roof tiles",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "monier roof tile colours",
+        "volume": 40,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on colours and recolouring"
+      }
+    ],
+    "recommended": {
+      "title": "Monier Roof Tiles Sydney Guide | Sydney Tile Roof Painting",
+      "meta": "Identify your Monier tile profile, find matching or discontinued tiles for repairs and see when an older Monier roof in Sydney is worth painting or replacing.",
+      "h1": "Monier Roof Tiles in Sydney: Identify, Match, Repair or Paint"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Identifying Monier Profiles",
+        "what": "Open with a one-sentence definition of Monier tiles, then add a real table of the profiles competitors list (Centurion, 100, Homestead, Atura, Elabana, Roman, Marseille, Horizon, Cambridge) with shape and where the maker's mark sits; confirm each profile description with the client before publishing."
+      },
+      {
+        "action": "add",
+        "section": "Discontinued Monier Roof Tiles: Can They Still Be Matched?",
+        "what": "Answer first that discontinued profiles are matched from salvaged stock or spares taken from hidden areas, then explain how a roofer checks the underside mark and fits matches on visible faces."
+      },
+      {
+        "action": "improve",
+        "section": "Finding Matching Tiles",
+        "what": "Expand into a sourcing explanation for replacement roof tiles in Sydney, stating plainly that the business supplies and fits tiles as part of a repair, not as a tile shop; mention broken tile repair briefly and link to /how-to-repair-broken-roof-tiles."
+      },
+      {
+        "action": "add",
+        "section": "Monier Terracotta or Concrete: Which Do You Have?",
+        "what": "Explain how to tell the two materials apart and why care differs; mention concrete tile painting briefly and link to /our-services/concrete-tile-roof-painting, and terracotta care briefly with a link to /terracotta-roof-tile-cleaning."
+      },
+      {
+        "action": "add",
+        "section": "Changing the Colour of a Faded Monier Roof",
+        "what": "Cover Monier roof tile colours and how painting after cleaning and sealing lets owners refresh or change the colour; link paint choice to /which-paint-works-best-for-painting-concrete-roof-tiles."
+      },
+      {
+        "action": "improve",
+        "section": "Restore vs Replace Costs",
+        "what": "Turn the price factors into a semantic table (factor, why it moves the price) with a visible guide only note and no figures; mention costs briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Restoring and Painting Monier Roofs",
+        "what": "Expand each step (repairs, rebed and repoint, clean, sealer, two coats) into a sentence each; mention the full service briefly and link to /our-services/roof-restoration, and cleaning to /which-roof-cleaning-method-is-safest-for-tiles."
+      },
+      {
+        "action": "add",
+        "section": "Who Works on Your Monier Roof",
+        "what": "Show the licence (number to be supplied by the client) and 25 years in business, with a link to /reviews; no invented counts or testimonials."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Rewrite into 6 answer-first FAQs of 40 to 60 words and mirror them verbatim in FAQPage schema, alongside Article (with author and dateModified) and BreadcrumbList."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Keep the safety triggers and free written quote; mention metal alternatives only in one line linking to /why-is-metal-roofing-better-than-other-roofing-materials."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can old Monier tiles be painted?",
+        "a": "Yes. Old Monier concrete tiles can be painted once the roof is repaired, cleaned and sealed. The usual sequence is replacing cracked or slipped tiles, rebedding and repointing the ridges, cleaning off moss and lichen, applying a sealer and then two coats. Painting restores the worn surface coat that UV and rain have removed."
+      },
+      {
+        "q": "Can I still get matching Monier tiles?",
+        "a": "Current Monier profiles are usually easy to match. Discontinued profiles are matched from salvaged stock, or a roofer takes spare tiles from hidden areas of your own roof and places them on the visible faces. Checking the maker's mark on the underside of a tile is the first step in finding the right match."
+      },
+      {
+        "q": "How do I identify which Monier profile is on my roof?",
+        "a": "Many older Monier tiles carry a maker's mark on the underside. A roofer can check it from inside the roof space or by lifting a tile during an inspection. The tile's shape, from curved to flat, also narrows down the profile, which matters when sourcing matching tiles for a repair."
+      },
+      {
+        "q": "Should I restore or replace my Monier tile roof?",
+        "a": "Most sound concrete tile roofs can be restored for far less than replacing them. The decision depends on how many tiles need replacing, the condition of the battens and ridges, the roof size and pitch, and whether restoration or replacement is needed. We inspect, photograph what we find and quote in writing, free."
+      },
+      {
+        "q": "Why does my Monier roof look faded and grow moss?",
+        "a": "The coloured surface coat on concrete tiles wears away over time under UV and rain. That leaves porous concrete that holds water, which is why moss and lichen take hold. Faded, porous tiles, cracked ridge pointing and cracked or slipped tiles are the common signs that a Monier roof needs work."
+      },
+      {
+        "q": "When should I call a professional for my Monier roof?",
+        "a": "Call a professional when the roof is steep, high, fragile or wet, or when you want the job done once and done properly. Sydney Tile Roof Painting inspects the roof, photographs what it finds and provides a written quote free of charge before any repair, restoration or painting starts."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "monier.com.au",
+        "note": "As the manufacturer it organises tiles by material, collection, colour and profile, which matches how people search for Monier products."
+      },
+      {
+        "domain": "roycebuildingsupplies.com.au",
+        "note": "Names 23 Monier profiles including discontinued and new versions, capturing every profile search our page misses."
+      },
+      {
+        "domain": "rooftopindustries.com.au",
+        "note": "A full Monier range PDF with over 21,000 words gives depth on profiles and colours that no service page matches."
+      },
+      {
+        "domain": "higginsroofing.com.au",
+        "note": "Uses a comparison table plus BlogPosting, Person and Organization schema to frame Monier tiles on cost and value."
+      },
+      {
+        "domain": "roofbros.com.au",
+        "note": "Combines named profiles with a discover what tile you have tool, 2 FAQs and Product schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2042,
+  "reportAt": "2026-12-28T07:43:28.741Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
