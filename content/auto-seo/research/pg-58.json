@@ -1,0 +1,1337 @@
+{
+  "pageId": "pg-58",
+  "path": "/suburbs/roofing-hurstville",
+  "keyword": "roofing hurstville",
+  "createdAt": "2026-12-28T05:37:54.668Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594865",
+  "serpDone": true,
+  "location": {
+    "code": 9192514,
+    "name": "Hurstville, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://hurstvilleroofrepairs.com.au/",
+      "domain": "hurstvilleroofrepairs.com.au",
+      "title": "Hurstville Roof Restorations & Repairs | Affordable, Reliable ...",
+      "position": 1
+    },
+    {
+      "url": "https://www.abcseamless.com.au/st-george/hurstville",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in Hurstville",
+      "position": 2
+    },
+    {
+      "url": "https://sydneywideroofingco.com.au/roof-repair-hurstville/",
+      "domain": "sydneywideroofingco.com.au",
+      "title": "Roof Repairs & Maintenance Hurstville 2220",
+      "position": 5
+    },
+    {
+      "url": "https://hmrsupplies.com.au/areas-we-service/hurstville/",
+      "domain": "hmrsupplies.com.au",
+      "title": "Metal Roofing Supplies For Hurstville Projects",
+      "position": 6
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/roof-repairs-hurstville/",
+      "domain": "aussieroofrepairs.com.au",
+      "title": "Roof Repairs Hurstville 2220 | Local Roofers From Oatley",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof truss repair",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof truss repairs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0482,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594865",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:42:28.485Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://hurstvilleroofrepairs.com.au/",
+        "domain": "hurstvilleroofrepairs.com.au",
+        "title": "Hurstville Roof Restorations & Repairs | Affordable, Reliable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.abcseamless.com.au/st-george/hurstville",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.yellowpages.com.au/hurstville-nsw-2220/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Hurstville, NSW 2220",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/hurstville",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Hurstville NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-hurstville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repairs & Maintenance Hurstville 2220",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://hmrsupplies.com.au/areas-we-service/hurstville/",
+        "domain": "hmrsupplies.com.au",
+        "title": "Metal Roofing Supplies For Hurstville Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://aussieroofrepairs.com.au/roof-repairs-hurstville/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof Repairs Hurstville 2220 | Local Roofers From Oatley",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://stgeorgereno.com.au/roof-restoration-hurstville-sydney/",
+        "domain": "stgeorgereno.com.au",
+        "title": "Local Roof Restoration Hurstville, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-hurstville/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Hurstville - Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.truelocal.com.au/south-hurstville-nsw-2221/roof-restoration-repairs?page=2",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in South Hurstville, NSW 2221",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://localroofingcompany.com.au/areas/hurstville/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Hurstville – Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-hurstville/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Hurstville | Red Leaf Roof and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.service.com.au/find/roofing/hurstville-westfield-nsw",
+        "domain": "service.com.au",
+        "title": "Roofing in Hurstville Westfield, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://dbzcontracting.com.au/service-areas/st-george",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing St George | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.onixroofing.com.au/hurstville-roofing",
+        "domain": "onixroofing.com.au",
+        "title": "Roof Repairs & Restoration in Hurstville NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/roof-restoration/location/nsw/sydney-region/st-george/hurstville/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roof Restoration Services in Hurstville (2220)",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://roofinggoats.com.au/roof-replacement-hurstville-sydney",
+        "domain": "roofinggoats.com.au",
+        "title": "Roof Replacement Hurstville | 10-Year Warranty",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.ableroofingsydney.com.au/roof-restoration-hurstville/",
+        "domain": "ableroofingsydney.com.au",
+        "title": "Roof Restoration Hurstville - Able Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://roofrepairskogarah.com.au/roofers-hurstville/",
+        "domain": "roofrepairskogarah.com.au",
+        "title": "Roofers Hurstville | Trusted Roofing Services in Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://sydneyroofingcontractors.com.au/hurstville/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://bunchysroofing.com.au/",
+        "domain": "bunchysroofing.com.au",
+        "title": "Tile Roof Repairs Sutherland Shire | Bunchy's Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://rightchoiceroofingservices.net.au/new-roof-installation/new-south-wales/hurstville/",
+        "domain": "rightchoiceroofingservices.net.au",
+        "title": "New Roof Installation in Hurstville, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://uaroofing.com.au/",
+        "domain": "uaroofing.com.au",
+        "title": "UaRoofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-hurstville/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://blroofingsolutions.com.au/locations/hurstville",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Hurstville | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.yellowpages.com.au/south-hurstville-nsw-2221-nsw-2221/roofing-construction-services?page=5",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing in South Hurstville Nsw 2221, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://sydneyroofmend.com.au/areas/hurstville/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Hurstville NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://adkoroofing.com.au/locations/st-george/roof-repairs-hurstville/",
+        "domain": "adkoroofing.com.au",
+        "title": "Roof Repairs Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://hlroofing.com.au/",
+        "domain": "hlroofing.com.au",
+        "title": "H&L Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-hurstville/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://hurstvilleroofrepairs.com.au/services/",
+        "domain": "hurstvilleroofrepairs.com.au",
+        "title": "Services | Roof Restoration & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://kiteleys.com.au/",
+        "domain": "kiteleys.com.au",
+        "title": "Kiteleys Roofing: Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.homeone.com.au/nsw/hurstville/guttering",
+        "domain": "homeone.com.au",
+        "title": "Gutter Installation, Protection & Repair Hurstville NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/hurstville",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Hurstville NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://www.amsroofcare.com.au/roofing-hurstville/",
+        "domain": "amsroofcare.com.au",
+        "title": "Roofing Hurstville | Roof Restoration & Roof Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://hagartys.com.au/",
+        "domain": "hagartys.com.au",
+        "title": "Hagartys – Hagartys",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.no1roofing.com.au/",
+        "domain": "no1roofing.com.au",
+        "title": "No1 Roofing: Roofing & Building Supplies | NSW, ACT & QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.facebook.com/p/Hurrakane-Metal-Roofing-100057160311930/",
+        "domain": "facebook.com",
+        "title": "Hurrakane Metal Roofing | Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://auscityroofing.com.au/roof-repairs-hurstville/",
+        "domain": "auscityroofing.com.au",
+        "title": "Expert Roof Repairs in Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://hookysroofing.sydney/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roofing Specialists Sydney | Roofing Contractors & Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://sydneyroofingspecialists.com/",
+        "domain": "sydneyroofingspecialists.com",
+        "title": "Sydney Roofing Specialists – Residential & Commecial",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.jsjroofing.com.au/",
+        "domain": "jsjroofing.com.au",
+        "title": "JSJ Roofing | Sydney Roof Repairs, Leaks and Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.allroofingservices.com.au/",
+        "domain": "allroofingservices.com.au",
+        "title": "All Roofing Services: Sydney Roofers | Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.roofingsolutions.com.au/",
+        "domain": "roofingsolutions.com.au",
+        "title": "Combined Roofing Australia — Heritage & Metal Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://platinumroofingspecialists.com.au/",
+        "domain": "platinumroofingspecialists.com.au",
+        "title": "Platinum Roofing Specialists Roof Replacement Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://sydneywideroofingco.com.au/roof-restoration-hurstville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Restoration Hurstville, 2220 | Premium Tile Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.serviceseeking.com.au/gutter-repairs/nsw/hurstville",
+        "domain": "serviceseeking.com.au",
+        "title": "Best Gutter Repairs in HURSTVILLE, NSW 2220",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://samsroofing.com.au/",
+        "domain": "samsroofing.com.au",
+        "title": "Sam's Roofing Experts: Roofers Sydney | Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.yellowpages.com.au/south-hurstville-nsw-2221-nsw-2221/roofing-contractors?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in South Hurstville Nsw 2221, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.ableroofingsydney.com.au/roof-repair-hurstville/",
+        "domain": "ableroofingsydney.com.au",
+        "title": "Roof Repair Hurstville - Able Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://jnb-roofing.com.au/",
+        "domain": "jnb-roofing.com.au",
+        "title": "Jnb Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.mrroofer.com.au/hurstville-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Hurstville Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.urbanroof.com.au/",
+        "domain": "urbanroof.com.au",
+        "title": "https://www.urbanroof.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://roofnclean.com.au/",
+        "domain": "roofnclean.com.au",
+        "title": "Roof N Clean | Hawkesbury and Greater Sydney Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/nsw/hurstville",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Maintenance Services in Hurstville NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://hmrsupplies.com.au/areas-we-service/penshurst/",
+        "domain": "hmrsupplies.com.au",
+        "title": "Roofing Supplies & Metal Roofing Penshurst",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://southwestroofing.com.au/",
+        "domain": "southwestroofing.com.au",
+        "title": "Southwest Roofing: Roof Restoration Sydney & Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://roofrepairshurstville.com.au/",
+        "domain": "roofrepairshurstville.com.au",
+        "title": "Roof Repairs Hurstville – Best Roofing Company in Hurstville ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://actionroofing.com.au/",
+        "domain": "actionroofing.com.au",
+        "title": "Sydney Roofers | Roof Restoration, Repairs & Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://harwoodroofing.com/",
+        "domain": "harwoodroofing.com",
+        "title": "Slate Roofing Installation & Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.srbs.com.au/",
+        "domain": "srbs.com.au",
+        "title": "Sydney Roof & Building Supplies | One-Stop-Shop For ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.yellowpages.com.au/hurstville-nsw-2220/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Hurstville, NSW 2220",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.ruttleyroofing.com.au/",
+        "domain": "ruttleyroofing.com.au",
+        "title": "https://www.ruttleyroofing.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-hurstville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Hurstville | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.kfcrs.com.au/",
+        "domain": "kfcrs.com.au",
+        "title": "KFC Roofing Supplies: Roofing Supplies – NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://hagartys.com.au/services/",
+        "domain": "hagartys.com.au",
+        "title": "Services - Hagartys",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://millstone-services.com.au/",
+        "domain": "millstone-services.com.au",
+        "title": "Millstone Services |",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://stormroofingnsw.com/",
+        "domain": "stormroofingnsw.com",
+        "title": "Storm Roofing NSW | Roof Replacement & Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://ozyfixer.com.au/find-a-service/category/roofing/australia/new-south-wales/hurstville/",
+        "domain": "ozyfixer.com.au",
+        "title": "Roofing in Hurstville, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://rmroofingservice.com.au/",
+        "domain": "rmroofingservice.com.au",
+        "title": "RM Roofing: Sydney's NW Roof Repair & Installation Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.mrroofer.com.au/south-hurstville-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "South Hurstville Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.attractiveroofingsolutions.com.au/",
+        "domain": "attractiveroofingsolutions.com.au",
+        "title": "Attractive Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.sydneyroofconstruction.com.au/home/",
+        "domain": "sydneyroofconstruction.com.au",
+        "title": "https://www.sydneyroofconstruction.com.au/home/",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://vertecroofing.com.au/roof-repairs/roof-repairs-hurstville",
+        "domain": "vertecroofing.com.au",
+        "title": "Roof Repairs Hurstville, 2220 - Vertec Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://roofrepairshurstville.com.au/contact-us/",
+        "domain": "roofrepairshurstville.com.au",
+        "title": "Contact Us – Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://budgetroofpainting.com.au/roofing-hurstville/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Hurstville Roofers | Painting, Repairs & Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://roofingtoday.com.au/",
+        "domain": "roofingtoday.com.au",
+        "title": "Roofing Today: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.tlhroofing.com.au/",
+        "domain": "tlhroofing.com.au",
+        "title": "TLH Roofing Pty Ltd specialists | Roofers in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://hardlineroofing.au/service-areas/",
+        "domain": "hardlineroofing.au",
+        "title": "Roofing service areas across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://roofrepairshurstville.com.au/about-us/",
+        "domain": "roofrepairshurstville.com.au",
+        "title": "About Us – Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://roofrepairshurstville.com.au/services/metal-roofing/",
+        "domain": "roofrepairshurstville.com.au",
+        "title": "Metal Roofing Hurstville",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://roofrepairshurstville.com.au/services/roof-and-gutter/",
+        "domain": "roofrepairshurstville.com.au",
+        "title": "Hurstville Roof And Gutter",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://hurstvilleroofrepairs.com.au/",
+    "https://www.abcseamless.com.au/st-george/hurstville",
+    "https://sydneywideroofingco.com.au/roof-repair-hurstville/",
+    "https://hmrsupplies.com.au/areas-we-service/hurstville/",
+    "https://aussieroofrepairs.com.au/roof-repairs-hurstville/"
+  ],
+  "chosenAt": "2026-12-28T05:42:28.943Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-hurstville",
+    "ok": true,
+    "title": "Roofing Hurstville | Kogarah and Oatley Roof Repairs",
+    "meta": "Roof repairs and restoration across Hurstville, Kogarah and Oatley, from brick homes with original tiles to steep river blocks.",
+    "h1": "Roofing in Hurstville and Georges River",
+    "headings": [
+      "H1: Roofing in Hurstville and Georges River",
+      "H2: Roofing for Hurstville, Kogarah and Oatley",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Brick Homes With Original Tile Roofs",
+      "H2: Steep Blocks Along the Georges River",
+      "H2: Recent Jobs in Hurstville and Georges River",
+      "H2: Suburbs We Cover in Hurstville and Georges River",
+      "H2: Reviews From Local Customers",
+      "H3: Is my original tile roof worth restoring?",
+      "H3: How soon can you inspect a roof in Hurstville and Georges River?",
+      "H3: What does roof work typically cost in Hurstville and Georges River?",
+      "H3: What warranty comes with roof work in Hurstville and Georges River?",
+      "H3: What happens on the day of a roof job in Hurstville and Georges River?",
+      "H3: What maintenance keeps a roof in Hurstville and Georges River in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 816,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://hurstvilleroofrepairs.com.au/",
+      "ok": true,
+      "title": "Hurstville Roof Restorations & Repairs | Affordable, Reliable & Professional Roofers",
+      "meta": "Phone: 1300 812 085. Leading roof repair, restoration &amp; replacement solutions for commercial, residential and industrial customers in Hurstville.",
+      "h1": "Hurstville Roof Restorations & Repairs",
+      "headings": [
+        "H6: Your Local Hurstville Roofing Services",
+        "H1: Hurstville Roof Restorations & Repairs",
+        "H2: We Do Roofing Hurstville Like No One Else",
+        "H3: Professional Commercial, Residential & Industrial Roofing Solutions",
+        "H3: Superior Roofing Solutions",
+        "H3: Roof That Was Damaged In Weather?",
+        "H3: Reroofing That Will Save You Money In The Long Run",
+        "H3: Call 1300 812 085 Hurstville Roof Restorations & Repairs For Your Free Estimate!",
+        "H3: Complete Roof Restoration Repair & Replacement Services",
+        "H4: Roof Maintenance & Repair",
+        "H4: Roof Replacement",
+        "H4: Roof Restoration",
+        "H4: Residential Roofing",
+        "H4: Commercial Roofing",
+        "H4: Gutter Repair & Replacement",
+        "H4: Roof Insulation Repair & Replacement",
+        "H4: Servicing All Types Of Roofing Materials",
+        "H4: 24/7 Emergency Roofing Repairs",
+        "H4: Before & After Gallery",
+        "H3: Why Choose Our Team Of Roofers Hurstville",
+        "H3: Happy Client Reviews!",
+        "H3: Give Us A Call Today For Quality Roofing Services"
+      ],
+      "words": 1108,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.abcseamless.com.au/st-george/hurstville",
+      "ok": true,
+      "title": "Roofing and Guttering in Hurstville | ABC Seamless",
+      "meta": "Guttering and gutters in Hurstville, plus roof restoration and leaf protection. 50+ years serving Sydney&#x27;s inner south. Free quote.",
+      "h1": "Roofing and guttering in Hurstville",
+      "headings": [
+        "H1: Roofing and guttering in Hurstville",
+        "H2: Our specialties across Hurstville",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - St. George"
+      ],
+      "words": 841,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://sydneywideroofingco.com.au/roof-repair-hurstville/",
+      "ok": true,
+      "title": "Roof Repairs & Maintenance Hurstville 2220",
+      "meta": "Professional roof repairs, tile replacement &amp; preventative maintenance in Hurstville 2220. Mobile dispatch from Miranda HQ. Call (02) 8294 4654 for a free quote!",
+      "h1": "Roof Repair & Maintenance Hurstville 2220",
+      "headings": [
+        "H6: Sydney Wide Roofing Co",
+        "H1: Roof Repair & Maintenance Hurstville 2220",
+        "H4: Hurstville Roof Repair Specialists",
+        "H1: Expert Roof Repairs & Maintenance in Hurstville",
+        "H3: Comprehensive Hurstville Roofing & Restoration Services",
+        "H2: Hurstville High-Density & Ridge Diagnostics",
+        "H3: Elevation Wind-Shear Audit",
+        "H3: Polymer Capping Lock-Down",
+        "H3: Sarking & Drainage Integrity",
+        "H3: Hurstville Roof Age & Vulnerability Index",
+        "H3: Hurstville Instant Scope & Budget Matrix",
+        "H2: Commercial & Residential Ridge Stabilization – Forest Road, Hurstville",
+        "H3: Site Challenge",
+        "H3: Remediation Performed",
+        "H2: Targeted Roof Repair Services in Hurstville",
+        "H3: 🛠️ Tile Replacement & Matching",
+        "H3: 🧱 Re-Bedding & Flexible Pointing",
+        "H3: 🔧 Valley Iron & Flashing Upkeep",
+        "H3: 🛡️ Preventative Roof Maintenance",
+        "H3: Why Hurstville Properties Require Specialized Roof Repair Expertise",
+        "H3: Direct Coverage Across Adjacent Suburbs",
+        "H2: Direct Comparison: Service Standards",
+        "H2: Hurstville Roof Repair FAQ",
+        "H3: Book Your Hurstville Roof Inspection",
+        "H6: Who We Are",
+        "H2: Your Trusted Local Hurstville Roofing Experts",
+        "H6: 25+ Years Experience"
+      ],
+      "words": 1445,
+      "faqs": 4,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "AggregateRating",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "Thing",
+        "Offer",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://hmrsupplies.com.au/areas-we-service/hurstville/",
+      "ok": true,
+      "title": "Roofing Supplies & Metal Roofing Hurstville | HMR Supplies",
+      "meta": "HMR Supplies supports roofing contractors and builders across Hurstville with metal roofing supplies, flashings and roofing accessories.",
+      "h1": "Metal Roofing Supplies For Hurstville Projects",
+      "headings": [
+        "H1: Metal Roofing Supplies For Hurstville Projects",
+        "H2: Supporting Roofing Projects Across Hurstville",
+        "H2: Products Available In Hurstville",
+        "H3: METAL ROOFING SUPPLIES",
+        "H3: METAL FLASHINGS",
+        "H3: ACCESSORIES",
+        "H3: ARCHITECTURAL CLADDING",
+        "H3: RAINWATER GOODS",
+        "H2: Metal Roofing Products & Trade Supplies",
+        "H3: Corrugated Roofing",
+        "H2: Trimdek Roofing",
+        "H3: Colorbond® Steel Products",
+        "H2: Roofing Accessories",
+        "H2: Custom Flashings & Roofing Fabrication",
+        "H2: Supporting Roofing Contractors Across Sydney",
+        "H2: Located In Revesby, Supporting Hurstville Roofing Projects",
+        "H2: Frequently Asked Questions",
+        "H3: Does HMR Supplies service Hurstville?",
+        "H3: Is HMR Supplies located in Hurstville?",
+        "H3: What roofing products are available for Hurstville projects?",
+        "H3: Can custom flashings be manufactured for roofing projects?",
+        "H3: Does HMR Supplies support commercial roofing projects?",
+        "H3: Where is HMR Supplies located?",
+        "H2: Discuss Your Roofing Supply Requirements",
+        "H2: PRODUCTS",
+        "H2: MATERIALS",
+        "H2: SERVICES",
+        "H2: CONTACT US",
+        "H2: Enquire Now"
+      ],
+      "words": 1227,
+      "faqs": 7,
+      "schemaTypes": [
+        "WebSite",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/roof-repairs-hurstville/",
+      "ok": true,
+      "title": "Roof Repairs Hurstville 2220 | Local Roofers From Oatley",
+      "meta": "Roof repairs in Hurstville, South Hurstville and Hurstville Grove by licensed roofers based next door in Oatley. Free photo inspection, fixed quote, from $700.",
+      "h1": "Roof repairs Hurstville from roofers based next door in Oatley",
+      "headings": [
+        "H1: Roof repairs Hurstville from roofers based next door in Oatley",
+        "H2: Do we cover your suburb?",
+        "H2: Roofing services in Hurstville",
+        "H3: Roof leak detection and repair",
+        "H3: Tile roof and ridge capping repairs",
+        "H3: Gutters, box gutters and downpipes",
+        "H3: Roof restoration",
+        "H3: Metal and Colorbond roofs",
+        "H3: Emergency and storm damage",
+        "H2: What Hurstville roofs deal with",
+        "H3: Inter-war homes in the O'Brien's Estate",
+        "H3: Post-war brick homes",
+        "H3: Townhouses and strata blocks near the town centre",
+        "H3: Hurstville Grove and South Hurstville",
+        "H2: What a roof repair costs in Hurstville",
+        "H2: Why book us for your Hurstville roof",
+        "H2: Roof repairs Hurstville FAQs",
+        "H2: One real job, start to finish",
+        "H2: Book your free roof inspection today"
+      ],
+      "words": 1620,
+      "faqs": 5,
+      "schemaTypes": [
+        "Service",
+        "RoofingContractor",
+        "PostalAddress",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Hurstville page is a solid local hub with six FAQs, real local housing angles and a 5.0 rating from 17 Google reviews, but at 816 words it is shorter than four of the five ranking competitors (841 to 1,620 words) and has no schema and no table. Competitors win on named repair methods (ridge re-bedding, pointing, valley flashings), housing era detail, a worked local job and structured data, which this page lacks or leaves as placeholders.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 4 service blocks plus 2 local condition sections, while competitors such as sydneywideroofingco.com.au and aussieroofrepairs.com.au add ridge re-bedding and pointing, tile matching, valley flashings, storm damage and 4 housing era subsections."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The title and breadcrumb carry 'Roofing Hurstville' and the H1 is a close variant, but the phrase is never used in a body sentence and supporting repair terms like ridge capping and tile replacement appear in only 1 short line versus dedicated H3s on 2 competitors."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "6 visible FAQs beat 3 of 5 competitors (0, 0, 4, 5 and 7 FAQs), but most answers run under 40 words and are not answer-first at the 40 to 60 word depth."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "816 words against a competitor average of about 1,248 words, with the Recent Jobs section still showing 4 empty 'Job details to add' placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "Clean H1, 6 H2s and service H3s, but 0 tables while sydneywideroofingco.com.au carries a comparison table and a scope and budget matrix."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while all 5 competitors carry schema, 2 using RoofingContractor and 1 using FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "5.0 from 17 Google reviews is shown, but the licence and 25 years in business are not stated on the page and no real local job is documented, while sydneywideroofingco.com.au shows 25+ years and a Forest Road case study."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Roof painting for tile roofs",
+        "evidence": "H3: Roof Painting, 'Tile roofs recoated in colours that suit brick homes.'"
+      },
+      {
+        "topic": "Roof repairs and leaks",
+        "evidence": "H3: Roof Repairs and Leaks, 'Cracked tiles, ridges and leaking valleys repaired.'"
+      },
+      {
+        "topic": "Roof restoration of original tiles",
+        "evidence": "H3: Roof Restoration, 'Original tile roofs restored rather than replaced.'"
+      },
+      {
+        "topic": "Local housing stock",
+        "evidence": "H2: Brick Homes With Original Tile Roofs, 'brick homes from the middle of last century, many with their original terracotta or concrete tiles'"
+      },
+      {
+        "topic": "Access on steep river blocks",
+        "evidence": "H2: Steep Blocks Along the Georges River, 'We plan safe access before we start and protect gardens on the way up.'"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Hurstville and Georges River, 10 suburbs from Allawah to Penshurst"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "'Leak detection from $98' and 'Roof painting from $999*' with terms note"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "6 H3 questions on restoring, timing, cost, warranty, the day of the job and maintenance"
+      },
+      {
+        "topic": "Inspection and quote process",
+        "evidence": "H2: Book a Roof Inspection, 'inspect the roof, photograph what we find and send a written quote'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "LocalBusiness or RoofingContractor, Service, BreadcrumbList and FAQPage schema",
+        "why": "All 5 competitors carry schema and 2 use RoofingContractor; this page has none",
+        "keywords": [
+          "roofing hurstville"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Ridge capping re-bedding and pointing",
+        "why": "Covered as named H3 sections by sydneywideroofingco.com.au and aussieroofrepairs.com.au; core tile roof repair work",
+        "keywords": [
+          "ridge capping repairs hurstville",
+          "re-bedding and pointing"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local job write-up",
+        "why": "2 competitors show a worked Hurstville job; this page has 4 empty placeholders",
+        "keywords": [
+          "roofing hurstville"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or replace decision table",
+        "why": "Ruleset requires a table on money and location pages; 1 competitor has a comparison table and this page has 0",
+        "keywords": [
+          "tile roof restoration hurstville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and 25 years experience shown on page",
+        "why": "Audience wants a licensed specialist; sydneywideroofingco.com.au shows 25+ years experience and this page shows neither",
+        "keywords": [
+          "licensed roofer hurstville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Housing eras across Hurstville",
+        "why": "aussieroofrepairs.com.au splits inter-war homes, post-war brick homes and townhouses or strata near the town centre",
+        "keywords": [
+          "roofing hurstville"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Broken tile replacement and colour matching",
+        "why": "Dedicated H3 on sydneywideroofingco.com.au and tile repairs H3 on aussieroofrepairs.com.au",
+        "keywords": [
+          "roof tile replacement hurstville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Valley and flashing leaks",
+        "why": "2 competitors cover valley iron and flashings; /roof-flashing-repairs owns this so mention briefly and link",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof truss repair (confirm with client first)",
+        "why": "Only keyword in the data with volume, 70 a month commercial; 0 competitors cover it and it must be confirmed as a service the client offers",
+        "keywords": [
+          "roof truss repair",
+          "roof truss repairs"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "low"
+      },
+      {
+        "topic": "Problem and scenario set",
+        "why": "Ruleset asks for 4+ customer scenarios on a money page; competitors answer 'roof damaged in weather?' style questions",
+        "keywords": [
+          "roof leak hurstville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing hurstville",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "title, opening sentence under the H1 and one body paragraph"
+      },
+      {
+        "keyword": "roof truss repair",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "a sentence in Roof Repairs and Leaks, only if the client confirms the service"
+      },
+      {
+        "keyword": "roof truss repairs",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "same sentence as roof truss repair, only if confirmed"
+      },
+      {
+        "keyword": "tile roof painting hurstville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Painting H3"
+      },
+      {
+        "keyword": "roof restoration hurstville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Restoration H3 and the comparison table heading"
+      },
+      {
+        "keyword": "ridge capping repairs hurstville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under Roof Repairs and Leaks"
+      },
+      {
+        "keyword": "roof tile replacement hurstville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Repairs and Leaks section"
+      },
+      {
+        "keyword": "roofer kogarah",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Roofing for Hurstville, Kogarah and Oatley section"
+      },
+      {
+        "keyword": "roof repairs oatley",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Steep Blocks Along the Georges River section"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Hurstville Tile Roofs | Sydney Tile Roof Painting",
+      "meta": "Roofing in Hurstville and Georges River: tile roof painting, repairs and restoration from a licensed team with 25 years' experience. Book a free inspection.",
+      "h1": "Roofing in Hurstville and Georges River"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing for Hurstville, Kogarah and Oatley",
+        "what": "Open with an answer-first sentence using 'roofing Hurstville' verbatim: tile roof painting, repairs and restoration across Georges River from a licensed team with 25 years in business. Then keep the local angle."
+      },
+      {
+        "action": "add",
+        "section": "Ridge Capping, Re-Bedding and Pointing",
+        "what": "New H3 under the repairs block explaining loose or cracked ridge caps on mid-century tile roofs and how they are re-bedded and pointed, plus broken tile replacement and colour matching."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Repaint Your Hurstville Tile Roof?",
+        "what": "A real HTML table: roof condition, recommended job, what is involved and when it suits. Use only the $98 and $999* starting points already published, mention costs briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Hurstville and Georges River",
+        "what": "Replace the 4 placeholders with real jobs from the client (suburb, roof type, problem, fix, photos). Do not publish until the client supplies them."
+      },
+      {
+        "action": "add",
+        "section": "Is This What's Happening on Your Roof?",
+        "what": "4 short scenarios: water stain on the ceiling, cracked tiles after wind, faded concrete tiles, leaking valley. For leaks mention briefly and link to /our-services/roof-leak-detection; for valleys link to /roof-flashing-repairs; for storms link to /emergency-roof-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Brick Homes With Original Tile Roofs",
+        "what": "Add detail on the townhouses and strata blocks near the Hurstville town centre and how access and approvals differ, only with facts the client confirms."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "State the licence number and 25 years in business, and show real Google reviews from Georges River customers once supplied by the client."
+      },
+      {
+        "action": "improve",
+        "section": "Hurstville and Georges River Roofing Questions",
+        "what": "Expand each answer to 40 to 60 words, answer-first, and mirror them verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add RoofingContractor (areaServed Georges River suburbs, no street address unless confirmed), Service, BreadcrumbList and FAQPage matching visible content, with AggregateRating only if it reflects the real 17 Google reviews."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Repairs and Leaks",
+        "what": "If the client confirms roof truss repairs, add one sentence on sagging or damaged trusses found during inspection; otherwise leave it out."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is my original tile roof worth restoring?",
+        "a": "If the tiles and battens are sound, usually yes. Much of Hurstville, Kogarah, Penshurst and Allawah has mid-century brick homes with original terracotta or concrete tiles, and restoring them is usually far cheaper than replacing. We inspect and photograph the roof so you see its condition before deciding."
+      },
+      {
+        "q": "How soon can you inspect a roof in Hurstville?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is coming in, tell us when you book and we will do what we can to get to Hurstville and the Georges River area sooner. We photograph what we find and send a written quote."
+      },
+      {
+        "q": "What does roof work cost in Hurstville?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*, with terms and conditions applying. Repairs and restorations depend on the roof, so they are quoted in writing after we inspect and photograph it. You see the full price before agreeing to any work."
+      },
+      {
+        "q": "What warranty comes with roof work in Hurstville?",
+        "a": "Warranty depends on the job, so it is written into your quote for each roof. You see the warranty terms in writing before you agree to anything, whether the work is a repair, a repaint or a full tile roof restoration in Hurstville or nearby Georges River suburbs."
+      },
+      {
+        "q": "Can you work on steep blocks near the Georges River?",
+        "a": "Yes. Around Oatley, Lugarno and Blakehurst, blocks are steep and access can be tight, with homes set well below or above the street. We plan safe access before we start, set up ladders and safety gear, protect the garden on the way up and leave the site clean."
+      },
+      {
+        "q": "Which suburbs around Hurstville do you cover?",
+        "a": "We work across the Georges River council area, including Allawah, Blakehurst, Carlton, Carss Park, Hurstville, Kogarah, Lugarno, Oatley, Peakhurst and Penshurst. Tell us your suburb and what you are seeing on the roof, and we will book an inspection time."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "aussieroofrepairs.com.au",
+        "note": "Longest page at 1,620 words with housing era sections (inter-war, post-war brick, townhouses and strata) and a real job told start to finish."
+      },
+      {
+        "domain": "sydneywideroofingco.com.au",
+        "note": "Only competitor with a comparison table, a Forest Road case study, RoofingContractor schema with AggregateRating and a visible 25+ years claim."
+      },
+      {
+        "domain": "hurstvilleroofrepairs.com.au",
+        "note": "Exact-match local domain with 1,108 words, a before and after gallery and a reviews block, though it has no FAQs."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "Uses LocalBusiness, Service and City schema with areaServed, giving clear local entity signals despite thin roofing tile content."
+      },
+      {
+        "domain": "hmrsupplies.com.au",
+        "note": "Carries 7 FAQs with FAQPage schema and Article markup, although it is a metal supplies business rather than a tile roof contractor."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Storm damage scenario",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      }
+    ]
+  },
+  "aiUsd": 0.1848,
+  "reportAt": "2026-12-28T05:43:37.866Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
