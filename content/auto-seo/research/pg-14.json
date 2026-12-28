@@ -2,9 +2,9 @@
   "pageId": "pg-14",
   "path": "/our-services/roof-repointing",
   "keyword": "roof repointing sydney",
-  "createdAt": "2026-12-21T22:50:52.073Z",
+  "createdAt": "2026-12-28T04:12:12.607Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585829",
+  "serpTaskId": "se:249594727",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -24,389 +24,25 @@
       "position": 2
     },
     {
-      "url": "https://roofernearme.com.au/",
-      "domain": "roofernearme.com.au",
-      "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+      "url": "https://www.crownroofers.com.au/services/roof-repairs",
+      "domain": "crownroofers.com.au",
+      "title": "Roof Repairs Sydney — From $300, NSW Licensed",
       "position": 3
     },
     {
-      "url": "https://aussieroofrepairs.com.au/roof-repointing-sydney/",
-      "domain": "aussieroofrepairs.com.au",
-      "title": "Ridge Capping Rebedding & Repointing - Aussie Roof Repairs",
+      "url": "https://roofernearme.com.au/",
+      "domain": "roofernearme.com.au",
+      "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
       "position": 4
     },
     {
-      "url": "https://sydneyreroof.com.au/",
-      "domain": "sydneyreroof.com.au",
-      "title": "Roof Restoration Sydney, No 1 for roof restoration",
+      "url": "https://alcoroofing.com.au/services/roof-restoration/roof-repointing/",
+      "domain": "alcoroofing.com.au",
+      "title": "Ridge Capping and Roof Repointing Sydney",
       "position": 5
     }
   ],
   "keywords": [
-    {
-      "keyword": "near me roofing",
-      "volume": 6600,
-      "difficulty": 8,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofer near me",
-      "volume": 6600,
-      "difficulty": 4,
-      "intent": "transactional",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofers close to me",
-      "volume": 6600,
-      "difficulty": 2,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofers near me",
-      "volume": 6600,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing near me",
-      "volume": 6600,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "repair roof near me",
-      "volume": 5400,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof",
-      "volume": 5400,
-      "difficulty": 19,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof repair near me",
-      "volume": 5400,
-      "difficulty": 25,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof repairs near me",
-      "volume": 5400,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofers repair near me",
-      "volume": 5400,
-      "difficulty": 4,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing repairs near me",
-      "volume": 5400,
-      "difficulty": 9,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofs",
-      "volume": 5400,
-      "difficulty": 6,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "repair a roof",
-      "volume": 4400,
-      "difficulty": 14,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof and repair",
-      "volume": 4400,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof repair",
-      "volume": 4400,
-      "difficulty": 8,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof repairs",
-      "volume": 4400,
-      "difficulty": 5,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing and repairs",
-      "volume": 4400,
-      "difficulty": 5,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof plumber near me",
-      "volume": 3600,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof plumbers near me",
-      "volume": 3600,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing business near me",
-      "volume": 2900,
-      "difficulty": 8,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing companies near me",
-      "volume": 2900,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing company close to me",
-      "volume": 2900,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing contractor near me",
-      "volume": 2900,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing contractors.near me",
-      "volume": 2900,
-      "difficulty": 5,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "company roofing near me",
-      "volume": 2400,
-      "difficulty": 12,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "nearme roofing company",
-      "volume": 2400,
-      "difficulty": 5,
-      "intent": "navigational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofers company near me",
-      "volume": 2400,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofers contractors near me",
-      "volume": 2400,
-      "difficulty": 5,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing businesses near me",
-      "volume": 2400,
-      "difficulty": 7,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing contractors near me",
-      "volume": 2400,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof-er",
-      "volume": 1900,
-      "difficulty": 16,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofer",
-      "volume": 1900,
-      "difficulty": 1,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof tiling near me",
-      "volume": 1600,
-      "difficulty": 6,
-      "intent": "transactional",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofer contractor",
-      "volume": 1600,
-      "difficulty": 40,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing contractor",
-      "volume": 1600,
-      "difficulty": 1,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "tile roofer near me",
-      "volume": 1600,
-      "difficulty": 8,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "tile roofers near me",
-      "volume": 1600,
-      "difficulty": 2,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "leaking roof repair near me",
-      "volume": 1300,
-      "difficulty": 5,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "leaking roof repairs near me",
-      "volume": 1300,
-      "difficulty": 5,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "leaky roof repair near me",
-      "volume": 1300,
-      "difficulty": 5,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "leaky roof repairs near me",
-      "volume": 1300,
-      "difficulty": 25,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof leak repair near me",
-      "volume": 1300,
-      "difficulty": 26,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof leak repairs near me",
-      "volume": 1300,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof leaks repairs near me",
-      "volume": 1300,
-      "difficulty": 26,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofers sydney",
-      "volume": 1300,
-      "difficulty": 8,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing contractors",
-      "volume": 1300,
-      "difficulty": 12,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing leak repair near me",
-      "volume": 1300,
-      "difficulty": 36,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing sydney",
-      "volume": 1300,
-      "difficulty": 26,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "ivy roof",
-      "volume": 880,
-      "difficulty": 4,
-      "intent": "informational",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof fixers near me",
-      "volume": 880,
-      "difficulty": 7,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof replacement near me",
-      "volume": 880,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing company",
-      "volume": 880,
-      "difficulty": 12,
-      "intent": "commercial",
-      "source": "competitor"
-    },
     {
       "keyword": "roofing repairs sydney",
       "volume": 720,
@@ -418,48 +54,6 @@
       "keyword": "sydney roof repairs",
       "volume": 720,
       "difficulty": 11,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "eme roofing",
-      "volume": 720,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "replace roof",
-      "volume": 720,
-      "difficulty": 1,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof repair sydney",
-      "volume": 720,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof replacement",
-      "volume": 720,
-      "difficulty": 0,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roofing replacement near me",
-      "volume": 720,
-      "difficulty": 14,
-      "intent": "commercial",
-      "source": "competitor"
-    },
-    {
-      "keyword": "roof tilers near me",
-      "volume": 590,
-      "difficulty": 5,
       "intent": "commercial",
       "source": "competitor"
     },
@@ -730,6 +324,20 @@
       "source": "competitor"
     },
     {
+      "keyword": "roof repair quote",
+      "volume": 50,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs quote",
+      "volume": 50,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
       "keyword": "roof restoration hornsby",
       "volume": 30,
       "difficulty": 0,
@@ -744,17 +352,23 @@
       "source": "seed"
     }
   ],
-  "costUsd": 0.0602,
+  "costUsd": 0.0122,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585829",
+  "seTaskId": "249594727",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
+  "reused": {
+    "at": "2026-12-21T22:50:51.945Z",
+    "parts": [
+      "keyword volumes"
+    ]
+  },
   "serp": {
-    "at": "2026-12-21T22:55:55.447Z",
+    "at": "2026-12-28T04:16:08.950Z",
     "rows": [
       {
         "position": 1,
@@ -772,37 +386,37 @@
       },
       {
         "position": 3,
+        "url": "https://www.crownroofers.com.au/services/roof-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Repairs Sydney — From $300, NSW Licensed",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
         "url": "https://roofernearme.com.au/",
         "domain": "roofernearme.com.au",
         "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
         "kind": "competitor"
       },
       {
-        "position": 4,
-        "url": "https://aussieroofrepairs.com.au/roof-repointing-sydney/",
-        "domain": "aussieroofrepairs.com.au",
-        "title": "Ridge Capping Rebedding & Repointing - Aussie Roof Repairs",
-        "kind": "competitor"
-      },
-      {
         "position": 5,
-        "url": "https://sydneyreroof.com.au/",
-        "domain": "sydneyreroof.com.au",
-        "title": "Roof Restoration Sydney, No 1 for roof restoration",
-        "kind": "competitor"
-      },
-      {
-        "position": 6,
         "url": "https://alcoroofing.com.au/services/roof-restoration/roof-repointing/",
         "domain": "alcoroofing.com.au",
         "title": "Ridge Capping and Roof Repointing Sydney",
         "kind": "competitor"
       },
       {
+        "position": 6,
+        "url": "https://omegaroofing.com.au/roofing-services/roof-bedding-pointing-sydney/",
+        "domain": "omegaroofing.com.au",
+        "title": "Roof Rebedding & Repointing Sydney | Omega Roofing",
+        "kind": "competitor"
+      },
+      {
         "position": 7,
-        "url": "https://www.donnellyroofrepairs.com.au/",
-        "domain": "donnellyroofrepairs.com.au",
-        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "url": "https://aussieroofrepairs.com.au/roof-repointing-sydney/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Ridge Capping Rebedding & Repointing - Aussie Roof Repairs",
         "kind": "competitor"
       },
       {
@@ -814,86 +428,86 @@
       },
       {
         "position": 12,
-        "url": "https://roofingwesternsydney.com.au/services/ellis-lane-nsw-2570/",
-        "domain": "roofingwesternsydney.com.au",
-        "title": "Ellis Lane Roof Restoration | Repair, Repointing, Gutters ...",
-        "kind": "competitor"
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
       },
       {
         "position": 13,
-        "url": "https://omegaroofing.com.au/roofing-services/roof-bedding-pointing-sydney/",
-        "domain": "omegaroofing.com.au",
-        "title": "Roof Rebedding & Repointing Sydney | Omega Roofing",
+        "url": "https://roofingwesternsydney.com.au/repointing/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Western Sydney Roof Repointing & Rebedding",
         "kind": "competitor"
       },
       {
         "position": 14,
+        "url": "https://www.scorpionroofing.com.au/services/roof-repointing",
+        "domain": "scorpionroofing.com.au",
+        "title": "Roof Repointing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.sydney-roofing.com.au/roof-repointing-marrickville/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Repointing Marrickville - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.jsjroofing.com.au/roofing-services/rebed-and-point/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Rebedding and Repointing Sydney | Prices",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://nlroofing.com.au/roof-restorations-sydney/",
+        "domain": "nlroofing.com.au",
+        "title": "Roof Restorations Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://roofingcorp.net.au/",
+        "domain": "roofingcorp.net.au",
+        "title": "RoofingCorp | Sydney Roof Leak Detection & Repair Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://sydneyroofrestorers.com.au/repointing/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
         "url": "https://www.facebook.com/roofernearmesydney/videos/key-services-lets-talk-repointing-get-your-roof-back-in-shape-with-our-professio/551880724480472/",
         "domain": "facebook.com",
         "title": "Key Services: Let's talk repointing! 📞 Get your roof back in ...",
         "kind": "directory"
       },
       {
-        "position": 15,
-        "url": "https://www.sydney-roofing.com.au/roof-repointing-haberfield/",
-        "domain": "sydney-roofing.com.au",
-        "title": "Roof Repointing Haberfield - Sydney Roofing Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 16,
-        "url": "https://www.sydneyroofrepairsandrestorations.com.au/",
-        "domain": "sydneyroofrepairsandrestorations.com.au",
-        "title": "Sydney Roof Repairs and Restorations | Complete Roof ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 17,
-        "url": "https://www.youtube.com/watch?v=b5v9gMZk6bo",
-        "domain": "youtube.com",
-        "title": "repointing repairs to terracotta roof before and after",
-        "kind": "directory"
-      },
-      {
-        "position": 18,
+        "position": 21,
         "url": "https://www.westwoodroofing.com.au/roof-repairs/sydney-roof-repointing-repairing/",
         "domain": "westwoodroofing.com.au",
         "title": "Roof Repointing Sydney - Westwood Roofing",
         "kind": "competitor"
       },
       {
-        "position": 19,
-        "url": "https://roofernearme.com.au/",
-        "domain": "roofernearme.com.au",
-        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 20,
-        "url": "https://mytradecrew.com.au/guides/roof-repointing-cost-sydney/",
-        "domain": "mytradecrew.com.au",
-        "title": "Roof Repointing Cost Sydney: Rebedding and Ridge Capping",
-        "kind": "competitor"
-      },
-      {
-        "position": 21,
+        "position": 22,
         "url": "https://monkeysroofing.com.au/areas/inner-west/roof-repointing/",
         "domain": "monkeysroofing.com.au",
         "title": "Roof Repointing in Sydney's Inner West",
         "kind": "competitor"
       },
       {
-        "position": 22,
-        "url": "https://empireroofing.com.au/roof-repointing/roof-repointing-north-sydney",
-        "domain": "empireroofing.com.au",
-        "title": "Roof Repointing North Sydney | Empire Roofing",
-        "kind": "competitor"
-      },
-      {
         "position": 23,
-        "url": "https://www.bloxmaintenanceworx.com.au/services/roof-repointing/",
-        "domain": "bloxmaintenanceworx.com.au",
-        "title": "Roof Repointing Sydney | Ridge Capping | Blox",
+        "url": "https://redleafroofrepairs.com.au/services/roof-repointing-sydney/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repointing Sydney | Red Leaf Roof and ...",
         "kind": "competitor"
       },
       {
@@ -905,23 +519,23 @@
       },
       {
         "position": 25,
-        "url": "https://redleafroofrepairs.com.au/services/roof-repointing-sydney/",
-        "domain": "redleafroofrepairs.com.au",
-        "title": "Roof Repointing Sydney | Red Leaf Roof and ...",
+        "url": "https://dbzcontracting.com.au/services/rebedding-repointing",
+        "domain": "dbzcontracting.com.au",
+        "title": "Rebedding & Repointing Sydney | Ridge Capping Repairs",
         "kind": "competitor"
       },
       {
         "position": 26,
-        "url": "https://roofrepairssydney.com.au/services/roof-restoration/",
-        "domain": "roofrepairssydney.com.au",
-        "title": "Roof Restoration Sydney: Tile Roofs Re-bedded and ...",
+        "url": "https://empireroofing.com.au/roof-repointing/roof-repointing-north-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Repointing North Sydney | Empire Roofing",
         "kind": "competitor"
       },
       {
         "position": 27,
-        "url": "https://www.rapidroofservices.com.au/roof-repointing-sydney",
-        "domain": "rapidroofservices.com.au",
-        "title": "Roof ﻿Repointing & Rebedding in Sydney",
+        "url": "https://www.bloxmaintenanceworx.com.au/services/roof-repointing/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Roof Repointing Sydney | Ridge Capping | Blox",
         "kind": "competitor"
       },
       {
@@ -933,45 +547,45 @@
       },
       {
         "position": 29,
-        "url": "https://roofingwesternsydney.com.au/repointing/",
-        "domain": "roofingwesternsydney.com.au",
-        "title": "Western Sydney Roof Repointing & Rebedding",
+        "url": "https://www.rapidroofservices.com.au/roof-repointing-sydney",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof ﻿Repointing & Rebedding in Sydney",
         "kind": "competitor"
       },
       {
         "position": 30,
-        "url": "https://rhinopressurecleaning.com.au/services/roof-repointing/",
-        "domain": "rhinopressurecleaning.com.au",
-        "title": "Roof Repointing Sydney | Ridge Capping Re-bedding & ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 31,
         "url": "https://alcoroofing.com.au/services/roof-restoration/",
         "domain": "alcoroofing.com.au",
         "title": "Roof Restoration Sydney | Alco Roofing",
         "kind": "competitor"
       },
       {
+        "position": 31,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-repointing/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Repointing Sydney | Ridge Capping Re-bedding & ...",
+        "kind": "competitor"
+      },
+      {
         "position": 32,
-        "url": "https://www.youtube.com/watch?v=BsT0mcrRwI0",
-        "domain": "youtube.com",
-        "title": "Roof Pointing With Flexible Mortar - DYI My Tips",
-        "kind": "directory"
+        "url": "https://www.sydney-roofing.com.au/roof-repointing-haberfield/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Repointing Haberfield - Sydney Roofing Services",
+        "kind": "competitor"
       },
       {
         "position": 33,
-        "url": "https://www.donnellyroofrepairs.com.au/",
-        "domain": "donnellyroofrepairs.com.au",
-        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "url": "https://awesomeguttercleaners.com.au/roof-repointing-sydney/",
+        "domain": "awesomeguttercleaners.com.au",
+        "title": "Roof Repointing and Ridge Capping in Sydney",
         "kind": "competitor"
       },
       {
         "position": 34,
-        "url": "https://www.sydneyroofers.net.au/",
-        "domain": "sydneyroofers.net.au",
-        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
-        "kind": "competitor"
+        "url": "https://www.youtube.com/watch?v=lDJD6YdHcLs",
+        "domain": "youtube.com",
+        "title": "Repointing",
+        "kind": "directory"
       },
       {
         "position": 35,
@@ -982,268 +596,268 @@
       },
       {
         "position": 36,
-        "url": "https://hipages.com.au/find/roof_repairs_repointing/nsw/sydney",
-        "domain": "hipages.com.au",
-        "title": "Best Roof Pointing Experts in Sydney NSW (3 Free Quotes)",
-        "kind": "directory"
-      },
-      {
-        "position": 37,
-        "url": "https://www.tproofing.com.au/",
-        "domain": "tproofing.com.au",
-        "title": "TP Roofing: Roof Repair",
-        "kind": "competitor"
-      },
-      {
-        "position": 38,
-        "url": "https://ivyroofing.com.au/",
-        "domain": "ivyroofing.com.au",
-        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 39,
         "url": "https://actionroofing.com.au/roof-repointing/",
         "domain": "actionroofing.com.au",
         "title": "Roof Repointing & Ridge Capping Repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 40,
-        "url": "https://www.sydney-roofing.com.au/roof-repointing-sydney/",
-        "domain": "sydney-roofing.com.au",
-        "title": "Roof Repointing Sydney | Ridge Capping Repairs",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
-        "url": "https://www.aptroofing.com.au/",
-        "domain": "aptroofing.com.au",
-        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 42,
-        "url": "https://awesomeguttercleaners.com.au/roof-repointing-sydney/",
-        "domain": "awesomeguttercleaners.com.au",
-        "title": "Roof Repointing and Ridge Capping in Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 43,
-        "url": "https://austoplineroofing.com.au/roof-restoration-sydney-repointing-rebedding-or-full-replacement/",
-        "domain": "austoplineroofing.com.au",
-        "title": "Roof Restoration Sydney: Repointing, Rebedding Or Full ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 44,
-        "url": "https://dbzcontracting.com.au/services/rebedding-repointing",
-        "domain": "dbzcontracting.com.au",
-        "title": "Rebedding & Repointing Sydney | Ridge Capping Repairs",
-        "kind": "competitor"
-      },
-      {
-        "position": 45,
-        "url": "https://sydneyroofrestorers.com.au/services/hurlstone-park-nsw-2193/",
-        "domain": "sydneyroofrestorers.com.au",
-        "title": "Hurlstone Park Roof Restoration | Repair, Repointing, Gutters ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 46,
-        "url": "https://sydneyroofingspecialists.com/",
-        "domain": "sydneyroofingspecialists.com",
-        "title": "Sydney Roofing Specialists – Residential & Commecial",
-        "kind": "competitor"
-      },
-      {
-        "position": 47,
-        "url": "https://nlroofing.com.au/roof-restorations-sydney/",
-        "domain": "nlroofing.com.au",
-        "title": "Roof Restorations Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 48,
-        "url": "https://uptoproofrestorations.au/riled-roof-repointing-sydney/",
-        "domain": "uptoproofrestorations.au",
-        "title": "Tiled Roof Re-pointing",
-        "kind": "competitor"
-      },
-      {
-        "position": 49,
-        "url": "https://tomkatroofing.com.au/",
-        "domain": "tomkatroofing.com.au",
-        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
-        "kind": "competitor"
-      },
-      {
-        "position": 50,
-        "url": "https://everestroofrepairs.com.au/rebedding-and-repointing-ridge-caps-in-sydney/",
-        "domain": "everestroofrepairs.com.au",
-        "title": "Rebedding and Repointing Ridge Caps Services in Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 51,
-        "url": "https://aabacusroofing.com.au/roof-restoration-sydney/",
-        "domain": "aabacusroofing.com.au",
-        "title": "Roof Restoration Sydney | Tile & Metal Roof Experts",
-        "kind": "competitor"
-      },
-      {
-        "position": 52,
-        "url": "https://sydneytileroofpainting.com.au/roof-repointing-cost-sydney/",
-        "domain": "sydneytileroofpainting.com.au",
-        "title": "Roof Repointing Cost Sydney | Ridge Capping Price Guide",
-        "kind": "own"
-      },
-      {
-        "position": 53,
-        "url": "https://monolithroofing.com.au/services/roof-repairs/",
-        "domain": "monolithroofing.com.au",
-        "title": "Roof Repairs Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 54,
-        "url": "https://puregutters.com.au/roof_repairs_sydney_au/",
-        "domain": "puregutters.com.au",
-        "title": "Roof Repairs Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 55,
-        "url": "https://leichhardtlocalroofers.com.au/roof-repointing/",
-        "domain": "leichhardtlocalroofers.com.au",
-        "title": "Roof Repointing Leichhardt | Tile Roof Restoration",
-        "kind": "competitor"
-      },
-      {
-        "position": 56,
-        "url": "https://www.youtube.com/watch?v=lDJD6YdHcLs",
-        "domain": "youtube.com",
-        "title": "Repointing",
+        "position": 37,
+        "url": "https://hipages.com.au/find/roof_repairs_repointing/nsw/sydney",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Pointing Experts in Sydney NSW (3 Free Quotes)",
         "kind": "directory"
       },
       {
-        "position": 57,
-        "url": "https://innerwestroofingexperts.com.au/repointing/",
-        "domain": "innerwestroofingexperts.com.au",
-        "title": "Inner West Roof Repointing & Rebedding",
+        "position": 38,
+        "url": "https://www.rekoteroofing.com.au/roofing-sutherland-shire/",
+        "domain": "rekoteroofing.com.au",
+        "title": "Roofers Sutherland Shire | Restoration & Repairs",
         "kind": "competitor"
       },
       {
-        "position": 58,
-        "url": "https://easternsuburbsroofing.com.au/repointing/",
-        "domain": "easternsuburbsroofing.com.au",
-        "title": "Eastern Suburbs Roof Repointing & Rebedding",
+        "position": 39,
+        "url": "https://www.tproofing.com.au/",
+        "domain": "tproofing.com.au",
+        "title": "TP Roofing: Roof Repair",
         "kind": "competitor"
       },
       {
-        "position": 59,
-        "url": "https://empireroofing.com.au/services/roof-repointing-rebedding-sydney",
-        "domain": "empireroofing.com.au",
-        "title": "Roof Repointing & Ridge Rebedding Sydney - Empire Roofing",
-        "kind": "competitor"
-      },
-      {
-        "position": 60,
-        "url": "https://tileandmetalroofing.com.au/roof-repointing/",
-        "domain": "tileandmetalroofing.com.au",
-        "title": "Roof Repointing Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 61,
+        "position": 40,
         "url": "https://roofingwesternsydney.com.au/services/west-hoxton-nsw-2171/",
         "domain": "roofingwesternsydney.com.au",
         "title": "West Hoxton Roof Restoration | Repair, Repointing, Gutters ...",
         "kind": "competitor"
       },
       {
-        "position": 62,
-        "url": "https://sydneywideroofingco.com.au/blogs/how-much-does-it-cost-to-repoint-a-roof-in-sydney/",
-        "domain": "sydneywideroofingco.com.au",
-        "title": "How Much Does It Cost to Repoint a Roof in Sydney?",
+        "position": 41,
+        "url": "https://uptoproofrestorations.au/riled-roof-repointing-sydney/",
+        "domain": "uptoproofrestorations.au",
+        "title": "Tiled Roof Re-pointing",
         "kind": "competitor"
       },
       {
-        "position": 63,
-        "url": "https://www.amsroofcare.com.au/roof-bedding-pointing-sydney/",
-        "domain": "amsroofcare.com.au",
-        "title": "Roof Re-Pointing Service Sydney",
+        "position": 42,
+        "url": "https://www.instagram.com/reel/DN0L-dv3h6l/",
+        "domain": "instagram.com",
+        "title": "Roof pointing is what keeps your roof sealed, secure, and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://excelroofrestoration.com.au/",
+        "domain": "excelroofrestoration.com.au",
+        "title": "Excel Roof Restoration - Expert Roof Repairs & Restoration ...",
         "kind": "competitor"
       },
       {
-        "position": 64,
-        "url": "https://roofranger.com.au/locations/roof-restoration-western-sydney/jamisontown/",
-        "domain": "roofranger.com.au",
-        "title": "Jamisontown Roof Restoration",
+        "position": 44,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
         "kind": "competitor"
       },
       {
-        "position": 65,
-        "url": "https://www.bayfrontroofing.net/roof-rebedding-and-pointing-sydney",
-        "domain": "bayfrontroofing.net",
-        "title": "Roof Re-bedding & Re-pointing Sydney | Ridge Capping",
+        "position": 45,
+        "url": "https://www.truelocal.com.au/sydney-nsw-2148/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Sydney, NSW 2148",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://sydneyroofrestorers.com.au/replacement-installation-reroofing/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Re-Roofing & Roof Installation | #1 For Colorbond ...",
         "kind": "competitor"
       },
       {
-        "position": 66,
-        "url": "https://www.advancedroofrestoration.com.au/roofing-services/roof-repairing/",
-        "domain": "advancedroofrestoration.com.au",
-        "title": "Roof Repairing Sydney",
+        "position": 47,
+        "url": "https://aabacusroofing.com.au/roof-restoration-sydney/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Restoration Sydney | Tile & Metal Roof Experts",
         "kind": "competitor"
       },
       {
-        "position": 67,
-        "url": "https://homepulsegroup.com.au/roof-restoration/",
-        "domain": "homepulsegroup.com.au",
-        "title": "Roof Restoration Sydney | Tile & Metal",
+        "position": 48,
+        "url": "https://puregutters.com.au/roof_repairs_sydney_au/",
+        "domain": "puregutters.com.au",
+        "title": "Roof Repairs Sydney",
         "kind": "competitor"
       },
       {
-        "position": 68,
-        "url": "https://www.sydney-roofing.com.au/roof-repointing-marrickville/",
-        "domain": "sydney-roofing.com.au",
-        "title": "Roof Repointing Marrickville - Sydney Roofing Services",
+        "position": 49,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-restoration/roof-repointing/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Repointing Sydney | Ridge Cap Repointing",
         "kind": "competitor"
       },
       {
-        "position": 69,
-        "url": "https://promptroofingsydney.com.au/",
-        "domain": "promptroofingsydney.com.au",
-        "title": "Prompt Roofing Sydney: Roof Replacement Sydney",
+        "position": 50,
+        "url": "https://www.upkeep-co.com.au/roof-maintenance",
+        "domain": "upkeep-co.com.au",
+        "title": "Roof Maintenance & Repairs Sydney - UPKEEP Co",
         "kind": "competitor"
       },
       {
-        "position": 70,
-        "url": "https://www.roofconstruction.com.au/services/roof-repairs/",
-        "domain": "roofconstruction.com.au",
-        "title": "Roof Repairs",
+        "position": 51,
+        "url": "https://monolithroofing.com.au/services/roof-repairs/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Repairs Sydney",
         "kind": "competitor"
       },
       {
-        "position": 71,
+        "position": 52,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://leichhardtlocalroofers.com.au/roof-repointing/",
+        "domain": "leichhardtlocalroofers.com.au",
+        "title": "Roof Repointing Leichhardt | Tile Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://innerwestroofingexperts.com.au/repointing/",
+        "domain": "innerwestroofingexperts.com.au",
+        "title": "Inner West Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
         "url": "https://www.sydneyroofers.net.au/service/roof-pointing",
         "domain": "sydneyroofers.net.au",
         "title": "Roof Pointing Services Sydney",
         "kind": "competitor"
       },
       {
-        "position": 72,
-        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "position": 58,
+        "url": "https://servicetasker.com.au/find/roof-repairs/nsw/sydney",
+        "domain": "servicetasker.com.au",
+        "title": "Roof Repair Specialists in Sydney, NSW | 36 Local Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://everestroofrepairs.com.au/rebedding-and-repointing-ridge-caps-in-sydney/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Rebedding and Repointing Ridge Caps Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://easternsuburbsroofing.com.au/repointing/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "Eastern Suburbs Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://empireroofing.com.au/services/roof-repointing-rebedding-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Repointing & Ridge Rebedding Sydney - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://tileandmetalroofing.com.au/roof-repointing/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Repointing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://monkeysroofing.com.au/services/repointing/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roof Repointing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-restoration/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Restoration Sydney | Tile Roof Cleaning, Repairs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.amsroofcare.com.au/roof-bedding-pointing-sydney/",
+        "domain": "amsroofcare.com.au",
+        "title": "Roof Re-Pointing Service Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.bayfrontroofing.net/roof-rebedding-and-pointing-sydney",
+        "domain": "bayfrontroofing.net",
+        "title": "Roof Re-bedding & Re-pointing Sydney | Ridge Capping",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.advancedroofrestoration.com.au/roofing-services/roof-repairing/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Repairing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.youtube.com/watch?v=BsT0mcrRwI0",
         "domain": "youtube.com",
-        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "title": "Roof Pointing With Flexible Mortar - DYI My Tips",
         "kind": "directory"
       },
       {
+        "position": 69,
+        "url": "https://homepulsegroup.com.au/roof-restoration/",
+        "domain": "homepulsegroup.com.au",
+        "title": "Roof Restoration Sydney | Tile & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://unitedroofrestorations.com.au/where-we-service/sydney-south-west/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Hire the Best Roofers in Your Area",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://actionroofing.com.au/roof-repairs/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repairs Sydney | Leaking & Storm Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://promptroofingsydney.com.au/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Prompt Roofing Sydney: Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
         "position": 73,
-        "url": "https://www.roofingdynamix.com.au/roof-repointing-and-rebedding-sydney/",
-        "domain": "roofingdynamix.com.au",
-        "title": "Roof Repointing and Rebedding Sydney",
+        "url": "https://innovateroofing.com.au/",
+        "domain": "innovateroofing.com.au",
+        "title": "Innovate Roofing Sydney | Professional Roofers & Roofing ...",
         "kind": "competitor"
       },
       {
@@ -1255,58 +869,58 @@
       },
       {
         "position": 75,
-        "url": "https://actionroofing.com.au/roof-restoration/baulkham-hills/",
-        "domain": "actionroofing.com.au",
-        "title": "Roof Restoration Baulkham Hills - Action Roofing",
-        "kind": "competitor"
-      },
-      {
-        "position": 76,
         "url": "https://www.highcalibreroofing.com.au/repointing-and-rebedding/",
         "domain": "highcalibreroofing.com.au",
         "title": "Repointing and Rebedding - Sydney Roofing Specialists",
         "kind": "competitor"
       },
       {
-        "position": 77,
-        "url": "https://monkeysroofing.com.au/services/repointing/",
-        "domain": "monkeysroofing.com.au",
-        "title": "Roof Repointing Sydney",
+        "position": 76,
+        "url": "https://www.roofconstruction.com.au/services/roof-repairs/",
+        "domain": "roofconstruction.com.au",
+        "title": "Roof Repairs",
         "kind": "competitor"
       },
       {
-        "position": 78,
+        "position": 77,
         "url": "https://localroofrestoration.com.au/services/sydney-nsw-2000/",
         "domain": "localroofrestoration.com.au",
         "title": "Sydney Roof Restoration | Repair, Repointing, Gutters ...",
         "kind": "competitor"
       },
       {
+        "position": 78,
+        "url": "https://www.roofcentre.com.au/roof-restoration/",
+        "domain": "roofcentre.com.au",
+        "title": "Roof Restoration in Sydney - Roof Centre",
+        "kind": "competitor"
+      },
+      {
         "position": 79,
-        "url": "https://sydneyroofing.com.au/services/re-pointing-rebedding-ridges-gables/",
-        "domain": "sydneyroofing.com.au",
-        "title": "Re-pointing & Rebedding Ridges & Gables - Sydney Roofing",
+        "url": "https://roofxpro.com.au/services/repointing-rebedding-sydney/",
+        "domain": "roofxpro.com.au",
+        "title": "Sydney Roof Repointing & Rebedding | Free Quote",
         "kind": "competitor"
       },
       {
         "position": 80,
-        "url": "https://www.mrroofer.com.au/roof-repair-sydney/",
-        "domain": "mrroofer.com.au",
-        "title": "Roof Repair Sydney - Mr Roofer",
+        "url": "https://www.roofingdynamix.com.au/roof-repointing-and-rebedding-sydney/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Roof Repointing and Rebedding Sydney",
         "kind": "competitor"
       },
       {
         "position": 81,
-        "url": "https://sydneyroofrestorers.com.au/replacement-installation-reroofing/",
-        "domain": "sydneyroofrestorers.com.au",
-        "title": "Sydney Re-Roofing & Roof Installation | #1 For Colorbond ...",
+        "url": "https://prestigeslateroofing.com.au/services/roof-repointing/",
+        "domain": "prestigeslateroofing.com.au",
+        "title": "Roof Repointing Sydney",
         "kind": "competitor"
       },
       {
         "position": 82,
-        "url": "https://northshoreroofrepairs.com.au/roofing-services/bedding-and-repointing/",
-        "domain": "northshoreroofrepairs.com.au",
-        "title": "Roof Rebedding & Repointing North Shore",
+        "url": "https://www.mrroofer.com.au/roof-repair-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Repair Sydney - Mr Roofer",
         "kind": "competitor"
       },
       {
@@ -1318,127 +932,127 @@
       },
       {
         "position": 84,
-        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-restoration/roof-repointing/",
-        "domain": "roofingexpertsaustralia.com.au",
-        "title": "Roof Repointing Sydney | Ridge Cap Repointing",
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/bedding-and-repointing/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Rebedding & Repointing North Shore",
         "kind": "competitor"
       },
       {
         "position": 85,
-        "url": "https://prestigeslateroofing.com.au/services/roof-repointing/",
-        "domain": "prestigeslateroofing.com.au",
-        "title": "Roof Repointing Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 86,
         "url": "https://www.sydneyroofrepairsandrestorations.com.au/services",
         "domain": "sydneyroofrepairsandrestorations.com.au",
         "title": "Services",
         "kind": "competitor"
       },
       {
-        "position": 87,
-        "url": "https://blroofingsolutions.com.au/services/roof-restoration-sydney",
-        "domain": "blroofingsolutions.com.au",
-        "title": "Roof Restoration Sydney | Tile & Metal ...",
-        "kind": "competitor"
+        "position": 86,
+        "url": "https://www.facebook.com/a1paintingnsw/videos/how-to-replace-your-roof-tiles-paintingprocess-renovation-paintingprocessvideo-h/897969679299472/",
+        "domain": "facebook.com",
+        "title": "How to Replace Roof Tiles in Sydney: DIY Roof Repair Guide",
+        "kind": "directory"
       },
       {
-        "position": 88,
+        "position": 87,
         "url": "https://southsydneyroofing.com.au/roof-repointing/",
         "domain": "southsydneyroofing.com.au",
         "title": "Roof Repointing Sydney | Expert Ridge Tile Sealing & Repair",
         "kind": "competitor"
       },
       {
-        "position": 89,
-        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
-        "domain": "facebook.com",
-        "title": "In the heart of Sydney, this Woollahra ...",
-        "kind": "directory"
+        "position": 88,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-repointing/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repointing Sydney | Ridge Capping Rebedded and ...",
+        "kind": "own"
       },
       {
-        "position": 90,
+        "position": 89,
         "url": "https://roofingguyssydney.com.au/residential/roof-repointing-sydney/",
         "domain": "roofingguyssydney.com.au",
         "title": "Roof Repointing Western Sydney | Ridge Cap Repairs ...",
         "kind": "competitor"
       },
       {
-        "position": 91,
-        "url": "https://rezroofing.com.au/roofing-services/roof-restoration",
-        "domain": "rezroofing.com.au",
-        "title": "Roof Restoration",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
+        "position": 90,
         "url": "https://www.amsroofcare.com.au/roof-repointing/",
         "domain": "amsroofcare.com.au",
         "title": "Roof Repointing Sydney - Residential & Commercial Roof ...",
         "kind": "competitor"
       },
       {
-        "position": 93,
+        "position": 91,
         "url": "https://www.arkroofing.io/services/roof-repointing/",
         "domain": "arkroofing.io",
-        "title": "Roof Repointing Sydney",
+        "title": "Roof Repointing Sydney | ARK Roofing",
         "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://rezroofing.com.au/roofing-services/roof-restoration",
+        "domain": "rezroofing.com.au",
+        "title": "Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
       },
       {
         "position": 94,
-        "url": "https://roofxpro.com.au/services/repointing-rebedding-sydney/",
-        "domain": "roofxpro.com.au",
-        "title": "Sydney Roof Repointing & Rebedding | Free Quote",
-        "kind": "competitor"
-      },
-      {
-        "position": 95,
         "url": "https://roofinginnerwest.com.au/services/roof-repointing/",
         "domain": "roofinginnerwest.com.au",
         "title": "Repointing - Roofing Inner West",
         "kind": "competitor"
       },
       {
+        "position": 95,
+        "url": "https://nepaliroofmaster.com.au/services/ridge-cap-repointing",
+        "domain": "nepaliroofmaster.com.au",
+        "title": "Ridge Cap Repointing Sydney - Nepali Roof Master",
+        "kind": "competitor"
+      },
+      {
         "position": 96,
-        "url": "https://www.aptroofing.com.au/projects/",
-        "domain": "aptroofing.com.au",
-        "title": "Projects Gallery and Portfolio",
+        "url": "https://actionroofing.com.au/roof-restoration/baulkham-hills/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Restoration Baulkham Hills - Action Roofing",
         "kind": "competitor"
       },
       {
         "position": 97,
-        "url": "https://actionroofing.com.au/roof-restoration/",
-        "domain": "actionroofing.com.au",
-        "title": "Roof Restoration Sydney | Tile & Metal - Action Roofing",
-        "kind": "competitor"
-      },
-      {
-        "position": 98,
-        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
-        "domain": "youtube.com",
-        "title": "Sydney Roof repair mastery use it or lose it",
-        "kind": "directory"
-      },
-      {
-        "position": 99,
         "url": "https://www.rooflines.com.au/roof-restoration-sydney",
         "domain": "rooflines.com.au",
         "title": "Roof Restoration in Sydney",
         "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://tomkatroofing.com.au/tile-roofing-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tile Roofing Sydney - Terracotta & Concrete",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
       }
     ],
-    "ownPosition": 52
+    "ownPosition": 88
   },
   "chosen": [
     "https://tsrd.com.au/bedding-pointing/",
     "https://www.sydneyroofrepairsandrestorations.com.au/",
+    "https://www.crownroofers.com.au/services/roof-repairs",
     "https://roofernearme.com.au/",
-    "https://aussieroofrepairs.com.au/roof-repointing-sydney/",
-    "https://sydneyreroof.com.au/"
+    "https://alcoroofing.com.au/services/roof-restoration/roof-repointing/"
   ],
-  "chosenAt": "2026-12-21T22:55:55.919Z",
+  "chosenAt": "2026-12-28T04:16:09.059Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/our-services/roof-repointing",
@@ -1535,6 +1149,61 @@
       "error": "The site answered 500"
     },
     {
+      "url": "https://www.crownroofers.com.au/services/roof-repairs",
+      "ok": true,
+      "title": "Roof Repairs Sydney — From $300, NSW Licensed",
+      "meta": "Sydney roof repairs from $300. NSW licensed (471250C), $20M insured, 10-year written workmanship guarantee. Free written quote. Call 0480 086 787.",
+      "h1": "Roof Repairs Sydney",
+      "headings": [
+        "H1: Roof Repairs Sydney",
+        "H2: Roof Repairs You Can Trust",
+        "H3: Same or Next Day",
+        "H3: Licensed Experts",
+        "H3: Fixed-Price Quotes",
+        "H3: 10-Year Guarantee",
+        "H2: Signs You Need Roof Repairs",
+        "H2: Sydney&#x27;s Trusted Roof Repair Specialists",
+        "H2: Common Roof Repair Jobs in Sydney",
+        "H2: Why Sydney Homeowners Choose Crown Roofers for Repairs",
+        "H2: How the Repair Process Works",
+        "H2: Roof Repair Costs in Sydney",
+        "H2: Roof Repairs Cost in Sydney",
+        "H2: Recent Roof Repairs Projects",
+        "H3: Ridge Rebed & Pointing — Belmore",
+        "H2: Roof Repairs FAQs",
+        "H2: What Our Customers Say",
+        "H2: Roof Repairs Services",
+        "H3: Roof Leak Detection & Repair",
+        "H3: Storm Damage Roof Repairs",
+        "H3: Ridge Capping Rebedding & Repointing",
+        "H3: Broken & Cracked Tile Replacement",
+        "H2: Roof Repairs in your suburb",
+        "H2: Find out whether your roof needs repair or replacement",
+        "H2: Free Quote for Roof Repairs in Sydney",
+        "H2: Helpful Reading Before You Decide",
+        "H3: Are Leaf Guards Worth It in Sydney? The Complete Guide",
+        "H3: Sydney Homeowner&#x27;s Complete Gutter Maintenance Guide",
+        "H3: Does Home Insurance Cover Roof Damage in NSW? (2025 Guide)"
+      ],
+      "words": 1748,
+      "faqs": 6,
+      "schemaTypes": [
+        "ImageObject",
+        "PostalAddress",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "Place",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "OfferCatalog",
+        "Offer",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
       "url": "https://roofernearme.com.au/",
       "ok": true,
       "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
@@ -1578,188 +1247,146 @@
       "tables": 0
     },
     {
-      "url": "https://aussieroofrepairs.com.au/roof-repointing-sydney/",
+      "url": "https://alcoroofing.com.au/services/roof-restoration/roof-repointing/",
       "ok": true,
-      "title": "Roof Repointing Sydney | Ridge Capping Rebedding & Repointing",
-      "meta": "Ridge capping rebedding and repointing by licensed Sydney roofers — flexible pointing with proper weep holes. Typical jobs $1,500–$4,000. Free inspection, fixed written quotes.",
-      "h1": "Roof repointing Sydney: rebed & repoint, done by roofers",
+      "title": "Ridge Capping and Roof Repointing Sydney | Alco Roofing",
+      "meta": "Cracked or crumbling ridge capping repointed across Sydney to keep your tiled roof secure and watertight. Free fixed-price quote within 24 hours.",
+      "h1": "Roof Repointing & Ridge Capping in Sydney",
       "headings": [
-        "H1: Roof repointing Sydney: rebed & repoint, done by roofers",
-        "H2: Do we rebed and repoint roofs in your area?",
-        "H2: Bedding and pointing: what's actually up there",
-        "H2: Why \"repointing over the top\" fails",
-        "H2: What ridge capping work costs in Sydney",
-        "H2: Repointing before roof painting",
-        "H2: Signs your ridge capping needs attention",
-        "H2: Roof repointing Sydney: FAQs",
-        "H2: One real job, start to finish",
-        "H2: Book your free roof inspection today"
+        "H1: Roof Repointing & Ridge Capping in Sydney",
+        "H2: What is roof repointing?",
+        "H2: Signs your roof needs repointing",
+        "H2: Why we use flexible pointing compound",
+        "H2: How we repoint your roof",
+        "H2: Repointing vs rebedding",
+        "H2: Roof repointing questions",
+        "H2: Cracked ridge pointing? Get it fixed.",
+        "H3: We are closed from 24 December to 15 January",
+        "H2: Get your free, fixed-price quote"
       ],
-      "words": 1283,
-      "faqs": 6,
+      "words": 589,
+      "faqs": 5,
       "schemaTypes": [
-        "Service",
+        "RoofingContractor",
+        "ImageObject",
+        "PostalAddress",
         "City",
-        "RoofingContractor",
-        "PostalAddress",
-        "BreadcrumbList",
-        "ListItem"
+        "Place",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "ContactPoint",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
       ],
-      "tables": 0
-    },
-    {
-      "url": "https://sydneyreroof.com.au/",
-      "ok": true,
-      "title": "Roof Restoration Sydney, No 1 for roof restoration",
-      "meta": "Specialists in Roof Restoration throughout Sydney offering Top Quality, Honest service at Fair Prices with a 10 year service warranty.",
-      "h1": "Roof Restoration Sydney",
-      "headings": [
-        "H1: Roof Restoration Sydney",
-        "H4: Specialists in roof restoration Sydney wide",
-        "H2: Why use us to restore your roof",
-        "H2: The Roof Restoration Process",
-        "H3: Roof Inspection",
-        "H3: Roof repair",
-        "H3: Roof pressure cleaning",
-        "H3: Rebeding & repointing",
-        "H3: Priming roof",
-        "H3: Painting",
-        "H2: Request a FREE quote",
-        "H2: Request a quote",
-        "H2: Our Roofing Services provided Sydney wide",
-        "H3: Why a quality roof restoration makes sense",
-        "H3: Which roof system is the best",
-        "H2: Different Roofs require Different Approaches",
-        "H2: Slide title",
-        "H2: Slide title",
-        "H2: Slide title",
-        "H2: Request a FREE quote",
-        "H2: Request a quote",
-        "H2: We proudly service Sydney wide",
-        "H5: Roof Restoration Sydney",
-        "H5: Roof Restoration Baulkham Hills",
-        "H5: Roof Restoration Blacktown",
-        "H5: Roof Restoration Inner West",
-        "H5: Roof Restoration Epping",
-        "H5: Roof Restoration Sutherland Shire",
-        "H5: Northern Beaches Roofing",
-        "H5: Roof Replacement Sydney",
-        "H5: Roof Restoration Sydney West",
-        "H5: Roof Restoration Penrith",
-        "H5: Roof Restoration Blacktown",
-        "H5: Roof Restoration Hills District",
-        "H5: Roof Restoration Inner West",
-        "H5: Roof Restoration Epping",
-        "H5: Roof Restoration Sutherland Shire",
-        "H5: Northern Beaches Roofing",
-        "H5: Roof Restoration Western Sydney",
-        "H5: Roof Restoration North Shore"
-      ],
-      "words": 2164,
-      "faqs": 0,
-      "schemaTypes": [
-        "RoofingContractor",
-        "PostalAddress",
-        "GeoCoordinates",
-        "OpeningHoursSpecification",
-        "WebSite"
-      ],
-      "tables": 0
+      "tables": 1
     }
   ],
   "report": {
-    "summary": "Our repointing page is a focused money page with more FAQs (8 against a best of 6), the only comparison table in the set and a clear flexible pointing process, but at 864 words it is shorter than the three closest competitors (1,180 to 1,283 words). It also has no schema, no real job write-up, no on-page reviews, and never uses the phrase 'repointing roof tiles' (260 searches).",
-    "scoreNow": 65,
+    "summary": "The page already matches the best ranking competitor (Alco Roofing) on core repointing topics, with a repointing vs rebedding table, a 5 step flexible pointing process and 8 FAQs, more than any competitor. It falls behind on schema (none, against 3 of 4 competitors), visible proof such as reviews and job write-ups, depth (864 words against a competitor average of about 1,180), and the 260 volume term \"repointing roof tiles\", which never appears.",
+    "scoreNow": 63,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
         "points": 19,
         "max": 25,
-        "reason": "Covers difference, signs, process, ridge, hip and gable capping, cost factors and FAQs, but lacks the 'why surface-only repointing fails' section, the real job walkthrough and the areas section that aussieroofrepairs.com.au covers, and the jobs and reviews sections that tsrd.com.au carries."
+        "reason": "The page covers repointing vs rebedding, signs, process, ridge, hip and gable capping, and cost factors, but it lacks the job write-ups 2 of 4 competitors show (tsrd, Crown) and a plain definition section that tsrd and Alco both open with."
       },
       {
         "area": "Keywords used",
         "points": 13,
         "max": 20,
-        "reason": "'Roof repointing' and 'Sydney' are in the title and H1, and they share sentences in the body, but 'repointing roof tiles' (260/mo) and the 'bedding and pointing' wording used by tsrd.com.au do not appear anywhere."
+        "reason": "\"Roof repointing sydney\" appears in the title and as a close variant in the H1 and the coverage FAQ, but \"repointing roof tiles\" (260/month, the highest volume repointing term in the list) and the \"bedding and pointing\" wording tsrd ranks with are absent."
       },
       {
         "area": "Questions answered (FAQs)",
         "points": 9,
         "max": 10,
-        "reason": "8 commercial FAQs against 6 on aussieroofrepairs.com.au, 1 on tsrd.com.au and 0 on the other two, though several answers are under 40 words and do not lead answer-first."
+        "reason": "8 visible FAQs beat every competitor (Crown 6, Alco 5, tsrd 1, roofernearme 0), though the warranty and licence answers defer to the written quote rather than giving a direct fact."
       },
       {
         "area": "Depth and length",
         "points": 6,
         "max": 10,
-        "reason": "864 words against 1,180 (tsrd), 1,207 (roofernearme), 1,283 (aussieroofrepairs) and 2,164 (sydneyreroof), with short process and capping sections."
+        "reason": "At 864 words the page is longer than Alco (589) but shorter than tsrd (1,180), roofernearme (1,207) and Crown (1,748)."
       },
       {
         "area": "Structure (headings, tables, comparison)",
-        "points": 13,
+        "points": 12,
         "max": 15,
-        "reason": "1 repointing vs rebedding table, a numbered 5-step process and 6 cost factors, against 0 tables on all 4 competitors, but the cost factors are a list rather than a table under a question heading."
+        "reason": "6 H2s, 3 H3 capping types, 1 comparison table, a numbered process and a 6 item cost factor list put it level with Alco (1 table) and ahead of the other 3 (0 tables), but the cost factors are a list rather than a table under a question heading."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "No schema types detected, while competitors carry RoofingContractor (4 of 4), BreadcrumbList (2), Service (1) and FAQPage (1)."
+        "reason": "No schema detected, while tsrd (RoofingContractor, FAQPage, BreadcrumbList), Crown (Service, Organization, OfferCatalog) and Alco (RoofingContractor, Service, BreadcrumbList) all carry it."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
-        "points": 5,
+        "points": 4,
         "max": 10,
-        "reason": "Shows a 5.0 rating from 17 Google reviews and gives licence and insurance details with quotes, but has no named reviews, years of experience or real job proof, which tsrd.com.au (3 named reviews) and roofernearme.com.au (team of 14) show."
+        "reason": "The page shows only a 5.0 rating from 17 Google reviews and photo promises; competitors show named testimonials (tsrd 3), a team section (roofernearme 13 people) and licence claims (Crown), and the page states no licence number or years in business."
       }
     ],
     "have": [
       {
-        "topic": "Repointing vs rebedding explained with a comparison table",
-        "evidence": "H2: Repointing vs Rebedding: The Difference (table: What is done, When it suits, Typical age of roof)"
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Roof Repointing Sydney | Ridge Capping Rebedded and Pointed; H1: Roof Repointing and Rebedding in Sydney"
       },
       {
-        "topic": "Warning signs of failed ridge capping",
-        "evidence": "H2: Signs Your Ridge Capping Needs Work (cracks, rocking caps, mortar in gutters, leaks under ridge, moss)"
+        "topic": "Repointing vs rebedding comparison table",
+        "evidence": "H2: Repointing vs Rebedding: The Difference, with a table covering what is done, when it suits and typical age of roof"
+      },
+      {
+        "topic": "Warning signs",
+        "evidence": "H2: Signs Your Ridge Capping Needs Work (cracks, rocking caps, mortar in gutters, leaks under the ridge, moss)"
       },
       {
         "topic": "Flexible pointing process",
-        "evidence": "H2: Our Repointing Process With Flexible Pointing (5 steps from inspect and photograph to clean up and photos)"
+        "evidence": "H2: Our Repointing Process With Flexible Pointing, 5 steps from inspect and photograph to clean up and photos"
       },
       {
-        "topic": "Ridge, hip, gable and valley capping",
+        "topic": "Ridge, hip and gable capping",
         "evidence": "H2: Ridge Capping Repairs with H3s Ridge Caps, Hip Caps, Gable Ends and Valleys"
       },
       {
-        "topic": "Cost factors without invented prices",
-        "evidence": "H2: Repointing Costs (length of ridges, rebedding, pitch, storeys and access, broken caps, combined work)"
+        "topic": "Cost factors with link to cost guide",
+        "evidence": "H2: Repointing Costs, 6 factors and a link to what repointing costs"
       },
       {
         "topic": "Commercial FAQ set",
-        "evidence": "H2: Repointing FAQs with 8 questions on cost, warranty, licence, areas, roof types and painting"
+        "evidence": "H2: Repointing FAQs, 8 questions on cost, warranty, licence, coverage, roof types and repointing before painting"
       },
       {
-        "topic": "Terracotta and concrete tile roofs",
-        "evidence": "'on terracotta and concrete tile roofs across Sydney'"
+        "topic": "Sydney coverage",
+        "evidence": "We cover roof repointing right across Sydney, from the Hills and the west to the Inner West, the north and the south."
       },
       {
-        "topic": "Repointing before painting",
-        "evidence": "FAQ: Should I repoint before painting the roof?"
+        "topic": "Roof materials served",
+        "evidence": "on terracotta and concrete tile roofs across Sydney"
       },
       {
-        "topic": "Google rating",
-        "evidence": "'5.0 See our 17 Google reviews'"
-      },
-      {
-        "topic": "Photo evidence for each job",
-        "evidence": "'Photos before and after' and 'send you photos of the finished ridges'"
+        "topic": "Review rating",
+        "evidence": "5.0 See our 17 Google reviews"
       }
     ],
     "missing": [
       {
-        "topic": "Repointing roof tiles on terracotta vs concrete roofs",
-        "why": "'repointing roof tiles' is the highest volume repointing term (260/mo, commercial) and the page never uses the phrase; tsrd.com.au builds an H2 around it",
+        "topic": "Structured data for the service, business, breadcrumb and FAQs",
+        "why": "3 of 4 competitors carry RoofingContractor or Service schema plus BreadcrumbList; this page carries none",
+        "keywords": [
+          "roof repointing sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Repointing roof tiles section",
+        "why": "\"repointing roof tiles\" is the highest volume repointing term in the list at 260/month (commercial, difficulty 0); tsrd has a dedicated H2 for it and the phrase is not on our page",
         "keywords": [
           "repointing roof tiles"
         ],
@@ -1769,87 +1396,94 @@
         "priority": "high"
       },
       {
-        "topic": "Why repointing over failed bedding does not last",
-        "why": "aussieroofrepairs.com.au has a full H2 on why 'repointing over the top' fails; our page touches it only in a table cell",
+        "topic": "Plain definition of roof repointing and bedding",
+        "why": "Alco opens with \"What is roof repointing?\" and tsrd with \"What Is Roof Bedding and Pointing?\"; our page jumps straight to the comparison without a one sentence definition",
         "keywords": [
-          "rebedding and repointing",
-          "ridge capping rebedding"
-        ],
-        "volume": null,
-        "intent": "commercial",
-        "competitorsHaving": 1,
-        "priority": "high"
-      },
-      {
-        "topic": "A real repointing job, start to finish",
-        "why": "aussieroofrepairs.com.au ('One real job') and tsrd.com.au ('Roof Bedding and Pointing Jobs') show real work; our page has none",
-        "keywords": [
-          "roof repointing sydney"
-        ],
-        "volume": 10,
-        "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "high"
-      },
-      {
-        "topic": "Customer reviews on the page",
-        "why": "tsrd.com.au shows 3 named reviews and roofernearme.com.au has a reviews section; we show only a 5.0 from 17 rating line",
-        "keywords": [],
-        "volume": null,
-        "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Bedding and pointing terminology",
-        "why": "tsrd.com.au targets 'roof bedding and pointing' in its title and H1; our page never uses 'bedding and pointing'",
-        "keywords": [
-          "bedding and pointing",
+          "what is roof repointing",
           "roof bedding and pointing"
         ],
         "volume": null,
         "intent": "commercial",
         "competitorsHaving": 2,
-        "priority": "medium"
+        "priority": "high"
       },
       {
-        "topic": "Repointing before roof painting as its own section",
-        "why": "aussieroofrepairs.com.au has an H2 on it and sydneyreroof.com.au lists rebedding and repointing as a restoration step; ours is one short FAQ",
-        "keywords": [
-          "roof repointing"
-        ],
-        "volume": null,
-        "intent": "commercial",
-        "competitorsHaving": 2,
-        "priority": "medium"
-      },
-      {
-        "topic": "Areas of Sydney covered for repointing",
-        "why": "aussieroofrepairs.com.au opens with an areas H2 and sydneyreroof.com.au lists regions; ours is only one FAQ answer",
+        "topic": "Customer reviews shown on the page",
+        "why": "tsrd, Crown and roofernearme all show reviews or testimonials; we only show a rating badge",
         "keywords": [
           "roof repointing sydney"
         ],
         "volume": 10,
-        "intent": "local",
-        "competitorsHaving": 2,
-        "priority": "medium"
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
       },
       {
-        "topic": "Experience and licence block",
-        "why": "Competitors show awards, team and RoofingContractor schema; our page does not state years in business",
-        "keywords": [],
+        "topic": "Recent repointing job write-ups",
+        "why": "tsrd has \"Roof Bedding and Pointing Jobs\" and Crown a \"Ridge Rebed & Pointing, Belmore\" project; real local proof builds trust for a provider choice",
+        "keywords": [
+          "ridge capping rebedding and repointing"
+        ],
         "volume": null,
         "intent": "commercial",
         "competitorsHaving": 2,
         "priority": "medium"
       },
       {
-        "topic": "Related roof work linked from the page",
-        "why": "tsrd.com.au links to leaks, repairs, valleys and maintenance in a services section",
-        "keywords": [],
+        "topic": "Why flexible pointing compound instead of cement",
+        "why": "Alco gives this its own H2; our page covers it in one step sentence only",
+        "keywords": [
+          "flexible pointing compound"
+        ],
         "volume": null,
         "intent": "commercial",
         "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Licence, insurance and experience shown up front",
+        "why": "Crown leads with Licensed Experts and roofernearme with a team section; our page defers the licence to the quote and shows no years in business",
+        "keywords": [
+          "licensed roof repointing"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Problem scenarios (leak under the ridge, mortar after a storm, caps shifted)",
+        "why": "Nifty rule 5.1A asks for at least 4 scenarios on a money page; Crown covers storm damage and leak situations, ours lists signs only",
+        "keywords": [
+          "cracked ridge capping",
+          "leaking ridge capping"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "How often ridge pointing needs attention",
+        "why": "tsrd uses \"Not repointed in ten years\" as a sign; a short decision line helps owners judge timing without turning the page into a DIY guide",
+        "keywords": [
+          "when to repoint a roof"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Ridge capping terminology in headings",
+        "why": "Alco's title leads with \"Ridge Capping and Roof Repointing Sydney\" and tsrd with \"Bedding & Pointing\"; searchers use both wordings",
+        "keywords": [
+          "ridge capping repointing",
+          "roof bedding and pointing sydney"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
         "priority": "low"
       }
     ],
@@ -1859,155 +1493,162 @@
         "volume": 10,
         "intent": "navigational",
         "inPage": true,
-        "where": "title, opening paragraph"
+        "where": "title, H1 and opening sentence verbatim"
       },
       {
         "keyword": "repointing roof tiles",
         "volume": 260,
         "intent": "commercial",
         "inPage": false,
-        "where": "meta and new H2 on terracotta and concrete tiles"
+        "where": "new H2 section on terracotta and concrete tiles, plus meta description"
       },
       {
-        "keyword": "roof repointing",
-        "volume": null,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "H1 and opening sentence"
-      },
-      {
-        "keyword": "rebedding and repointing",
-        "volume": null,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "Repointing vs Rebedding section"
-      },
-      {
-        "keyword": "bedding and pointing",
+        "keyword": "roof bedding and pointing",
         "volume": null,
         "intent": "commercial",
         "inPage": false,
-        "where": "Repointing vs Rebedding section intro"
+        "where": "new definition section near the top"
       },
       {
-        "keyword": "ridge capping",
+        "keyword": "ridge capping repointing",
         "volume": null,
         "intent": "commercial",
-        "inPage": true,
-        "where": "Signs and Ridge Capping Repairs sections"
+        "inPage": false,
+        "where": "Ridge Capping Repairs section intro"
+      },
+      {
+        "keyword": "rebedding ridge capping",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Repointing vs Rebedding section"
       },
       {
         "keyword": "flexible pointing",
         "volume": null,
         "intent": "commercial",
         "inPage": true,
-        "where": "process section"
+        "where": "new H2 on why flexible pointing and the process section"
+      },
+      {
+        "keyword": "cracked ridge capping",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "problem scenario section"
+      },
+      {
+        "keyword": "repointing quote",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "closing call to action"
       }
     ],
     "recommended": {
       "title": "Roof Repointing Sydney | Sydney Tile Roof Painting",
       "meta": "Roof repointing in Sydney: we rebed loose ridge caps and repoint roof tiles with flexible pointing on terracotta and concrete roofs. Book a free written quote.",
-      "h1": "Roof Repointing and Rebedding in Sydney"
+      "h1": "Roof Repointing in Sydney for Tile Ridges and Hips"
     },
     "contentPlan": [
       {
         "action": "improve",
-        "section": "Roof Repointing and Rebedding in Sydney (intro)",
-        "what": "Open with a one-sentence definition: roof repointing means replacing the pointing that seals ridge, hip and gable caps. Then use 'roof repointing in Sydney' verbatim in the first sentence and add 'bedding and pointing' naturally."
+        "section": "Roof Repointing in Sydney for Tile Ridges and Hips",
+        "what": "Open with the exact phrase \"roof repointing in Sydney\" in the first sentence, then the offer: rebedding loose caps and flexible pointing on terracotta and concrete tile roofs. Add one trust line with the licence number and years in business once the client confirms them."
+      },
+      {
+        "action": "add",
+        "section": "What Is Roof Repointing?",
+        "what": "Give a 40 to 60 word definition: the bed is the mortar the ridge caps sit on, and the pointing is the sealed top layer. Use the phrase \"roof bedding and pointing\" naturally."
       },
       {
         "action": "add",
         "section": "Repointing Roof Tiles on Terracotta and Concrete Roofs",
-        "what": "Explain how repointing roof tiles differs on terracotta and concrete tile roofs, using only what the business confirms about its methods. This section targets 'repointing roof tiles' (260/mo)."
+        "what": "Explain how repointing roof tiles differs on terracotta and concrete roofs, covering ridges, hips and gable ends, drawing only on what the business actually does."
       },
       {
         "action": "add",
-        "section": "Why Pointing Over a Failed Bed Does Not Last",
-        "what": "Answer first: if the bedding has crumbled, new pointing on top cracks again because the caps still move. Then explain why loose caps are rebedded before flexible pointing."
-      },
-      {
-        "action": "improve",
-        "section": "Repointing Costs",
-        "what": "Turn the 6 cost factors into a semantic table under the question heading 'What affects the cost of roof repointing?'. Add no figures, and mention briefly and link to /roof-repointing-cost-sydney for guide ranges."
+        "section": "Why We Use Flexible Pointing Instead of Cement",
+        "what": "Expand step 4 into its own section on why flexible pointing moves with the roof where old cement pointing cracks. Add a small table comparing flexible pointing with cement pointing, using only verified product facts."
       },
       {
         "action": "add",
-        "section": "Repointing Before a Roof Paint or Restoration",
-        "what": "Expand the FAQ into a short section explaining that ridges are made sound before coating. Mention briefly and link to /our-services/roof-painting-sydney and /our-services/roof-restoration."
-      },
-      {
-        "action": "add",
-        "section": "A Recent Repointing Job",
-        "what": "One real Sydney job with before and after photos, roof type and what was rebedded and repointed. Use only client-supplied job details, never invented ones."
-      },
-      {
-        "action": "add",
-        "section": "What Customers Say About Our Repointing",
-        "what": "Show 2 to 3 genuine reviews from the connected Google Business Profile behind the existing 5.0 from 17 rating. Use reviews that mention ridge or repointing work where they exist."
+        "section": "Is This What's Happening on Your Roof?",
+        "what": "Write at least 4 scenarios in the customer's words, such as mortar in the gutters after a storm, a stain under the hip line or rocking ridge caps, each with a 2 to 4 sentence answer and a quote prompt. For active leaks, mention briefly and link to /our-services/roof-leak-detection."
       },
       {
         "action": "improve",
         "section": "Ridge Capping Repairs",
-        "what": "Deepen each H3 with what failure looks like inside the home. For valleys, mention briefly and link to /roof-flashing-repairs; for leaks, link to /our-services/roof-leak-detection."
+        "what": "Use \"ridge capping repointing\" in the intro. In the Gable Ends and Valleys H3, cover only bedded tiles, and for valley irons mention briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Repointing Costs",
+        "what": "Turn the 6 cost factors into a semantic table under the question heading \"What affects the cost of repointing?\" with no prices. Mention briefly and link to /roof-repointing-cost-sydney for guide ranges."
       },
       {
         "action": "add",
-        "section": "Licensed Tile Roof Specialists",
-        "what": "State the licence and the 25 years in business once the client confirms the licence number and wording. Keep it as visible text the reader can check."
+        "section": "Recent Repointing Jobs Across Sydney",
+        "what": "Add 2 to 3 real repointing or rebedding jobs with suburb, roof type and before and after photos from the client's records only, and link to /portfolio. Leave this section out if no verified jobs exist."
+      },
+      {
+        "action": "add",
+        "section": "What Customers Say About Our Ridge Work",
+        "what": "Show real reviews from the connected Google Business Profile that mention ridge, repointing or rebedding work, and link to /reviews."
       },
       {
         "action": "add",
         "section": "Schema",
-        "what": "Add Service (roof repointing, areaServed Sydney) with no street address, plus RoofingContractor, BreadcrumbList and FAQPage. The FAQPage must mirror the visible FAQs word for word."
+        "what": "Add Service (roof repointing, areaServed Sydney, no street address), RoofingContractor or LocalBusiness, BreadcrumbList, and FAQPage that mirrors the 8 visible FAQs word for word."
       }
     ],
     "faq": [
       {
         "q": "What is the difference between repointing and rebedding?",
-        "a": "Repointing replaces the top layer of pointing that seals the ridge caps. Rebedding goes further: the caps are lifted, a new mortar bed is laid underneath and the caps are reset before they are pointed. If the caps are firm and only the pointing has cracked, repointing is enough. Loose or rocking caps need rebedding first."
+        "a": "Repointing replaces the top layer of pointing that seals the ridge caps. Rebedding goes further: the caps are lifted, the mortar bed underneath is replaced and the caps are set again before pointing. If the caps are firm and only the pointing has cracked, repointing is enough. Loose caps need rebedding first."
       },
       {
         "q": "How do I know if my roof needs repointing?",
-        "a": "The usual signs are cracked or missing pointing, ridge caps that rock or have slipped, and pieces of mortar in the gutters. Leaks or stains under the ridge or hip line, and moss or grass growing from the ridge, also point to failing capping. We inspect every ridge, hip and gable and show you photos of what we find."
+        "a": "The usual signs are cracked or missing pointing, loose or rocking ridge caps, pieces of mortar in the gutters, and leaks or stains under the ridge or hip line. Moss or grass growing from the ridge is another warning. We inspect every ridge, hip and gable and show you photos of what we find."
       },
       {
         "q": "How much does roof repointing cost?",
-        "a": "It depends on the length of the ridges and hips, whether the caps need rebedding, the roof pitch, the number of storeys and site access. Cracked caps that need replacing, and whether other work is done at the same time, also affect the price. We inspect the roof first and then quote in writing."
-      },
-      {
-        "q": "What kind of pointing do you use?",
-        "a": "We use a flexible pointing compound laid over the bed. It moves with the roof instead of cracking the way old cement pointing does. Before it goes on, loose pointing and failed bedding are removed, the caps are cleaned, and any loose caps are set on a fresh bed and aligned."
+        "a": "It depends on the length of the ridges and hips, whether the caps need rebedding, the roof pitch, the number of storeys and access, and whether any broken caps need replacing. Combining repointing with painting or repairs is more efficient. We inspect first and then quote in writing."
       },
       {
         "q": "Which roof types do you repoint?",
-        "a": "We repoint terracotta and concrete tile roofs across Sydney. That covers the ridges, hips, gable ends and valleys, which are all places where capping is bedded and pointed. Cracked caps found during the job are replaced to match, and we send you photos of the finished ridges once the work is done."
+        "a": "We repoint terracotta and concrete tile roofs. That includes the ridges, hips, gable ends and the tiles beside valleys, wherever capping is bedded and pointed. We use a flexible pointing compound that moves with the roof instead of cracking the way old cement pointing does."
       },
       {
         "q": "Should I repoint before painting the roof?",
-        "a": "Yes. Repointing comes first in a restoration, so the new coating goes over sound ridges. Doing the repointing at the same time as painting or other repairs is also more efficient, because the same access and safety setup serves both jobs. We tell you which work your roof needs after we inspect it."
+        "a": "Yes. Repointing comes first in a restoration so the new coating goes over sound ridges. Repointing is part of every roof restoration we do, and any broken caps or tiles we find along the way are fixed through our roof repairs before painting starts."
+      },
+      {
+        "q": "Which parts of Sydney do you cover for roof repointing?",
+        "a": "We cover roof repointing right across Sydney, from the Hills and the west to the Inner West, the north and the south. Tell us your suburb and what you are seeing on the roof. We will inspect it, photograph what we find and quote in writing."
       }
     ],
     "competitorNotes": [
       {
-        "domain": "aussieroofrepairs.com.au",
-        "note": "Uses the exact 'Roof repointing Sydney' phrase in its H1 and backs it with an areas section, a 'why repointing over the top fails' section and one real job walked through start to finish."
+        "domain": "tsrd.com.au",
+        "note": "Ranks with the \"bedding and pointing\" wording, has a dedicated H2 on repointing roof tiles and a jobs section, and shows 3 named testimonials plus FAQPage and RoofingContractor schema."
       },
       {
-        "domain": "tsrd.com.au",
-        "note": "Owns the 'bedding and pointing' wording and 'repointing roof tiles' in its title. It also shows 3 named customer reviews and has RoofingContractor and FAQPage schema."
+        "domain": "crownroofers.com.au",
+        "note": "Puts licence, guarantee and response time in H3s near the top, and includes a real ridge rebed and pointing project write-up for a named suburb on a 1,748 word page."
       },
       {
         "domain": "roofernearme.com.au",
-        "note": "Builds trust with a named team of 14, an award claim and AggregateRating schema, although it is a general roofing home page with no repointing detail."
+        "note": "Builds trust with a named team section of 13 people, an AggregateRating in schema and a customer reviews block."
       },
       {
-        "domain": "sydneyreroof.com.au",
-        "note": "At 2,164 words it is the longest page in the set, presenting rebedding and repointing as one step in a full restoration process with a long list of Sydney service areas."
+        "domain": "alcoroofing.com.au",
+        "note": "Leads with a plain \"What is roof repointing?\" definition, gives flexible pointing its own H2, and carries Service, RoofingContractor and BreadcrumbList schema."
       }
     ]
   },
-  "aiUsd": 0.1915,
-  "reportAt": "2026-12-21T22:57:03.763Z",
+  "aiUsd": 0.2132,
+  "reportAt": "2026-12-28T04:17:22.848Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
