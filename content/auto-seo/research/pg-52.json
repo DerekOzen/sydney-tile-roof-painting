@@ -1,0 +1,1851 @@
+{
+  "pageId": "pg-52",
+  "path": "/suburbs/roofing-bayside",
+  "keyword": "bayside roof repairs",
+  "createdAt": "2026-12-28T05:27:19.350Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594847",
+  "serpDone": true,
+  "location": {
+    "code": 9060994,
+    "name": "Bayside, QLD"
+  },
+  "competitors": [
+    {
+      "url": "https://baysideroofrestorations.com.au/",
+      "domain": "baysideroofrestorations.com.au",
+      "title": "Tile Roof Restoration - Brisbane South, Bayside, Redland City",
+      "position": 1
+    },
+    {
+      "url": "https://www.purelocal.com.au/bayside-roof-repairs-restorations-redland-bay-australia",
+      "domain": "purelocal.com.au",
+      "title": "Bayside Roof Repairs & Restorations",
+      "position": 2
+    },
+    {
+      "url": "https://www.watermasterroofing.com.au/roofing-bayside/",
+      "domain": "watermasterroofing.com.au",
+      "title": "Bayside Roof Repairs - Melbourne",
+      "position": 5
+    },
+    {
+      "url": "https://roofrestorationbayside.com.au/",
+      "domain": "roofrestorationbayside.com.au",
+      "title": "Bayside Roof Restoration Pros | #1 Local Roofing Restorers",
+      "position": 6
+    },
+    {
+      "url": "https://bayside-roof-repairs-restorations.webnode.page/",
+      "domain": "bayside-roof-repairs-restorations.webnode.page",
+      "title": "Bayside-roof-repairs-restorations",
+      "position": 11
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "near me roofing",
+      "volume": 6600,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair roof near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair near me",
+      "volume": 5400,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration near me",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof restoration",
+      "volume": 3600,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorations near me",
+      "volume": 3600,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorer",
+      "volume": 3600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration near me",
+      "volume": 3600,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumbers near me",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painter roofing",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing business near me",
+      "volume": 2900,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing businesses near me",
+      "volume": 2900,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing companies near me",
+      "volume": 2900,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiling near me",
+      "volume": 1600,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofers near me",
+      "volume": 1600,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repair near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repairs near me",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repairs",
+      "volume": 1300,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixers near me",
+      "volume": 880,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting near me",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement near me",
+      "volume": 880,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing replacement near me",
+      "volume": 880,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration brisbane",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs gold coast",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "gutter and roof repair",
+      "volume": 720,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutters and roof repair",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs brisbane",
+      "volume": 720,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements",
+      "volume": 720,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing gold coast",
+      "volume": 590,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof and windows",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painters near me",
+      "volume": 590,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tilers near me",
+      "volume": 590,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tilers near me",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorations",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof near me",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile restoration",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restorations",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofings near me",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs near me",
+      "volume": 480,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof restoration",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof restoration",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "weatherproof restorations",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moon roof repair near me",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "services roofing",
+      "volume": 390,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sun roof repairs near me",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "abc roof restoration brisbane",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter roofing repair",
+      "volume": 320,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "iron roof repairs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair contractors",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs contractors",
+      "volume": 320,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration services",
+      "volume": 320,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair contractors",
+      "volume": 320,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof repairs",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repair near me",
+      "volume": 320,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repairs near me",
+      "volume": 320,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof repairs near me",
+      "volume": 320,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing gold coast",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bayside plasterboard redlands",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roof repair near me",
+      "volume": 260,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gutter and roofing repair near me",
+      "volume": 260,
+      "difficulty": 25,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "re-roofing near me",
+      "volume": 260,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bayhill roofing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof restoration",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "waterside roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterside roofing rye",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies gold coast",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "eastside roof plumbing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "right roofing restorations",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "bayside roof restorations",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration logan",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bayside roof repairs",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "bayside roofing",
+      "volume": 40,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "commercial roofing gold coast",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "right roofing restorations reviews",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "right roofing restorations pty ltd",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "right roofing reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "bayside roofing reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "bayside roof restoration",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs victoria point",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bayside roof restorations reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "abe roofing",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "top quality roof restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing gold coast prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roofing gold coast",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing gold coast cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing gold coast reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.059,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594847",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:31:12.339Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://baysideroofrestorations.com.au/",
+        "domain": "baysideroofrestorations.com.au",
+        "title": "Tile Roof Restoration - Brisbane South, Bayside, Redland City",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.purelocal.com.au/bayside-roof-repairs-restorations-redland-bay-australia",
+        "domain": "purelocal.com.au",
+        "title": "Bayside Roof Repairs & Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.yellowpages.com.au/redland-bay-qld/bpp/bayside-roof-repairs-restoration-581091258",
+        "domain": "yellowpages.com.au",
+        "title": "Bayside Roof Repairs & Restoration",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.youtube.com/channel/UCLORSO4QC57awvi2gZHYxUg",
+        "domain": "youtube.com",
+        "title": "Bayside Roof Repairs & Restoration",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.watermasterroofing.com.au/roofing-bayside/",
+        "domain": "watermasterroofing.com.au",
+        "title": "Bayside Roof Repairs - Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofrestorationbayside.com.au/",
+        "domain": "roofrestorationbayside.com.au",
+        "title": "Bayside Roof Restoration Pros | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.facebook.com/pages/Bayside-Roof-Repairs-Restorations/484308505108760",
+        "domain": "facebook.com",
+        "title": "Bayside Roof Repairs & Restorations - Home",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://bayside-roof-repairs-restorations.webnode.page/",
+        "domain": "bayside-roof-repairs-restorations.webnode.page",
+        "title": "Bayside-roof-repairs-restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://hipages.com.au/find/roof_repairs/bayside_region",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Bayside VIC",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://everythingrg.com.au/bayside-roof-repairs-and-replacement/",
+        "domain": "everythingrg.com.au",
+        "title": "Bayside Roof Repairs and Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.yelp.com/biz/bayside-roof-repairs-and-restoration-redland-bay",
+        "domain": "yelp.com",
+        "title": "BAYSIDE ROOF REPAIRS & RESTORATION",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://apexroofing.com.au/roofing-repairs/",
+        "domain": "apexroofing.com.au",
+        "title": "Melbourne Bayside Roof Repair | #1 Colorbond, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://baysideroofcleaning.com.au/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Bayside Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.localsearch.com.au/profile/bayside-roof-repairs-restoration/victoria-point-qld-4165/wn6u",
+        "domain": "localsearch.com.au",
+        "title": "Bayside Roof Repairs & Restoration",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.mallplanet.com/bayside-roof",
+        "domain": "mallplanet.com",
+        "title": "Bayside Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://roofrepairsbrisbane.au/roof-restoration-wynnum/",
+        "domain": "roofrepairsbrisbane.au",
+        "title": "Roof Restoration Wynnum | Bayside Roof Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.beachsideroofing.com.au/",
+        "domain": "beachsideroofing.com.au",
+        "title": "Beachside Roofing: Roof Restoration Melbourne, South East ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://roofrepairbne.com.au/areas/region/brisbane-bayside/",
+        "domain": "roofrepairbne.com.au",
+        "title": "Roof Repairs Brisbane Bayside - Licensed Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://rooftechsolutions.com.au/?page_id=345",
+        "domain": "rooftechsolutions.com.au",
+        "title": "Roof Repairs Melbourne Bayside | Rooftech Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://plumbwellsolutions.com.au/roof-repairs-replacement-bayside-melbourne/",
+        "domain": "plumbwellsolutions.com.au",
+        "title": "Bayside Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.facebook.com/p/Bayside-Roof-Revival-61579613895304/",
+        "domain": "facebook.com",
+        "title": "Bayside Roof Revival | Melbourne VIC",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://bennettsgutters.com.au/plumbers-bayside/",
+        "domain": "bennettsgutters.com.au",
+        "title": "Roof Plumber in Bayside for Roof Repairs, Gutters & Downpipes",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.yellowpages.com.au/bayside-council-vic-3162/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Bayside Council, VIC 3162",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://brisbaneroofingsolutions.com.au/",
+        "domain": "brisbaneroofingsolutions.com.au",
+        "title": "Brisbane Roofing Solutions - Roof Restoration Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://baysideroofing.com.au/services",
+        "domain": "baysideroofing.com.au",
+        "title": "Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://briscoroofing.net.au/",
+        "domain": "briscoroofing.net.au",
+        "title": "Brisco Roofing: Roof Restoration Brisbane | Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.eprr.com.au/roof-restoration-sandringham/",
+        "domain": "eprr.com.au",
+        "title": "Roof Restoration Sandringham | Bayside Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://bayside-roof-repairs-restorations.webnode.page/about-us/",
+        "domain": "bayside-roof-repairs-restorations.webnode.page",
+        "title": "About us - Bayside-roof-repairs-restorations - Webnode",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://industrytop5.com.au/business/bayside-roof-repairs-restorations/",
+        "domain": "industrytop5.com.au",
+        "title": "Bayside Roof Repairs & Restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://baysideplumbers.au/",
+        "domain": "baysideplumbers.au",
+        "title": "Bayside Plumbing And Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.instagram.com/bayside_roof_revival/",
+        "domain": "instagram.com",
+        "title": "Bayside Roof Revival (@bayside_roof_revival)",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://hipages.com.au/find/roof_repairs/brisbane_bayside_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Brisbane Bayside ...",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.bondibeachroofrepairs.com/",
+        "domain": "bondibeachroofrepairs.com",
+        "title": "Bondi Beach Roof Repairs / Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://baysideroofcleaning.com.au/roof-maintenance-and-repairs-melbourne/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Cost-Effective Roof Maintenance & Repairs in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/dont-ignore-cracked-tiles-call-bayside-roof-pros.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "Don't Ignore Cracked Tiles – Call Bayside Roof Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.semfirms.com/profile/bayside-roof-repairs",
+        "domain": "semfirms.com",
+        "title": "bayside roof repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://baysideguttercleaning.com.au/roof-inspections/",
+        "domain": "baysideguttercleaning.com.au",
+        "title": "Certified Brisbane Roof Inspections - Bayside Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.baysideexteriorsolutions.com.au/services",
+        "domain": "baysideexteriorsolutions.com.au",
+        "title": "Services - Bayside Exterior Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.eprr.com.au/roof-repair-services/",
+        "domain": "eprr.com.au",
+        "title": "Roof Repairs Melbourne – Tile Roof Repair Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://hipages.com.au/find/roofing/brisbane_bayside_region",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roofers in Brisbane Bayside Region QLD",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://e-brisbane.com.au/directory/listing/bayside-roof-repairs-restorations-1",
+        "domain": "e-brisbane.com.au",
+        "title": "Bayside Roof Repairs & Restorations | e-Brisbane.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.facebook.com/fb-answers/roof-repair-services-bayside/",
+        "domain": "facebook.com",
+        "title": "Roof Repair Services Bayside - Recommendations and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://www.youtube.com/watch?v=Rt3VgfBJA5s",
+        "domain": "youtube.com",
+        "title": "Is Roof Restoration a Good Idea - Brisbane, Logan, Redlands ...",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://baysidepatiorepairs.com.au/",
+        "domain": "baysidepatiorepairs.com.au",
+        "title": "Bayside Patio Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://bayside-roof-repairs-restorations.webnode.page/contact/",
+        "domain": "bayside-roof-repairs-restorations.webnode.page",
+        "title": "Contact - Bayside-roof-repairs-restorations - Webnode",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roofing-bayside/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Bayside Roof Repairs | Roofing Near Botany Bay",
+        "kind": "own"
+      },
+      {
+        "position": 50,
+        "url": "https://bluecollarbusiness.com.au/directory/bcb-trades/bayside-roof-repairs/",
+        "domain": "bluecollarbusiness.com.au",
+        "title": "Bayside Roof Repairs - Blue Collar Business",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://apexroofing.com.au/replacement-installation-reroofing/",
+        "domain": "apexroofing.com.au",
+        "title": "Melbourne Bayside Re-Roofing & New Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://bestroofingandrestorations.com.au/areas-we-serve/bayside/",
+        "domain": "bestroofingandrestorations.com.au",
+        "title": "Roofing in Bayside | Best Roofing and Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.yellowpages.com.au/brisbane-bayside-suburbs-qld-4153/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration in Brisbane Bayside Suburbs, QLD 4153",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://baysideroofing.com.au/",
+        "domain": "baysideroofing.com.au",
+        "title": "Bayside Roofing Materials and Quality Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://baysideroofcleaning.com.au/contact/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Contact Melbourne's Trusted Roof Repair & Cleaning Team",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://brisbaneroofingspecialists.com.au/roof-repairs-wynnum.html",
+        "domain": "brisbaneroofingspecialists.com.au",
+        "title": "Roof Repairs Wynnum & Bayside | Salt-Air Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://frankstonroofrestorations.com.au/service-area/bayside-kingston/",
+        "domain": "frankstonroofrestorations.com.au",
+        "title": "Bayside Kingston Roofing | Restoration & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://baysideguttercleaning.com.au/",
+        "domain": "baysideguttercleaning.com.au",
+        "title": "Bayside Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/extend-your-roofs-life-with-expert-repairs.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "Extend Your Roof's Life with Expert Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://baysideroofcleaning.com.au/concrete-tile-roof-restoration-melbourne/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Expert Concrete Tile Roof Restoration Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.facebook.com/trustedroofrestorations/",
+        "domain": "facebook.com",
+        "title": "Trusted Roof Restorations (@trustedroofrestorations)",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://apexroofing.com.au/repointing/",
+        "domain": "apexroofing.com.au",
+        "title": "Melbourne Bayside Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/about-bayside-roof-restoration-pros.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "About Bayside Roof Restoration Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.facebook.com/Baysideroofingptyltd/",
+        "domain": "facebook.com",
+        "title": "Bayside Roofing Pty Ltd (@Baysideroofingptyltd)",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://baysideroofcleaning.com.au/roof-leak-repair/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Roof Leak Repair & Waterproofing Services in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://baysideguttercleaning.com.au/building-maintenance/",
+        "domain": "baysideguttercleaning.com.au",
+        "title": "Professional Building Maintenance in Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.youtube.com/watch?v=M3JlPczcFZU",
+        "domain": "youtube.com",
+        "title": "neat trick when you have no spare replacement roof tile",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/baysides-1-rated-roof-restoration-company.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "Bayside's #1 Rated Roof Restoration Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://baysideroofcleaning.com.au/concrete-roof-repointing-melbourne/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Quality Concrete Roof Repointing & Rebedding Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/dont-re-roof-restore-your-roof-affordably.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "Don't Re-Roof – Restore Your Roof Affordably",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=dxiaqI4uYJA",
+        "domain": "youtube.com",
+        "title": "Award-Winning Roof Restorations Since 1988 #threebestrated",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=0rBIgQYYAh0",
+        "domain": "youtube.com",
+        "title": "Where did this Sydney roofer go wrong with this colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://baysideroofcleaning.com.au/concrete-roof-repainting-melbourne/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Concrete Roof Repainting Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/restore-your-roof-to-its-original-beauty.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "Restore Your Roof to Its Original Beauty",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.facebook.com/RaysRoofingSolutionsBrisbaneNorthSide/",
+        "domain": "facebook.com",
+        "title": "Roof Restorations - Brisbane Northside | Bray Park QLD",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://baysideroofcleaning.com.au/roof-repointing-melbourne/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Roof Repointing Melbourne | Fast, Reliable & Affordable",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://bayside-roof-restoration-pros.b-cdn.net/fully-insured-certified-roofing-professionals.html",
+        "domain": "bayside-roof-restoration-pros.b-cdn.net",
+        "title": "Fully Insured & Certified Roofing Professionals",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://baysideroofcleaning.com.au/roof-painting-melbourne/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Roof Painting Melbourne | Fast, Reliable & Affordable",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://baysideroofcleaning.com.au/roof-care/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Melbourne's Roof Care Specialists | Trusted & Experienced",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://baysideroofcleaning.com.au/blog/",
+        "domain": "baysideroofcleaning.com.au",
+        "title": "Roof & Gutter Care Simplified: Expert Tips and Advice",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 49
+  },
+  "chosen": [
+    "https://baysideroofrestorations.com.au/",
+    "https://www.purelocal.com.au/bayside-roof-repairs-restorations-redland-bay-australia",
+    "https://www.watermasterroofing.com.au/roofing-bayside/",
+    "https://roofrestorationbayside.com.au/",
+    "https://bayside-roof-repairs-restorations.webnode.page/"
+  ],
+  "chosenAt": "2026-12-28T05:31:13.632Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-bayside",
+    "ok": true,
+    "title": "Bayside Roof Repairs | Roofing Near Botany Bay",
+    "meta": "Bayside roof repairs and roofing from Brighton le Sands to Mascot. Salt worn flashings, leaks and faded tiles fixed by local roofers.",
+    "h1": "Roofing in Bayside",
+    "headings": [
+      "H1: Roofing in Bayside",
+      "H2: Roofing Close to Botany Bay",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Salt Air and What It Does to Metal Roofs",
+      "H2: From Brighton le Sands to Mascot: How Roofs Age Here",
+      "H2: Recent Jobs in Bayside",
+      "H2: Suburbs We Cover in Bayside",
+      "H2: Reviews From Local Customers",
+      "H3: Is salt air really a problem for roofs near Botany Bay?",
+      "H3: How soon can you inspect a roof in Bayside?",
+      "H3: What does roof work typically cost in Bayside?",
+      "H3: What warranty comes with roof work in Bayside?",
+      "H3: What happens on the day of a roof job in Bayside?",
+      "H3: What maintenance keeps a roof in Bayside in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 833,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://baysideroofrestorations.com.au/",
+      "ok": true,
+      "title": "Tile Roof Restoration - Brisbane South, Bayside, Redland City",
+      "meta": "Quality roof restorations, 45 years of experience, roof restoration, painting and repairs. FREE Quote on tiled roof restoration",
+      "h1": "Tile Roof Restorations & Repair",
+      "headings": [
+        "H1: Tile Roof Restorations & Repair",
+        "H5: OUR BONUSES",
+        "H3: ASK ABOUT OUR BONUSES!",
+        "H3: WHO IS BAYSIDE ROOFING?",
+        "H3: IMAGE GALLERY",
+        "H3: FREQUENTLY ASKED QUESTIONS",
+        "H3: Why Choose Us for Tile Roof Restoration & Roofing Repairs?",
+        "H3: We can help with Tile Roofing Restoration, Repair & Painting & Metal Roof painting up to 2.4m",
+        "H2: Roof Painters Brisbane & Logan",
+        "H3: Using Dulux, Globalcote, and Industrial Roof Coatings.",
+        "H3: A range of InfraCOOL colors from Dulux",
+        "H3: Colors that shield from the sun",
+        "H3: BAYSIDE ROOF REPAIRS & RESTORATIONS",
+        "H4: Click here to see details for our Personal & Public Liability insurance, WorkCover and licencing.",
+        "H3: WHAT PEOPLE SAY!",
+        "H2: Tile Roofing Restorations",
+        "H3: We are QBCC Licensed, a member of Master Builders Association and Trade Qualified since 1993",
+        "H4: We use quality products and provide a 10-year workmanship warranty",
+        "H3: GET A FREE, NO-OBLIGATION APPRAISAL TODAY"
+      ],
+      "words": 1112,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "ImageObject",
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "Place",
+        "RoofingContractor"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.purelocal.com.au/bayside-roof-repairs-restorations-redland-bay-australia",
+      "ok": true,
+      "title": "Bayside Roof Repairs & Restorations - Roofing Contractors & Roof Restoration in Redland Bay",
+      "meta": "Bayside Roof Repairs &amp; Restorations are experts on all aspects of roof restoration, including roof tiling, all roof repair work, re-roofing with tiles...",
+      "h1": "Bayside Roof Repairs & Restorations",
+      "headings": [
+        "H1: Bayside Roof Repairs & Restorations",
+        "H2: About Bayside Roof Repairs & Restorations",
+        "H2: Photos",
+        "H2: 5 customer reviews",
+        "H3: Great job",
+        "H3: Roof restoration",
+        "H3: Professional service with an excellent result.",
+        "H3: Highly recommend Bayside Roof Repairs & Restorations",
+        "H3: BAYSIDE ROOF REPAIRS AND RESTORATIONS - HIGHLY RECOMMENDED",
+        "H2: Contact Bayside Roof Repairs & Restorations",
+        "H2: Local area",
+        "H2: Business details",
+        "H2: More Roofing Contractors & Roof Restoration in Queensland",
+        "H2: Share this listing",
+        "H2: Search The Directory",
+        "H2: Contact and reviews"
+      ],
+      "words": 852,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "PropertyValue",
+        "AggregateRating",
+        "Review",
+        "Person",
+        "Rating",
+        "WebPage",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.watermasterroofing.com.au/roofing-bayside/",
+      "ok": false,
+      "error": "Took too long to load"
+    },
+    {
+      "url": "https://roofrestorationbayside.com.au/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://bayside-roof-repairs-restorations.webnode.page/",
+      "ok": false,
+      "error": "The site answered 403"
+    }
+  ],
+  "report": {
+    "summary": "Our Bayside page already beats both ranking competitors on answered questions (6 FAQs against 0) and local Sydney detail, but its H1 and body never use the phrase \"bayside roof repairs\", it has no schema and no table, and its four job cards are still unfilled placeholders. Both pages ranking for this keyword are Queensland businesses in Redland and Brisbane's Bayside, so the 40 searches a month are probably mostly Queensland demand and must be confirmed with a Sydney-located search before we count on them.",
+    "scoreNow": 59,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers 4 services (painting, repairs and leaks, restoration, cleaning and gutters) plus salt air and roof ageing, but it does not cover coating systems, warranty terms or tile repair detail, which baysiderestorations.com.au covers across 19 headings."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "\"Bayside roof repairs\" appears only in the title and meta, not in the H1 (\"Roofing in Bayside\") or body, and \"tile roof repairs\" (1300) and \"tile roof restoration\" (480) are not used as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page answers 6 FAQs against 0 on both competitors, but most answers are only 1 to 2 sentences, well short of the 40 to 60 word answer-first standard."
+      },
+      {
+        "area": "Depth and length",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 833 words against 1112 on baysiderestorations.com.au and 852 on purelocal.com.au, and four job sections are empty placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clear tree of 1 H1, 7 H2s and 10 H3s, more organised than either competitor, but it has 0 tables and no repair or restore decision table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while baysiderestorations.com.au carries 12 types including RoofingContractor, Service and BreadcrumbList, and purelocal.com.au carries LocalBusiness with AggregateRating and Review."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, but no licence number, insurance, years in business or real job write-ups, while the leading competitor shows QBCC licensing, MBA membership, a 10-year workmanship warranty and trading since 1993."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Roof repairs and leaks service",
+        "evidence": "H3: Roof Repairs and Leaks, \"Salt worn flashings, rusted fixings and storm damage repaired.\""
+      },
+      {
+        "topic": "Roof painting",
+        "evidence": "H3: Roof Painting, \"Roof painting from $999*\""
+      },
+      {
+        "topic": "Tile roof restoration",
+        "evidence": "H3: Roof Restoration, \"Tired tile roofs cleaned, rebedded, repointed and recoated.\""
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "\"Leak detection from $98. Water showing on a ceiling? We find the source before anything is fixed.\""
+      },
+      {
+        "topic": "Local coastal conditions",
+        "evidence": "H2: Salt Air and What It Does to Metal Roofs"
+      },
+      {
+        "topic": "How local roofs age",
+        "evidence": "H2: From Brighton le Sands to Mascot: How Roofs Age Here, \"cracked ridge pointing and faded, porous tiles\" around Bexley and Kingsgrove"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Bayside, 13 suburbs from Banksia to Sandringham"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "H2: Reviews From Local Customers, \"Rated 5.0 from 17 Google reviews\""
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "6 H3 questions on cost, timing, warranty, the day of the job and maintenance"
+      },
+      {
+        "topic": "Photo-led inspection and written quote",
+        "evidence": "\"inspect the roof, photograph what we find and send a written quote\""
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Primary keyword in H1 and opening paragraph",
+        "why": "\"bayside roof repairs\" (40, commercial) appears only in the title. Both competitors put \"Bayside Roof Repairs\" in a heading.",
+        "keywords": [
+          "bayside roof repairs",
+          "bayside roofing"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema: RoofingContractor or LocalBusiness with areaServed, Service, BreadcrumbList and FAQPage",
+        "why": "Both competitors carry 12 schema types each, and our page has none.",
+        "keywords": [
+          "bayside roof repairs"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Tile roof repairs in Bayside (cracked tiles, ridge capping rebedding and repointing, slipped tiles)",
+        "why": "\"tile roof repairs\" has 1300 searches and is the client's core tile specialism. The page only touches it in one restoration line.",
+        "keywords": [
+          "tile roof repairs",
+          "tiled roof repairs near me"
+        ],
+        "volume": 1300,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence, insurance and experience",
+        "why": "The leading competitor shows QBCC licensing, insurance, WorkCover and \"since 1993\". The client has a licence and 25 years in business, but the page shows neither.",
+        "keywords": [
+          "roof repair contractors"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Real Bayside job write-ups",
+        "why": "Our 4 job cards are placeholders, while purelocal.com.au shows 5 named customer reviews and a photo gallery. M18 local proof is missing.",
+        "keywords": [
+          "bayside roof repairs"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or replace decision table",
+        "why": "No competitor has a table, so this adds information gain. Every money page needs at least one real table (M14).",
+        "keywords": [
+          "tile roof restoration",
+          "roof restoration"
+        ],
+        "volume": 3600,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Coating systems and warranty detail for roof painting",
+        "why": "baysiderestorations.com.au names Dulux, Globalcote and InfraCOOL colours and a 10-year workmanship warranty. Our page says only \"systems suited to a salty, exposed site\".",
+        "keywords": [
+          "painter roofing",
+          "roof painting near me"
+        ],
+        "volume": 2900,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Tile roof restoration section depth",
+        "why": "\"tile roof restoration\" and \"tiled roof restoration\" each have 480 searches, and the competitor's H1 leads on it. Our section is one sentence.",
+        "keywords": [
+          "tile roof restoration",
+          "tiled roof restoration",
+          "roof tile restoration"
+        ],
+        "volume": 480,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Problem and scenario set (at least 4 Bayside scenarios)",
+        "why": "No scenario blocks exist yet, such as water on the ceiling after a southerly, or cracked ridge pointing on a Bexley terracotta roof (§5.1A).",
+        "keywords": [
+          "leaking roof repair near me"
+        ],
+        "volume": 1300,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutter and roof repair together",
+        "why": "\"gutter and roof repair\" has 720 searches. The page mentions gutters only under cleaning.",
+        "keywords": [
+          "gutter and roof repair",
+          "gutters and roof repair"
+        ],
+        "volume": 720,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "bayside roof repairs",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H1, opening paragraph, title"
+      },
+      {
+        "keyword": "bayside roofing",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Opening paragraph and H2: Suburbs We Cover in Bayside"
+      },
+      {
+        "keyword": "tile roof repairs",
+        "volume": 1300,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New H2 on tile roof repairs in Bayside"
+      },
+      {
+        "keyword": "tile roof restoration",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Roof Restoration, expanded"
+      },
+      {
+        "keyword": "tiled roof restoration",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Repair, restore or replace table"
+      },
+      {
+        "keyword": "roof tile restoration",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Roof Restoration body"
+      },
+      {
+        "keyword": "gutter and roof repair",
+        "volume": 720,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Roof Cleaning and Gutters, reworded"
+      },
+      {
+        "keyword": "roof repair contractors",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Trust section on licence and experience"
+      },
+      {
+        "keyword": "painter roofing",
+        "volume": 2900,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3: Roof Painting, as a close variant such as \"roof painter\""
+      },
+      {
+        "keyword": "roof repairs near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage and the suburb list, never written as \"near me\""
+      },
+      {
+        "keyword": "tile roofers near me",
+        "volume": 1600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage, never written as \"near me\""
+      },
+      {
+        "keyword": "leaking roof repair near me",
+        "volume": 1300,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage and a leak scenario block"
+      },
+      {
+        "keyword": "roof restoration near me",
+        "volume": 3600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by area coverage, never written as \"near me\""
+      }
+    ],
+    "recommended": {
+      "title": "Bayside Roof Repairs, Botany Bay | Sydney Tile Roof Painting",
+      "meta": "Bayside roof repairs from Brighton le Sands to Mascot. Cracked tiles, ridge pointing, salt worn flashings and leaks found and fixed. Leak detection from $98.",
+      "h1": "Roof Repairs in Bayside, from Rockdale to Mascot"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Bayside, from Rockdale to Mascot (H1 and opening paragraph)",
+        "what": "Open with the exact phrase \"Bayside roof repairs\" and a one-sentence statement of what the service covers. Add a link up to the parent service page /our-services/roof-repair using its KET anchor. Keep the salt air angle as the second sentence."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs Around Botany Bay",
+        "what": "Explain the tile faults seen in Bayside, such as cracked and slipped tiles, failed ridge capping, rebedding and repointing, and how each is fixed. Give the answer first in 40 to 60 words and use \"tile roof repairs\" verbatim."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Bayside Tile Roof?",
+        "what": "Add a real semantic table showing each roof condition, the work that fixes it and when it applies, with no invented prices. For replacement, mention it briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Restoration",
+        "what": "Expand to a full paragraph on tile roof restoration (clean, rebed, repoint, prime and top coats). Name coating brands and warranty terms only after the client supplies them."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Repairs and Leaks",
+        "what": "Keep this short. Mention briefly and link to /our-services/roof-leak-detection for leak finding and to /roof-flashing-repairs for flashings, instead of covering either topic in depth here."
+      },
+      {
+        "action": "improve",
+        "section": "Salt Air and What It Does to Metal Roofs",
+        "what": "Rebalance the heading toward tile roofs and salt, since the client focuses on tile. Keep the metal detail brief and keep the existing link to the Colorbond page (/colorbond-roof-repair)."
+      },
+      {
+        "action": "add",
+        "section": "Licensed, Insured and 25 Years on Sydney Roofs",
+        "what": "State the 25 years in business and the licence. Add the licence number, insurance and warranty terms once the client supplies them, and list any that are missing as client inputs."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Bayside",
+        "what": "Replace the 4 placeholders with real jobs, each giving the suburb, the problem, the fix and a photo. If no real jobs are available yet, hold the section rather than publish placeholders."
+      },
+      {
+        "action": "add",
+        "section": "Is This What Your Roof Is Doing?",
+        "what": "Write at least 4 Bayside scenarios, each with the situation in the customer's words, a 2 to 4 sentence answer and a next step. For price detail, mention briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Bayside Roofing Questions",
+        "what": "Rewrite each answer to 40 to 60 words, answer first, and add FAQPage, Service, BreadcrumbList and RoofingContractor schema with areaServed only and no street address."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is salt air really a problem for roofs near Botany Bay?",
+        "a": "Yes, especially for metal roofs and flashings. Salt carried on the breeze off Botany Bay settles under eaves, around flashings and on the sheltered side of the roof, where rain does not rinse it away. Washing the roof every few years and checking fixings and laps keeps corrosion in check."
+      },
+      {
+        "q": "How much do roof repairs cost in Bayside?",
+        "a": "Leak detection starts from $98 and roof painting from $999, with terms and conditions applying. Other repairs are priced on what we find on your roof. We inspect first, photograph the problem areas and send you a written quote before any work starts, so you know the scope and price upfront."
+      },
+      {
+        "q": "How soon can you inspect a roof in Bayside?",
+        "a": "Call us and we will book the earliest inspection time we have in Bayside, from Brighton le Sands and Rockdale to Mascot and Botany. If water is coming into the house right now, tell us when you call so we can plan the visit around it."
+      },
+      {
+        "q": "What warranty comes with roof work in Bayside?",
+        "a": "The warranty depends on the type of work being done on your roof. Your warranty is set out in writing with your quote, before any work starts, so you know exactly what is covered for repairs, painting or restoration on your Bayside home."
+      },
+      {
+        "q": "What happens on the day of a roof job in Bayside?",
+        "a": "We arrive at the agreed time and set up safe access. We protect gardens and paths, complete the work and clean up afterwards. Once the job is finished, we send you photos of the completed roof so you can see what was done."
+      },
+      {
+        "q": "Which Bayside suburbs do you cover?",
+        "a": "We work across the Bayside council area. That includes Banksia, Bardwell Park, Bexley, Botany, Brighton le Sands, Eastgardens, Hillsdale, Kingsgrove, Mascot, Port Botany, Ramsgate, Rockdale and Sandringham. Tell us your suburb and what you are seeing on your roof, and we will book an inspection."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "baysiderestorations.com.au",
+        "note": "This Queensland business shows QBCC licensing, MBA membership, a 10-year workmanship warranty, named coatings (Dulux, InfraCOOL) and 12 schema types, which our page lacks, although it serves Brisbane's Bayside, not Sydney's."
+      },
+      {
+        "domain": "purelocal.com.au",
+        "note": "This directory listing for a Redland Bay business ranks on named customer reviews, a photo gallery and LocalBusiness schema with AggregateRating, which shows the weight of visible review proof."
+      }
+    ]
+  },
+  "aiUsd": 0.2056,
+  "reportAt": "2026-12-28T05:32:41.844Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
