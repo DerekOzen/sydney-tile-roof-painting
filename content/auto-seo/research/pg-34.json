@@ -1,0 +1,1596 @@
+{
+  "pageId": "pg-34",
+  "path": "/privacy-policy",
+  "keyword": "privacy policy",
+  "createdAt": "2026-12-28T04:52:07.199Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594787",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://lawcouncil.au/privacy-policy",
+      "domain": "lawcouncil.au",
+      "title": "Privacy Policy",
+      "position": 2
+    },
+    {
+      "url": "https://kpmg.com/au/en/misc/privacy.html",
+      "domain": "kpmg.com",
+      "title": "Privacy Policy - KPMG Australia",
+      "position": 7
+    },
+    {
+      "url": "https://privacy.org.au/about/privacy-policy/",
+      "domain": "privacy.org.au",
+      "title": "Privacy Policy",
+      "position": 9
+    },
+    {
+      "url": "https://www.pwc.com.au/about-us/social-impact/Privacy-Policy-Template.docx.pdf",
+      "domain": "pwc.com.au",
+      "title": "Privacy Policy Template.docx",
+      "position": 10
+    },
+    {
+      "url": "https://www.governanceinstitute.com.au/privacy-policy/",
+      "domain": "governanceinstitute.com.au",
+      "title": "Privacy Policy",
+      "position": 12
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "australian privacy principles",
+      "volume": 4400,
+      "difficulty": 27,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy",
+      "volume": 1900,
+      "difficulty": 32,
+      "intent": "informational",
+      "source": "seed"
+    },
+    {
+      "keyword": "privacy page",
+      "volume": 1900,
+      "difficulty": 54,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policies",
+      "volume": 1900,
+      "difficulty": 26,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "australian privacy act 1988",
+      "volume": 480,
+      "difficulty": 49,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy template",
+      "volume": 260,
+      "difficulty": 37,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy generator",
+      "volume": 260,
+      "difficulty": 100,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "13 australian privacy principles",
+      "volume": 210,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy on website",
+      "volume": 210,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy website",
+      "volume": 210,
+      "difficulty": 78,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy website page",
+      "volume": 210,
+      "difficulty": 52,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "web privacy policy",
+      "volume": 210,
+      "difficulty": 43,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "website privacy policy",
+      "volume": 210,
+      "difficulty": 37,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "website privacy statement",
+      "volume": 210,
+      "difficulty": 17,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "websites with privacy policies",
+      "volume": 210,
+      "difficulty": 36,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy australia",
+      "volume": 170,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy template australia",
+      "volume": 170,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy australia template",
+      "volume": 170,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "australia privacy policy template",
+      "volume": 170,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy example australia",
+      "volume": 170,
+      "difficulty": 24,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy in australia",
+      "volume": 170,
+      "difficulty": 38,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lawyer privacy",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is a privacy policy",
+      "volume": 110,
+      "difficulty": 34,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is privacy policies",
+      "volume": 110,
+      "difficulty": 30,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "confidentiality and privacy policy",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy facebook",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "terms and conditions and privacy policy",
+      "volume": 50,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy terms",
+      "volume": 50,
+      "difficulty": 55,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy for website australia",
+      "volume": 40,
+      "difficulty": 40,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "australian privacy principles pdf",
+      "volume": 40,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy for small business australia",
+      "volume": 40,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy template for website",
+      "volume": 30,
+      "difficulty": 66,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "facebook meta privacy policy update today",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy pdf",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy whatsapp",
+      "volume": 20,
+      "difficulty": 57,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy supercell",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy template word",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy template free",
+      "volume": 10,
+      "difficulty": 100,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy template pdf",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy template free download",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "website privacy policy template free",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "employee privacy policy australia",
+      "volume": 10,
+      "difficulty": 51,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "oaic privacy policy template",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "facebook privacy policy summary",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "facebook privacy policy questions and answers",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "facebook privacy policy pdf",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy for facebook page free",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "facebook privacy policy link",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy facebook app",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy statement",
+      "volume": 10,
+      "difficulty": 23,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "privacy policy anz",
+      "volume": null,
+      "difficulty": 14,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "privacy policy cba",
+      "volume": null,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0546,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594787",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:56:15.683Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/your-personal-information/what-is-a-privacy-policy",
+        "domain": "oaic.gov.au",
+        "title": "What is a privacy policy?",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://lawcouncil.au/privacy-policy",
+        "domain": "lawcouncil.au",
+        "title": "Privacy Policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://business.vic.gov.au/tools-and-templates/privacy-policy-template",
+        "domain": "business.vic.gov.au",
+        "title": "Privacy policy template",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.dss.gov.au/using-our-website/privacy-policy",
+        "domain": "dss.gov.au",
+        "title": "Privacy Policy | Department of Social Services",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.dta.gov.au/privacy-policy",
+        "domain": "dta.gov.au",
+        "title": "Privacy Policy",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.cdsb.qld.gov.au/policies-publications-and-strategies/our-policies/privacy-policy",
+        "domain": "cdsb.qld.gov.au",
+        "title": "Privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://kpmg.com/au/en/misc/privacy.html",
+        "domain": "kpmg.com",
+        "title": "Privacy Policy - KPMG Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.acma.gov.au/privacy-policy",
+        "domain": "acma.gov.au",
+        "title": "Privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://privacy.org.au/about/privacy-policy/",
+        "domain": "privacy.org.au",
+        "title": "Privacy Policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.pwc.com.au/about-us/social-impact/Privacy-Policy-Template.docx.pdf",
+        "domain": "pwc.com.au",
+        "title": "Privacy Policy Template.docx",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.industry.gov.au/publications/privacy-policy",
+        "domain": "industry.gov.au",
+        "title": "Privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.governanceinstitute.com.au/privacy-policy/",
+        "domain": "governanceinstitute.com.au",
+        "title": "Privacy Policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.art.gov.au/website-privacy",
+        "domain": "art.gov.au",
+        "title": "Website privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://legalvision.com.au/privacy-policy-for-my-website/",
+        "domain": "legalvision.com.au",
+        "title": "What Privacy Policy Do I Need for My Website? - LegalVision",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://en.wikipedia.org/wiki/Privacy_policy",
+        "domain": "en.wikipedia.org",
+        "title": "Privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://www.accc.gov.au/about-us/using-our-website/privacy-policy",
+        "domain": "accc.gov.au",
+        "title": "Privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles",
+        "domain": "oaic.gov.au",
+        "title": "Australian Privacy Principles",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://compliance.org.au/privacy-policy/",
+        "domain": "compliance.org.au",
+        "title": "Privacy Policy - ACI",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.youtube.com/watch?v=vuAXfzXG0TQ",
+        "domain": "youtube.com",
+        "title": "What is a Privacy Policy?",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://21webs.com.au/web-design/does-your-business-website-need-a-privacy-policy-a-plain-english-answer-for-australian-owners/",
+        "domain": "21webs.com.au",
+        "title": "does your business website need a privacy policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://ovic.vic.gov.au/about-us/internal-policies-procedures-and-registers/privacy-policy/",
+        "domain": "ovic.vic.gov.au",
+        "title": "Privacy Policy",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://www.help.org.au/privacy/",
+        "domain": "help.org.au",
+        "title": "Privacy Policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.pmc.gov.au/about-us/accountability-and-reporting/information-and-privacy/privacy-policy/full-version",
+        "domain": "pmc.gov.au",
+        "title": "Privacy policy (full version) | PM&C",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://study.com/academy/lesson/video/what-is-a-privacy-policy-definition-examples-quiz.html",
+        "domain": "study.com",
+        "title": "Video: What is a Privacy Policy? - Definition & Examples",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.youtube.com/watch?v=yviGG-sSBsw",
+        "domain": "youtube.com",
+        "title": "How to Generate a Privacy Policy for FREE",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.myprivacypolicy.com.au/",
+        "domain": "myprivacypolicy.com.au",
+        "title": "My Privacy Policy has closed",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.vic.gov.au/privacy-vicgovau",
+        "domain": "vic.gov.au",
+        "title": "Privacy on vic.gov.au",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://legal123.com.au/online-business/website-privacy-policy/",
+        "domain": "legal123.com.au",
+        "title": "Website Privacy Policy Template Australia | $99 Instant",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.oic.qld.gov.au/privacy-policy",
+        "domain": "oic.qld.gov.au",
+        "title": "Privacy policy - OIC Qld",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://www.ipaustralia.gov.au/about-us/our-agency/privacy",
+        "domain": "ipaustralia.gov.au",
+        "title": "Privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://www.wa.gov.au/privacy",
+        "domain": "wa.gov.au",
+        "title": "Privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/web-privacy",
+        "domain": "homeaffairs.gov.au",
+        "title": "Web privacy statement",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://legaleasy.com.au/privacy-policy-templates/",
+        "domain": "legaleasy.com.au",
+        "title": "Privacy Policy Templates and Why You Need One - Legaleasy",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://shannonpayne.com.au/do-i-need-a-privacy-policy-on-my-website-in-australia/",
+        "domain": "shannonpayne.com.au",
+        "title": "Do I Need a Privacy Policy on My Website in Australia?",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.cdr.gov.au/privacy",
+        "domain": "cdr.gov.au",
+        "title": "Privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.legislation.qld.gov.au/privacy",
+        "domain": "legislation.qld.gov.au",
+        "title": "Privacy policy - Queensland Government",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://www.oaic.gov.au/about-the-OAIC/our-corporate-information/plans-policies-and-procedures/privacy-policy",
+        "domain": "oaic.gov.au",
+        "title": "Privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://www.alrc.gov.au/publication/for-your-information-australian-privacy-law-and-practice-alrc-report-108/24-openness/content-of-a-privacy-policy/",
+        "domain": "alrc.gov.au",
+        "title": "Content of a Privacy Policy | ALRC",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://www.youtube.com/watch?v=36NWp5rC31w",
+        "domain": "youtube.com",
+        "title": "How to Create a Website Privacy Policy [Templates Available]",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://www2.education.vic.gov.au/pal/privacy-information-sharing/policy",
+        "domain": "www2.education.vic.gov.au",
+        "title": "Privacy and Information Sharing: Policy | VIC.GOV.AU",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://www.nsw.gov.au/nsw-government/about-website/privacy-statement",
+        "domain": "nsw.gov.au",
+        "title": "nsw.gov.au privacy statement",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://sprintlaw.com.au/articles/privacy-policy-template-australia-practical-compliance-guide/",
+        "domain": "sprintlaw.com.au",
+        "title": "Privacy Policy Template Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.qld.gov.au/legal/privacy",
+        "domain": "qld.gov.au",
+        "title": "Privacy - qld.gov.au",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://www.choice.com.au/data-protection-and-privacy/protecting-your-data/data-privacy-and-safety/articles/understanding-privacy-policies",
+        "domain": "choice.com.au",
+        "title": "How to make sense of a privacy policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://business.gov.au/legal-notices/privacy",
+        "domain": "business.gov.au",
+        "title": "Privacy | business.gov.au",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://www.michalsons.com/blog/privacy-policy/32205",
+        "domain": "michalsons.com",
+        "title": "What is a privacy policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://littonlegal.com.au/blog/does-your-website-have-a-privacy-policy/",
+        "domain": "littonlegal.com.au",
+        "title": "Does Your Website Have a Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://business.sa.gov.au/legal/privacy",
+        "domain": "business.sa.gov.au",
+        "title": "Privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://artificer.legal/privacy-policy-australia-clauses",
+        "domain": "artificer.legal",
+        "title": "The essential clauses of an Australian privacy policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.nfplawyers.com.au/legal/privacy-policy",
+        "domain": "nfplawyers.com.au",
+        "title": "Privacy Policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.aondirect.com.au/sme-talk/small-business/small-business-privacy-policy",
+        "domain": "aondirect.com.au",
+        "title": "Does your small business need a privacy policy? | SME Talk",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=XTcPEZt5qng",
+        "domain": "youtube.com",
+        "title": "What Is The Definition Of Privacy Policy?",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://ovic.vic.gov.au/privacy/resources-for-organisations/privacy-officer-toolkit/privacy-policies/",
+        "domain": "ovic.vic.gov.au",
+        "title": "Privacy policies",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://johnstonwithers.com.au/news/business-owner-privacy-policy-guide",
+        "domain": "johnstonwithers.com.au",
+        "title": "Does my business need a privacy policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://gladwinlegal.com.au/privacy-policy-for-website/",
+        "domain": "gladwinlegal.com.au",
+        "title": "Privacy Policy for a Website",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://acxpa.com.au/glossary/privacy-policy/",
+        "domain": "acxpa.com.au",
+        "title": "Privacy Policy: What It Is & Why It Matters in CX",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.opc.gov.au/corporate-reporting/privacy",
+        "domain": "opc.gov.au",
+        "title": "Privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://www.youtube.com/watch?v=7hoj6EMY288",
+        "domain": "youtube.com",
+        "title": "How to add a privacy policy to your website for free (Avoid ...",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://loveyourlegals.com.au/legal-templates/privacy-policy-template-australia/",
+        "domain": "loveyourlegals.com.au",
+        "title": "Privacy Policy Template Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.vic.gov.au/department-of-education-privacy-policy-national-law",
+        "domain": "vic.gov.au",
+        "title": "Privacy policy (National Law)",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.privacypolicies.com/blog/what-is-privacy-policy/",
+        "domain": "privacypolicies.com",
+        "title": "What is a Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://legalvision.com.au/am-i-legally-required-to-have-a-privacy-policy/",
+        "domain": "legalvision.com.au",
+        "title": "Am I legally required to have a Privacy Policy? - LegalVision",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.oaic.gov.au/privacy/privacy-legislation/the-privacy-act",
+        "domain": "oaic.gov.au",
+        "title": "The Privacy Act",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://archerthompson.com.au/does-your-privacy-policy-comply-with-the-privacy-laws/",
+        "domain": "archerthompson.com.au",
+        "title": "Australian Privacy Laws: Business Compliance & APP Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.dpc.sa.gov.au/privacy",
+        "domain": "dpc.sa.gov.au",
+        "title": "Privacy",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://longtonblackwell.com.au/blog/what-is-a-privacy-policy/",
+        "domain": "longtonblackwell.com.au",
+        "title": "What Is a Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://eralegal.com.au/2016/07/06/need-privacy-policy/",
+        "domain": "eralegal.com.au",
+        "title": "Do you need a Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.privacypolicygenerator.info/sample-privacy-policy-australia/",
+        "domain": "privacypolicygenerator.info",
+        "title": "Sample Privacy Policy for Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://lawpath.com.au/legal-documents/privacy-policy",
+        "domain": "lawpath.com.au",
+        "title": "Privacy Policy Template - Create for Free",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://progressivelegal.com.au/privacy-law/privacy-policies/",
+        "domain": "progressivelegal.com.au",
+        "title": "Privacy Policy: What Is It and Does my Business Need One?",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.youtube.com/watch?v=PMauhUveLZU",
+        "domain": "youtube.com",
+        "title": "How to Create a Privacy Policy for Your Website",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/how-do-i-make-a-privacy-complaint",
+        "domain": "oaic.gov.au",
+        "title": "How do I make a privacy complaint?",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.termsfeed.com/blog/what-is-privacy-policy/",
+        "domain": "termsfeed.com",
+        "title": "What is a Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://privacypillar.com/what-is-privacy-policy/",
+        "domain": "privacypillar.com",
+        "title": "What is Privacy Policy? Everything you need to know",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.captain.legal/au/business/privacy-policy-template-australia-word-pdf/",
+        "domain": "captain.legal",
+        "title": "Privacy Policy Template Australia | Word & PDF",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://couttslegal.com.au/blog/what-is-a-privacy-policy-and-does-my-business-need-one/",
+        "domain": "couttslegal.com.au",
+        "title": "What is a privacy policy and does my business need one?",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.ipc.nsw.gov.au/website-privacy-statement-pdf",
+        "domain": "ipc.nsw.gov.au",
+        "title": "Website Privacy Statement",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://www.lordlaw.com.au/do-i-need-a-privacy-policy/",
+        "domain": "lordlaw.com.au",
+        "title": "Do I need a Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://prosperlaw.com.au/what-do-i-need-in-a-privacy-policy/",
+        "domain": "prosperlaw.com.au",
+        "title": "What Do I Need In A Privacy Policy?",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=NreExFWKGck",
+        "domain": "youtube.com",
+        "title": "Our Privacy Policy Explained",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://founddlegal.com/blogs/legal-resources/all-about-privacy-policies",
+        "domain": "founddlegal.com",
+        "title": "All About Privacy Policies",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.technologymatters.com.au/privacy-policy-essentials/",
+        "domain": "technologymatters.com.au",
+        "title": "Privacy Policy Essentials: What it is and what to include",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/privacy-in-the-australian-public-service",
+        "domain": "oaic.gov.au",
+        "title": "Privacy in the Australian Public Service",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.privacy.org.au/Papers/G-Privacy%20Policy-120124.html",
+        "domain": "privacy.org.au",
+        "title": "Preview: Privacy Policy – Policies & Principles",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://sprintlaw.com.au/articles/how-to-create-a-privacy-policy-for-your-australian-business-a-legal-guide/",
+        "domain": "sprintlaw.com.au",
+        "title": "How To Create a Privacy Policy for Your Australian Business",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=HTlLd9-ym3U",
+        "domain": "youtube.com",
+        "title": "How to Write a Privacy Policy",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.oaic.gov.au/engage-with-us/research-and-training-resources/videos/what-is-privacy",
+        "domain": "oaic.gov.au",
+        "title": "What is privacy?",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://lawpath.com.au/blog/how-to-create-privacy-policy",
+        "domain": "lawpath.com.au",
+        "title": "How to Create a Privacy Policy (2026 Update)",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://ovic.vic.gov.au/privacy/for-the-public/your-privacy-rights/",
+        "domain": "ovic.vic.gov.au",
+        "title": "Your privacy rights",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.oaic.gov.au/privacy/privacy-guidance-for-organisations-and-government-agencies/more-guidance/guide-to-developing-an-app-privacy-policy",
+        "domain": "oaic.gov.au",
+        "title": "Guide to developing an APP privacy policy",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://legal123.com.au/how-to-guide/privacy-policy-australia/",
+        "domain": "legal123.com.au",
+        "title": "How to Write a Privacy Policy in Australia: Requirements",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.gladwinlegal.com.au/blog/privacy-policy-what-should-you-include/",
+        "domain": "gladwinlegal.com.au",
+        "title": "Privacy Policy: What should you include?",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.termsfeed.com/blog/privacy-policy-australia/",
+        "domain": "termsfeed.com",
+        "title": "Privacy Policy for Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.myprivacypolicy.com.au/privacy",
+        "domain": "myprivacypolicy.com.au",
+        "title": "My Privacy Policy",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=A2dmSGZePtM",
+        "domain": "youtube.com",
+        "title": "How to Create a Privacy Policy and Terms of Service for Your ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://lawcouncil.au/privacy-policy",
+    "https://kpmg.com/au/en/misc/privacy.html",
+    "https://privacy.org.au/about/privacy-policy/",
+    "https://www.pwc.com.au/about-us/social-impact/Privacy-Policy-Template.docx.pdf",
+    "https://www.governanceinstitute.com.au/privacy-policy/"
+  ],
+  "chosenAt": "2026-12-28T04:56:16.230Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/privacy-policy",
+    "ok": true,
+    "title": "Privacy Policy | Sydney Tile Roof Painting",
+    "meta": "How Sydney Tile Roof Painting collects, uses and protects the personal information you share when you request a roof quote or contact us.",
+    "h1": "Privacy Policy",
+    "headings": [
+      "H1: Privacy Policy",
+      "H2: What We Collect",
+      "H2: How We Use It",
+      "H2: Who We Share It With",
+      "H2: How We Keep It Safe",
+      "H2: Cookies and Analytics",
+      "H2: Accessing or Correcting Your Information",
+      "H2: Contact Us About Privacy"
+    ],
+    "words": 363,
+    "faqs": 0,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://lawcouncil.au/privacy-policy",
+      "ok": false,
+      "error": "Took too long to load"
+    },
+    {
+      "url": "https://kpmg.com/au/en/misc/privacy.html",
+      "ok": true,
+      "title": "KPMG Privacy Policy | KPMG Australia",
+      "meta": "KPMG in Australia&#39;s detailed Privacy Policy, including online privacy.",
+      "h1": "Privacy Policy",
+      "headings": [
+        "H1: Privacy Policy",
+        "H2: Select a section",
+        "H2: 1. Personal information we collect",
+        "H2: 2. Collecting personal information",
+        "H3: 2.1 Method of collecting personal information",
+        "H3: 2.2 Collecting personal information in surveys",
+        "H3: 2.3 Collecting information of KPMG staff",
+        "H2: 3. Holding and protecting personal information",
+        "H2: 4. Purpose for collecting, holding, using and disclosing personal information",
+        "H3: Automated Decision-Making and AI",
+        "H2: 5. Sharing personal information",
+        "H2: 6. Visiting our website and online",
+        "H3: 6.1 Automatic collection of personal information",
+        "H3: 6.2 Analytics Tools",
+        "H3: 6.3 Social media widgets and applications",
+        "H2: 7. The KPMG member firm network",
+        "H2: 8. Children",
+        "H2: 9. Access to personal information",
+        "H2: 10. Complaints",
+        "H2: 11. How to contact us",
+        "H3: Australian Privacy Principle 1 required disclosure: KPMG Automated Decision-Making (ADM) Tool Use Public Register"
+      ],
+      "words": 4035,
+      "faqs": 0,
+      "schemaTypes": [
+        "Corporation",
+        "ImageObject",
+        "WebSite",
+        "WebPage",
+        "SearchAction",
+        "Organization",
+        "ContactPoint",
+        "PostalAddress",
+        "Person",
+        "ViewAction",
+        "EntryPoint",
+        "SiteNavigationElement"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://privacy.org.au/about/privacy-policy/",
+      "ok": true,
+      "title": "Privacy Policy &#8211; Australian Privacy Foundation",
+      "meta": "",
+      "h1": "Privacy Policy",
+      "headings": [
+        "H1: Privacy Policy",
+        "H3: Collection, Use and Disclosure of Personal Information",
+        "H3: Web Site",
+        "H3: Membership Details",
+        "H3: Consent for Disclosure",
+        "H3: Security of Personal Information",
+        "H3: Access, Correction, Update or Deletion of Personal Information",
+        "H3: Changes to Privacy Policy",
+        "H1: Contact APF",
+        "H1: Navigation",
+        "H1: Search",
+        "H1: Social Links"
+      ],
+      "words": 965,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.pwc.com.au/about-us/social-impact/Privacy-Policy-Template.docx.pdf",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.governanceinstitute.com.au/privacy-policy/",
+      "ok": true,
+      "title": "Privacy Policy - Governance Institute of Australia",
+      "meta": "",
+      "h1": "Privacy policy",
+      "headings": [
+        "H1: Privacy policy",
+        "H2: What personal information do we collect?",
+        "H3: Members (including applicants for membership)",
+        "H3: Students",
+        "H3: Others",
+        "H2: Credit card or other payment details",
+        "H2: How do we collect personal information?",
+        "H2: Can you deal with us without identifying yourself?",
+        "H2: For what purposes do we collect, hold, use and disclose personal information?",
+        "H2: Do we use your personal information for direct marketing?",
+        "H3: Opting out",
+        "H2: To whom do we disclose personal information?",
+        "H3: Disclosure overseas",
+        "H2: How do we hold personal information and keep it secure?",
+        "H3: Third parties",
+        "H2: Internet",
+        "H3: De-identification",
+        "H3: Retention of Personal Information",
+        "H3: Accidental or unauthorised use or disclosure",
+        "H2: Online privacy issues",
+        "H3: (a) Online collection of personal and non-personal information",
+        "H3: (b) Links to other websites",
+        "H2: How can you access and correct your personal information?",
+        "H3: Access",
+        "H3: Correction",
+        "H2: How can you make a privacy complaint?",
+        "H2: How can you contact us?"
+      ],
+      "words": 3174,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a clear, plain-English privacy policy at 363 words with 7 H2s covering collection, use, sharing, security, cookies, access and contact. The three ranking competitors (KPMG, Australian Privacy Foundation, Governance Institute) run 965 to 4,035 words and also cover direct marketing, anonymity, overseas disclosure, complaints, policy changes and links to other sites. This is a trust and compliance page, so ranking nationally for 'privacy policy' is not a realistic goal.",
+    "scoreNow": 48,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 7 core topics. Competitors also cover direct marketing (1 of 3), anonymity (1 of 3), overseas disclosure (1 of 3), complaints (2 of 3), policy changes (1 of 3) and children or links to other sites (2 of 3)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "'Privacy policy' is in the title and H1, but 'Australian Privacy Principles' (4,400) and 'Privacy Act 1988' (480) never appear, and 2 of 3 competitors reference the APPs or the Act."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "There are 0 FAQs, matching all 3 competitors, but Governance Institute phrases 10 headings as questions and this page phrases none that way."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 363 words the page is about 38% of the shortest competitor (965 words) and under 10% of KPMG (4,035 words)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 7 H2s and 0 H3s. Competitors use 11 to 27 headings, with H3 subsections for retention, third parties, access and correction."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "There is no schema, while 2 of 3 competitors carry WebPage, Organization and (Governance Institute) BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows a business phone and email, an OAIC referral and a 'Last updated December 2026' date, but no ABN or business legal name, which competitors include through Organization and ContactPoint details."
+      }
+    ],
+    "have": [
+      {
+        "topic": "What personal information is collected",
+        "evidence": "H2: What We Collect (name, phone, email, property address or suburb, roof photos)"
+      },
+      {
+        "topic": "Purposes of use",
+        "evidence": "H2: How We Use It (respond, inspect, quote, invoice, warranty follow up; 'We do not sell your personal information')"
+      },
+      {
+        "topic": "Disclosure to third parties",
+        "evidence": "H2: Who We Share It With (crew, suppliers, accountant, hosting, email and booking providers, legal requirement)"
+      },
+      {
+        "topic": "Security and retention",
+        "evidence": "H2: How We Keep It Safe (password protected systems, kept for work, warranty and legal record keeping, then deleted)"
+      },
+      {
+        "topic": "Cookies and analytics",
+        "evidence": "H2: Cookies and Analytics (browser settings to turn off cookies)"
+      },
+      {
+        "topic": "Access, correction and deletion",
+        "evidence": "H2: Accessing or Correcting Your Information"
+      },
+      {
+        "topic": "Privacy contact and OAIC escalation",
+        "evidence": "H2: Contact Us About Privacy (0492 000 020, info@sydneytileroofpainting.com.au, oaic.gov.au)"
+      },
+      {
+        "topic": "Freshness date",
+        "evidence": "Last updated December 2026."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Reference to the Privacy Act 1988 and Australian Privacy Principles",
+        "why": "These are the highest-volume terms in the set (4,400 and 480) and 2 of 3 competitors reference the APPs. Whether the Act applies to this business must be confirmed by the client, not assumed.",
+        "keywords": [
+          "australian privacy principles",
+          "australian privacy act 1988"
+        ],
+        "volume": 4400,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How to make a privacy complaint and response process",
+        "why": "2 of 3 competitors have a dedicated complaints section. This page only mentions the OAIC in one line.",
+        "keywords": [
+          "privacy policy australia"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Direct marketing and opting out",
+        "why": "Governance Institute has a full section with an opt-out H3. The page says it follows up about warranty or maintenance but does not explain opting out.",
+        "keywords": [
+          "privacy policy"
+        ],
+        "volume": 1900,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How information is collected (website forms, phone, email, photos)",
+        "why": "2 of 3 competitors have a 'how we collect' section. The page folds this into 'What We Collect'.",
+        "keywords": [
+          "privacy policy on website",
+          "website privacy policy"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Changes to this policy",
+        "why": "The Australian Privacy Foundation has a 'Changes to Privacy Policy' section. It pairs naturally with the existing Last updated date.",
+        "keywords": [
+          "privacy policies"
+        ],
+        "volume": 1900,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Overseas storage or disclosure",
+        "why": "Governance Institute and KPMG address overseas disclosure. The page names hosting, email and booking providers but does not say where data is stored. The client must confirm this.",
+        "keywords": [
+          "web privacy policy"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Dealing with us without identifying yourself",
+        "why": "Governance Institute covers anonymity and pseudonymity as a question heading.",
+        "keywords": [
+          "website privacy statement"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Links to other websites and social media",
+        "why": "KPMG (social media widgets) and Governance Institute (links to other websites) both cover this.",
+        "keywords": [
+          "website privacy policy"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "privacy policy",
+        "volume": 1900,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, intro sentence"
+      },
+      {
+        "keyword": "privacy policies",
+        "volume": 1900,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Changes to This Policy section"
+      },
+      {
+        "keyword": "australian privacy principles",
+        "volume": 4400,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro paragraph (wording subject to client confirming coverage)"
+      },
+      {
+        "keyword": "australian privacy act 1988",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro paragraph or Making a Privacy Complaint section"
+      },
+      {
+        "keyword": "website privacy policy",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "title, intro sentence"
+      },
+      {
+        "keyword": "privacy policy on website",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "How We Collect Your Information section"
+      },
+      {
+        "keyword": "web privacy policy",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Cookies and Analytics section"
+      },
+      {
+        "keyword": "website privacy statement",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro paragraph"
+      },
+      {
+        "keyword": "privacy policy australia",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Making a Privacy Complaint section"
+      }
+    ],
+    "recommended": {
+      "title": "Website Privacy Policy, Sydney | Sydney Tile Roof Painting",
+      "meta": "Read how Sydney Tile Roof Painting collects, uses, shares and protects the personal details you give us for a roof quote, and how to access or correct them.",
+      "h1": "Privacy Policy"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Privacy Policy (intro)",
+        "what": "Open with one plain sentence defining this website privacy policy and who it covers. Add a line on the Privacy Act 1988 and the Australian Privacy Principles only in the form the client confirms applies to the business. Add the business legal name and ABN as a client input."
+      },
+      {
+        "action": "add",
+        "section": "How We Collect Your Information",
+        "what": "List the actual channels already named on the page (quote requests, phone calls, messages and roof photos sent with an enquiry), plus any website form or booking system the client confirms."
+      },
+      {
+        "action": "improve",
+        "section": "How We Use It",
+        "what": "Add an H3 'Opting Out of Follow Ups' explaining that customers can ask to stop warranty or maintenance follow ups using the contact details on the page."
+      },
+      {
+        "action": "improve",
+        "section": "Who We Share It With",
+        "what": "Add an H3 on where hosting, email and booking providers store data, including whether any of it is overseas. Leave this as a client input until it is confirmed."
+      },
+      {
+        "action": "add",
+        "section": "Dealing With Us Without Giving Your Name",
+        "what": "Explain that general questions can be asked without identifying yourself, but a roof inspection and quote need a property address and contact details."
+      },
+      {
+        "action": "add",
+        "section": "Links to Other Websites and Social Media",
+        "what": "State that links to other sites, including the OAIC, are governed by those sites' own privacy policies."
+      },
+      {
+        "action": "add",
+        "section": "Making a Privacy Complaint",
+        "what": "Turn the OAIC line into a short process: contact us first by phone or email, we respond, and if you are not satisfied you can contact the OAIC at oaic.gov.au. Do not state a response timeframe unless the client confirms one."
+      },
+      {
+        "action": "add",
+        "section": "Changes to This Policy",
+        "what": "Explain that the policy may be updated and the Last updated date shows the current version, which ties to the existing December 2026 date."
+      },
+      {
+        "action": "improve",
+        "section": "Structured data",
+        "what": "Add WebPage schema with dateModified, BreadcrumbList (Home > Privacy Policy) and a publisher reference to the site's Organization entity. Never add a street address, because this is a service-area business."
+      },
+      {
+        "action": "improve",
+        "section": "Contact Us About Privacy",
+        "what": "Keep the phone and email, and mention briefly that general enquiries about the business are covered on /about-us. Do not add any service keywords to this legal page."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What personal information does Sydney Tile Roof Painting collect?",
+        "a": "When you request a quote, call or send a message, we collect the details you give us. These are usually your name, phone number, email address, property address or suburb, and what you need done to your roof. If you send photos of your roof, we keep them with your enquiry."
+      },
+      {
+        "q": "Do you sell my personal information?",
+        "a": "No. We do not sell your personal information. We use your details to respond to your enquiry, inspect your roof, prepare and send quotes, carry out and invoice the work, and follow up about warranty or maintenance."
+      },
+      {
+        "q": "Who do you share my details with?",
+        "a": "We only share your details where it is needed to do the job or run the business. This includes our own crew, suppliers delivering materials to your property, our accountant, and the providers that host our website, email and booking systems. We may also disclose information where the law requires it."
+      },
+      {
+        "q": "How long do you keep my information?",
+        "a": "We store your information in password protected systems that only our team and listed service providers can access. We keep it for as long as we need it for the work, warranty and our legal record keeping, and then we delete it."
+      },
+      {
+        "q": "Can I ask you to correct or delete my information?",
+        "a": "Yes. You can ask what personal information we hold about you, or ask us to correct or delete it, at any time. Phone 0492 000 020 or email info@sydneytileroofpainting.com.au and we will respond as soon as we can."
+      },
+      {
+        "q": "What if I am unhappy with how you handled a privacy concern?",
+        "a": "Contact us first on 0492 000 020 or at info@sydneytileroofpainting.com.au so we can look into it. If you are still not happy with how we handled your privacy concern, you can contact the Office of the Australian Information Commissioner at oaic.gov.au."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "kpmg.com",
+        "note": "Uses 4,035 words, numbered H2 sections with H3 subsections (analytics tools, social media widgets, complaints) and a full Organization and ContactPoint schema graph."
+      },
+      {
+        "domain": "privacy.org.au",
+        "note": "Covers consent for disclosure and changes to the policy in short, scannable H3 sections across 965 words."
+      },
+      {
+        "domain": "governanceinstitute.com.au",
+        "note": "Phrases 10 headings as real questions, covers direct marketing opt out, anonymity, overseas disclosure and retention, and adds WebPage and BreadcrumbList schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1575,
+  "reportAt": "2026-12-28T04:57:22.591Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
