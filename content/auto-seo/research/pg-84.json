@@ -1,0 +1,1808 @@
+{
+  "pageId": "pg-84",
+  "path": "/suburbs/roof-repairs-mosman",
+  "keyword": "roof repairs mosman",
+  "createdAt": "2026-12-28T06:32:16.289Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594952",
+  "serpDone": true,
+  "location": {
+    "code": 9189225,
+    "name": "Mosman, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://mosmanroofing.com.au/",
+      "domain": "mosmanroofing.com.au",
+      "title": "Mosman Roofing & Repairs | Reliable Mosman Roofing Experts",
+      "position": 1
+    },
+    {
+      "url": "https://www.northshoreroofs.com.au/mosman",
+      "domain": "northshoreroofs.com.au",
+      "title": "Mosman Roofing Repairs & Roof Restorations",
+      "position": 2
+    },
+    {
+      "url": "https://www.sydneyroofers.net.au/",
+      "domain": "sydneyroofers.net.au",
+      "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
+      "position": 3
+    },
+    {
+      "url": "https://roofernearme.com.au/roofing-mosman",
+      "domain": "roofernearme.com.au",
+      "title": "Roofing in Mosman",
+      "position": 4
+    },
+    {
+      "url": "https://northshoreroofinggutters.com.au/roofer-mosman",
+      "domain": "northshoreroofinggutters.com.au",
+      "title": "Roofer Mosman | Roof Repairs & Replacement",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofer near me",
+      "volume": 6600,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair roof near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers repair near me",
+      "volume": 5400,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and repair",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair",
+      "volume": 4400,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofer near me",
+      "volume": 1600,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ivy roofing",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sunshine roofers",
+      "volume": 590,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "your local roofers",
+      "volume": 590,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof near me",
+      "volume": 480,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiler",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company sydney",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing company",
+      "volume": 480,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing contractors",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof bros",
+      "volume": 390,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofbros",
+      "volume": 390,
+      "difficulty": 1,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair contractor",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair contractors",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and gutter repairs",
+      "volume": 320,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing fix",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair contractors",
+      "volume": 320,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofers",
+      "volume": 320,
+      "difficulty": 23,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repair near me",
+      "volume": 320,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repairs near me",
+      "volume": 320,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "jsj roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiler repairs near me",
+      "volume": 260,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist sydney",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialists sydney",
+      "volume": 260,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing specialists",
+      "volume": 260,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "auscity roofing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof professionals",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements sydney",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof solutions",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and ceiling",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing maintenance near me",
+      "volume": 210,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing solution",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing solutions",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and building supplies",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof leak repairs",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repair service co",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paddington roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fix near me",
+      "volume": 170,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixer near me",
+      "volume": 170,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixing near me",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration companies",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof service near me",
+      "volume": 170,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof services",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs mosman",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0553,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594952",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:36:39.691Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://mosmanroofing.com.au/",
+        "domain": "mosmanroofing.com.au",
+        "title": "Mosman Roofing & Repairs | Reliable Mosman Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.northshoreroofs.com.au/mosman",
+        "domain": "northshoreroofs.com.au",
+        "title": "Mosman Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.sydneyroofers.net.au/",
+        "domain": "sydneyroofers.net.au",
+        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://roofernearme.com.au/roofing-mosman",
+        "domain": "roofernearme.com.au",
+        "title": "Roofing in Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://northshoreroofinggutters.com.au/roofer-mosman",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Mosman | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://hipages.com.au/find/roof_repairs_metal_and_colorbond/nsw/mosman",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Colorbond & Metal Roof Repairs in Mosman NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://skydogroofing.com.au/suburbs/roofing-in-mosman/",
+        "domain": "skydogroofing.com.au",
+        "title": "Roofing in Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://fordroofing.com.au/roofing-experts-in-mosman-sydney/",
+        "domain": "fordroofing.com.au",
+        "title": "Expert Roofing Services - Mosman, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.airtasker.com/au/services/roof-repair/mosman-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Mosman",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://empireroofing.com.au/locations/mosman-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Mosman - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://amsroofing.com.au/",
+        "domain": "amsroofing.com.au",
+        "title": "AMS Roofing: Sydney Roof Replacement, Re-Roofing & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.yellowpages.com.au/mosman-nsw/roof-restoration-repairs?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Mosman, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/mosman",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://roofingnorthshore.com.au/services/mosman-nsw-2088/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "Mosman Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://dbzcontracting.com.au/service-areas/mosman",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Mosman | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://oneoakroofrepairs.com.au/roof-repairs/mosman",
+        "domain": "oneoakroofrepairs.com.au",
+        "title": "Roof Repairs Mosman | Same-Day Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://tomkatroofing.com.au/roof-repairs/mosman/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sterlingroofsolutions.com.au/",
+        "domain": "sterlingroofsolutions.com.au",
+        "title": "Sterling Roof Solutions: Roofers Sydney - 24/7 Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/nsw/mosman",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Maintenance Services in Mosman NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.northsideroofingrepairs.com.au/service-areas/mosman/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "Northside Roof Restoration Mosman 2088 NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://proximityplumbing.com.au/roofing/mosman/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Roof & Gutter Repairs Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://carltheroofer.com.au/roof-repairs-mosman/",
+        "domain": "carltheroofer.com.au",
+        "title": "Roof Repairs Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.sydneyroofers.net.au/roof-repairs/mosman",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Repairs in Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/location/nsw/sydney-region/lower-north-shore/mosman/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roof & Gutter Services in Mosman (2088)",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-mosman/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://skydogroofing.com.au/",
+        "domain": "skydogroofing.com.au",
+        "title": "Sky Dog Roofing: Roof Repairs & Replacements Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://sydneyroofmend.com.au/areas/mosman/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Mosman NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://www.allroofingservices.com.au/mosman/",
+        "domain": "allroofingservices.com.au",
+        "title": "Looking for a Trusted Roofing Specialist in Mosman ?",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://rangerroofing.com.au/other-slate-roof-services.html",
+        "domain": "rangerroofing.com.au",
+        "title": "Slate Roof Repair Mosman Sydney Specialists - Ranger Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.jsjroofing.com.au/",
+        "domain": "jsjroofing.com.au",
+        "title": "JSJ Roofing | Sydney Roof Repairs, Leaks and Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.localsearch.com.au/profile/sydney-roofers-roof-repairs-neutral-bay/clsydn5vj00uv08l9037ph18b",
+        "domain": "localsearch.com.au",
+        "title": "Sydney Roofers - Roof Repairs Neutral Bay",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://ivyroofing.com.au/",
+        "domain": "ivyroofing.com.au",
+        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.yellowpages.com.au/mosman-nsw-2088-nsw-2088-nsw-2088-nsw-2088/roofing-contractors?page=5",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in Mosman Nsw 2088 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/mosman/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof restoration - in Mosman, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.austechbuilding.com.au/roofing-mosman/",
+        "domain": "austechbuilding.com.au",
+        "title": "Roof Repairs Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://srrm.com.au/",
+        "domain": "srrm.com.au",
+        "title": "Sydney Roof Repairs and Maintenance | Your Trusted Local ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://localroofingcompany.com.au/areas/mosman/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Mosman - Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.mosbeyroofing.com.au/",
+        "domain": "mosbeyroofing.com.au",
+        "title": "Mosbey Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://rmroofingservice.com.au/",
+        "domain": "rmroofingservice.com.au",
+        "title": "RM Roofing: Sydney's NW Roof Repair & Installation Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://monkeysroofing.com.au/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Monkeys Roofing: Roof Repairs & Maintenance Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://yourlocalroofers.com.au/locations/mosman",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Roofing Services Mosman | Local Roofers Lower North ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://mosmanroofing.com.au/home-2/",
+        "domain": "mosmanroofing.com.au",
+        "title": "Contact Us | Mosman Roofing & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://tileandmetalroofing.com.au/mosman/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Repair Services in Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.rapidroofservices.com.au/",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations Sydney | Restoring Sydney Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.sydney-roofing.com.au/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Sydney Roofing Services: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.blueskyroofing.com.au/",
+        "domain": "blueskyroofing.com.au",
+        "title": "Blue Sky Roofing: Metal Roofers | Roof Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://sublimeroofing.com.au/",
+        "domain": "sublimeroofing.com.au",
+        "title": "Sublime Roofing | Expert Repairs, Tiled & Metal Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://djroofingandrestoration.com.au/",
+        "domain": "djroofingandrestoration.com.au",
+        "title": "Roof Repair & Restoration | #1 Roofing Company In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://highroofing.com.au/",
+        "domain": "highroofing.com.au",
+        "title": "High Roofing: Roof Repair in Plumpton NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://roofingcorp.net.au/roof-cleaning/mosman",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.rooftopservices.com.au/",
+        "domain": "rooftopservices.com.au",
+        "title": "Roofing | Rooftop Services | New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.allroofingservices.com.au/",
+        "domain": "allroofingservices.com.au",
+        "title": "All Roofing Services: Sydney Roofers | Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://theroofmates.com.au/",
+        "domain": "theroofmates.com.au",
+        "title": "The Roof Mates",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.wordofmouth.com.au/nsw/mosman/roofing-and-guttering",
+        "domain": "wordofmouth.com.au",
+        "title": "Find the best roofing experts in Mosman, NSW - Word of Mouth",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://promptroofingsydney.com.au/roof-replacement-mosman/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Professional Roof-replacement Specialists in Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://jlsroofing.com.au/",
+        "domain": "jlsroofing.com.au",
+        "title": "Home - JLS ROOFING",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/roof-repair/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Tile Roof Repairs North Shore Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.georgesriverroofing.com.au/",
+        "domain": "georgesriverroofing.com.au",
+        "title": "Georges River Roofing Drew Pybus Roof Slater Roof Tiler ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.roofingdynamix.com.au/roofers-mosman/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers Mosman Stop Costly Leaks | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://mosmanliving.com.au/local-businesses/wpbdp_category/roofing/",
+        "domain": "mosmanliving.com.au",
+        "title": "Best Roofing in Mosman (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://mosmanroofing.com.au/about/",
+        "domain": "mosmanroofing.com.au",
+        "title": "Who We Are",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.htechroofing.com.au/portfolio/roof-reparation-in-mosman-nsw",
+        "domain": "htechroofing.com.au",
+        "title": "Roof reparation in Mosman, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/mosman",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Mosman NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://asnu.com.au/sydney/lower-north-shore/mosman/",
+        "domain": "asnu.com.au",
+        "title": "Local Mosman Carpenters & House Painters - ASNU",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.yellowpages.com.au/mosman-nsw--2088/roof-restoration-repairs?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Mosman, NSW 2088",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-mosman/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers Mosman | Premium Roof Repairs & Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://carltheroofer.com.au/guttering-and-downpipes-in-mosman/",
+        "domain": "carltheroofer.com.au",
+        "title": "Guttering and Downpipes in Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://mzrooflogic.com.au/",
+        "domain": "mzrooflogic.com.au",
+        "title": "MZ Roof Logic | Roof Replacement | Sydney Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.yellowpages.com.au/mosman-nsw-2088-nsw-2088-nsw-2088/roof-restoration-repairs?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Mosman Nsw 2088 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://johnrossroofing.com.au/",
+        "domain": "johnrossroofing.com.au",
+        "title": "John Ross Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://auscityroofing.com.au/",
+        "domain": "auscityroofing.com.au",
+        "title": "Roofers Sydney | 440+ 5-Star Reviews — Auscity Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://vertexsydneyroofing.com.au/mosman/",
+        "domain": "vertexsydneyroofing.com.au",
+        "title": "Roofer Mosman | Roof Repairs, Gutters & Re-roofing | Vertex",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=C1c7bw2WBCM",
+        "domain": "youtube.com",
+        "title": "What is the cost of small roof repair in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/mosman/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Mosman | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://yourlocalroofers.com.au/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Your Local Roofers Sydney | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://easyguttersandroof.com/gutter-and-roofing-services-in-mosman/",
+        "domain": "easyguttersandroof.com",
+        "title": "Roof Repairs and Restoration in Mosman, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://monkeysroofing.com.au/services/roof-repair/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roof Repair Sydney | Tile, Metal & Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://aproofrestoration.com.au/locations/mosman/",
+        "domain": "aproofrestoration.com.au",
+        "title": "Roof Restoration Mosman",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.yellowpages.com.au/mosman-nsw-2088-nsw-2088/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Mosman Nsw 2088, NSW 2088",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=9n37suPko8Q",
+        "domain": "youtube.com",
+        "title": "The most important lesson I learnt in 2026 on doing roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.mosbeyroofing.com.au/corowa",
+        "domain": "mosbeyroofing.com.au",
+        "title": "Corowa - mosbeyroofing.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://localplumbermosman.com.au/roof-gutter-repair/",
+        "domain": "localplumbermosman.com.au",
+        "title": "Roof & Gutter Repairs Mosman | Roof Plumbing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://kiteleys.com.au/news/video/",
+        "domain": "kiteleys.com.au",
+        "title": "Video",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 100,
+        "url": "https://tradeteksolutions.com.au/locations/mosman",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Plumber Mosman 2088 | Electrician & Roof Repairs",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://mosmanroofing.com.au/",
+    "https://www.northshoreroofs.com.au/mosman",
+    "https://www.sydneyroofers.net.au/",
+    "https://roofernearme.com.au/roofing-mosman",
+    "https://northshoreroofinggutters.com.au/roofer-mosman"
+  ],
+  "chosenAt": "2026-12-28T06:36:39.804Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-mosman",
+    "ok": true,
+    "title": "Roof Repairs Mosman | Harbourside Homes and Slate",
+    "meta": "Mosman roof repairs for harbourside homes: slate and terracotta, salt exposed flashings and steep access handled by careful roofers.",
+    "h1": "Roof Repairs in Mosman",
+    "headings": [
+      "H1: Roof Repairs in Mosman",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Slate and Terracotta on Harbourside Homes",
+      "H2: Steep Blocks and Tricky Access",
+      "H2: Recent Jobs in Mosman",
+      "H3: Are your roofers licensed and insured for work in Mosman?",
+      "H3: Do harbourside roofs need special flashings?",
+      "H3: How soon can you inspect a roof in Mosman?",
+      "H3: What does roof work typically cost in Mosman?",
+      "H3: What warranty comes with roof work in Mosman?",
+      "H3: What happens on the day of a roof job in Mosman?",
+      "H3: What maintenance keeps a roof in Mosman in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 776,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://mosmanroofing.com.au/",
+      "ok": true,
+      "title": "Mosman Roofing & Repairs | Reliable Mosman Roofing Experts",
+      "meta": "With extensive industry experience, Mosman Roofing Repairs specialise in durable roofing solutions using the highest quality of materials and proven leading-edge techniques.",
+      "h1": "Mosman Roofing & Repairs",
+      "headings": [
+        "H1: Mosman Roofing & Repairs",
+        "H3: Book In A Schedule With Us Today!",
+        "H2: Your reliable Mosman Roofing experts",
+        "H2: We specialise in the following roofing & Roof Repairs Mosman Services",
+        "H3: Roofing Repairs",
+        "H3: Roof Installations",
+        "H3: Roof Replacements",
+        "H3: Roof Restoration",
+        "H3: Gutter Installation & Cleaning",
+        "H3: Roof Waterproofing Solutions",
+        "H3: Emergency Repairs",
+        "H3: Roof Inspections",
+        "H2: Say goodbye to endless repairs with our roof repairs inner west services",
+        "H2: Our customer reviews speak for themselves",
+        "H2: Our Mosman Roofing solutions are built to last",
+        "H2: We specialise in the following roofing & roof repairs inner west services",
+        "H2: Mosman Roofing & Repairs has been servicing the suburbs within the Sydney Mosman region for years",
+        "H3: Your search for reliable roofing companies is over!"
+      ],
+      "words": 1078,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.northshoreroofs.com.au/mosman",
+      "ok": true,
+      "title": "Mosman Roofing Repairs & Roof Restorations",
+      "meta": "North Shore Roofs specialises in slate repairs and premium aesthetic roofing finishes across Mosman. Licensed &amp; insured. Free quote.",
+      "h1": "Mosman Roofing Repairs & Roof Restorations – Same-Day Inspection",
+      "headings": [
+        "H1: Mosman Roofing Repairs & Roof Restorations – Same-Day Inspection",
+        "H2: Quick Mosman Roofing Answers",
+        "H4: Roof Repairs",
+        "H4: Roof Replacements",
+        "H4: Colorbond Roofing",
+        "H4: Competitive Prices",
+        "H2: N orth Shore Roof Repairs",
+        "H2: Roof leaking or damaged?",
+        "H2: You need it sorted ASAP?",
+        "H2: ...............Call NOW!",
+        "H2: Why Mosman Homeowners Choose North Shore Roofs",
+        "H2: Services",
+        "H3: Metal Roofing North Sore",
+        "H3: Roof Repairs",
+        "H3: Pitched Roofing",
+        "H3: Roof Installation",
+        "H3: Roof & Gutters",
+        "H3: Metal Roofing",
+        "H2: Our Roofing Services in Mosman",
+        "H2: Premium Roofing Across the Lower North Shore — Our Nearby Suburb Pages",
+        "H2: Roofing Price Guide — Mosman",
+        "H2: What Your Mosman Neighbours Are Saying",
+        "H2: How It Works — From First Call to Finished Roof",
+        "H3: Get a Free Quote Today!",
+        "H2: Quality Backed by a 7-Year Workmanship Guarantee",
+        "H2: Roofing on the North Shore — Why Mosman Is Different",
+        "H2: Roofing Standards & Compliance in NSW",
+        "H2: North Shore Suburbs, We Also Service",
+        "H2: Recent Happy Clients",
+        "H2: Frequently Asked Questions — Mosman Roofing",
+        "H2: Book Your Free Mosman Roofing Inspection Today",
+        "H5: Location",
+        "H5: Sydney's North Shore",
+        "H5: Shop 1 Level 1,",
+        "H5: 802-808 Pacific Highway, Gordon NSW 2072",
+        "H5: Contact Us",
+        "H5: 028014 8161"
+      ],
+      "words": 2516,
+      "faqs": 1,
+      "schemaTypes": [
+        "PostalAddress",
+        "City",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating",
+        "Review",
+        "Person",
+        "Rating",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneyroofers.net.au/",
+      "ok": true,
+      "title": "Roof Repairs, Installation & Restoration | Sydney Roofers",
+      "meta": "Sydney Roofers provides expert roof repairs, new installations, restorations, and guttering services across all Sydney suburbs. Trusted since 1955.",
+      "h1": "SYDNEY ROOFERS Premium Family Roofing & Roof Repair Specialists",
+      "headings": [
+        "H1: SYDNEY ROOFERS Premium Family Roofing & Roof Repair Specialists",
+        "H2: Recent Roofing Projects",
+        "H2: Arrange a Detailed Roofing Quote with Our Specialists",
+        "H3: Prefer to talk to someone?",
+        "H2: About Sydney Roofers &ndash; Roof Repairs, Restorations & Roofing Specialists Since 1955",
+        "H3: Roof Replacement",
+        "H3: Flashings",
+        "H3: Roof Cleaning",
+        "H3: Gutters & Downpipes",
+        "H3: Skylights",
+        "H3: Roof Ventilation & Insulation",
+        "H3: Roof Restoration",
+        "H3: Roof Repairs"
+      ],
+      "words": 753,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "LocalBusiness",
+        "PostalAddress",
+        "Place"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofernearme.com.au/roofing-mosman",
+      "ok": true,
+      "title": "Roofer Mosman - Roofing in Mosman",
+      "meta": "Call: (02) 7205 7788 or 0432. COMMERCIAL &amp; STRATA. We service the Mosman region. including roof repairs, gutter repairs, repointing, tile roof",
+      "h1": "Roofing Services in Mosman",
+      "headings": [
+        "H1: Roofing Services in Mosman",
+        "H3: Residential & Commercial",
+        "H3: Fully Insured & Licensed",
+        "H3: Superior Workmanship",
+        "H2: Roofing in Mosman",
+        "H2: Roofing Services in Mosman",
+        "H3: Roof Replacement",
+        "H3: Tile to Colorbond",
+        "H3: Metal to Colorbond",
+        "H3: Ridge Cap Repointing",
+        "H3: Gutters & Downpipes",
+        "H3: Polycarbonate Roofs",
+        "H2: Recent Work in Mosman",
+        "H3: Tile Roof Repair",
+        "H3: Metal Roof Repair",
+        "H3: Colorbond Replacement",
+        "H2: What Mosman Locals Say",
+        "H2: Need a local roofer in Mosman ?"
+      ],
+      "words": 625,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://northshoreroofinggutters.com.au/roofer-mosman",
+      "ok": true,
+      "title": "Roofer Mosman | Roof Repairs & Replacement | North Shore Roofing & Gutters",
+      "meta": "Licensed Mosman roofer. Leak repairs from $350, Federation tile roof repairs, Colorbond re-roofs. Owner-operated, 7-year warranty, 5.0 on Google. Call 0485 856 350.",
+      "h1": "Roofer in Mosman",
+      "headings": [
+        "H1: Roofer in Mosman",
+        "H1: Roofer in Mosman",
+        "H2: What North Shore homeowners say",
+        "H2: Roofing services in Mosman",
+        "H3: Roof repairs and leaks",
+        "H3: Roof replacement",
+        "H3: Gutters and downpipes",
+        "H2: Colorbond roof replacement, Gladesville",
+        "H2: Mosman roofs: what we see",
+        "H3: Mosman Council and heritage",
+        "H2: You deal with Vojtech, start to finish",
+        "H3: 500+",
+        "H3: 7 yrs",
+        "H3: 5.0",
+        "H2: How it works",
+        "H3: 1. Call or send the form",
+        "H3: 2. Free inspection",
+        "H3: 3. Fixed written quote",
+        "H2: Google reviews",
+        "H2: Mosman roofing questions",
+        "H3: Do I need council approval to replace my roof in Mosman?",
+        "H3: How much does a new roof cost in Mosman?",
+        "H3: Can my Federation terracotta roof be repaired instead?",
+        "H3: Does salt air near the harbour affect my roof?",
+        "H3: Are you licensed and insured?",
+        "H2: Get your Mosman roof sorted",
+        "H3: 0485 856 350",
+        "H3: Also roofing near Mosman",
+        "H3: Our services",
+        "H3: North Shore Roofing & Gutters"
+      ],
+      "words": 1129,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebPage",
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Mosman page is a solid local start with 7 FAQs, harbourside slate, terracotta and salt-exposed flashing content, and a 5.0 rating from 17 Google reviews, but at 776 words it sits below the competitor median of 1,078 words and well below northshoreroofs.com.au at 2,516. It has no schema, no table, placeholder job cards and no ridge capping, heritage, process or cost-factor sections, all of which ranking competitors use to look more complete and more trustworthy.",
+    "scoreNow": 55,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "Covers 4 service areas plus slate and terracotta, salt-worn flashings and steep access, but misses ridge cap repointing (roofernearme.com.au), Mosman Council and heritage roofs (northshoreroofinggutters.com.au), a price guide (northshoreroofs.com.au) and a how-it-works process (2 of 5 competitors)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The H1 and title carry roof repairs in Mosman, but the exact phrase appears only in the breadcrumb and meta, and the body never uses roofer or roofing with Mosman, which 4 of 5 competitors use in their titles or H1s."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "Has 7 FAQs against a maximum of 5 visible questions on any competitor, but several answers are one short sentence instead of a 40 to 60 word answer-first reply."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "776 words against competitors at 625, 753, 1,078, 1,129 and 2,516, and 4 job cards are still placeholder text that adds no substance."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "Only 4 H2s, the service H3s sit with no H2 parent, and there are 0 tables, while northshoreroofs.com.au uses 17 content H2s, including a price guide and a process section."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while 4 of 5 competitors use schema, including Service, FAQPage and AggregateRating on northshoreroofs.com.au and RoofingContractor on northshoreroofinggutters.com.au."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews and gives licence and insurance details in writing, but the 25 years in business is not stated, there is no licence number and all 4 recent job cards are empty, while competitors show 500+ jobs, a 7-year guarantee or projects."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local H1 and service lead",
+        "evidence": "H1: Roof Repairs in Mosman; Roof repairs for Mosman's harbourside homes: slate and terracotta, salt exposed flashings and steep access handled carefully."
+      },
+      {
+        "topic": "Slate and terracotta repairs with salt corrosion",
+        "evidence": "H2: Slate and Terracotta on Harbourside Homes, salt that eats at flashings, valley irons and fixings"
+      },
+      {
+        "topic": "Steep block access and garden protection",
+        "evidence": "H2: Steep Blocks and Tricky Access"
+      },
+      {
+        "topic": "Service range",
+        "evidence": "H3s: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "Leak detection from $98, roof painting from $999* (terms and conditions apply)"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Licence and insurance on request",
+        "evidence": "FAQ: Are your roofers licensed and insured for work in Mosman?"
+      },
+      {
+        "topic": "Photo-backed inspections and written quotes",
+        "evidence": "Photos before any work; inspect the roof, photograph what we find and send a written quote"
+      },
+      {
+        "topic": "Link up to the North Shore hub",
+        "evidence": "Mosman is part of our roofing in North Shore coverage"
+      },
+      {
+        "topic": "Local FAQ set",
+        "evidence": "H2: Mosman Roof Repair Questions (7 questions)"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Real recent Mosman jobs",
+        "why": "3 of 5 competitors show recent projects or work; our 4 job cards still read 'Job details to add', which is a doorway-style signal on a location page",
+        "keywords": [
+          "roof repairs mosman"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Page schema (Service, LocalBusiness areaServed, FAQPage, BreadcrumbList)",
+        "why": "4 of 5 competitors carry schema; northshoreroofs.com.au marks up FAQPage, Service and AggregateRating",
+        "keywords": [
+          "roof repairs mosman"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Ridge capping rebedding and repointing on tile roofs",
+        "why": "roofernearme.com.au has a Ridge Cap Repointing section, and it is a core tile roof repair the business offers",
+        "keywords": [
+          "ridge cap repointing mosman"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Mosman Council, heritage and Federation roofs",
+        "why": "northshoreroofinggutters.com.au has a Mosman Council and heritage section and a Federation terracotta FAQ, which matches our slate and terracotta angle",
+        "keywords": [
+          "heritage roof repairs mosman"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "What affects the price of a roof repair in Mosman (table)",
+        "why": "northshoreroofs.com.au runs a Mosman price guide and northshoreroofinggutters.com.au answers a cost question; no competitor uses a real table, so this is an information-gain opportunity",
+        "keywords": [
+          "roof repairs mosman"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "How a Mosman roof repair works, from call to written quote",
+        "why": "northshoreroofs.com.au and northshoreroofinggutters.com.au both have a How it works section",
+        "keywords": [
+          "roof repairs mosman"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Repair, restore or paint decision",
+        "why": "Competitors cover repair, restoration and replacement as separate services, but none helps the owner choose between them",
+        "keywords": [
+          "roof repairs mosman"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why choose us: experience and written guarantees",
+        "why": "northshoreroofinggutters.com.au shows 500+ jobs and 7 years, and northshoreroofs.com.au shows a 7-year workmanship guarantee; our 25 years in business is not stated",
+        "keywords": [
+          "roofer mosman"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Problem scenarios (water on the ceiling, slipped tiles after wind, rusted valleys)",
+        "why": "northshoreroofs.com.au has 'Roof leaking or damaged?' and our page has no scenario set",
+        "keywords": [
+          "roof repairs mosman"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Storm and urgent leaks",
+        "why": "2 competitors cover emergency repairs; /emergency-roof-repairs owns this term, so mention it briefly and link",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Gutters and downpipes in salt air",
+        "why": "3 of 5 competitors have a gutters and downpipes section; ours is a single line",
+        "keywords": [
+          "roofing and gutter repairs"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs mosman",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and the first sentence of the body, verbatim"
+      },
+      {
+        "keyword": "roofer mosman",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why choose us section"
+      },
+      {
+        "keyword": "roofing mosman",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "intro paragraph"
+      },
+      {
+        "keyword": "tile roof repair",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "ridge capping section"
+      },
+      {
+        "keyword": "tile roof repairs near me",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, never written as near me"
+      },
+      {
+        "keyword": "tile roofer near me",
+        "volume": 1600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage, never written as near me"
+      },
+      {
+        "keyword": "roofing and gutter repairs",
+        "volume": 320,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "gutters sentence in the salt air section"
+      },
+      {
+        "keyword": "heritage roof repairs mosman",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "heritage section H2"
+      },
+      {
+        "keyword": "ridge cap repointing mosman",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "ridge capping H3"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Mosman NSW | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Mosman for slate and terracotta homes: salt worn flashings, valley irons and leaks fixed. Photos before any work, leak detection from $98.",
+      "h1": "Roof Repairs in Mosman for Harbourside Homes"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Mosman",
+        "what": "Open with the exact phrase roof repairs Mosman in an answer-first sentence that names slate, terracotta and tile repairs, then state the 25 years in business and the 5.0 rating from 17 Google reviews."
+      },
+      {
+        "action": "add",
+        "section": "Roof Problems We Fix Around Mosman",
+        "what": "Add an H2 parent over the service H3s and write at least 4 scenarios, such as water on the ceiling after rain, salt-rusted valley irons, slipped tiles on a steep pitch and cracked ridge mortar, each with a 2 to 4 sentence answer. Link storm leaks briefly to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Ridge Capping and Tile Repairs on Mosman Roofs",
+        "what": "Explain rebedding, repointing and matching broken terracotta or slate like for like, using tile roof repair naturally. Link the slate angle to /is-slate-roof-leak-repair-worth-it-for-older-homes."
+      },
+      {
+        "action": "add",
+        "section": "Heritage and Federation Roofs in Mosman",
+        "what": "Cover matching original materials on character homes, and list council or heritage questions as a client check rather than stating rules that are not verified."
+      },
+      {
+        "action": "add",
+        "section": "What Changes the Price of a Mosman Roof Repair?",
+        "what": "Add a real table of cost factors (roof material, pitch and access, extent of corroded flashings, scaffold needs) with only the verified $98 leak detection figure and a 'guide only, not a quote' note. Mention costs briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Paint Your Roof?",
+        "what": "Add a decision table matching each roof condition to repair, restoration or painting, linking to the restoration and painting service pages and to /our-services/roof-leak-detection for unknown leaks."
+      },
+      {
+        "action": "add",
+        "section": "From First Call to Written Quote",
+        "what": "Write the process in steps: call or form, inspection with photos, written quote with licence, insurance and warranty, then the work and clean-up."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Mosman",
+        "what": "Replace the 4 placeholder cards with real Mosman jobs supplied by the client (suburb, problem, fix, photo), or hide the section until real jobs exist."
+      },
+      {
+        "action": "improve",
+        "section": "Mosman Roof Repair Questions",
+        "what": "Expand each answer to 40 to 60 words, answer first, and add FAQPage, Service with areaServed Mosman, and BreadcrumbList schema that match the visible content, with no street address."
+      },
+      {
+        "action": "improve",
+        "section": "Coverage Around Mosman",
+        "what": "Keep the up-link to the North Shore hub and add one sentence on gutters and downpipes in salt air, using roofing and gutter repairs naturally."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in Mosman?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts on your Mosman roof. Ask for them at inspection and you will have them on paper alongside the photos of your roof and the written price."
+      },
+      {
+        "q": "Do harbourside roofs in Mosman need special flashings?",
+        "a": "They need the same flashings, but checked and replaced more often, because salt from the harbour corrodes flashings, valley irons and fixings faster. We repair with matching materials and replace corroded metal before it starts to leak, which protects slate and terracotta roofs on homes close to the water."
+      },
+      {
+        "q": "How soon can you inspect a roof in Mosman?",
+        "a": "Usually within a few days, depending on the weather and how busy the week is. If water is already coming into your home, tell us when you book and we will do what we can to get to Mosman sooner. We photograph everything we find during the inspection."
+      },
+      {
+        "q": "What does roof work cost in Mosman?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*. Repairs and restorations depend on the roof, so they are quoted in writing after we inspect and photograph the problem. *Terms and conditions apply, so please call for further information before booking."
+      },
+      {
+        "q": "What warranty comes with roof repairs in Mosman?",
+        "a": "Warranty depends on the job, so it is written into your quote. You see the warranty terms in writing before you agree to anything. This means a flashing repair, a restoration or a painted roof each carries terms that match the actual work done on your home."
+      },
+      {
+        "q": "Can you work on steep Mosman blocks with tricky access?",
+        "a": "Yes. Homes set far below or above the street, steep driveways and tight side paths are common in Mosman. We plan safe access before the job, set up ladders and safety gear, protect gardens on the way up and leave the site clean, with photos sent to you."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "northshoreroofs.com.au",
+        "note": "Runs 2,516 words with a Mosman price guide, a how-it-works section, a 7-year workmanship guarantee, an NSW standards section, and FAQPage, Service and AggregateRating schema."
+      },
+      {
+        "domain": "northshoreroofinggutters.com.au",
+        "note": "Answers Mosman-specific questions on council approval, Federation terracotta and harbour salt, and shows a named owner, 500+ jobs and RoofingContractor schema."
+      },
+      {
+        "domain": "roofernearme.com.au",
+        "note": "Lists specific repair types, including ridge cap repointing, and shows recent Mosman work split into tile and metal roof repairs."
+      },
+      {
+        "domain": "mosmanroofing.com.au",
+        "note": "Has an exact-match brand and title for Mosman roofing and repairs, a review section and 1,078 words covering 8 service types."
+      },
+      {
+        "domain": "sydneyroofers.net.au",
+        "note": "Shows a recent projects gallery, a long history claim, flashing and gutter subsections, and LocalBusiness schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2037,
+  "reportAt": "2026-12-28T06:37:55.043Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
