@@ -1,0 +1,1622 @@
+{
+  "pageId": "pg-38",
+  "path": "/skylight-cleaning",
+  "keyword": "skylight cleaning sydney",
+  "createdAt": "2026-12-28T04:57:29.500Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594799",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.urbangutters.com.au/services-sydney/skylight-cleaning-sydney/",
+      "domain": "urbangutters.com.au",
+      "title": "Skylight Cleaning Sydney",
+      "position": 1
+    },
+    {
+      "url": "https://magicgutter.com.au/roof-and-gutter-services/window-cleaning/",
+      "domain": "magicgutter.com.au",
+      "title": "Window & Skylight Cleaning Sydney",
+      "position": 2
+    },
+    {
+      "url": "https://neilglasscleaning.com.au/window-cleaning/dulwich-hill/skylight-cleaning-dulwich-hill/",
+      "domain": "neilglasscleaning.com.au",
+      "title": "Dulwich Hill's Trusted Skylight Cleaning",
+      "position": 3
+    },
+    {
+      "url": "https://www.shimmerglasscleaning.com.au/skylight-window-cleaning/",
+      "domain": "shimmerglasscleaning.com.au",
+      "title": "Skylight Window Cleaning Services Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://nimblecleaning.com.au/skylight-cleaning-sydney/",
+      "domain": "nimblecleaning.com.au",
+      "title": "How to Clean Skylights Safely",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "window cleaner",
+      "volume": 9900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaner bunnings",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaner tool",
+      "volume": 1600,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows",
+      "volume": 1000,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "best window cleaner",
+      "volume": 880,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight installation near me",
+      "volume": 590,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaner outdoor",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaning kit",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaner spray",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows outside",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight repairs near me",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaner machine",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "what is the best homemade window cleaning solution",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "magic glass sydney",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "window cleaner woolworths",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows without streaks",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight cleaning",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skylight dome replacement near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight repair brisbane",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "window cleaner chemical",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "el toro window & gutter cleaning",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "el toro window cleaning",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skylight repairs adelaide",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight repairs melbourne",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight cleaning sydney",
+      "volume": 10,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "skylight cleaning service near me",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight cleaning cost",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows at home",
+      "volume": 10,
+      "difficulty": 63,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows 10",
+      "volume": 10,
+      "difficulty": 52,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows inside and out",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "how to clean windows 11",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "skylight cleaning melbourne",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "residential skylight repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal skylight repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best skylight repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0523,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594799",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:01:33.225Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.urbangutters.com.au/services-sydney/skylight-cleaning-sydney/",
+        "domain": "urbangutters.com.au",
+        "title": "Skylight Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://magicgutter.com.au/roof-and-gutter-services/window-cleaning/",
+        "domain": "magicgutter.com.au",
+        "title": "Window & Skylight Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://neilglasscleaning.com.au/window-cleaning/dulwich-hill/skylight-cleaning-dulwich-hill/",
+        "domain": "neilglasscleaning.com.au",
+        "title": "Dulwich Hill's Trusted Skylight Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.shimmerglasscleaning.com.au/skylight-window-cleaning/",
+        "domain": "shimmerglasscleaning.com.au",
+        "title": "Skylight Window Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://nimblecleaning.com.au/skylight-cleaning-sydney/",
+        "domain": "nimblecleaning.com.au",
+        "title": "How to Clean Skylights Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://awpressurewashing.com.au/services/skylight-window-cleaning/",
+        "domain": "awpressurewashing.com.au",
+        "title": "Skylight Cleaning Sydney | Inside & Outside",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.jkguttercleaning.com.au/skylight-cleaning-service/",
+        "domain": "jkguttercleaning.com.au",
+        "title": "Skylight Cleaning Service by Professionals",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.sydney-window-cleaning.com.au/skylight-cleaning/",
+        "domain": "sydney-window-cleaning.com.au",
+        "title": "The #1 Best Skylight Cleaning Service in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.viewswindowcleaning.com.au/",
+        "domain": "viewswindowcleaning.com.au",
+        "title": "Views Window Cleaning: Window Cleaning Sydney & Balmain",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://innerwestguttercleaning.au/services/skylight-cleaning",
+        "domain": "innerwestguttercleaning.au",
+        "title": "Skylight Cleaning - Inner West Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://whitewash.com.au/residential-services/skylight-cleaning-services/",
+        "domain": "whitewash.com.au",
+        "title": "Skylight Cleaning Services - Whitewash",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.simonsoutdoorcleaning.com.au/",
+        "domain": "simonsoutdoorcleaning.com.au",
+        "title": "Simon's Windows and Outdoor Cleaning: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://monkeysroofing.com.au/areas/northern-beaches/skylight-cleaning/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Skylight Cleaning Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://solatubehome.com.au/skylight-repair-maintenance/",
+        "domain": "solatubehome.com.au",
+        "title": "Skylights Repair and Maintenance Sydney - Solatube Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://thejetco.com.au/skylight-window-cleaning-sydney/",
+        "domain": "thejetco.com.au",
+        "title": "Skylight Window Cleaning Sydney | Streak-Free, Safe & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://sydneywindowscleaner.com.au/skylight-window-cleaning-sydney/",
+        "domain": "sydneywindowscleaner.com.au",
+        "title": "Glass Skylight Cleaners - Window cleaning sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.highlandswindowcleaning.com.au/skylight-cleaning",
+        "domain": "highlandswindowcleaning.com.au",
+        "title": "Skylight Cleaning in Mittagong",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://puregutters.com.au/skylight-and-solar-panel-window-cleaning/",
+        "domain": "puregutters.com.au",
+        "title": "Professional Skylight and Solar Panel Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.sydneycommercialpressurewashing.com.au/services/skylight-cleaning",
+        "domain": "sydneycommercialpressurewashing.com.au",
+        "title": "Skylight Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.sydneycommercialpressurewashing.com.au/services/skylight-cleaning",
+        "domain": "sydneycommercialpressurewashing.com.au",
+        "title": "Skylight Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://skydogguttercare.com.au/skylight-solar-panel-cleaning/",
+        "domain": "skydogguttercare.com.au",
+        "title": "Skylight & Solar Panel Cleaning Sydney - Sky Dog Gutter Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://sydneyabseiling.com.au/abseiling-sydney/",
+        "domain": "sydneyabseiling.com.au",
+        "title": "Abseiling Sydney | Skylight cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://thehighpressuremansydney.com.au/windowcleaning.php",
+        "domain": "thehighpressuremansydney.com.au",
+        "title": "Window Cleaning Sydney, Skylight Cleaning Sydney, Solar ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.instagram.com/reel/DbxN2LCjh1P/",
+        "domain": "instagram.com",
+        "title": "Ever wondered how we clean skylights? Here's a look at ...",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.baxclean.com.au/window-cleaning/skylight-cleaning",
+        "domain": "baxclean.com.au",
+        "title": "Skylight Cleaning Melbourne | Expert Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://tartanwindowcleaning.com.au/",
+        "domain": "tartanwindowcleaning.com.au",
+        "title": "Tartan Window Cleaning & Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.sydney-window-cleaning.com.au/",
+        "domain": "sydney-window-cleaning.com.au",
+        "title": "SWC Sydney Window Cleaning | #1 Local Since 2012",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://adko.com.au/roofing-services/skylight-repairs-sydney/",
+        "domain": "adko.com.au",
+        "title": "Skylight Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.facebook.com/LukeTheWindowCleaner/videos/the-easiest-way-to-clean-skylight-windows-on-roofs-windowcleaning-windowwashing/1571921117868400/",
+        "domain": "facebook.com",
+        "title": "How to Clean Skylight Windows on a Roof: Tempered Glass vs ...",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://www.shiningknights.com.au/",
+        "domain": "shiningknights.com.au",
+        "title": "Shining Knights | Window Cleaning Sydney Eastern Suburbs​",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.everestcrewclean.com.au/",
+        "domain": "everestcrewclean.com.au",
+        "title": "Everest Crew Clean Pty Ltd | Window, Gutter & Pressure ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.crystalservicesgroup.com.au/",
+        "domain": "crystalservicesgroup.com.au",
+        "title": "Crystal Services Group | Window, House, Roof, Pressure ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://resoluteroofing.com.au/skylight-cleaning.html",
+        "domain": "resoluteroofing.com.au",
+        "title": "Skylight Cleaning Northern Beaches Sydney - Resolute Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.youtube.com/watch?v=jGOTaUtJCT0",
+        "domain": "youtube.com",
+        "title": "HOW TO CLEAN SKYLIGHTS WITH NO LADDER",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://sydneysparkling.com.au/services/window-cleaning/",
+        "domain": "sydneysparkling.com.au",
+        "title": "Window and Glass Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.firstchoicegutterservices.com.au/skylight-cleaning-sydney/",
+        "domain": "firstchoicegutterservices.com.au",
+        "title": "Skylight Cleaning Services in Sydney and Kingscliff",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://solarsuds.com.au/skylight-cleaning",
+        "domain": "solarsuds.com.au",
+        "title": "Skylight Cleaning Brisbane & Sydney, $30 Each | Solar Suds",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.clearviewservicesau.com/",
+        "domain": "clearviewservicesau.com",
+        "title": "Professional Window Cleaners in Sydney | Clear View Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://tsrd.com.au/roof-maintenance/",
+        "domain": "tsrd.com.au",
+        "title": "Roof Maintenance & Skylight Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://skylinecleaning.com.au/sydney/",
+        "domain": "skylinecleaning.com.au",
+        "title": "Commercial & Strata Cleaning Sydney - Skyline Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.shimmerglasscleaning.com.au/",
+        "domain": "shimmerglasscleaning.com.au",
+        "title": "Shimmer Glass & Pressure Cleaning | Window Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.elevateexteriorsolutions.com.au/",
+        "domain": "elevateexteriorsolutions.com.au",
+        "title": "Elevate Exterior Solutions: Drone Pressure Washing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://luxecleaning.sydney/services/skylight-cleaning",
+        "domain": "luxecleaning.sydney",
+        "title": "Skylight Cleaning Sydney | Inside & Out",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.sydneyroofers.net.au/service/gutter%2C-solar-%26-skylight-cleaning-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Gutter, Solar & Skylight Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://awesomeguttercleaners.com.au/skylight-repairs-sydney/",
+        "domain": "awesomeguttercleaners.com.au",
+        "title": "Skylight Repairs and Maintenance in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://monkeysroofing.com.au/areas/eastern-suburbs/skylight-cleaning/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Skylight Cleaning Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://jgvertical.com.au/high-rise-window-cleaning-sydney/",
+        "domain": "jgvertical.com.au",
+        "title": "High Rise Window Cleaning Sydney ⭐️",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://northernbeacheswindowcleaners.com.au/services/skylight-cleaning",
+        "domain": "northernbeacheswindowcleaners.com.au",
+        "title": "Skylight Cleaning Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://homesteadsol.com.au/skylight-cleaning-sydney/",
+        "domain": "homesteadsol.com.au",
+        "title": "Skylight Cleaning - Homestead Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://puregutters.com.au/skylight-cleaning-old/",
+        "domain": "puregutters.com.au",
+        "title": "Skylight Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://whitewash.com.au/",
+        "domain": "whitewash.com.au",
+        "title": "White wash | A+++ Sydney Trusted Pressure Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://mrbluesky.com.au/",
+        "domain": "mrbluesky.com.au",
+        "title": "Blue Sky: Window Cleaning & Home Maintenance Northern ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://easternsuburbswindowcleaners.com.au/services/skylight-cleaning",
+        "domain": "easternsuburbswindowcleaners.com.au",
+        "title": "Skylight Cleaning in the Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.outdoorcleaningspecialists.com.au/",
+        "domain": "outdoorcleaningspecialists.com.au",
+        "title": "Outdoor Cleaning Specialists: Outdoor Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://skylightcentral.com/",
+        "domain": "skylightcentral.com",
+        "title": "Skylight Central Pty Ltd",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://kingbluesky.com.au/services/window-cleaning",
+        "domain": "kingbluesky.com.au",
+        "title": "Professional Window Cleaning Services Sydney & Bega ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://westlinkservices.com.au/services/window-cleaning-services-south-west-sydney/",
+        "domain": "westlinkservices.com.au",
+        "title": "Window Cleaning South West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.youtube.com/watch?v=F9lFL1hRmGo",
+        "domain": "youtube.com",
+        "title": "How to Clean Skylights Without Risking Your Safety",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://www.facebook.com/ladbibleireland/videos/skylight-windows-cleaning/1819465255531476/",
+        "domain": "facebook.com",
+        "title": "This pro clean a skylight in seconds! | LADbible Ireland",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://glitzgroup.com.au/services/window-cleaning-sydney/",
+        "domain": "glitzgroup.com.au",
+        "title": "Reliable Window Cleaning Services in Sydney - Glitz Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.everestcrewclean.com.au/skylight-cleaning",
+        "domain": "everestcrewclean.com.au",
+        "title": "Skylight Cleaning Ashfield - Everest Crew Clean Pty Ltd",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://assetmaintenanceaustralia.com.au/building-maintenance/skylights/",
+        "domain": "assetmaintenanceaustralia.com.au",
+        "title": "Skylight Installation & Repairs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.youtube.com/watch?v=9qOLygFYgRA",
+        "domain": "youtube.com",
+        "title": "Window Cleaning Tutorial - How to Clean Skylights",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://monkeysroofing.com.au/services/skylight-cleaning/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Professional Skylight Cleaning Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.facebook.com/JamesWindowCleans/videos/skylight-cleaning/2699454920430437/",
+        "domain": "facebook.com",
+        "title": "Skylight & Roof Lantern Cleaning Bring natural light back into ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://roofs.com.au/skylight-cleaning/",
+        "domain": "roofs.com.au",
+        "title": "Skylight Cleaning Services - Roofs.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://puregutters.com.au/professional-gutter-cleaning-leichhardt-sydney/",
+        "domain": "puregutters.com.au",
+        "title": "Gutter Cleaning Leichhardt | Inner West | Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.crystalservicesgroup.com.au/services/window-cleaning/",
+        "domain": "crystalservicesgroup.com.au",
+        "title": "Window Cleaning | Crystal Services Group - Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://roofandheight.com/solar-and-skylight-cleaning-sydney",
+        "domain": "roofandheight.com",
+        "title": "Solar & Skylight Cleaning Sydney | Roof & Height",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/shorts/Ydy_vc4Hb9k",
+        "domain": "youtube.com",
+        "title": "How to Clean Skylights Without Hiring a Window Cleaner",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.sydneyschoicegutters.com.au/skylight-cleaning/",
+        "domain": "sydneyschoicegutters.com.au",
+        "title": "Skylight Cleaning – Sydneys Choice",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://neilglasscleaning.com.au/window-cleaning/kirrawee/skylight-cleaning-kirrawee/",
+        "domain": "neilglasscleaning.com.au",
+        "title": "Kirrawee's Trusted Skylight Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.facebook.com/UNILADTech/videos/quick-skylight-window-clean/2056339968202358/",
+        "domain": "facebook.com",
+        "title": "He'll have your skylights cleaned in no time | UNILAD Tech",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneytileroofpainting.com.au/skylight-cleaning/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Skylight Cleaning Sydney | Inside and Out",
+        "kind": "own"
+      },
+      {
+        "position": 78,
+        "url": "https://www.surfacegenie.com.au/roof-skylight-cleaning",
+        "domain": "surfacegenie.com.au",
+        "title": "Roof & Skylight Cleaning - Surface Genie",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://thejetco.com.au/balcony-cleaning-sydney/",
+        "domain": "thejetco.com.au",
+        "title": "Affordable Balcony Cleaning Sydney | 200+ 5 Star Reviews",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.sydneyroofers.net.au/services/skylights",
+        "domain": "sydneyroofers.net.au",
+        "title": "Skylights",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.brightvistacleaning.com.au/services/skylight-cleaning",
+        "domain": "brightvistacleaning.com.au",
+        "title": "Skylight Cleaning - Bright Vista Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=Xx1_XCul07Y",
+        "domain": "youtube.com",
+        "title": "Commercial Factory Skylights Cleaned Using Pressure ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.skylancedrones.com.au/services/exterior-cleaning/drone-window-cleaning-sydney/",
+        "domain": "skylancedrones.com.au",
+        "title": "Drone Window Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://luxecleaning.sydney/services/window-cleaning",
+        "domain": "luxecleaning.sydney",
+        "title": "Window Cleaning Sydney | Glass Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.facebook.com/hunterwindowwash/videos/cleaning-a-skylight-on-the-roof-is-the-easy-part-its-the-inside-in-the-deep-smal/4555834724734629/",
+        "domain": "facebook.com",
+        "title": "Skylight Cleaning on the Roof in Phoenix: Hunter Window ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.sydneyskylightservices.com.au/",
+        "domain": "sydneyskylightservices.com.au",
+        "title": "Skylight Installation in Sydney | All Solutions Skylight",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://neilglasscleaning.com.au/window-cleaning/little-bay/skylight-cleaning-little-bay/",
+        "domain": "neilglasscleaning.com.au",
+        "title": "Little Bay's Trusted Skylight Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://knightscleaningservices.com.au/",
+        "domain": "knightscleaningservices.com.au",
+        "title": "Knights Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.instagram.com/reel/DfQf9vCTbEx/",
+        "domain": "instagram.com",
+        "title": "Pressure wash and window clean in Rhodes done. Hit a few ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/shorts/glz7u503yfg",
+        "domain": "youtube.com",
+        "title": "Cleaning Skylights | Old Skool Way",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.facebook.com/UNILADTech/posts/cleaning-a-dirty-skylight/792309309791918/",
+        "domain": "facebook.com",
+        "title": "Cleaning a dirty skylight",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://emeraldcleaning.com.au/window-cleaning/skylight-cleaning/",
+        "domain": "emeraldcleaning.com.au",
+        "title": "Skylight Cleaning | Free Quotes Australia-Wide",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://southernaxisfacilities.com.au/services/window-cleaning",
+        "domain": "southernaxisfacilities.com.au",
+        "title": "Window Cleaning Sydney | Southern Axis Facilities",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=-TEjwmtNkEs",
+        "domain": "youtube.com",
+        "title": "Skylight Roof Light Cleaning on commercial Building",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.instagram.com/reel/DhR-syYMwut/",
+        "domain": "instagram.com",
+        "title": "Bringing roofs back to life! A fresh roof clean makes all the ...",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/shorts/J7FC0E1X2VY",
+        "domain": "youtube.com",
+        "title": "The EASIEST Way To Clean Skylight Windows On Roofs ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.instagram.com/reel/DcuuMToR_9E/",
+        "domain": "instagram.com",
+        "title": "Sky Lights yup we do them as well give us a buzz at ...",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.facebook.com/UNILADTech/videos/cleaning-a-dirty-skylight/750958050737058/",
+        "domain": "facebook.com",
+        "title": "Cleaning a dirty skylight | UNILAD Tech",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://skycleanservices.au/",
+        "domain": "skycleanservices.au",
+        "title": "Sky Clean — Professional Cleaning Services",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 77
+  },
+  "chosen": [
+    "https://www.urbangutters.com.au/services-sydney/skylight-cleaning-sydney/",
+    "https://magicgutter.com.au/roof-and-gutter-services/window-cleaning/",
+    "https://neilglasscleaning.com.au/window-cleaning/dulwich-hill/skylight-cleaning-dulwich-hill/",
+    "https://www.shimmerglasscleaning.com.au/skylight-window-cleaning/",
+    "https://nimblecleaning.com.au/skylight-cleaning-sydney/"
+  ],
+  "chosenAt": "2026-12-28T05:01:34.511Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/skylight-cleaning",
+    "ok": true,
+    "title": "Skylight Cleaning Sydney | Inside and Out",
+    "meta": "Skylight cleaning in Sydney inside and out, with a check of seals and flashing while we are on the roof. Add it to your roof clean. Free quote.",
+    "h1": "Skylight Cleaning in Sydney",
+    "headings": [
+      "H1: Skylight Cleaning in Sydney",
+      "H2: Inside and Outside Skylight Cleaning",
+      "H2: Removing Moss and Grime Around the Frame",
+      "H2: Checking for Leaks While We Clean",
+      "H2: Skylight Cleaning FAQs",
+      "H3: How much does skylight cleaning cost in Sydney?",
+      "H3: How long does skylight cleaning take, and how soon can you start?",
+      "H3: What warranty comes with skylight cleaning?",
+      "H3: Are your roofers licensed and insured for skylight cleaning?",
+      "H3: What happens on the day of a skylight cleaning job?",
+      "H3: Repair or replace: when is skylight cleaning not the right fix?",
+      "H3: Which parts of Sydney do you cover for skylight cleaning?",
+      "H3: Which roof types and materials do you work on for skylight cleaning?"
+    ],
+    "words": 589,
+    "faqs": 8,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.urbangutters.com.au/services-sydney/skylight-cleaning-sydney/",
+      "ok": true,
+      "title": "Skylight Cleaning Sydney - Urban Gutters",
+      "meta": "Professional skylight cleaning in Sydney by Urban Gutters. Streak-free finish, fully insured, before &amp; after photos sent to your phone.",
+      "h1": "Skylight Cleaning sydney",
+      "headings": [
+        "H3: 0431 000 441",
+        "H1: Skylight Cleaning sydney",
+        "H3: We Are Ready To Help you",
+        "H3: GET A QUOTE",
+        "H4: Our Services in Sydney",
+        "H2: Professional Skylight Cleaning Services in Sydney by Urban Gutters",
+        "H2: Why Choose Urban Gutters?",
+        "H2: Benefits of Regular Skylight Cleaning in Sydney",
+        "H2: LATEST BLOG",
+        "H2: EXPLORE OUR LATEST HANDY TIPS",
+        "H2: Bushfire Season Gutter Maintenance for Strata and Property Managers",
+        "H2: Bushfire Season Prep: Why Clean Gutters Protect Your Home",
+        "H2: Gutter Cleaning in Belconnen: Leafy Streets and Pre-Winter Storm Prep",
+        "H3: Call us",
+        "H2: Urban Gutters",
+        "H2: Sydney Services",
+        "H2: Canberra Services",
+        "H2: Find Us",
+        "H3: Locations"
+      ],
+      "words": 542,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Service",
+        "LocalBusiness"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://magicgutter.com.au/roof-and-gutter-services/window-cleaning/",
+      "ok": true,
+      "title": "Window & Skylight Cleaning Sydney | Magic Gutter",
+      "meta": "Window cleaning across Greater Sydney for homes, strata and commercial properties. Internal and external glass, frames, tracks, skylights and high windows.",
+      "h1": "Window cleaning Sydney Beautifully clean windows, inside and out.",
+      "headings": [
+        "H1: Window cleaning Sydney Beautifully clean windows, inside and out.",
+        "H2: Clear glass, from our own jobs",
+        "H3: Sliding window",
+        "H3: Marked window glass",
+        "H3: Skylight cleaning",
+        "H3: Skylight domes",
+        "H2: Every part of the window",
+        "H3: Exterior glass",
+        "H3: Interior glass",
+        "H3: Frames, sills and tracks",
+        "H3: Hard-to-reach windows",
+        "H3: Skylights",
+        "H3: Strata and commercial",
+        "H2: Inside, outside or both",
+        "H2: Add a gutter clean",
+        "H2: Simple, tidy and careful",
+        "H3: Quote",
+        "H3: Prepare",
+        "H3: Clean",
+        "H3: Check",
+        "H2: Reviews mentioning window cleaning",
+        "H2: What to expect",
+        "H3: Scope",
+        "H3: Re-clean policy",
+        "H2: Questions about window cleaning",
+        "H2: Related services",
+        "H3: Roof Soft Washing",
+        "H3: Solar Panel Cleaning",
+        "H3: Gutter Cleaning",
+        "H2: Book a window clean",
+        "H3: Request your quote"
+      ],
+      "words": 1163,
+      "faqs": 4,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "RoofingContractor"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://neilglasscleaning.com.au/window-cleaning/dulwich-hill/skylight-cleaning-dulwich-hill/",
+      "ok": true,
+      "title": "Dulwich Hill&#039;s Trusted Skylight Cleaning &#124; Neil Glass Cleaning",
+      "meta": "Expert skylight cleaning in Dulwich Hill by Neil Glass Cleaning. Affordable services for skylights, sun tunnels, and rooftop window cleaning. Book today!",
+      "h1": "Best Skylight Cleaning Experts in Dulwich Hill",
+      "headings": [
+        "H1: Best Skylight Cleaning Experts in Dulwich Hill",
+        "H3: Why Choose Neil Glass Cleaning?",
+        "H5: Your Trusted Skylight Cleaning Experts in Dulwich Hill",
+        "H4: Experienced & Fully Insured Team",
+        "H4: 100% Satisfaction Guarantee",
+        "H4: Eco-Friendly Solutions",
+        "H4: Price Beat Guarantee",
+        "H4: Local Expertise",
+        "H4: Same or Next Day Availability",
+        "H3: Our Services",
+        "H5: Serving Homes and Businesses Across Dulwich Hill",
+        "H2: Professional Skylight Cleaning",
+        "H2: Rooftop Skylight Cleaning",
+        "H2: Sun Tunnel Cleaning",
+        "H2: Indoor and Outdoor Skylight Cleaning",
+        "H3: About Us",
+        "H5: Your Local Skylight Cleaning Experts in Dulwich Hill",
+        "H6: Fully Licensed and Insured",
+        "H6: Australian Safety Standards Compliant",
+        "H6: White Card Certified",
+        "H6: Yellow Card Certified",
+        "H6: Police Checked",
+        "H6: Trained in Work with Safety and Heights",
+        "H6: Member of the Australian Window Cleaning Federation",
+        "H3: Client Testimonials",
+        "H6: What Our Clients Are Saying",
+        "H3: Frequently Asked Questions",
+        "H4: How do you clean skylights safely and effectively?",
+        "H4: What does skylight cleaning cost, and what factors affect the price?",
+        "H4: How often should skylights be cleaned?",
+        "H4: Can skylights be cleaned from the inside, and how is it done?",
+        "H4: Why hire professional skylight cleaners near me?",
+        "H3: Skylight Cleaning Services in Nearby Areas",
+        "H6: Serving Dulwich Hill and Surrounding Areas",
+        "H3: Our Location",
+        "H6: Reach out anytime",
+        "H2: Trusted Skylight Cleaning Services in Dulwich Hill",
+        "H6: First-Time Customer Discount",
+        "H6: Price Beat Guarantee"
+      ],
+      "words": 5083,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "AggregateRating",
+        "Place",
+        "ContactPoint",
+        "Service",
+        "Offer",
+        "ImageObject",
+        "Organization",
+        "WebSite",
+        "WebPage",
+        "SearchAction",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.shimmerglasscleaning.com.au/skylight-window-cleaning/",
+      "ok": true,
+      "title": "Skylight Window Cleaning Services Sydney",
+      "meta": "Shimmer Glass provides skylight window cleaning services Sydney for residential, strata, commercial and aged care properties.",
+      "h1": "Skylight Window Cleaning",
+      "headings": [
+        "H1: Skylight Window Cleaning",
+        "H5: 10 + Years",
+        "H5: Spot & Streak",
+        "H5: Low Prices",
+        "H5: 100% Safety"
+      ],
+      "words": 675,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://nimblecleaning.com.au/skylight-cleaning-sydney/",
+      "ok": true,
+      "title": "Skylight Cleaning: How to Clean Skylights Safely",
+      "meta": "Why skylights collect dirt, leaves and staining, how glass and acrylic skylights need different care, and when to leave skylight cleaning to a professional.",
+      "h1": "Skylight Cleaning: Why They Get So Dirty and How They’re Cleaned Safely",
+      "headings": [
+        "H1: Skylight Cleaning: Why They Get So Dirty and How They’re Cleaned Safely",
+        "H2: Why do skylights collect so much dirt?",
+        "H3: They receive debris from above",
+        "H3: Leaves gather around the frame and flashing",
+        "H3: Indoor surfaces can become dirty too",
+        "H2: First, work out what type of skylight you have",
+        "H2: How is skylight glass cleaned?",
+        "H2: How to clean a skylight from the inside, without getting on the roof",
+        "H2: Do acrylic skylights need different cleaning?",
+        "H2: How are high skylights reached safely?",
+        "H2: Is pressure washing suitable for skylights?",
+        "H2: What if the skylight still looks cloudy after cleaning?",
+        "H2: How often should skylights be cleaned?",
+        "H2: Skylight maintenance checklist",
+        "H2: What should a skylight-cleaning quote include?",
+        "H2: Frequently asked questions",
+        "H3: Does rain clean skylights?",
+        "H3: Can skylights be cleaned from inside?",
+        "H3: Will cleaning make the room brighter?",
+        "H3: Is the ceiling diffuser included in skylight cleaning?",
+        "H3: How do you keep a skylight clean for longer?",
+        "H3: Can you remove a skylight cover to clean it?",
+        "H3: Can cleaning fix a leaking skylight?",
+        "H2: Discuss the right approach for your skylight",
+        "H4: In This Article"
+      ],
+      "words": 2280,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 3
+    }
+  ],
+  "report": {
+    "summary": "The page is a focused, commercially framed skylight cleaning page with 8 FAQs, a leak check section and review proof, which few ranking competitors match on intent, but at 589 words it is shorter than most of the field (median about 1,163 words) and has no schema and no tables. Competitors win on depth (nimblecleaning.com.au, 2,280 words and 3 tables), visible trust detail (neilglasscleaning.com.au) and Service or FAQ schema (5 of 5 carry structured data).",
+    "scoreNow": 52,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers inside and outside cleaning, frame and flashing grime, a leak check and roof types, but it lacks cleaning frequency, sun tunnels, height safety and cloudy dome advice, which 2 to 3 of the 5 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'Skylight cleaning' (140 searches) appears in the H1, title and body, and 'skylight cleaning cost' appears in an FAQ, but the exact phrase 'skylight cleaning sydney' appears only in the title and not in the body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 8 FAQs against 0 to 7 on competitor pages, but most answers are under 30 words, which is short of the 40 to 60 word answer-first standard, and none cover how often skylights should be cleaned."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 589 words the page beats Urban Gutters (542) and Shimmer (675) but trails Magic Gutter (1,163), Nimble (2,280) and Neil Glass (5,083)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 4 H2s and 8 H3s but 0 tables, while Nimble uses 3 tables and Magic Gutter uses 30 headings, and the page has no clean-or-repair decision table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page carries no schema, while all 5 competitors carry structured data and 3 use Service plus LocalBusiness or RoofingContractor, with Magic Gutter adding FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and offers licence and insurance details with quotes, but it does not state the 25 years of experience or any skylight job reviews, while Neil Glass lists 7 credentials and testimonials."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Inside and outside skylight cleaning",
+        "evidence": "H2: Inside and Outside Skylight Cleaning"
+      },
+      {
+        "topic": "Moss and grime removal around the frame and flashing",
+        "evidence": "H2: Removing Moss and Grime Around the Frame"
+      },
+      {
+        "topic": "Leak and seal check while cleaning",
+        "evidence": "H2: Checking for Leaks While We Clean (cracked domes, perished seals, lifted flashings, shaft stains)"
+      },
+      {
+        "topic": "Cost drivers",
+        "evidence": "H3: How much does skylight cleaning cost in Sydney?"
+      },
+      {
+        "topic": "Timing and availability",
+        "evidence": "H3: How long does skylight cleaning take, and how soon can you start?"
+      },
+      {
+        "topic": "Repair or replace decision",
+        "evidence": "H3: Repair or replace: when is skylight cleaning not the right fix?"
+      },
+      {
+        "topic": "Roof types and skylights between solar panels",
+        "evidence": "H3: Which roof types and materials do you work on for skylight cleaning?"
+      },
+      {
+        "topic": "Service area across Sydney",
+        "evidence": "H3: Which parts of Sydney do you cover for skylight cleaning?"
+      },
+      {
+        "topic": "Review proof",
+        "evidence": "5.0 See our 17 Google reviews"
+      },
+      {
+        "topic": "Photo reporting",
+        "evidence": "Photos before and after; Photos of the seals"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Service, FAQPage and BreadcrumbList schema",
+        "why": "All 5 competitors carry structured data and 3 use Service with LocalBusiness or RoofingContractor, while this page has none.",
+        "keywords": [
+          "skylight cleaning"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Clean or repair decision table",
+        "why": "Nimble uses 3 tables and answers 'Can cleaning fix a leaking skylight?' The page has the facts (cracked, yellowed domes and failed flashing) but no table.",
+        "keywords": [
+          "skylight cleaning"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How often skylights should be cleaned",
+        "why": "Neil Glass and Nimble both answer this. It is a recurring buyer question with no answer on our page. The interval must be confirmed by the client.",
+        "keywords": [
+          "how often should skylights be cleaned"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Safe access to high skylights",
+        "why": "Nimble has an H2 on reaching high skylights, Neil lists height safety training and Shimmer promotes 100% Safety. Our page only says 'safe access'.",
+        "keywords": [
+          "skylight cleaning service"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sun tunnel and dome skylight cleaning",
+        "why": "Neil Glass has an H2 for Sun Tunnel Cleaning and Magic Gutter has an H3 for Skylight domes. The client needs to confirm whether sun tunnels are cleaned.",
+        "keywords": [
+          "sun tunnel cleaning",
+          "skylight dome cleaning"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cloudy or yellowed polycarbonate domes after cleaning",
+        "why": "Nimble covers acrylic skylights and cloudiness after cleaning. Our page mentions yellowed domes only inside a bullet list.",
+        "keywords": [
+          "polycarbonate skylight cleaning"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Visible experience and skylight job reviews",
+        "why": "Neil Glass lists 7 credentials plus testimonials and Magic Gutter shows reviews that mention the service. The page does not state the 25 years in business.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Why skylights get dirty in Sydney",
+        "why": "Nimble explains debris from above and leaves at the frame, and Urban Gutters lists the benefits of regular cleaning. Our page touches on this in one sentence.",
+        "keywords": [
+          "skylight cleaning sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Cleaning method and pressure washing suitability",
+        "why": "Nimble answers whether pressure washing suits skylights. The client must confirm the method used before this is written.",
+        "keywords": [
+          "skylight cleaning"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "skylight cleaning",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1, title and the opening sentence"
+      },
+      {
+        "keyword": "skylight cleaning sydney",
+        "volume": 10,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "Title already. Add the exact phrase to the opening paragraph."
+      },
+      {
+        "keyword": "skylight cleaning service near me",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Served by the area coverage FAQ and areaServed schema. Never write 'near me' in the copy."
+      },
+      {
+        "keyword": "skylight dome cleaning",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New glass, polycarbonate and dome section"
+      },
+      {
+        "keyword": "how often should skylights be cleaned",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "New FAQ, once the client confirms the interval"
+      },
+      {
+        "keyword": "polycarbonate skylight cleaning",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Glass and polycarbonate section"
+      },
+      {
+        "keyword": "sun tunnel cleaning",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Glass and polycarbonate section, only if the client confirms the service"
+      }
+    ],
+    "recommended": {
+      "title": "Skylight Cleaning Sydney | Sydney Tile Roof Painting",
+      "meta": "Skylight cleaning in Sydney from the roof side and inside where safe. We clear the flashing, check seals and send photos. Licensed roofers, free written quote.",
+      "h1": "Skylight Cleaning in Sydney, Inside and Out"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Skylight Cleaning in Sydney (opening paragraph)",
+        "what": "Open with a one-sentence answer that uses the exact phrase 'skylight cleaning sydney' naturally, for example 'Our skylight cleaning service for Sydney homes...'. Then state the 25 years of experience and that the job is done from the roof by licensed roofers."
+      },
+      {
+        "action": "add",
+        "section": "What Affects the Cost of Skylight Cleaning?",
+        "what": "Add a real table with columns for the cost factor and how it changes the job: number of skylights, size, roof height, access, and whether it is booked with a roof clean. Include a visible 'guide only, not a quote' note and no invented prices."
+      },
+      {
+        "action": "add",
+        "section": "Does Your Skylight Need Cleaning or Repair?",
+        "what": "Add a decision table that maps each symptom to the right fix: grime and leaves call for cleaning, while cracked, crazed or yellowed domes, perished seals or lifted flashing call for repair. Mention the repair link briefly using the existing skylight repairs link and do not target repair keywords here."
+      },
+      {
+        "action": "add",
+        "section": "Glass, Polycarbonate and Dome Skylights We Clean",
+        "what": "Explain how glass and polycarbonate domes on tile, metal and flat roofs are cleaned, including skylights between solar panels. Add sun tunnels only if the client confirms the service, and add method detail only once confirmed."
+      },
+      {
+        "action": "add",
+        "section": "How We Reach High Skylights Safely",
+        "what": "Describe the safe access setup used on two-storey and steep roofs, with details confirmed by the client. Answer first in 40 to 60 words."
+      },
+      {
+        "action": "improve",
+        "section": "Removing Moss and Grime Around the Frame",
+        "what": "Keep the existing link to roof cleaning at /our-services/roof-cleaning. Mention moss on the wider roof briefly and link to /our-services/roof-moss-treatment instead of covering moss treatment here."
+      },
+      {
+        "action": "improve",
+        "section": "Checking for Leaks While We Clean",
+        "what": "Add a short answer-first lead on what water stains in the shaft usually mean. Mention briefly and link to /our-services/roof-leak-detection and /roof-flashing-repairs rather than covering leak repair on this page."
+      },
+      {
+        "action": "improve",
+        "section": "Skylight Cleaning FAQs",
+        "what": "Rewrite each answer to 40 to 60 words with the answer first. Add 'Do you clean skylights from the inside?' and, once the client confirms the interval, 'How often should skylights be cleaned?'. Link the areas FAQ to /suburbs."
+      },
+      {
+        "action": "add",
+        "section": "Skylight Cleaning Reviews and Job Photos",
+        "what": "Show real Google reviews that mention skylight jobs and real before and after photos from Sydney roofs. Use the client's real 25 years of experience, and never add invented testimonials."
+      },
+      {
+        "action": "add",
+        "section": "Schema (head)",
+        "what": "Add Service schema (skylight cleaning, areaServed Sydney, provider Organization with no street address), FAQPage that mirrors the visible FAQs word for word, and BreadcrumbList for Home, Our Services and Skylight Cleaning."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does skylight cleaning cost in Sydney?",
+        "a": "The price depends on how many skylights you have, their size, the roof height and access. Skylight cleaning costs less when it is added to a roof clean on the same visit, because access is already set up. Every quote is given in writing before any work starts, so you know the price first."
+      },
+      {
+        "q": "Do you clean skylights from the inside?",
+        "a": "Yes, where it can be reached safely. Most grime sits on the roof side, so we clean the outside glass or dome from the roof, then clean the inside of the shaft or diffuser where it is reachable. You receive photos of each skylight before and after the clean."
+      },
+      {
+        "q": "Can skylight cleaning fix a leaking skylight?",
+        "a": "No. Cleaning clears the leaves and moss that dam water against the frame, but it will not fix a cracked dome, perished seals or failed flashing. While we clean, we check for these faults, photograph anything we find and quote the repair in writing so you can decide."
+      },
+      {
+        "q": "How long does skylight cleaning take?",
+        "a": "Usually an hour or two for a typical Sydney home, depending on the number of skylights and the roof access. We book the earliest time we have, set up safe access first, then clean each skylight and the flashing around it before checking the seals and sending photos."
+      },
+      {
+        "q": "Can you clean skylights between solar panels?",
+        "a": "Yes. We clean glass and polycarbonate skylights on tile, metal and flat roofs, including skylights that sit between solar panels. The glass or dome is washed from the roof side, leaves are cleared from around the frame, and we photograph the seals so you can see their condition."
+      },
+      {
+        "q": "Are your roofers licensed and insured for skylight cleaning?",
+        "a": "Yes. Our licence and insurance details are provided in writing with every skylight cleaning quote, so you can check them before any work starts. Sydney Tile Roof Painting holds a 5.0 rating across 17 Google reviews, and every job includes photos of what we find on the roof."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "nimblecleaning.com.au",
+        "note": "Covers the full question set in 2,280 words with 3 tables, including how often to clean, acrylic domes, pressure washing and what a quote should include."
+      },
+      {
+        "domain": "neilglasscleaning.com.au",
+        "note": "Shows 7 named credentials, testimonials and an AggregateRating in schema, and has a dedicated Sun Tunnel Cleaning section."
+      },
+      {
+        "domain": "magicgutter.com.au",
+        "note": "Uses real job photos of skylight domes, reviews that mention the service, and FAQPage plus RoofingContractor schema across a 1,163 word page."
+      },
+      {
+        "domain": "urbangutters.com.au",
+        "note": "Carries Service and LocalBusiness schema and a benefits of regular skylight cleaning section, despite thinner copy at 542 words."
+      },
+      {
+        "domain": "shimmerglasscleaning.com.au",
+        "note": "Leads with short trust badges for experience and safety, which our page could match by stating its 25 years in business."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "skylight cleaning cost",
+        "path": "/roof-cleaning-cost-sydney",
+        "owner": "cleaning cost"
+      },
+      {
+        "keyword": "Cost factors table for skylight cleaning",
+        "path": "/roof-cleaning-cost-sydney",
+        "owner": "cleaning cost"
+      },
+      {
+        "keyword": "Before and after photos from real skylight jobs",
+        "path": "/portfolio",
+        "owner": "before and after"
+      }
+    ]
+  },
+  "aiUsd": 0.2393,
+  "reportAt": "2026-12-28T05:03:44.761Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
