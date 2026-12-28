@@ -1,0 +1,1351 @@
+{
+  "pageId": "pg-82",
+  "path": "/suburbs/roof-repairs-maroubra",
+  "keyword": "roof repairs maroubra",
+  "createdAt": "2026-12-28T06:26:03.004Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594943",
+  "serpDone": true,
+  "location": {
+    "code": 9192955,
+    "name": "Maroubra, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://maroubraroofrepairs.com.au/",
+      "domain": "maroubraroofrepairs.com.au",
+      "title": "Maroubra Roof Repairs | Reliable Maroubra Roofing Experts",
+      "position": 1
+    },
+    {
+      "url": "https://www.abcseamless.com.au/eastern-suburbs/maroubra-south",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in Maroubra South",
+      "position": 4
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-maroubra/",
+      "domain": "topviewroofing.com.au",
+      "title": "Roof Repairs Maroubra - Roof Leaks",
+      "position": 5
+    },
+    {
+      "url": "https://www.sydneyroofers.net.au/locations/maroubra-roofing-services",
+      "domain": "sydneyroofers.net.au",
+      "title": "Maroubra | Roofing Services | Roof Repairs & Installation",
+      "position": 6
+    },
+    {
+      "url": "https://austekmetal.com.au/eastern-suburbs/maroubra-metal-roofing/",
+      "domain": "austekmetal.com.au",
+      "title": "Metal Roofing Maroubra | Roofing Contractors Sydney",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "maroubra shoe repairs",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs maroubra",
+      "volume": 40,
+      "difficulty": 35,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0482,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594943",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:30:56.162Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://maroubraroofrepairs.com.au/",
+        "domain": "maroubraroofrepairs.com.au",
+        "title": "Maroubra Roof Repairs | Reliable Maroubra Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://hipages.com.au/find/roofing/nsw/maroubra",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Maroubra NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/maroubra-nsw-2035",
+        "domain": "localsearch.com.au",
+        "title": "The BEST Roofing Contractors in Maroubra NSW - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.abcseamless.com.au/eastern-suburbs/maroubra-south",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Maroubra South",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-maroubra/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Maroubra - Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.sydneyroofers.net.au/locations/maroubra-roofing-services",
+        "domain": "sydneyroofers.net.au",
+        "title": "Maroubra | Roofing Services | Roof Repairs & Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.truelocal.com.au/maroubra-nsw-2035-nsw-2035/roofing-contractors",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Maroubra Nsw 2035, NSW 2035",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://austekmetal.com.au/eastern-suburbs/maroubra-metal-roofing/",
+        "domain": "austekmetal.com.au",
+        "title": "Metal Roofing Maroubra | Roofing Contractors Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://propfile.com.au/suburb/maroubra/roofing/projects",
+        "domain": "propfile.com.au",
+        "title": "5 Roofing Renovation Projects in Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.whereis.com/maroubra-south-nsw-2035/roof-restoration-repairs",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in Maroubra South, NSW 2035",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://localroofingcompany.com.au/areas/maroubra/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Maroubra – Local Roofings",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.starofservice.com.au/dir/new-south-wales/sydney/maroubra/roofing",
+        "domain": "starofservice.com.au",
+        "title": "The 10 best Roofing contractor in Maroubra, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.cd-roofing.com.au/",
+        "domain": "cd-roofing.com.au",
+        "title": "CD Roofing | Sydney's Trusted Roofing Specialists ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-maroubra/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair Maroubra | Sydney Wide Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.quicksilverroofing.com.au/",
+        "domain": "quicksilverroofing.com.au",
+        "title": "Quicksilver Roofing | metal roofing sydney | Sydney NSW ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://proximityplumbing.com.au/roofing/maroubra/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Roof & Gutter Repairs Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.kueysroofing.com/",
+        "domain": "kueysroofing.com",
+        "title": "Kuey's Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://roofrepairsmaroubra.com.au/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Roof Repairs Maroubra | Trusted Local Roofing Contractors ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://mlrslateroofing.com.au/slate-roofing-maroubra/",
+        "domain": "mlrslateroofing.com.au",
+        "title": "Slate Roofing Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.southerncrossroofing.com.au/",
+        "domain": "southerncrossroofing.com.au",
+        "title": "Southern Cross Roofing - Expert Roofing Solutions for Every ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roof-repairs-maroubra.wheree.com/",
+        "domain": "roof-repairs-maroubra.wheree.com",
+        "title": "ROOF REPAIRS MAROUBRA - Reviews, Photos & Phone ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://tomkatroofing.com.au/roof-installation/maroubra/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Installation Maroubra - Quality Solutions Await You",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://roofinspector.com.au/maroubra-roof-inspection/",
+        "domain": "roofinspector.com.au",
+        "title": "Maroubra Roof Inspection - Eastern Sydney Roof Inspectors",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://easternsuburbsroofing.com.au/services/maroubra-nsw-2035/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "Maroubra Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://roofrestorationeasternsuburbs.com.au/locations/roofing-services-in-maroubra/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Roofing Services in Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.aptroofing.com.au/emergency-roof-repairs-what-to-do-after-storm-in-maroubra/",
+        "domain": "aptroofing.com.au",
+        "title": "What to Do After Storm in Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://maroubraroofrepairs.com.au/home-2/",
+        "domain": "maroubraroofrepairs.com.au",
+        "title": "Contact Us | Maroubra Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.airtasker.com/au/services/roofing/maroubra-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Maroubra",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/nsw/maroubra",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Maintenance Services in Maroubra NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://www.mapquest.com/au/new-south-wales/roof-repairs-maroubra-795385330",
+        "domain": "mapquest.com",
+        "title": "Roof Repairs Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://adkoroofing.com.au/locations/eastern-suburbs/roof-repairs-maroubra/",
+        "domain": "adkoroofing.com.au",
+        "title": "Roof Repairs Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.rooftopservices.com.au/",
+        "domain": "rooftopservices.com.au",
+        "title": "Roofing | Rooftop Services | New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.truelocal.com.au/maroubra-junction-nsw-2035/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Maroubra Junction, NSW 2035",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://www.serviceseeking.com.au/roof-restorations/nsw/marayong",
+        "domain": "serviceseeking.com.au",
+        "title": "Best Roof Restorations Services in Marayong, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://www.yellowpages.com.au/maroubra-nsw/roof-cleaning?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Cleaning in Maroubra, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://sydneyroofingspecialists.com/",
+        "domain": "sydneyroofingspecialists.com",
+        "title": "Sydney Roofing Specialists – Residential & Commecial",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://qcroofing.com.au/maroubra/",
+        "domain": "qcroofing.com.au",
+        "title": "Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://sydneywideroofingco.com.au/roof-restoration-maroubra/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Restoration Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-maroubra/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.mrroofer.com.au/maroubra-roof-painting/",
+        "domain": "mrroofer.com.au",
+        "title": "Maroubra Roof Painting - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://kangaroof.com.au/",
+        "domain": "kangaroof.com.au",
+        "title": "Kangaroof: Roof Repairs & Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.myroofrestoration.com/",
+        "domain": "myroofrestoration.com",
+        "title": "Roof Restoration and Painting - My Roof Restoration (Orange ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://aabacusroofing.com.au/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Repairs Sydney | Roof Restoration & Cleaning | Aabacus",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://agraderoofing.com.au/locations/eastern-suburbs/maroubra/",
+        "domain": "agraderoofing.com.au",
+        "title": "Maroubra Roof Restoration and Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://smtre.com.au/",
+        "domain": "smtre.com.au",
+        "title": "Sydney Metal & Tiled Roofing Experts: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://m.yelp.com/search?find_desc=Gutter+Services&find_loc=Maroubra%2C+NSW",
+        "domain": "m.yelp.com",
+        "title": "Best Gutter Services near Maroubra New South Wales, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://maroubraroofrepairs.com.au/about/",
+        "domain": "maroubraroofrepairs.com.au",
+        "title": "Who We Are - Maroubra Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://vakker.com.au/maroubra-tiled-roof-restoration/",
+        "domain": "vakker.com.au",
+        "title": "Maroubra Tiled Roof Restoration Project - Vakker Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://mumbersonroofingspecialists.com.au/roof-repairs-restoration-macarthur/",
+        "domain": "mumbersonroofingspecialists.com.au",
+        "title": "Roof Repairs & Restorations Macarthur",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-maroubra/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Maroubra | Emergency Roof Leak Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://roofinghillsdistrict.com.au/services/maroota-nsw-2756/",
+        "domain": "roofinghillsdistrict.com.au",
+        "title": "Maroota Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/marrickville/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Repairs in Marrickville 2204: Tile & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.quora.com/Who-provides-reliable-roof-repair-services-in-Sydney?no_redirect=1",
+        "domain": "quora.com",
+        "title": "Who provides reliable roof repair services in Sydney?",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://brarroofingsolutionptyltd.com/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Brar Roofing Solution: Roof Restoration & Repairs Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://roofrepairsmaroubra.com.au/contact-us/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Contact Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://kangarooroofrepairs.com.au/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Roof Repair and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.facebook.com/groups/385400273390707/posts/1077875904143137/",
+        "domain": "facebook.com",
+        "title": "Forecast Roofing helps with storm damage in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://plumbersmaroubra.com.au/roof-gutter-repair/",
+        "domain": "plumbersmaroubra.com.au",
+        "title": "Roof & Gutter Repairs Maroubra | Roof Plumbing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://budgetroofpainting.com.au/roof-repairs-maroubra/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Roof Repairs Maroubra NSW 2035 | Open 7 Days",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://innerwestroofingexperts.com.au/services/marrickville-nsw-2204/",
+        "domain": "innerwestroofingexperts.com.au",
+        "title": "Marrickville Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://roofrestorationhillsdistrict.com.au/locations/roofing-maraylya/",
+        "domain": "roofrestorationhillsdistrict.com.au",
+        "title": "Roofing Maraylya",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/18fdpwj/roof_repairer_availability_in_western_sydney/",
+        "domain": "reddit.com",
+        "title": "Roof repairer availability in Western Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://merimbularoofing.com.au/",
+        "domain": "merimbularoofing.com.au",
+        "title": "Sapphire Coast Roofing | Re-Roofs from Merimbula to Eden",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.propertychat.com.au/community/threads/roof-repairs-ripped-off.79405/",
+        "domain": "propertychat.com.au",
+        "title": "Roof Repairs - Ripped off",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://roofrepairsmaroubra.com.au/services/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.protexroofingsolutions.com.au/",
+        "domain": "protexroofingsolutions.com.au",
+        "title": "https://www.protexroofingsolutions.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.houzz.com.au/discussions/4359227/major-roof-repair",
+        "domain": "houzz.com.au",
+        "title": "major roof repair | Houzz AU",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://roofrepairsmarrickville.com.au/",
+        "domain": "roofrepairsmarrickville.com.au",
+        "title": "Roof Repairs Marrickville | Local Roofing Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://blroofingsolutions.com.au/locations/marrickville",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Marrickville | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.airtasker.com/au/services/roof-repair/marrickville-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Marrickville",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://roofrepairsmaroubra.com.au/about-us/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "About Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://roofrepairmaroubra.net.mc/",
+        "domain": "roofrepairmaroubra.net.mc",
+        "title": "Roof repair Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrepairsstives.com.au/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Roof Repairs St Ives | Local Roofing & Leak Repair Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.propertychat.com.au/community/threads/roof-repairs-in-nsw.68379/",
+        "domain": "propertychat.com.au",
+        "title": "Roof repairs in NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://roofrepairsmaroubra.com.au/services/roof-tilers/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Roof Tilers Maroubra | Tile Roofing Installation & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.quora.com/Where-can-I-get-the-best-roof-repairing-services-in-Sydney",
+        "domain": "quora.com",
+        "title": "Where can I get the best roof repairing services in Sydney?",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.facebook.com/groups/724738497665978/posts/2744053525734455/",
+        "domain": "facebook.com",
+        "title": "Hi all! Looking for a qualified roof plumber or builder to take ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://roofrepairsmarrickville.com.au/in/wolli-creek/",
+        "domain": "roofrepairsmarrickville.com.au",
+        "title": "Roof Repairs Wolli Creek",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://goldcoastroofmaintenance.com.au/",
+        "domain": "goldcoastroofmaintenance.com.au",
+        "title": "Gold Coast Roof Maintenance: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.localbusinessguide.com.au/access/report/752496",
+        "domain": "localbusinessguide.com.au",
+        "title": "Update or Report a Local Business Guide Listing",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrepairsmaroubra.com.au/services/emergency-roof-repairs/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Emergency Roof Repairs Maroubra | Fast 24/7 ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-marrickville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair & Maintenance Marrickville 2204",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://sydneywaterprooftiling.com.au/areas/maroubra/",
+        "domain": "sydneywaterprooftiling.com.au",
+        "title": "Waterproofing & Tiling Maroubra | Ellis Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://innerwestlocalroofing.com.au/roofing-marrickville/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Roofing Marrickville",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://maroubraroofrepairs.com.au/",
+    "https://www.abcseamless.com.au/eastern-suburbs/maroubra-south",
+    "https://www.topviewroofing.com.au/roof-repairs-maroubra/",
+    "https://www.sydneyroofers.net.au/locations/maroubra-roofing-services",
+    "https://austekmetal.com.au/eastern-suburbs/maroubra-metal-roofing/"
+  ],
+  "chosenAt": "2026-12-28T06:30:56.618Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-maroubra",
+    "ok": true,
+    "title": "Roof Repairs Maroubra | Salt Damage and Wind Driven Leaks",
+    "meta": "Maroubra roof repairs for salt corroded flashings, wind driven leaks and lifted tiles on beachside homes. Eastern Suburbs roofers. Free quote.",
+    "h1": "Roof Repairs in Maroubra",
+    "headings": [
+      "H1: Roof Repairs in Maroubra",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Wind Driven Rain on Beachside Homes",
+      "H2: Corroded Fixings and Flashings",
+      "H2: Recent Jobs in Maroubra",
+      "H3: Are your roofers licensed and insured for work in Maroubra?",
+      "H3: How often should a Maroubra roof be checked?",
+      "H3: How soon can you inspect a roof in Maroubra?",
+      "H3: What does roof work typically cost in Maroubra?",
+      "H3: What warranty comes with roof work in Maroubra?",
+      "H3: What happens on the day of a roof job in Maroubra?",
+      "H3: What maintenance keeps a roof in Maroubra in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 758,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://maroubraroofrepairs.com.au/",
+      "ok": true,
+      "title": "Maroubra Roof Repairs | Reliable Maroubra Roofing Experts",
+      "meta": "With extensive industry experience, Maroubra Roofing Repairs specialise in durable roofing solutions using the highest quality of materials and proven leading-edge techniques.",
+      "h1": "Maroubra Roof Repairs",
+      "headings": [
+        "H1: Maroubra Roof Repairs",
+        "H3: Book In A Schedule With Us Today!",
+        "H2: Your reliable Maroubra Roofing experts",
+        "H2: We specialise in the following roofing & Roof Repairs Maroubra Services",
+        "H3: Roofing Repairs",
+        "H3: Roof Installations",
+        "H3: Roof Replacements",
+        "H3: Roof Restoration",
+        "H3: Gutter Installation & Cleaning",
+        "H3: Roof Waterproofing Solutions",
+        "H3: Emergency Repairs",
+        "H3: Roof Inspections",
+        "H2: Say goodbye to endless repairs with our roof repairs inner west services",
+        "H2: Our customer reviews speak for themselves",
+        "H2: Our Maroubra Roofing solutions are built to last",
+        "H2: We specialise in the following roofing & roof repairs inner west services",
+        "H2: Maroubra roofing & roof repairs has been servicing the suburbs within the Sydney Maroubra region for years",
+        "H3: Your search for reliable roofing companies is over!"
+      ],
+      "words": 1073,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.abcseamless.com.au/eastern-suburbs/maroubra-south",
+      "ok": true,
+      "title": "Roofing and Guttering in Maroubra South | ABC Seamless",
+      "meta": "Guttering and gutters in Maroubra South, plus roof restoration and leaf protection. Coastal salt and storm-proof. Free quote.",
+      "h1": "Roofing and guttering in Maroubra South",
+      "headings": [
+        "H1: Roofing and guttering in Maroubra South",
+        "H4: Why choose ABC Seamless for guttering in Maroubra South",
+        "H2: Our specialties in Maroubra South",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - Eastern Suburbs"
+      ],
+      "words": 903,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-maroubra/",
+      "ok": true,
+      "title": "Roof Repairs Maroubra - Roof Leaks - Top View Roofing",
+      "meta": "Need roof repairs in Maroubra? We specialize in tile roof repairs, roofing fixes, and metal roofing. Reach out to us for all your roofing repair requirements!",
+      "h1": "Roof Repairs Maroubra",
+      "headings": [
+        "H1: Roof Repairs Maroubra",
+        "H4: Professional Roof Repairs",
+        "H2: Roofing Repair Experts in Maroubra, NSW 2035",
+        "H2: What is Our Roof Repair Maroubra Service?",
+        "H2: Our Roof Repair Maroubra Process",
+        "H3: Comprehensive Inspection",
+        "H2: Roof Repair types in Maroubra?",
+        "H3: Roof Repairs",
+        "H3: Cleaning and Prep Work",
+        "H3: Tile Repointing and Replacement",
+        "H3: Gutter Repairs",
+        "H3: Roof Sealing and Waterproofing",
+        "H3: Structural Assessments and Load-Bearing Support:",
+        "H2: Why Choose Our Roof Repair Maroubra Service Providers?",
+        "H2: Contact Us for all your Maroubra Roof Repairs",
+        "H4: Our Roof Repair Service in Maroubra - FAQ’S",
+        "H4: List of Our Service Locations for Roofing services"
+      ],
+      "words": 1486,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneyroofers.net.au/locations/maroubra-roofing-services",
+      "ok": true,
+      "title": "Maroubra | Roofing Services | Roof Repairs & Installation | Sydney Roofers",
+      "meta": "Expert roofing services in Maroubra  by Sydney Roofers. We specialise in roof repairs, restorations, replacements &amp; installations. Get a free quote today.",
+      "h1": "Maroubra Roofing Services",
+      "headings": [
+        "H2: Roof Repairs in Maroubra",
+        "H2: Roof Cleaning Services in Maroubra",
+        "H2: New Roof Installation in Maroubra",
+        "H2: Gutter Installation & Repairs in Maroubra",
+        "H2: Roof Ventilation & Whirlybirds Maroubra",
+        "H2: Roof Flashing Services in Maroubra",
+        "H2: Skylight Installation & Repairs Maroubra",
+        "H2: Roof Restoration in Maroubra",
+        "H2: Roof Replacement in Maroubra",
+        "H1: Maroubra Roofing Services",
+        "H1: Examples of Our Work in Maroubra"
+      ],
+      "words": 407,
+      "faqs": 0,
+      "schemaTypes": [
+        "Service",
+        "LocalBusiness",
+        "PostalAddress",
+        "Place"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://austekmetal.com.au/eastern-suburbs/maroubra-metal-roofing/",
+      "ok": true,
+      "title": "Metal Roofing Maroubra | Roofing Contractors Sydney",
+      "meta": "Premium metal roofing, cladding and roof replacement services in Maroubra. Trusted by homeowners, builders and architects across Sydney’s Eastern Suburbs.",
+      "h1": "Metal Roofing Specialists Maroubra",
+      "headings": [
+        "H2: Proudly Serving the Eastern Suburbs Since 2010",
+        "H1: Metal Roofing Specialists Maroubra",
+        "H2: Austek delivers premium metal roofing services for residential and architectural projects in Maroubra. As a Sydney-b",
+        "H2: Get a Free Quote for Your Maroubra Roof",
+        "H2: Metal Roofing Specialists Serving Maroubra",
+        "H2: Why Clients Choose Austek",
+        "H2: What Our Clients Say",
+        "H3: Massi",
+        "H3: luke figueira",
+        "H3: Chrissy Noumer",
+        "H2: Roofing Considerations for Properties in Maroubra",
+        "H2: Comprehensive Metal Roofing Services Overview",
+        "H2: Tailored Roofing Solutions by Property Type",
+        "H3: Industrial Roofing",
+        "H3: Commercial Roofing",
+        "H3: Residential Roofing",
+        "H3: Height Safety Systems",
+        "H3: Solar Roofing",
+        "H3: Repairs & Maintenance",
+        "H3: Industrial Roofing",
+        "H3: Commercial Roofing",
+        "H3: Residential Roofing",
+        "H3: Height Safety Systems",
+        "H3: Solar Roofing",
+        "H3: Repairs & Maintenance",
+        "H2: Recommended Roofing Systems for Coastal Environments",
+        "H2: Ready to Talk About Your Maroubra Roof?",
+        "H2: Proven Roofing Excellence Across the Coast",
+        "H2: Projects We’ve Completed in the Eastern Suburbs",
+        "H3: Chifley: Sharpline Direct Cladding, Custom Gutters & Precision Mitred Roofing",
+        "H3: Randwick: Speed Deck Roofing, Box Guttering & Detailed Dormer Integration",
+        "H2: Eastern Suburbs Service Areas",
+        "H2: Direct Contact",
+        "H2: How Austek Works",
+        "H2: Frequently Asked Questions"
+      ],
+      "words": 2303,
+      "faqs": 6,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets roof repairs in Maroubra with a clear coastal angle: salt corrosion, wind driven rain, 7 FAQs and 17 Google reviews at 5.0. It falls behind the five ranking competitors on depth (758 words against 903 to 2303 for four of them), has no schema where 4 of 5 competitors carry some, has no comparison table, and its Recent Jobs section is still placeholder text.",
+    "scoreNow": 57,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "The page covers 4 service cards plus salt corrosion and wind driven rain, but it has no repair process, no tile repointing or ridge rebedding section and no inspection section, which 3 of 5 competitors cover with up to 8 service subsections."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The primary keyword 'roof repairs maroubra' (40 searches, the only relevant term supplied) appears in the title, H1 and opening line, but close variants such as tile roof repairs and Maroubra roofers do not appear in the body copy, while topviewroofing repeats 'roof repair Maroubra' in 5 H2s."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 FAQs, more than any competitor (austekmetal has 6, the other 4 have 0), but several answers are only 1 to 2 sentences and fall short of answer-first depth."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 758 words the page sits below 4 of 5 competitors (903, 1073, 1486 and 2303 words) and above only sydneyroofers at 407."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "There are 3 content H2s and the services sit only as H3 cards, with 0 tables; no competitor has a table either, but 3 of 5 have 8 or more service subsections and a process section."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while 4 of 5 competitors carry schema, including Service and LocalBusiness on abcseamless and sydneyroofers and BreadcrumbList on 2 pages."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 17 Google reviews at 5.0 and says licence and insurance details come with every quote, but the 4 Recent Jobs entries are placeholders, there is no stated experience, and austekmetal shows 3 named reviews and 2 named local projects."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title, H1 and intro",
+        "evidence": "H1: Roof Repairs in Maroubra; 'Roof repairs in Maroubra for salt corroded flashings, wind driven leaks and lifted tiles on beachside homes.'"
+      },
+      {
+        "topic": "Wind driven leaks on coastal homes",
+        "evidence": "H2: Wind Driven Rain on Beachside Homes, covering refixing lifted tiles, rebedding and repointing ridges and resealing flashings"
+      },
+      {
+        "topic": "Salt corrosion of fixings, flashings and valleys",
+        "evidence": "H2: Corroded Fixings and Flashings"
+      },
+      {
+        "topic": "Service range",
+        "evidence": "H3 cards: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Entry pricing",
+        "evidence": "Leak detection from $98, roof painting from $999* with terms note"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Licence and insurance assurance",
+        "evidence": "FAQ: 'We provide our licence and insurance details in writing with every quote'"
+      },
+      {
+        "topic": "What happens on the day",
+        "evidence": "FAQ: What happens on the day of a roof job in Maroubra?"
+      },
+      {
+        "topic": "Photo evidence before work",
+        "evidence": "'Photos before any work' and 'photograph what we find and send a written quote'"
+      },
+      {
+        "topic": "Link up to the area hub",
+        "evidence": "'Maroubra is part of our roofing in Randwick coverage'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Real recent Maroubra jobs",
+        "why": "The 4 job entries are placeholders. austekmetal names 2 local projects and sydneyroofers shows examples of its work in Maroubra.",
+        "keywords": [
+          "roof repairs maroubra"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof repair process from inspection to finish",
+        "why": "topviewroofing and austekmetal each have a process section. Our page explains the day of the job only inside a FAQ.",
+        "keywords": [
+          "roof repairs maroubra"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Tile repointing, rebedding and broken tile replacement",
+        "why": "topviewroofing has a dedicated H3 for tile repointing and replacement. This is core tile roof work the business does but our page only mentions it in one sentence.",
+        "keywords": [
+          "tile roof repairs maroubra",
+          "ridge capping repairs maroubra"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness, Service and BreadcrumbList schema",
+        "why": "4 of 5 competitors carry schema and our page has none.",
+        "keywords": [
+          "roof repairs maroubra"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "No competitor has a table. A repair vs restore table for coastal tile roofs would give the page information gain.",
+        "keywords": [
+          "roof repair or restoration maroubra"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof inspections and condition reports",
+        "why": "maroubraroofrepairs and topviewroofing cover inspections, and the booking form already offers a roof inspection report.",
+        "keywords": [
+          "roof inspection maroubra"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutter repairs on salt exposed homes",
+        "why": "4 of 5 competitors cover gutters as a full section. Our page has only a one line card.",
+        "keywords": [
+          "gutter repairs maroubra"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sealing and waterproofing at roof junctions",
+        "why": "maroubraroofrepairs and topviewroofing both have a waterproofing or sealing subsection.",
+        "keywords": [
+          "roof sealing maroubra"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof types common in Maroubra",
+        "why": "austekmetal covers solutions by property type, and the booking form lists concrete, terracotta and metal roofs.",
+        "keywords": [
+          "terracotta roof repairs maroubra",
+          "concrete tile roof repairs maroubra"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Why choose us, with experience shown",
+        "why": "4 of 5 competitors have a why choose section. The team notes give 25 years in business, which the page never states.",
+        "keywords": [
+          "maroubra roofers"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs maroubra",
+        "volume": 40,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "roof repair maroubra",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "process H2"
+      },
+      {
+        "keyword": "maroubra roofers",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "why choose section"
+      },
+      {
+        "keyword": "tile roof repairs maroubra",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new tile repairs H2"
+      },
+      {
+        "keyword": "ridge capping repairs maroubra",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "tile repairs section H3"
+      },
+      {
+        "keyword": "roof inspection maroubra",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "process section and FAQ"
+      },
+      {
+        "keyword": "gutter repairs maroubra",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "gutters H3"
+      },
+      {
+        "keyword": "terracotta roof repairs maroubra",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "roof types section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs in Maroubra | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Maroubra for salt corroded flashings, wind driven leaks and lifted tiles. Photos before any work, written quote, rated 5.0 on Google. Book now.",
+      "h1": "Roof Repairs in Maroubra"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Maroubra",
+        "what": "Replace the 4 placeholders with real Maroubra jobs supplied by the client, giving the street area, the problem found, the repair done and a photo. Do not publish this section until the jobs are confirmed."
+      },
+      {
+        "action": "add",
+        "section": "How a Maroubra Roof Repair Works",
+        "what": "Set out the steps already promised on the page: booking, safe access, inspection with photos, written quote with warranty terms, the repair, clean up and photos of the finished roof. Use the keyword 'roof repair Maroubra' once."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs: Ridges, Bedding and Broken Tiles",
+        "what": "Explain answer first how salt air and onshore wind crack pointing and lift tiles on concrete and terracotta roofs, then how the team rebeds, repoints and replaces tiles."
+      },
+      {
+        "action": "add",
+        "section": "Repair or Restore a Coastal Tile Roof?",
+        "what": "Add a semantic table comparing a targeted repair with a full restoration: when each applies, what is involved and what the customer receives. Include no prices beyond the published from prices."
+      },
+      {
+        "action": "improve",
+        "section": "Corroded Fixings and Flashings",
+        "what": "Keep the salt corrosion detail, mention flashing work briefly and link to /roof-flashing-repairs rather than expanding flashing content here."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Cleaning and Gutters",
+        "what": "Expand into a short paragraph on salt and grime building up in gutters and valleys near the beach, and on clearing and repairing gutters."
+      },
+      {
+        "action": "add",
+        "section": "Why Maroubra Homeowners Choose Us",
+        "what": "Cover 25 years in business, the licence and insurance supplied in writing with every quote, photos before any work and the 5.0 Google rating. Use 'Maroubra roofers' once. Licence number only if the client supplies it."
+      },
+      {
+        "action": "add",
+        "section": "Storm damage and metal roofs",
+        "what": "Mention briefly and link to /emergency-roof-repairs for storm callouts and /colorbond-roof-repair for metal roofs, instead of targeting those terms on this page."
+      },
+      {
+        "action": "improve",
+        "section": "Maroubra Roof Repair Questions",
+        "what": "Lengthen each answer to 40 to 60 words, answer first, and add a question on roof inspection reports. Mention costs briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add LocalBusiness with areaServed Maroubra and no street address, a Service entry for roof repairs, BreadcrumbList for Home, Areas, Randwick, Maroubra, and FAQPage matching the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for work in Maroubra?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts on your Maroubra roof. Nothing goes ahead until you have the written quote, the photos of what we found and those details in hand."
+      },
+      {
+        "q": "How often should a Maroubra roof be checked?",
+        "a": "Every year or two near the beach, and after big storms. Salt settles on the parts of the roof that rain does not wash and eats away at flashings, valley irons, fixings and gutters. A regular check catches corroded parts before they let water in."
+      },
+      {
+        "q": "What does roof work typically cost in Maroubra?",
+        "a": "Leak detection starts from $98 and roof painting from $999*. Every other repair is priced on what we find on your roof. We photograph the problem and send a written quote before any work starts, so you know the cost first. *Terms and conditions apply, please call for details."
+      },
+      {
+        "q": "Why do Maroubra roofs leak in wind driven rain?",
+        "a": "Strong onshore winds push rain sideways, under tiles and past flashings that would stay dry further inland. Lifted tiles and loose ridge caps make it worse. We refix lifted tiles, rebed and repoint ridges and reseal the flashings where the wind gets in."
+      },
+      {
+        "q": "What happens on the day of a roof repair in Maroubra?",
+        "a": "We arrive at the agreed time, set up safe access and protect gardens and paths. We then complete the repair, clean up the site and send you photos of the finished roof, so you can see exactly what was done even if you were not home."
+      },
+      {
+        "q": "What warranty comes with roof work in Maroubra?",
+        "a": "It depends on the work being done. The warranty that applies to your job is set out in writing with your quote, before anything starts. You can read it alongside the photos of your roof and the scope of the repair before you agree to go ahead."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "maroubraroofrepairs.com.au",
+        "note": "Its exact match domain and title carry the keyword, and it lists 8 service H3s including inspections and waterproofing, with a reviews section, across 1073 words."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "Its Service, LocalBusiness, City and BreadcrumbList schema tie the page firmly to the area, and it covers guttering and downpipes in depth."
+      },
+      {
+        "domain": "topviewroofing.com.au",
+        "note": "It uses 'roof repair Maroubra' across several H2s and has a process section and 6 repair type subsections, including tile repointing, over 1486 words."
+      },
+      {
+        "domain": "sydneyroofers.net.au",
+        "note": "It is thin at 407 words but carries Service and LocalBusiness schema and shows examples of its work in Maroubra."
+      },
+      {
+        "domain": "austekmetal.com.au",
+        "note": "At 2303 words it adds named reviews, 2 named local projects, coastal roofing considerations and 6 FAQs."
+      }
+    ]
+  },
+  "aiUsd": 0.1724,
+  "reportAt": "2026-12-28T06:32:15.491Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
