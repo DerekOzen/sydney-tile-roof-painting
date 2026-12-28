@@ -1,0 +1,1602 @@
+{
+  "pageId": "pg-131",
+  "path": "/roof-sarking-explained",
+  "keyword": "roof sarking explained",
+  "createdAt": "2026-12-28T07:52:59.537Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595099",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://pricewiseinsulation.com.au/blogs/blog/what-is-roof-sarking",
+      "domain": "pricewiseinsulation.com.au",
+      "title": "What Is Roof Sarking and Do You Need It?",
+      "position": 1
+    },
+    {
+      "url": "https://www.mitek.com.au/wp-content/uploads/2021/05/GN-Guideline-180.pdf",
+      "domain": "mitek.com.au",
+      "title": "SARKING - WHEN TO USE IT",
+      "position": 2
+    },
+    {
+      "url": "https://www.cloud9roofing.com.au/post/roof-sarking-explained-does-your-home-need-it",
+      "domain": "cloud9roofing.com.au",
+      "title": "Roof Sarking Explained: Does Your Home Need It?",
+      "position": 3
+    },
+    {
+      "url": "https://etroofing.com.au/blog/roof-sarking-explained/",
+      "domain": "etroofing.com.au",
+      "title": "Roof Sarking: Types, Costs & Benefits 2026",
+      "position": 4
+    },
+    {
+      "url": "https://www.profitinsulation.com.au/what-is-sisalation-foil-sarking-and-wall-wraps-explained",
+      "domain": "profitinsulation.com.au",
+      "title": "What Is Sisalation? Foil, Sarking and Wall Wraps Explained",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "sarking",
+      "volume": 6600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sarking",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking on roof",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "installing roof sarking",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is sarking",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking insulation",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking meaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking foil",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is roof sarking",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is sarking in roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is sarking on a roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking paper",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sarking installation cost",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sarking insulation",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking installation",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to install sarking under metal roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is sarking in a roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sisalation vs sarking",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "is sarking required for colorbond roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof sarking",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal.roof sarking",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sarking repair",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking definition",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking membrane",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking under roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof sarking",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what does sarking do",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "what is sarking in construction",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking board",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sarking roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "wall sarking australian standards",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.056,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595099",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:56:14.183Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://pricewiseinsulation.com.au/blogs/blog/what-is-roof-sarking",
+        "domain": "pricewiseinsulation.com.au",
+        "title": "What Is Roof Sarking and Do You Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.mitek.com.au/wp-content/uploads/2021/05/GN-Guideline-180.pdf",
+        "domain": "mitek.com.au",
+        "title": "SARKING - WHEN TO USE IT",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.cloud9roofing.com.au/post/roof-sarking-explained-does-your-home-need-it",
+        "domain": "cloud9roofing.com.au",
+        "title": "Roof Sarking Explained: Does Your Home Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://etroofing.com.au/blog/roof-sarking-explained/",
+        "domain": "etroofing.com.au",
+        "title": "Roof Sarking: Types, Costs & Benefits 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.profitinsulation.com.au/what-is-sisalation-foil-sarking-and-wall-wraps-explained",
+        "domain": "profitinsulation.com.au",
+        "title": "What Is Sisalation? Foil, Sarking and Wall Wraps Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.constructor.net.au/roof-sarking-101-everything-you-need-to-know/",
+        "domain": "constructor.net.au",
+        "title": "Roof Sarking Explained: Essential Protection for Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://insulationeasy.com.au/what-is-roof-sarking/",
+        "domain": "insulationeasy.com.au",
+        "title": "Roof Sarking Explained: Is It Required and Do You Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://perthroofquotes.com/guides/roof-sarking-and-insulation/",
+        "domain": "perthroofquotes.com",
+        "title": "Roof Sarking Explained: Water, Heat, Dust and Insulation",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.csrbradford.com.au/expertise-and-advice/article-topics/insulation/selecting-the-right-roof-sarkin",
+        "domain": "csrbradford.com.au",
+        "title": "Selecting the right roof sarking for your climate zone",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://birakbuildingproducts.com.au/glossary/sarking/",
+        "domain": "birakbuildingproducts.com.au",
+        "title": "Sarking / Reflective Wrap explained | Cladding Glossary",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://buildingsuppliesaustralia.com.au/the-aussie-guide-to-foil-and-sarking/",
+        "domain": "buildingsuppliesaustralia.com.au",
+        "title": "The Aussie Guide to Foil & Sarking | Wall & Roof Insulation",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.toplineroofs.com.au/products/sarking",
+        "domain": "toplineroofs.com.au",
+        "title": "Sarking | Toplineroofs - Topline Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.youtube.com/watch?v=LXPC8N_lJJI",
+        "domain": "youtube.com",
+        "title": "The benefits of Enviroseal Roof Sarking",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://roofrestorationcanberra.com.au/blog/what-is-sarking-canberra/",
+        "domain": "roofrestorationcanberra.com.au",
+        "title": "What Is Roof Sarking? A Canberra Homeowner's Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.peakmanufacturing.com.au/insulation/sarking",
+        "domain": "peakmanufacturing.com.au",
+        "title": "Roof Sarking Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://omalleyroofing.com.au/guides/roof-sarking-explained-melbourne/",
+        "domain": "omalleyroofing.com.au",
+        "title": "What Is Roof Sarking? Do You Need It? | Melbourne Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://roofingoptions.com.au/blogs/roof-sarking-explained-what-it-is-why-it-matters-when-you-need-it/",
+        "domain": "roofingoptions.com.au",
+        "title": "Roof Sarking Explained: Why It Matters for Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.climatecontrol.com.au/what-is-roof-sarking/",
+        "domain": "climatecontrol.com.au",
+        "title": "What Is Roof Sarking, and Does Your Melbourne Home ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.facebook.com/fb-answers/sarking-roof-meaning/",
+        "domain": "facebook.com",
+        "title": "Sarking Roof Meaning",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://higginsroofing.com.au/the-basics-of-thermoseal-roof-sarking-for-your-reroofing-projects/",
+        "domain": "higginsroofing.com.au",
+        "title": "Thermoseal Roof Sarking: Re-Roofing Basics - Higgins Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://singhroofingsupplies.com.au/blog/roof-sarking/",
+        "domain": "singhroofingsupplies.com.au",
+        "title": "What is Roof Sarking, and Why Do You Need it?",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://ceilingpro.com.au/how-does-reflective-roof-sarking-work-in-perth-homes-today/",
+        "domain": "ceilingpro.com.au",
+        "title": "How Does Reflective Roof Sarking Work in Perth Homes Today?",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://learninglab.rmit.edu.au/Toolbox/buildright/content/bcgbc4010a/12_roof_systems/10_roof_cladding_tiles/page_004.htm",
+        "domain": "learninglab.rmit.edu.au",
+        "title": "Sarking",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.csrbradford.com.au/expertise-and-advice/article-topics/insulation/sarking-for-metal-roofing",
+        "domain": "csrbradford.com.au",
+        "title": "Design considerations prior to sarking selection for metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofrepairsperthwa.com.au/roof-sarking/",
+        "domain": "roofrepairsperthwa.com.au",
+        "title": "Roof Sarking",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.consolidatedenergy.com.au/roof-sarking",
+        "domain": "consolidatedenergy.com.au",
+        "title": "Roof Sarking & Foil Sarking - Consolidated Energy",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.roof-works.co.nz/blog/roof-sarking",
+        "domain": "roof-works.co.nz",
+        "title": "Roof Sarking: What It Is and Why It Matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.adaptroofing.com.au/what-is-sarking-a-simple-guide-for-australian-homeowners",
+        "domain": "adaptroofing.com.au",
+        "title": "What Is Sarking? A Simple Guide for Australian Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.colourmepainting.com.au/roof-sarking-101-what-is-it-and-why-is-it-important",
+        "domain": "colourmepainting.com.au",
+        "title": "Roof Sarking 101: What is It and Why is It Important?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://srservices.com.au/what-is-roof-sarking/",
+        "domain": "srservices.com.au",
+        "title": "What is Roof Sarking, and why is it important?",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.victorianroofing.com.au/roof-sarking-for-new-tile-roof-installation/",
+        "domain": "victorianroofing.com.au",
+        "title": "Roof Sarking - A Must for New Tile Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://yourlocalroofers.com.au/what-is-roof-sarking/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "What is Roof Sarking? Complete Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.houspect.com.au/wa/blog/entry/what-is-sarking.html",
+        "domain": "houspect.com.au",
+        "title": "What Is Sarking? | Roof Sarking Guide - Houspect WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.tradifyhq.com/blog/what-is-roof-sarking",
+        "domain": "tradifyhq.com",
+        "title": "What is Roof Sarking?",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.facebook.com/tiptoproofing2/videos/the-big-question-sarking-or-no-sarking-sarking-sits-under-the-roof-tiles-and-hel/2227009521178216/",
+        "domain": "facebook.com",
+        "title": "Sarking or No Sarking? Roofing Debate Explained in Melbourne",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.drhomes.com.au/blog/benefits-of-roof-sarking",
+        "domain": "drhomes.com.au",
+        "title": "Benefits of Roof Sarking",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://blog.rooroofing.com.au/homeowners-guide-to-roof-sarking",
+        "domain": "blog.rooroofing.com.au",
+        "title": "Homeowner's Guide to Roof Sarking",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://enviroflex.com.au/what-is-roof-sarking-complete-guide-for-australian-homes/",
+        "domain": "enviroflex.com.au",
+        "title": "What is Roof Sarking? Complete Guide for Australian Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://nationalcapitalroofing.com.au/what-is-sarking-and-does-your-canberra-roof-have-it/",
+        "domain": "nationalcapitalroofing.com.au",
+        "title": "What Is Sarking and Does Your Canberra Roof Have It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://mynewhomebrisbane.com.au/what-you-need-to-know/blog/32-what-is-sarking-and-do-we-need-it",
+        "domain": "mynewhomebrisbane.com.au",
+        "title": "What is Sarking? Do I Need It? - My New Home Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://manchesterroofing.com.au/what-is-roof-sarking/",
+        "domain": "manchesterroofing.com.au",
+        "title": "What Is Roof Sarking?",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://evobuild.com.au/what-is-sarking-and-why-is-it-important/",
+        "domain": "evobuild.com.au",
+        "title": "What is Sarking and Why is It Important?",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://apexroofpainting.com.au/roof-sarking/",
+        "domain": "apexroofpainting.com.au",
+        "title": "Roof Sarking vs Anticon: What's Under Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://abis.com.au/sarking/",
+        "domain": "abis.com.au",
+        "title": "Sarking | ABIS - Australian Building Inspection Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.youtube.com/watch?v=Xsmxc0rGL6M",
+        "domain": "youtube.com",
+        "title": "How to Install Sarking Insulation Above Rafters",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://www.justritestore.com.au/blog/roof-sarking-what-is-the-purpose/",
+        "domain": "justritestore.com.au",
+        "title": "Roof Sarking - What is the purpose?",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://roofrestorersperth.com.au/posts/roof-sarking-perth-guide/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Roof Sarking: Does Your Perth Home Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://roofrestorationnowra.com.au/blog/roof-sarking-nowra/",
+        "domain": "roofrestorationnowra.com.au",
+        "title": "Roof Sarking: Does Your Nowra Home Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.constructiondictionary.com.au/term/sarking",
+        "domain": "constructiondictionary.com.au",
+        "title": "sarking | National Dictionary of Building & Plumbing Terms",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://unleashplumbing.com.au/roof-sarking-versus-insulation/",
+        "domain": "unleashplumbing.com.au",
+        "title": "Roof Sarking Versus Insulation: Which Comes First?",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://shineupexteriorcleaning.com.au/what-is-roof-sarking/",
+        "domain": "shineupexteriorcleaning.com.au",
+        "title": "What Is Roof Sarking and How Does It Protect Your Home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.signatureroofing.com.au/what-is-sarking-and-why-is-it-important/",
+        "domain": "signatureroofing.com.au",
+        "title": "What is sarking and why is it important?",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=DC8tGGsKgxw",
+        "domain": "youtube.com",
+        "title": "How capillary action on sarking and building blanket can cause ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://duravex.com.au/what-is-roof-sarking-and-benefits-of-roof-sarking-for-sydney-homes/",
+        "domain": "duravex.com.au",
+        "title": "Benefits of Roof Sarking for Sydney Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://roofrestoration.co.nz/roofing/roof-sarking-explained-why-this-hidden-layer-is-essential-for-leak-prevention-insulation-and-long-term-roof-health/",
+        "domain": "roofrestoration.co.nz",
+        "title": "Roof Sarking Explained: Why This Hidden Layer Is Essential ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.watermasterroofing.com.au/sarking-insulation-which-one-metal-roofing-insulation-need/",
+        "domain": "watermasterroofing.com.au",
+        "title": "Sarking vs insulation: which does your metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.tiktok.com/@miitch___/video/7229468169558150402",
+        "domain": "tiktok.com",
+        "title": "How to Install Roof Sarking: A Guide for Metal Roofs in Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://buildingsuppliesaustralia.com.au/what-is-roof-sarking-and-why-is-it-important/",
+        "domain": "buildingsuppliesaustralia.com.au",
+        "title": "What Is Roof Sarking and Why Is It Important",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://hipages.com.au/discover/installing-sarking",
+        "domain": "hipages.com.au",
+        "title": "What is sarking and how to install it",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://gutterandroofrepairs.com.au/why-roof-sarking-is-important-to-protect-your-roof/",
+        "domain": "gutterandroofrepairs.com.au",
+        "title": "Why Roof Sarking is Important to Protect Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://fortified.com.au/roof-sarking-guide-for-australian-homes/",
+        "domain": "fortified.com.au",
+        "title": "What Is Roof Sarking? Types, Benefits and Roofing Rules",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://guttercleaningmelbourne.com.au/blog/what-is-sarking-and-how-does-it-protect-your-roof/",
+        "domain": "guttercleaningmelbourne.com.au",
+        "title": "What is Roof Sarking & How Does it Protect Your Home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://heavymetalroofing.com.au/news/roof-sarking-guide/",
+        "domain": "heavymetalroofing.com.au",
+        "title": "Roof Sarking: Do You Need It Under a Metal Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.csrbradford.com.au/expertise-and-advice/article-topics/insulation/sarking-and-ventilation",
+        "domain": "csrbradford.com.au",
+        "title": "Sarking and Ventilation | Roof Sarking",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://landmarkinspections.com.au/blog/what-is-roof-sarking/",
+        "domain": "landmarkinspections.com.au",
+        "title": "What Is Roof Sarking? | Meaning, Benefits and Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://austoplineroofing.com.au/learn-how-roof-sarking-helps-with-cutting-the-energy-bills/",
+        "domain": "austoplineroofing.com.au",
+        "title": "Learn How Roof Sarking Helps With Cutting The Energy Bills",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.facebook.com/groups/MyEfficientElectricHome/posts/6281000415277682/",
+        "domain": "facebook.com",
+        "title": "Understanding roof sarking for home building",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://higginsroofing.com.au/what-is-roof-sarking-for-roofing-tiles-when-do-you-need-it/",
+        "domain": "higginsroofing.com.au",
+        "title": "What Is Roof Sarking for Roofing Tiles? When Do You Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://melbournerooftilerepairs.com.au/what-is-the-difference-between-roof-sarking-and-sisilation/",
+        "domain": "melbournerooftilerepairs.com.au",
+        "title": "What is the difference between roof sarking and sisilation?",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://supahandy.com.au/what-is-roof-sarking-and-can-we-install-roof-sarking-to-existing-roof/",
+        "domain": "supahandy.com.au",
+        "title": "What is roof sarking and can we install ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://oncallemergencyplumbers.com.au/roof-sarking-and-insulation-effects-on-condensation-and-leaks/",
+        "domain": "oncallemergencyplumbers.com.au",
+        "title": "Roof Sarking & Insulation: Stop Condensation and Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://roofingcompanies.com.au/roof-upgrades/roof-insulation-and-sarking/",
+        "domain": "roofingcompanies.com.au",
+        "title": "Roof Insulation and Sarking: R-Values, Batts, Blankets ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofguardroofing.com.au/what-is-the-purpose-of-roof-sisilation/",
+        "domain": "roofguardroofing.com.au",
+        "title": "What Is Roof Sarking (Sisalation)?",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://tagg.com.au/what-is-sarking-and-why-you-should-use-it/",
+        "domain": "tagg.com.au",
+        "title": "What Is Sarking And Why You Should Use It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://roofs.com.au/roof-sarking-vapour-control-permeable-vs-non-permeable-membranes-australia-climate-zones/",
+        "domain": "roofs.com.au",
+        "title": "Roof Sarking, Vapour Control, Permeable vs. Non-Permeable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://pricewiseinsulation.com.au/blogs/blog/roof-sarking-insulation-reduces-heat",
+        "domain": "pricewiseinsulation.com.au",
+        "title": "Roof Sarking – Dealing with Heat at the Source",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://roofbros.com.au/blog/how-to-choose-the-right-roof-sarking/",
+        "domain": "roofbros.com.au",
+        "title": "How To Choose The Right Roof Sarking & Underlays",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://metropolitanroofrepair.com.au/roof-sarking-explained-benefits-requirements-installation-tips/",
+        "domain": "metropolitanroofrepair.com.au",
+        "title": "What Is Roof Sarking? | Benefits, Requirements & When ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.facebook.com/fb-answers/what-is-sarking-in-a-roof/",
+        "domain": "facebook.com",
+        "title": "What Is Sarking in a Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.victordoors.com/news/roof-sarking-membrane-what-it-does-and-how-to-choose-the-right-one-2198662.html",
+        "domain": "victordoors.com",
+        "title": "Roof Sarking Membrane: What It Does and How to Choose ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://vertecroofing.com.au/what-is-roof-sarking/",
+        "domain": "vertecroofing.com.au",
+        "title": "What Is Roof Sarking? - Vertec Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://ownerinspections.com.au/articles/the-importance-of-sarking-in-building-construction",
+        "domain": "ownerinspections.com.au",
+        "title": "Roof Sarking in Australia: Benefits and Requirements",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://sydneyroofingandgutters.com.au/guides/what-is-roof-sarking/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "What is Roof Sarking?",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://homeinsulationonline.com.au/blogs/news/what-is-roof-sarking",
+        "domain": "homeinsulationonline.com.au",
+        "title": "What is Roof Sarking?",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.facebook.com/CooeeArchitecture/videos/planning-a-build-save-this-one-theres-a-lot-of-dangerous-confusion-around-sarkin/1047290967745323/",
+        "domain": "facebook.com",
+        "title": "Wrong Wrap Causes Rotting Walls: Vapour Permeable Sarking ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=8HQr1j6Db2o",
+        "domain": "youtube.com",
+        "title": "Insulation of the pitched roof - SARKING - Unilin Insulation",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.theroofingprofessionalseastside.com.au/2020/10/09/what-is-sarking-and-sisalation/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "What is Sarking and Sisalation?",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.ikinghousewrap.com/article/en/what-is-sarking-on-a-roof.html",
+        "domain": "ikinghousewrap.com",
+        "title": "What Is Sarking on a Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://evobuild.com.au/what-is-roof-sarking-and-do-you-need-it/",
+        "domain": "evobuild.com.au",
+        "title": "What Is Roof Sarking, and Do You Need It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://centralcoastroofing.au/blog/sarking-under-metal-roofing/",
+        "domain": "centralcoastroofing.au",
+        "title": "Sarking Under Metal Roofing: What It Is and Why It Matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://roofrepairservices.com.au/what-is-roof-sarking/",
+        "domain": "roofrepairservices.com.au",
+        "title": "What Is Roof Sarking? Understanding the Benefits and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.facebook.com/100040278323345/videos/what-is-sarking-why-is-it-crucial-for-your-roof/992352406048525/",
+        "domain": "facebook.com",
+        "title": "Why Roof Leaks Are Tricky to Find and How Sarking Helps",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=SHsE0BBTjNk",
+        "domain": "youtube.com",
+        "title": "condensation problem under roof sarking causes and solutions",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://adelaideinsulationcentre.com.au/blogs/news/what-is-roof-sarking-and-why-it-matters-for-adelaide-homes",
+        "domain": "adelaideinsulationcentre.com.au",
+        "title": "What is Roof Sarking? (And Why It Matters for Adelaide ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://fortified.com.au/what-is-roof-sarking/",
+        "domain": "fortified.com.au",
+        "title": "What Is Roof Sarking? A Complete Guide for Australian ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.strongguard.com.au/news/what-is-roof-sarking-frequently-asked-questions-about-roof-insulation/",
+        "domain": "strongguard.com.au",
+        "title": "What Is Roof Sarking? | Frequently Asked Questions",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.allcoastroofing.com.au/blog/sarking-green-building-maximising-energy-efficiency/",
+        "domain": "allcoastroofing.com.au",
+        "title": "Sarking and Green Building: Maximising Energy Efficiency",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://pricewiseinsulation.com.au/blogs/blog/what-is-roof-sarking",
+    "https://www.mitek.com.au/wp-content/uploads/2021/05/GN-Guideline-180.pdf",
+    "https://www.cloud9roofing.com.au/post/roof-sarking-explained-does-your-home-need-it",
+    "https://etroofing.com.au/blog/roof-sarking-explained/",
+    "https://www.profitinsulation.com.au/what-is-sisalation-foil-sarking-and-wall-wraps-explained"
+  ],
+  "chosenAt": "2026-12-28T07:56:14.585Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/roof-sarking-explained",
+    "ok": true,
+    "title": "Roof Sarking Explained | Do You Need It?",
+    "meta": "What roof sarking does, how it differs under tile and metal roofs, whether it is needed and when to add it during a re-roof in Sydney.",
+    "h1": "Roof Sarking Explained",
+    "headings": [
+      "H1: Roof Sarking Explained",
+      "H2: What Sarking Does",
+      "H2: Sarking in Tile vs Metal Roofs",
+      "H2: Adding Sarking During a Re-Roof",
+      "H2: Signs a Roof Lacks Sarking",
+      "H2: How Sarking Is Installed",
+      "H2: What Adding Sarking Costs",
+      "H2: When to Call a Professional Roofer",
+      "H3: What is roof sarking?",
+      "H3: Can sarking be added without a re-roof?",
+      "H3: Does sarking keep a house cooler?"
+    ],
+    "words": 380,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://pricewiseinsulation.com.au/blogs/blog/what-is-roof-sarking",
+      "ok": true,
+      "title": "What Is Roof Sarking and Do You Need It? | Pricewise Insulation",
+      "meta": "What is roof sarking? Do you need it for your home? When is the ideal time to install and what are the best roof sarking insulation products?",
+      "h1": "",
+      "headings": [
+        "H2: Welcome to Pricewise Insulation! Select your state below:",
+        "H2: What are you buying for?",
+        "H2: What Is Sarking?",
+        "H2: What Are The Benefits of Sarking?",
+        "H2: Is Sarking the Same as Insulation?",
+        "H2: Does Sarking Reduce Heat?",
+        "H2: Does Roof Sarking Insulation Have an R-value?",
+        "H2: Is Roof Sarking Necessary?",
+        "H2: When Should Roof Sarking Be Installed?",
+        "H2: Can You Put Sarking in an Existing Roof?",
+        "H2: Can You Repair Roof Sarking?",
+        "H2: How Much Does Roof Sarking Cost?",
+        "H2: What Is the Best Roof Sarking in Australia?",
+        "H2: Buy Roof Sarking Insulation Online Today",
+        "H3: Kingspan Air-Cell Insuliner Insulation",
+        "H3: Trade Select by Ametalin ThermalBreak 7 Foil Insulation",
+        "H3: Knauf Earthwool Roofing Blanket Roll with Foil Facing",
+        "H2: 14 comments",
+        "H2: Your cart is empty",
+        "H2: Your cart is empty",
+        "H2: ' + (pick ? 'When will you collect?' : 'When should we deliver?') + '",
+        "H2: Send your cart to our team",
+        "H3: Thanks, we&rsquo;ve got your cart.",
+        "H2: Someone shared a cart with you"
+      ],
+      "words": 2904,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.mitek.com.au/wp-content/uploads/2021/05/GN-Guideline-180.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 10251,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.cloud9roofing.com.au/post/roof-sarking-explained-does-your-home-need-it",
+      "ok": true,
+      "title": "Roof Sarking Explained: Does Your Home Need It?",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: What is roof sarking?",
+        "H2: What roof sarking actually does",
+        "H2: Does the NCC require roof sarking in Australia?",
+        "H2: Do tiled roofs need sarking in Australia?",
+        "H2: Do metal roofs need sarking in Australia?",
+        "H2: Roof sarking by roof type and situation: quick reference",
+        "H2: Vapour permeance: the detail most quotes skip",
+        "H2: When Northern Beaches homeowners should ask about sarking",
+        "H2: What to ask when reviewing your roofing quote",
+        "H2: Frequently asked questions about roof sarking",
+        "H2: The bottom line"
+      ],
+      "words": 1703,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "ItemPage",
+        "ImageObject",
+        "Organization"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://etroofing.com.au/blog/roof-sarking-explained/",
+      "ok": true,
+      "title": "Roof Sarking: Types, Costs & Benefits 2026 | E.T. Roofing",
+      "meta": "What is roof sarking and does your Melbourne home need it? Types, costs ($15–$25/m²), building code rules and insulation benefits explained.",
+      "h1": "Roof Sarking Explained",
+      "headings": [
+        "H1: Roof Sarking Explained",
+        "H2: What Is Roof Sarking?",
+        "H2: Why Melbourne Homes Need Sarking",
+        "H2: Types of Roof Sarking",
+        "H3: 1. Reflective Foil Sarking",
+        "H3: 2. Non-Reflective (Breathable) Sarking",
+        "H3: 3. Insulating Sarking (Combination Products)",
+        "H2: Is Roof Sarking Required by Law in Melbourne?",
+        "H2: How Much Does Roof Sarking Cost in Melbourne?",
+        "H2: How Sarking Is Installed",
+        "H2: Signs Your Home Needs Sarking",
+        "H2: Sarking vs Insulation: What's the Difference?",
+        "H2: Get Sarking Installed by Melbourne's Roof Experts",
+        "H3: Related Guides",
+        "H2: Frequently Asked Questions"
+      ],
+      "words": 2610,
+      "faqs": 1,
+      "schemaTypes": [
+        "RoofingContractor",
+        "ImageObject",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "City",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "BreadcrumbList",
+        "ListItem",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.profitinsulation.com.au/what-is-sisalation-foil-sarking-and-wall-wraps-explained",
+      "ok": true,
+      "title": "What Is Sisalation? Foil, Sarking and Wall Wraps Explained",
+      "meta": "What is Sisalation? Learn how reflective foil, roof sarking and wall wraps work with bulk batts to keep Gold Coast homes cooler, drier and more comfortable.",
+      "h1": "What Is Sisalation? Foil, Sarking and Wall Wraps Explained",
+      "headings": [
+        "H4: Get In Touch",
+        "H1: What Is Sisalation? Foil, Sarking and Wall Wraps Explained",
+        "H2: Key Takeaways",
+        "H2: What Is Sisalation and How Does Reflective Foil Work?",
+        "H3: Where Sisalation is used in a home",
+        "H2: Reflective Foil vs Bulk Batts in a Hot, Humid Queensland Climate",
+        "H3: What bulk batts do",
+        "H3: How reflective foil helps",
+        "H3: The system approach",
+        "H3: Moisture and condensation",
+        "H3: Common Gold Coast roof types",
+        "H2: Choosing and Installing Sisalation, Sarking and Wall Wraps with Pro-Fit Insulation",
+        "H3: Products matched to your home",
+        "H3: Installation principles that matter",
+        "H3: Common homeowner questions",
+        "H2: Frequently Asked Questions about Sisalation and Reflective Foil",
+        "H3: Do I still need ceiling batts if I have Sisalation under my roof?",
+        "H3: Can Sisalation be added to an existing home without replacing the roof?",
+        "H3: Will reflective foil help with condensation and mould in my roof cavity?",
+        "H3: Is Sisalation suitable for metal and tiled roofs?",
+        "H3: How do I know which wall wrap is right for my renovation?",
+        "H3: Recent Posts",
+        "H3: How Long Does Insulation Last? Signs It Needs Replacing",
+        "H3: Does Acoustic Insulation Really Reduce Noise at Home?",
+        "H3: Polyester vs Glasswool Insulation: Which Suits Your Ceiling?",
+        "H3: Insulation Vacuum Removal: What Affects the Cost?",
+        "H3: Cold Floors and Draughts: How We Sorted Our Robina Home",
+        "H3: From Stifling to Sorted: Roof Ventilation Fixed Our Coomera Home",
+        "H3: Why I Chose Pro-Fit After 3 Quotes: A Mudgeeraba Story",
+        "H3: Renovation Revelation: Insulation That Changed Our Helensvale Home",
+        "H3: Old Insulation, New Home: Our Varsity Lakes Removal Story",
+        "H3: How Roof Insulation Transformed Our Burleigh Heads Home",
+        "H2: Contact Us",
+        "H2: Get In Touch",
+        "H2: Visit Us"
+      ],
+      "words": 2125,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the basics of roof sarking in about 380 words with 7 H2s and 3 short Q&As, while the ranking competitors run 1,703 to 2,904 words and cover sarking types, sarking vs insulation, building code requirements, retrofitting and a quick reference table. It has a named author and an updated date but no schema, no table and no stated trust facts, so it trails every competitor on depth, structure and structured data.",
+    "scoreNow": 41,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 13,
+        "max": 25,
+        "reason": "The page covers 7 topics (purpose, tile vs metal, re-roof timing, signs, installation, cost factors, when to call a pro). It misses sarking types, sarking vs insulation, NCC requirements, retrofitting an existing roof and repair, which 3 to 4 of the 5 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "The page uses 'sarking', 'roof sarking' and 'what is roof sarking'. It does not use 'sarking on roof' (2,900), 'what is sarking' (880), 'sarking insulation' (260), 'sarking meaning' (260) or 'sarking foil' (210)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 one-line Q&As. Pro-Fit answers 5 full FAQ questions and Cloud9 and E.T. Roofing each have an FAQ section, and they cover NCC rules, retrofitting and condensation."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "The page has 380 words against 1,703 (Cloud9), 2,125 (Pro-Fit), 2,610 (E.T. Roofing) and 2,904 (Pricewise), so it is under a quarter of the median competitor length."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 7 H2s, 3 H3s and 0 tables. Cloud9 has a 'by roof type and situation' quick reference table and E.T. Roofing uses 3 H3s to compare sarking types."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema. 4 of the 5 competitors use BlogPosting, and they add Person, Organization or BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a named author byline and an 'Updated 13 December 2026' date. It does not state the licence or the 25 years in business, and it cites no standard, while Cloud9 and E.T. Roofing reference the NCC."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Definition of sarking",
+        "evidence": "Quick Answer: 'Sarking is the membrane under the tiles or sheets. It catches wind driven rain, cuts dust and helps keep the roof space cooler.'"
+      },
+      {
+        "topic": "What sarking does",
+        "evidence": "H2: What Sarking Does: 'catches water blown under tiles, keeps out dust and embers, and reflective types reduce heat'"
+      },
+      {
+        "topic": "Tile vs metal roof sarking",
+        "evidence": "H2: Sarking in Tile vs Metal Roofs"
+      },
+      {
+        "topic": "Adding sarking during a re-roof",
+        "evidence": "H2: Adding Sarking During a Re-Roof: 'The best time to add sarking is when the old roof is off.'"
+      },
+      {
+        "topic": "Signs a roof has no sarking",
+        "evidence": "H2: Signs a Roof Lacks Sarking: daylight between tiles, dust and leaves, drips in wind driven rain, hot roof space"
+      },
+      {
+        "topic": "Installation method",
+        "evidence": "H2: How Sarking Is Installed: 'laid across the rafters with overlaps, draped slightly so water runs to the gutter, then held by the battens'"
+      },
+      {
+        "topic": "Cost factors",
+        "evidence": "H2: What Adding Sarking Costs: roof size, re-roof or not, membrane type, access"
+      },
+      {
+        "topic": "Heat reduction",
+        "evidence": "H3: Does sarking keep a house cooler?"
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "'Written by Amir Aboueemehrizi', 'Updated 13 December 2026'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Types of sarking (reflective foil, breathable, insulating blanket)",
+        "why": "'sarking foil' has 210 searches and 'sarking paper' has 170. 3 of 5 competitors (E.T. Roofing, Pricewise, Pro-Fit) break down the types.",
+        "keywords": [
+          "sarking foil",
+          "sarking paper",
+          "sarking membrane"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Sarking vs insulation",
+        "why": "'sarking insulation' has 260 searches and 'roof sarking insulation' has 110. 3 of 5 competitors have a dedicated sarking vs insulation section.",
+        "keywords": [
+          "sarking insulation",
+          "roof sarking insulation"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Plain definition and meaning of sarking",
+        "why": "'sarking' has 6,600 searches, 'what is sarking' 880 and 'sarking meaning' 260. Every competitor opens with a full 'What is sarking' section, while this page has a single sentence.",
+        "keywords": [
+          "sarking",
+          "what is sarking",
+          "sarking meaning",
+          "sarking definition",
+          "what is sarking in construction"
+        ],
+        "volume": 6600,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Is sarking required (NCC and Australian Standards)",
+        "why": "Cloud9 and E.T. Roofing both have a 'required by law / NCC' section, and the MiTek guideline is a technical standards document. 'wall sarking australian standards' has 40 searches.",
+        "keywords": [
+          "is sarking required for colorbond roof",
+          "wall sarking australian standards"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Adding sarking to an existing roof (retrofit)",
+        "why": "Pricewise, Pro-Fit and the page's own H3 raise this question, but the page answers it in one line. Competitors explain the options.",
+        "keywords": [
+          "sarking on roof",
+          "sarking under roof tiles"
+        ],
+        "volume": 2900,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Quick reference table by roof type and situation",
+        "why": "Cloud9 ranks with a quick reference table. This page has 0 tables, and the Nifty rule requires guides to carry the comparison their topic implies.",
+        "keywords": [
+          "tile roof sarking",
+          "metal roof sarking"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Condensation and vapour permeance",
+        "why": "Cloud9 has a vapour permeance section and Pro-Fit covers moisture and condensation. The page only mentions condensation briefly for metal roofs.",
+        "keywords": [
+          "sarking membrane"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Sisalation vs sarking",
+        "why": "'sisalation vs sarking' has 70 searches, and Pro-Fit ranks with a full sisalation explainer.",
+        "keywords": [
+          "sisalation vs sarking"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Does sarking have an R-value / reduce heat",
+        "why": "Pricewise has separate H2s for 'Does Sarking Reduce Heat?' and 'Does Roof Sarking Insulation Have an R-value?'.",
+        "keywords": [
+          "what does sarking do"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Can damaged sarking be repaired",
+        "why": "Pricewise covers 'Can You Repair Roof Sarking?'. 'roof sarking repair' has 50 searches, so the topic belongs here as an explanation with a link to the repairs service, not as a target.",
+        "keywords": [],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Questions to ask when reviewing a roofing quote",
+        "why": "Cloud9 has a 'What to ask when reviewing your roofing quote' section, which gives readers decision support that links naturally to a quote.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof sarking explained",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1"
+      },
+      {
+        "keyword": "sarking",
+        "volume": 6600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1 and opening definition"
+      },
+      {
+        "keyword": "sarking on roof",
+        "volume": 2900,
+        "intent": "informational",
+        "inPage": false,
+        "where": "opening definition paragraph and 'Adding Sarking to an Existing Roof' section"
+      },
+      {
+        "keyword": "what is sarking",
+        "volume": 880,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 'What Is Sarking?' leading the page"
+      },
+      {
+        "keyword": "sarking insulation",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 'Sarking vs Insulation'"
+      },
+      {
+        "keyword": "sarking meaning",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "definition sentence under 'What Is Sarking?'"
+      },
+      {
+        "keyword": "sarking foil",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 'Types of Sarking', H3 reflective foil"
+      },
+      {
+        "keyword": "what is roof sarking",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": true,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "sarking paper",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "'Types of Sarking' section"
+      },
+      {
+        "keyword": "sisalation vs sarking",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "short H3 under 'Types of Sarking'"
+      },
+      {
+        "keyword": "is sarking required for colorbond roof",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on NCC requirements and FAQ"
+      },
+      {
+        "keyword": "what does sarking do",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 'What Sarking Does' reworded to 'What Does Sarking Do?'"
+      },
+      {
+        "keyword": "sarking under roof tiles",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "'Sarking in Tile vs Metal Roofs' tile paragraph"
+      },
+      {
+        "keyword": "tile roof sarking",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": true,
+        "where": "'Sarking in Tile vs Metal Roofs' section and table"
+      },
+      {
+        "keyword": "sarking membrane",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "'Types of Sarking' and condensation section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Sarking Explained, Sydney | Sydney Tile Roof Painting",
+      "meta": "What roof sarking is, the types used under tiles and metal, how it differs from insulation, whether Sydney homes need it and when to add it on a re-roof.",
+      "h1": "Roof Sarking Explained: What It Is and Do You Need It?"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "What Is Sarking?",
+        "what": "Open with a 40 to 60 word answer-first definition of sarking on a roof, giving its meaning in plain words (a membrane over the rafters and under the battens), then explain where it sits in tile and metal roofs."
+      },
+      {
+        "action": "improve",
+        "section": "What Sarking Does",
+        "what": "Rename the section to 'What Does Sarking Do?' and expand each function (wind driven rain, dust, embers, heat) into a short paragraph rather than one sentence."
+      },
+      {
+        "action": "add",
+        "section": "Types of Sarking",
+        "what": "Add H3s for reflective sarking foil, breathable (non-reflective) membrane and insulating blanket products, and mention sarking paper. Include a short sisalation vs sarking note that explains the name and does not name products the business does not supply."
+      },
+      {
+        "action": "add",
+        "section": "Sarking vs Insulation",
+        "what": "Explain that sarking insulation products combine a membrane with a blanket and that sarking alone is not ceiling insulation. Describe the R-value question in general terms without inventing figures."
+      },
+      {
+        "action": "add",
+        "section": "Is Sarking Required in Sydney?",
+        "what": "Explain in general terms where the NCC and Australian Standards come into play, including whether sarking is required for a Colorbond roof. Flag that the exact requirement depends on the roof and site, and have a qualified reviewer verify the wording before publishing."
+      },
+      {
+        "action": "add",
+        "section": "Sarking by Roof Type: Quick Reference",
+        "what": "Add a real table with columns for roof type (tile, metal, re-roof, existing roof), the main job sarking does and when it is usually added. Use only facts already on the page plus verified standards content, placed under a question-style heading."
+      },
+      {
+        "action": "improve",
+        "section": "Adding Sarking During a Re-Roof",
+        "what": "Merge the one-line H3 answer into this section, explain the options for adding sarking to an existing roof, and say plainly that it is usually done when the roof is off. Mention a full roof replacement briefly and link to /what-are-the-signs-you-need-to-hire-a-roof-replacement-service rather than covering replacement signs here."
+      },
+      {
+        "action": "improve",
+        "section": "Sarking in Tile vs Metal Roofs",
+        "what": "Expand the tile paragraph on sarking under roof tiles and the metal paragraph on condensation and vapour permeance. Mention metal vs tile choice briefly and link to /why-is-metal-roofing-better-than-other-roofing-materials."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the business's real trust facts from the Client Fact Register (licence details once supplied, 25 years in business) and link to the roof repairs service page for damaged sarking, without promising an install service the client has not confirmed."
+      },
+      {
+        "action": "add",
+        "section": "Frequently Asked Questions",
+        "what": "Turn the 3 one-line answers into 6 full answer-first Q&As and add BlogPosting, Person, BreadcrumbList and FAQPage schema that mirror the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is roof sarking?",
+        "a": "Roof sarking is a reflective or breathable membrane laid over the rafters and under the battens of a tile or metal roof. It catches rain blown under the tiles or sheets, keeps out dust and embers, and reflective types reduce the heat that reaches the roof space. It sits hidden beneath the roof covering."
+      },
+      {
+        "q": "What does sarking do on a tile roof?",
+        "a": "On a tile roof, sarking catches rain and dust blown between the tiles before it reaches the roof space. Wind driven rain can push water under tiles, and the membrane is draped slightly between the rafters so that water runs down to the gutter instead of dripping onto the ceiling below."
+      },
+      {
+        "q": "Can sarking be added without a re-roof?",
+        "a": "Sarking is usually added when the old roof is off, because it goes on over the rafters before the new battens and the new roof are fitted. Adding it to an existing roof depends on the roof itself, so the best step is to have your roof inspected and ask about the options."
+      },
+      {
+        "q": "How can I tell if my roof has no sarking?",
+        "a": "Common signs are daylight visible between the tiles when you look from inside the roof space, dust and leaves collecting in the roof space, drips during wind driven rain and a very hot roof space. Any of these suggests the roof may lack sarking or that the existing membrane has failed."
+      },
+      {
+        "q": "Does sarking keep a house cooler?",
+        "a": "Reflective sarking reduces the heat that comes into the roof space through the roof covering. On metal roofs, sarking is often combined with an insulation blanket to help manage heat, condensation and noise. How much difference it makes depends on the membrane or blanket chosen and the rest of the roof."
+      },
+      {
+        "q": "What affects the cost of adding sarking?",
+        "a": "The main factors are the size of the roof, whether the sarking goes in as part of a re-roof, the type of membrane or blanket used and how easy the roof is to access. Because the same job can cost very different amounts on different roofs, a written quote after an inspection gives the real figure."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "cloud9roofing.com.au",
+        "note": "Uses a quick reference table by roof type, separate NCC, tile and metal requirement sections, and a vapour permeance section that most guides skip."
+      },
+      {
+        "domain": "etroofing.com.au",
+        "note": "Breaks sarking into three typed H3s (reflective, breathable, insulating), adds legal requirement and sarking vs insulation sections, and carries rich RoofingContractor and BlogPosting schema."
+      },
+      {
+        "domain": "pricewiseinsulation.com.au",
+        "note": "Answers every follow-up question as its own H2 (R-value, retrofit, repair, cost, is it necessary) across 2,904 words."
+      },
+      {
+        "domain": "profitinsulation.com.au",
+        "note": "Opens with a Key Takeaways block, explains sisalation vs sarking, and answers 5 full FAQs including retrofit and condensation."
+      },
+      {
+        "domain": "mitek.com.au",
+        "note": "Ranks a 10,251 word technical guideline, which shows that searchers and Google value standards-level detail on sarking."
+      }
+    ]
+  },
+  "aiUsd": 0.2023,
+  "reportAt": "2026-12-28T07:57:24.880Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
