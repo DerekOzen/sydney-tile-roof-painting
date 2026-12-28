@@ -1,0 +1,1340 @@
+{
+  "pageId": "pg-79",
+  "path": "/suburbs/roof-repairs-chatswood",
+  "keyword": "roof repairs chatswood",
+  "createdAt": "2026-12-28T06:18:08.289Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594937",
+  "serpDone": true,
+  "location": {
+    "code": 9197753,
+    "name": "Chatswood, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://kangaroof.com.au/locations/chatswood/",
+      "domain": "kangaroof.com.au",
+      "title": "Roof Repairs Chatswood | Expert Roofers | Kangaroof",
+      "position": 1
+    },
+    {
+      "url": "https://empireroofing.com.au/locations/chatswood-roofing-services",
+      "domain": "empireroofing.com.au",
+      "title": "Roofing Services in Chatswood | Empire Roofing",
+      "position": 2
+    },
+    {
+      "url": "https://hookysroofing.sydney/chatswood/",
+      "domain": "hookysroofing.sydney",
+      "title": "Roofing & Roof Repairs Chatswood",
+      "position": 3
+    },
+    {
+      "url": "https://northshoreroofinggutters.com.au/roofer-chatswood",
+      "domain": "northshoreroofinggutters.com.au",
+      "title": "Roofer Chatswood | Roof Repairs & Replacement",
+      "position": 4
+    },
+    {
+      "url": "https://roofernearme.com.au/",
+      "domain": "roofernearme.com.au",
+      "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofer near me chatswood",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs chatswood",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0485,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594937",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:22:21.732Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://kangaroof.com.au/locations/chatswood/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Chatswood | Expert Roofers | Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://empireroofing.com.au/locations/chatswood-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Chatswood | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://hookysroofing.sydney/chatswood/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roofing & Roof Repairs Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://northshoreroofinggutters.com.au/roofer-chatswood",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Chatswood | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofrepairssydney.com.au/areas/chatswood/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Roof Repairs Chatswood 2067: Restoration, Strata & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.service.com.au/find/roof-repairs-cleaning/chatswood-nsw",
+        "domain": "service.com.au",
+        "title": "Roof Repairs in Chatswood, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.facebook.com/roofernearmesydney/",
+        "domain": "facebook.com",
+        "title": "Roofer Near Me - Sydney Roofing Experts | Chatswood NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/chatswood",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Chatswood NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://oneoakroofrepairs.com.au/roof-repairs/chatswood",
+        "domain": "oneoakroofrepairs.com.au",
+        "title": "Roof Repairs Chatswood | Same-Day Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://tqnconstruct.com/services/roof-repairs/nsw/chatswood/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Repairs Chatswood | Leaks, Tiles & Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://skydogroofing.com.au/suburbs/roofing-in-chatswood/",
+        "domain": "skydogroofing.com.au",
+        "title": "Roofing Chatswood, Willoughby & Castle Cove",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://stevensroofingandbuilding.com.au/areas/chatswood/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Chatswood | Roof Repairs & Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.yellowpages.com.au/chatswood-nsw-2067/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Chatswood, NSW 2067",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.sydneyroofers.net.au/locations/chatswood--roofing-services",
+        "domain": "sydneyroofers.net.au",
+        "title": "Chatswood | Roofing Services | Roof Repairs & Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://a1gutters.com.au/roofing-chatswood/",
+        "domain": "a1gutters.com.au",
+        "title": "Roofer in Chatswood – Roof Repairs, Gutters & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://fivestarroofing.com.au/sydney/locations/roofing-chatswood/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Roofing in Chatswood | Repairs, Restorations, Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sydneyroofrestorers.com.au/services/chatswood-nsw-2067/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Chatswood Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.whereis.com/chatswood-nsw-2057/roof-restoration-repairs?page=3",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in Chatswood, NSW 2057",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/chatswood-nsw-2067",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Chatswood NSW 2067",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://www.sydney-roofing.com.au/roof-restoration-chatswood-2/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Restoration Chatswood - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofernearme.com.au/roofing-chatswood",
+        "domain": "roofernearme.com.au",
+        "title": "Roofing In Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.northshoreroofs.com.au/chatswood",
+        "domain": "northshoreroofs.com.au",
+        "title": "Chatswood Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://dbzcontracting.com.au/service-areas/north-shore",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing North Shore | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.airtasker.com/au/services/roofing/chatswood-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Chatswood",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://actionroofing.com.au/roof-repairs/chatswood/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repair Chatswood | Roofing Experts - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://localroofingcompany.com.au/areas/chatswood/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Chatswood – Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://northshoreroofinggutters.com.au/roof-replacement-chatswood",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roof Replacement Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://northshoreroofinggutters.com.au/roof-replacement-chatswood",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roof Replacement Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/roof-repair/chatswood/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Tile Roof Repair in Chatswood | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.newtechroofing.com.au/chatswood/",
+        "domain": "newtechroofing.com.au",
+        "title": "Roofing Contractor in Chatswood - New Tech Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://diamondconstruct.com.au/suburbs/roofing-chatswood",
+        "domain": "diamondconstruct.com.au",
+        "title": "Roofing & Roof Repairs in Chatswood NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.allroofingservices.com.au/chatswood/",
+        "domain": "allroofingservices.com.au",
+        "title": "Looking for a Trusted Roofing Specialist in Chatswood ?",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://activeroofing.net.au/roof-repairs/new-south-wales/chatswood/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Repairs - Chatswood, NSW - Activeroofing.net.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://roofrepairschatswood.com.au/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Roof Repairs Chatswood | Roofing Experts in Sydney's North ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Sydney Roof Repairs and Restorations | Complete Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.truelocal.com.au/west-chatswood-nsw-2067/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in West Chatswood, NSW 2067",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://sohos.com.au/business/roofer-near-me/",
+        "domain": "sohos.com.au",
+        "title": "Roofer Near Me | Roof repairs and leak detection, Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://hipages.com.au/connect/roofernearme",
+        "domain": "hipages.com.au",
+        "title": "Roofer Near Me - CHATSWOOD NSW 2067",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://promptroofingsydney.com.au/roof-replacement-chatswood/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Roof Replacement in Chatswood | Fix Leaks & Roof Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-chatswood/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers Chatswood | Roof Repairs & Roofing Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.yellowpages.com.au/chatswood-nsw-2067-nsw-2067/roof-restoration-repairs?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Chatswood Nsw 2067, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://www.sydney-roofing.com.au/roof-restoration-chatswood/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Restoration Chatswood - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-chatswood/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://northshoreroofrepairs.com.au/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs North Shore Sydney | Tile & Metal Roofing Expert",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=C1c7bw2WBCM",
+        "domain": "youtube.com",
+        "title": "What is the cost of small roof repair in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://hipages.com.au/find/roofing/nsw/chatswood",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Chatswood NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.roofingdynamix.com.au/locations/roofing-chatswood/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Roof Repair Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.rooflines.com.au/areas-we-serve/chatswood",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration in Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.roofingguttersolar.com.au/locations/chatswood",
+        "domain": "roofingguttersolar.com.au",
+        "title": "Chatswood - Roofing. Gutter. Solar",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://sydneyroofmend.com.au/areas/chatswood/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Chatswood NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/chatswood",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roof repairs, cleaning & painting in Chatswood | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://easyguttersandroof.com/gutter-and-roofing-services-in-chatswood/",
+        "domain": "easyguttersandroof.com",
+        "title": "Roof Repairs and Restoration in Chatswood, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://vertexsydneyroofing.com.au/chatswood/",
+        "domain": "vertexsydneyroofing.com.au",
+        "title": "Roofer Chatswood | Roof Repairs, Gutters & Re-roofing | Vertex",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/chatswood/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Chatswood | Local Tile, Metal & Leak Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://roofrepairschatswood.com.au/contact-us/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Get a Free Roofing Quote Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://sydneyroofingpros.com/chatswood-nsw/",
+        "domain": "sydneyroofingpros.com",
+        "title": "Roofing Contractor in Chatswood, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://roofingtoday.com.au/roseville-nsw/",
+        "domain": "roofingtoday.com.au",
+        "title": "Roofing Today of Roseville | Free Quotes - Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://roofernearme.com.au/service-areas",
+        "domain": "roofernearme.com.au",
+        "title": "Service Areas - Roofer Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=9n37suPko8Q",
+        "domain": "youtube.com",
+        "title": "The most important lesson I learnt in 2026 on doing roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://tradeteksolutions.com.au/locations/chatswood",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Plumber Chatswood 2067 | Electrician & Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://roofrepairsinchatswood.com.au/",
+        "domain": "roofrepairsinchatswood.com.au",
+        "title": "Roof Repairs Chatswood – Best Roofing Company in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://roofrepairschatswood.com.au/in/artarmon/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Roof Repairs Artarmon",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://tradiesnearyou.com.au/trades/roofers/new-south-wales/chatswood/",
+        "domain": "tradiesnearyou.com.au",
+        "title": "Skilled Roofers in Chatswood, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://getfixed.com.au/roofers/chatswood/",
+        "domain": "getfixed.com.au",
+        "title": "Best roofers in Chatswood, NSW - Get Fixed",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofrepairschatswood.com.au/in/middle-cove/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Roof Repairs Middle Cove",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=ICaGobqaLIs",
+        "domain": "youtube.com",
+        "title": "Jack the Roofer in Sydney contemplates retirement from ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=rgnBLCd9V3g",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - What is the Mission?",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://roofrepairschatswood.com.au/gutter-repairs-chatswood/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Gutter Repairs Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=m78X8UfZGDw",
+        "domain": "youtube.com",
+        "title": "Beware of gypsy roofers in Sydney Inner West",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=CmkDt4kGjnI",
+        "domain": "youtube.com",
+        "title": "The Bathla collapse and why roofers suffer the most",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://roofingchatswood.com.au/",
+        "domain": "roofingchatswood.com.au",
+        "title": "roofingchatswood.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://roofrepairschatswood.com.au/re-roofing-replacement-services/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Re-Roofing & Replacement Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://roofrepairchatswood.net.mc/",
+        "domain": "roofrepairchatswood.net.mc",
+        "title": "roof repair Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://roofrepairschatswood.com.au/services/leaking-roof-repairs/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Leaking Roof Repairs Chatswood",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=TkPzK49c_BE",
+        "domain": "youtube.com",
+        "title": "Roofing story 2 when you think you know everything",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://roofrepairschatswood.com.au/in/lane-cove-north/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Roof Repairs Lane Cove North",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://kangaroof.com.au/locations/chatswood/",
+    "https://empireroofing.com.au/locations/chatswood-roofing-services",
+    "https://hookysroofing.sydney/chatswood/",
+    "https://northshoreroofinggutters.com.au/roofer-chatswood",
+    "https://roofernearme.com.au/"
+  ],
+  "chosenAt": "2026-12-28T06:22:23.012Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-chatswood",
+    "ok": true,
+    "title": "Roof Repairs Chatswood | Character Homes and Tall Trees",
+    "meta": "Chatswood roof repairs for character homes and newer houses alike, from leaf choked valleys to cracked terracotta. Lower North Shore roofers.",
+    "h1": "Roof Repairs in Chatswood",
+    "headings": [
+      "H1: Roof Repairs in Chatswood",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Character Homes and Heritage Streets",
+      "H2: Leaf Litter, Valleys and Gutters Under Tall Trees",
+      "H2: Recent Jobs in Chatswood",
+      "H3: Are your roofers licensed and insured for work in Chatswood?",
+      "H3: Do you repair heritage terracotta roofs in Chatswood?",
+      "H3: How soon can you inspect a roof in Chatswood?",
+      "H3: What does roof work typically cost in Chatswood?",
+      "H3: What warranty comes with roof work in Chatswood?",
+      "H3: What happens on the day of a roof job in Chatswood?",
+      "H3: What maintenance keeps a roof in Chatswood in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 794,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://kangaroof.com.au/locations/chatswood/",
+      "ok": true,
+      "title": "Roof Repairs Chatswood | Expert Roofers | Kangaroof",
+      "meta": "Leaking or damaged roof in Chatswood? Kangaroof handles roof repairs, from leaks and cracked tiles to flashing and gutters. Get a free quote today.",
+      "h1": "Roof Repairs Chatswood | Expert Roofers | Kangaroof",
+      "headings": [
+        "H1: Roof Repairs Chatswood | Expert Roofers | Kangaroof",
+        "H3: Trusted Roof Repair Specialists Serving Chatswood Since 2006",
+        "H2: Chatswood Roofing Services",
+        "H2: Emergency Roof Leak Repairs in Chatswood",
+        "H2: Roof Ventilation Chatswood | Keep Your Home Comfortable Year-Round",
+        "H2: Common Roofing Issues We Fix in Chatswood",
+        "H3: High-Rise and Apartment Building Roofing",
+        "H3: Chatswood West Residential Roofing",
+        "H3: Post-War Family Home Roofing",
+        "H3: Modern Development and Builder Quality Issues",
+        "H2: Our Leak Detection Process for Chatswood Properties",
+        "H2: Polycarbonate Roofing Solutions for Chatswood Properties",
+        "H2: Emergency Roof Repairs in Chatswood",
+        "H2: Why Chatswood Residents Choose Kangaroof",
+        "H2: Roof Maintenance for Chatswood Properties",
+        "H2: What Chatswood Customers Say",
+        "H3: Service Areas Beyond Chatswood",
+        "H2: Frequently Asked Questions – Chatswood Roof Repairs",
+        "H2: MENU"
+      ],
+      "words": 3302,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://empireroofing.com.au/locations/chatswood-roofing-services",
+      "ok": true,
+      "title": "Roofing & Roof Repairs Chatswood | Empire Roofing",
+      "meta": "Roof repairs, restorations, painting, cleaning and Colorbond re-roofing in Chatswood from a family-run roofer with 30+ years&#x27; experience. Call 0414 854 307.",
+      "h1": "Roofing services in Chatswood",
+      "headings": [
+        "H1: Roofing services in Chatswood",
+        "H2: Get a free quote",
+        "H3: Roof repairs",
+        "H3: Roof restoration",
+        "H3: Roof painting",
+        "H3: Roof cleaning",
+        "H3: Colorbond roofing",
+        "H3: Ridge repointing and rebedding",
+        "H3: Gutters, fascias and downpipes",
+        "H2: Roof repairs in Chatswood",
+        "H2: Roof restoration in Chatswood",
+        "H2: Roof cleaning in Chatswood",
+        "H2: Roof painting in Chatswood",
+        "H2: Colorbond roofing in Chatswood",
+        "H3: Heritage areas in Chatswood",
+        "H3: Heritage homes",
+        "H3: Bush fire areas in Chatswood",
+        "H3: Leak repair",
+        "H3: Tile replacement",
+        "H3: Ridge repointing",
+        "H3: Roof cleaning",
+        "H3: Tile roof restoration",
+        "H3: Roof painting",
+        "H3: Roof repair cost in Sydney",
+        "H3: Roof restoration cost in Sydney",
+        "H2: Nearby suburbs we cover",
+        "H2: Need a roofer in Chatswood?"
+      ],
+      "words": 1254,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hookysroofing.sydney/chatswood/",
+      "ok": true,
+      "title": "Roofing & Roof Repairs Chatswood | Hooky&#039;s Roofing",
+      "meta": "Our expert team has the experience to help your residential or commercial property with our fast and affordable roof repairs Chatswood wide.",
+      "h1": "Trusted and Cost-Effective Roof Repairs in Chatswood",
+      "headings": [
+        "H2: Chatswood",
+        "H1: Trusted and Cost-Effective Roof Repairs in Chatswood",
+        "H2: Typical Roofing Issues We Address:",
+        "H3: Dependable Roof Leak Repairs in Chatswood",
+        "H4: Professional Roofing Services Chatswood",
+        "H2: Zinc Roofing and Cladding",
+        "H2: COLORBOND Roofing Installation &#038; Replacement",
+        "H2: Metal Roof Replacement",
+        "H2: Roof Tiles",
+        "H2: Roof Inspections",
+        "H2: Metal Roofing",
+        "H2: New Roofs",
+        "H2: Roof Replacement",
+        "H2: Colorbond and Zinc Standing Seam",
+        "H2: Roof Extensions",
+        "H2: Commercial Roofing",
+        "H2: Cladding",
+        "H2: Velux Skylights",
+        "H2: Tile Re-roofing",
+        "H2: Insulation",
+        "H2: Gutters &#038; Rainwater Goods",
+        "H2: Roof Leak Detection in Chatswood",
+        "H2: Broken Roof Tile Repairs in Chatswood",
+        "H3: Certified Roofing Experts Ready to Assist You",
+        "H4: Roofing FAQ's",
+        "H4: What roofing services do you offer in Chatswood?",
+        "H4: How can I detect a roof leak?",
+        "H4: What should I do if my roof is leaking?",
+        "H4: How often should I have my roof inspected?"
+      ],
+      "words": 1675,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://northshoreroofinggutters.com.au/roofer-chatswood",
+      "ok": true,
+      "title": "Roofer Chatswood | Roof Repairs & Replacement | North Shore Roofing & Gutters",
+      "meta": "Chatswood roofer for Federation homes, apartment blocks and townhouses: leak repairs, tile work, box gutters and Colorbond re-roofs. Call 0485 856 350.",
+      "h1": "Roofer in Chatswood",
+      "headings": [
+        "H1: Roofer in Chatswood",
+        "H1: Roofer in Chatswood",
+        "H2: What North Shore homeowners say",
+        "H2: Roofing services in Chatswood",
+        "H3: Roof repairs and leaks",
+        "H3: Roof replacement",
+        "H3: Gutters and downpipes",
+        "H2: Colorbond roof replacement, Neutral Bay",
+        "H2: Chatswood roofs: what we see",
+        "H3: Willoughby City Council and heritage",
+        "H2: You deal with Vojtech, start to finish",
+        "H3: 500+",
+        "H3: 7 yrs",
+        "H3: 5.0",
+        "H2: How it works",
+        "H3: 1. Call or send the form",
+        "H3: 2. Free inspection",
+        "H3: 3. Fixed written quote",
+        "H2: Google reviews",
+        "H2: Chatswood roofing questions",
+        "H3: Can you replace a terracotta roof on a Federation house in Chatswood?",
+        "H3: Do you work on apartment and strata roofs in Chatswood?",
+        "H3: Do I need council approval for a new roof in Chatswood?",
+        "H3: How much does a new roof cost in Chatswood?",
+        "H3: Are you licensed and insured?",
+        "H2: Get your Chatswood roof sorted",
+        "H3: 0485 856 350",
+        "H3: Also roofing near Chatswood",
+        "H3: Our services",
+        "H3: North Shore Roofing & Gutters"
+      ],
+      "words": 1214,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebPage",
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofernearme.com.au/",
+      "ok": true,
+      "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+      "meta": "Licensed and insured Sydney roofers for roof repairs, leak detection, tile repairs and Colorbond roof replacement across the North Shore and Inner West.",
+      "h1": "Sydney Roof Repairs, Leak Detection & Roof Replacement",
+      "headings": [
+        "H1: Sydney Roof Repairs, Leak Detection & Roof Replacement",
+        "H1: Sydney Roof Repairs, Leak Detection & Roof Replacement",
+        "H2: What do you need help with?",
+        "H3: Roof Leaking",
+        "H3: Broken Tiles or Rusting Roof?",
+        "H3: Thinking about a New Roof?",
+        "H3: Strata or real estate roofing?",
+        "H2: Recent roof repairs and replacements",
+        "H2: Meet the Team",
+        "H3: Simon and Michael",
+        "H3: Keiko",
+        "H3: Jorge",
+        "H3: Isaac",
+        "H3: Andrew",
+        "H3: Bernado",
+        "H3: Eduardo",
+        "H3: Matt",
+        "H3: Tony",
+        "H3: Tina",
+        "H3: Ross",
+        "H3: Bernardo",
+        "H3: Taylor",
+        "H2: Trusted by Sydney Homeowners",
+        "H2: Award Winning Roofers",
+        "H2: What Our Customers Say",
+        "H2: Need a licensed roofer to inspect your roof?"
+      ],
+      "words": 1207,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "AggregateRating"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page owns its keyword cleanly. It has 'Roof Repairs in Chatswood' in the H1 and title, seven commercial FAQs, local heritage and tall tree angles, and a 5.0 rating from 17 Google reviews, which beats most competitors on question coverage. It falls behind on depth (794 words against 1,207 to 3,302), carries no schema at all, leaves four 'Recent Jobs' slots as placeholders, and skips tile specific repair topics competitors cover, such as ridge repointing, broken tile replacement and Willoughby council approval.",
+    "scoreNow": 54,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 4 service groups plus heritage and valley sections, but it misses ridge rebedding and repointing (2 of 5 competitors), broken tile replacement (2 of 5), a leak finding process (2 of 5) and strata or apartment tile roofs (2 of 5)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'roof repairs chatswood' (20 a month) appears in the title, H1 and body, but the 'roofer' wording behind 'roofer near me chatswood' (50 a month) appears only in the meta, never in body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "There are 7 visible FAQs against 0 to 5 question headings on competitors, but none covers council approval or strata roofs, and the maintenance answer leans informational."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 794 words the page is shorter than every competitor (1,207 to 3,302 words, median about 1,254), and each service block has only one line under it."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 16 headings with a clear FAQ block but 0 tables and no process steps as headings, while North Shore Roofing uses a 3 step 'How it works' and Empire splits services into 7 H3s."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors mark up BreadcrumbList and 3 of 5 use RoofingContractor or Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews, but it gives no licence number, does not mention the 25 years in business, and has 4 empty job placeholders, against 'Since 2006', '500+' jobs and named team members on competitors."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in H1 and title",
+        "evidence": "H1: Roof Repairs in Chatswood; title: Roof Repairs Chatswood | Character Homes and Tall Trees"
+      },
+      {
+        "topic": "Heritage terracotta repairs, like for like",
+        "evidence": "H2: Character Homes and Heritage Streets, covering Federation and interwar homes with decorative ridges and finials"
+      },
+      {
+        "topic": "Valley and gutter leaks under tall trees",
+        "evidence": "H2: Leaf Litter, Valleys and Gutters Under Tall Trees"
+      },
+      {
+        "topic": "Leak detection starting price",
+        "evidence": "Leak detection from $98. Water showing on a ceiling? We find the source before anything is fixed."
+      },
+      {
+        "topic": "Roof painting starting price",
+        "evidence": "Roof painting from $999* with clean, prime and top coats"
+      },
+      {
+        "topic": "Service overview",
+        "evidence": "H3s: Roof Painting; Roof Repairs and Leaks; Roof Restoration; Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "7 FAQs on licence and insurance, heritage roofs, inspection timing, cost, warranty, what happens on the day, maintenance"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Link up to the North Shore hub",
+        "evidence": "Chatswood is part of our roofing in North Shore coverage"
+      },
+      {
+        "topic": "Quote form by roof type",
+        "evidence": "Roof type: Concrete Tiles, Terracotta Tiles, Metal or Colorbond, Not Sure"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Ridge cap rebedding and repointing",
+        "why": "Empire Roofing gives it its own H3 and it is the most common tile roof repair, yet the page does not mention it.",
+        "keywords": [
+          "roof repairs chatswood"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Cracked and broken tile replacement on terracotta and concrete roofs",
+        "why": "Hooky's and Empire both run a dedicated broken tile section, while our page only says 'cracked terracotta' in one line.",
+        "keywords": [
+          "roof repairs chatswood"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent Chatswood jobs",
+        "why": "4 of 4 job slots are placeholders. North Shore Roofing and Roofer Near Me show real project write-ups, and real jobs are the main local proof for a suburb page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "None of the 5 competitors has a table, so a real repair vs restoration table under a question heading is an easy information gain.",
+        "keywords": [
+          "roof repairs chatswood"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Willoughby City Council heritage approval",
+        "why": "North Shore Roofing has an H3 on Willoughby City Council and heritage, and Empire has 2 heritage H3s. Our page mentions council approval in one sentence only.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Housing types across Chatswood and Chatswood West",
+        "why": "Kangaroof splits Chatswood into post war homes, Chatswood West residential and modern developments, which is deeper local substance than our page has.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Strata and unit block tile roofs",
+        "why": "Kangaroof and North Shore Roofing both answer apartment and strata roof questions. Chatswood has many strata blocks, and tile ones are in scope.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "How we find the leak before repairing",
+        "why": "Kangaroof and Hooky's each have a Chatswood leak detection section. Our page should mention this briefly and link to the leak detection service page rather than target that term.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Step by step booking process",
+        "why": "North Shore Roofing shows 3 numbered steps from call to inspection to fixed written quote. Our page has the same facts but only in the closing paragraph.",
+        "keywords": [],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and licence proof",
+        "why": "Competitors state 'Since 2006', '500+' jobs and '7 yrs'. Our page does not mention the business's 25 years and gives no licence number.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Bushfire prone edges near Lane Cove River bushland",
+        "why": "Empire covers bush fire areas in Chatswood. This should be added only if the client confirms how it affects their tile repairs.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Searcher wording 'roofer' in Chatswood",
+        "why": "'roofer near me chatswood' has 50 searches a month, more than the head term, and 2 competitors use 'Roofer in Chatswood' as their H1 or title.",
+        "keywords": [
+          "roofer near me chatswood"
+        ],
+        "volume": 50,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs chatswood",
+        "volume": 20,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "Title, H1, the opening sentence and one FAQ"
+      },
+      {
+        "keyword": "roofer near me chatswood",
+        "volume": 50,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Served by area coverage. Write 'roofer in Chatswood' in the intro and the coverage section, never 'near me'."
+      }
+    ],
+    "recommended": {
+      "title": "Tile Roof Repairs Chatswood | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Chatswood for terracotta and concrete tile roofs: cracked tiles, ridges and leaf choked valleys. Leak detection from $98. Free inspection.",
+      "h1": "Roof Repairs in Chatswood"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Chatswood (opening)",
+        "what": "Open answer first: roof repairs in Chatswood for terracotta and concrete tile roofs, done by a licensed local roofer in Chatswood with 25 years in business. Then give the heritage and tall tree angle. Ask the client for the licence number to show here."
+      },
+      {
+        "action": "add",
+        "section": "Ridges, Broken Tiles and Pointing on Chatswood Roofs",
+        "what": "Add H3s for cracked tile replacement and ridge cap rebedding and repointing. Explain what each fault looks like from inside the house and how it is fixed like for like on terracotta and concrete tiles."
+      },
+      {
+        "action": "add",
+        "section": "Repair or Restore Your Chatswood Roof?",
+        "what": "Add a real table with columns for situation, recommended work and what it involves, covering isolated cracked tiles, failed ridge pointing, a faded but sound roof, and widespread wear. Do not put new prices in it; point cost questions to the roof repair costs guide at /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Character Homes and Heritage Streets",
+        "what": "Name Willoughby City Council as the approval body for heritage roof changes. Add a sentence on matching tile profiles and colours on Federation and interwar homes."
+      },
+      {
+        "action": "improve",
+        "section": "Leaf Litter, Valleys and Gutters Under Tall Trees",
+        "what": "Mention briefly that every repair starts with finding the leak, and link to /our-services/roof-leak-detection. Mention valley iron replacement briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Strata and Unit Block Tile Roofs in Chatswood",
+        "what": "Add this only if the client confirms they take strata work: who to contact, written reports for strata managers, and photos of findings."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Chatswood",
+        "what": "Replace the 4 placeholders with real Chatswood jobs from the client, each giving the street area, roof type, fault and fix, with original photos. Remove any slot that cannot be filled with a real job."
+      },
+      {
+        "action": "add",
+        "section": "From Your Call to a Written Quote",
+        "what": "Show 3 numbered steps using facts already on the page: tell us your suburb and what you see, we inspect and photograph the roof, and you receive a written quote with the warranty written in."
+      },
+      {
+        "action": "improve",
+        "section": "Coverage Around Chatswood",
+        "what": "Keep the up link to /suburbs/roofing-north-shore. Say plainly that we are a roofer in Chatswood serving Chatswood West and nearby streets, without targeting the North Shore term."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor with areaServed Chatswood and no street address, plus BreadcrumbList (Home, Areas, North Shore, Chatswood), Service, and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in Chatswood?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote for roof repairs in Chatswood, so you can check them before any work starts. Nothing goes ahead on your roof until you have seen those details and agreed to the written quote and the warranty it includes."
+      },
+      {
+        "q": "Do you repair heritage terracotta roofs in Chatswood?",
+        "a": "Yes. Parts of Chatswood have Federation and interwar homes with terracotta roofs, decorative ridges and finials. We match the original tiles where we can and repair like for like to keep the roof's character. Changing the roof material or colour in a heritage area can need council approval, so check before planning a change."
+      },
+      {
+        "q": "How soon can you inspect a roof in Chatswood?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is already coming into the house, tell us when you book and we will do what we can to get to Chatswood sooner. We photograph what we find on the roof and send you a written quote."
+      },
+      {
+        "q": "What does roof work typically cost in Chatswood?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*. Repairs and restorations are quoted in writing after we inspect the roof, because the work depends on what we find. *Terms and conditions apply. Please call for further information on either starting price."
+      },
+      {
+        "q": "Why does my Chatswood roof leak after heavy rain under tall trees?",
+        "a": "Tall trees drop leaves into valleys and gutters all year. Once a valley fills, water backs up under the tiles and shows inside as a ceiling stain. We clear and reseal the valleys, repair any damage, and find the exact source before anything is fixed, with leak detection from $98."
+      },
+      {
+        "q": "What happens on the day of a roof repair in Chatswood?",
+        "a": "We turn up when we said we would and set up ladders and safety gear. We protect the garden, complete the work and leave the site clean. You receive photos of the finished repair, and the warranty for the job is the one written into the quote you agreed to."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "kangaroof.com.au",
+        "note": "At 3,302 words it splits Chatswood into housing types (post war, Chatswood West, modern developments) and walks through its leak detection process, with RoofingContractor and Organization schema."
+      },
+      {
+        "domain": "empireroofing.com.au",
+        "note": "It gives each tile repair its own heading, including ridge repointing, tile replacement and heritage and bushfire areas, which reads as a fuller service list for tile roofs."
+      },
+      {
+        "domain": "hookysroofing.sydney",
+        "note": "It has dedicated Chatswood sections on leak detection and broken tile repairs, although much of its length is metal and Colorbond work this business does not offer."
+      },
+      {
+        "domain": "northshoreroofinggutters.com.au",
+        "note": "It names Willoughby City Council for heritage approvals, answers strata and Federation roof questions, and shows trust numbers (500+, 7 yrs, 5.0) beside a 3 step process."
+      },
+      {
+        "domain": "roofernearme.com.au",
+        "note": "It builds trust with a named team, recent job photos and AggregateRating schema, and catches 'roofer near me' searches through its brand and domain."
+      }
+    ]
+  },
+  "aiUsd": 0.1882,
+  "reportAt": "2026-12-28T06:23:44.932Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
