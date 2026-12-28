@@ -1,0 +1,1519 @@
+{
+  "pageId": "pg-53",
+  "path": "/suburbs/roofing-blue-mountains",
+  "keyword": "roofing blue mountains",
+  "createdAt": "2026-12-28T05:27:41.378Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594850",
+  "serpDone": true,
+  "location": {
+    "code": 9229930,
+    "name": "Blue Mountains, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.friasroofing.com/",
+      "domain": "friasroofing.com",
+      "title": "Frias Roofing | Roofers in the Blue Mountains",
+      "position": 1
+    },
+    {
+      "url": "https://roofranger.com.au/locations/roof-restoration-blue-mountains/",
+      "domain": "roofranger.com.au",
+      "title": "Blue Mountains Roofing, Repairs & Restoration",
+      "position": 3
+    },
+    {
+      "url": "https://stormroofingnsw.com/areas/blue-mountains/",
+      "domain": "stormroofingnsw.com",
+      "title": "Blue Mountains Roof Replacement & Repairs",
+      "position": 4
+    },
+    {
+      "url": "https://www.bluemountainsmetalroofing.com.au/",
+      "domain": "bluemountainsmetalroofing.com.au",
+      "title": "Sydney & Blue Mountains Metal Roofing | Re-Roofing ...",
+      "position": 5
+    },
+    {
+      "url": "https://primelineroofing.com.au/locations/bullaburra",
+      "domain": "primelineroofing.com.au",
+      "title": "Roof Repairs Bullaburra NSW | Local Blue Mountains Roofer",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "restore roofing",
+      "volume": 3600,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "frias roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "blue manor roof restorations",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing blue mountains",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "seed"
+    },
+    {
+      "keyword": "blue mountains roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofers blue mountains",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs penrith",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofer in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs blue mountains",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "joyce roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "local roofing repairs",
+      "volume": 50,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mountain roof and gutter",
+      "volume": 50,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofmate blue mountains",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mountain wide roofing",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sublime roofing",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "viking roofing",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing blue mountains",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "blue mountains roofing blaxland",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "frias roofing reviews",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof maintenance reviews",
+      "volume": 10,
+      "difficulty": 44,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs manly",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing lithgow",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs blue mountains",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "frias roofing prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "services offered by frias roofing",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "frias roofing cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0528,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594850",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:31:14.199Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.friasroofing.com/",
+        "domain": "friasroofing.com",
+        "title": "Frias Roofing | Roofers in the Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.facebook.com/p/Mountain-Wide-Roofing-100090991458464/",
+        "domain": "facebook.com",
+        "title": "Mountain Wide Roofing",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://roofranger.com.au/locations/roof-restoration-blue-mountains/",
+        "domain": "roofranger.com.au",
+        "title": "Blue Mountains Roofing, Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://stormroofingnsw.com/areas/blue-mountains/",
+        "domain": "stormroofingnsw.com",
+        "title": "Blue Mountains Roof Replacement & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.bluemountainsmetalroofing.com.au/",
+        "domain": "bluemountainsmetalroofing.com.au",
+        "title": "Sydney & Blue Mountains Metal Roofing | Re-Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://hipages.com.au/find/roofing/blue_mountains_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Blue Mountains Region NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://primelineroofing.com.au/locations/bullaburra",
+        "domain": "primelineroofing.com.au",
+        "title": "Roof Repairs Bullaburra NSW | Local Blue Mountains Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.joyceroofing.com.au/",
+        "domain": "joyceroofing.com.au",
+        "title": "Joyce Roofing Sales - Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/blue-mountains-nsw",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Blue Mountains NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://topknotchroofing.com.au/service-areas/blue-mountains/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Roofing Blue Mountains | Metal Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.bluemountainspropertycare.com.au/",
+        "domain": "bluemountainspropertycare.com.au",
+        "title": "Blue Mountains Roof Care",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.abcseamless.com.au/blue-mountains",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://roofingbluemountains.com.au/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Top Roofer Blue Mountains | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.bluemountainsgazette.com.au/local-business/roofing-services",
+        "domain": "bluemountainsgazette.com.au",
+        "title": "Roofing Services - Business Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.yellowpages.com.au/blue-mountains-nsw-2780/roofing-materials",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Materials in Blue Mountains, NSW 2780",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.jsjroofing.com.au/service-areas/penrith/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in Penrith and the lower Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "http://www.bluemountainsroofingrepairs.com/",
+        "domain": "bluemountainsroofingrepairs.com",
+        "title": "Blue Mountains Roofing Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.georgesriverroofing.com.au/",
+        "domain": "georgesriverroofing.com.au",
+        "title": "Georges River Roofing Drew Pybus Roof Slater Roof Tiler ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://silverleafroofing.com.au/location/roofer-blue-mountains/",
+        "domain": "silverleafroofing.com.au",
+        "title": "Roofer Blue Mountains | Silverleaf Roofing | Top Rated Team",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://dbzcontracting.com.au/service-areas/blue-mountains",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Blue Mountains | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.swrp.com.au/areas/blue-mountains",
+        "domain": "swrp.com.au",
+        "title": "Roof Repairs Blue Mountains | Leaks, Metal & Tile Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.jcsmetalroofing.com.au/",
+        "domain": "jcsmetalroofing.com.au",
+        "title": "JCS Roof Plumbing Service: Roofing Services in Valley Heights",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.truelocal.com.au/blue-mountains-np-south-nsw-2785/roofing-construction-services?page=4",
+        "domain": "truelocal.com.au",
+        "title": "Roofing in Blue Mountains Np South, NSW 2785",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://www.bluemts.com.au/business-classifieds/roof-and-guttering/",
+        "domain": "bluemts.com.au",
+        "title": "Roof and Guttering | Business Classifieds | Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://hipages.com.au/connect/bluemountainsroofing",
+        "domain": "hipages.com.au",
+        "title": "Blue Mountains Roofing - Blaxland NSW 2774",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://roofrestorationbluemountains.com.au/",
+        "domain": "roofrestorationbluemountains.com.au",
+        "title": "Roof Restoration Blue Mountains | Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://bluemountainsroofers.com.au/",
+        "domain": "bluemountainsroofers.com.au",
+        "title": "Blue Mountains Roofers | Roof Repairs and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.myroofrestoration.com/roof-restoration-blue-mountains/",
+        "domain": "myroofrestoration.com",
+        "title": "Roof Restoration Blue Mountains - Residential & Commercial",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.mapquest.com/au/new-south-wales/blue-mountains-roofing-repairs-812284106",
+        "domain": "mapquest.com",
+        "title": "Blue Mountains Roofing Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.bluemountainspainting.com.au/roof-repair/",
+        "domain": "bluemountainspainting.com.au",
+        "title": "Roof Repairs Blue Mountains | Reliable Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.bluemountainspropertycare.com.au/roofing.asp",
+        "domain": "bluemountainspropertycare.com.au",
+        "title": "Roof Repairs & Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.abcseamless.com.au/blue-mountains/katoomba",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Katoomba",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_near=blue-mountains-roofing-blaxland-2",
+        "domain": "yelp.com",
+        "title": "The Best 10 Roofing near Blue Mountains ... - Yelp",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://roofingbluemountains.com.au/services/katoomba-nsw-2780/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Katoomba Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://primelineroofing.com.au/locations/hazelbrook",
+        "domain": "primelineroofing.com.au",
+        "title": "Roof Repairs Hazelbrook NSW | Local Blue Mountains Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://scottsmetalroofing.com.au/nsw/metal-roofing-katoomba/",
+        "domain": "scottsmetalroofing.com.au",
+        "title": "Metal Roofing Katoomba NSW 2780",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://tomkatroofing.com.au/roof-repairs/lower-blue-mountain/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Expert Roof Repairs in Lower Blue Mountain",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://activeroofing.net.au/roof-replacement/new-south-wales/blue-mountains/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Replacement in Blue Mountains, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.yellowpages.com.au/blue-mountains-springwood-nsw-2777/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration in Blue Mountains Springwood, NSW 2777",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://bluemountainsguttersandtanks.com.au/",
+        "domain": "bluemountainsguttersandtanks.com.au",
+        "title": "Gutter Replacement & Rainwater Tanks | Blue Mountains NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://dbzcontracting.com.au/service-areas/bullaburra",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Bullaburra | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://anythingroofing.au/lower-blue-mountains",
+        "domain": "anythingroofing.au",
+        "title": "Quality Roof Services in the Lower Blue Mountains Region",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.topratedroofers.com.au/roofers-blue-mountains/",
+        "domain": "topratedroofers.com.au",
+        "title": "Best Roofers Blue Mountains | Top Rated Roofing Company ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://tqnconstruct.com/services/roof-repairs/nsw/blue-mountains/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Repairs Blue Mountains | Leaks, Tiles & Flashing",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.bluemountainspainting.com.au/roof-restoration/",
+        "domain": "bluemountainspainting.com.au",
+        "title": "Roof Restorations Blue Mountains | Roof Painting & Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://mzrooflogic.com.au/locations/blue-mountains/",
+        "domain": "mzrooflogic.com.au",
+        "title": "Metal Roofers | Blue Mountains - MZ Roof Logic",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "http://www.bluemountainsroofingrepairs.com/roofing-repairs-maintenance",
+        "domain": "bluemountainsroofingrepairs.com",
+        "title": "Roof Repair & Maintenance - Home | Blue Mountains Roofi",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://roofingbluemountains.com.au/replacement-installation-reroofing/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Blue Mountains Re-Roofing & New Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://primelineroofing.com.au/locations/valley-heights",
+        "domain": "primelineroofing.com.au",
+        "title": "Roof Repairs Valley Heights NSW | Local Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://bluemountainsroofers.com.au/service-areas/",
+        "domain": "bluemountainsroofers.com.au",
+        "title": "Where We Work in the Blue Mountains | Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.mapquest.com/au/new-south-wales/roof-restoration-roofing-repairs-blue-mountains-to-penrith-795510474",
+        "domain": "mapquest.com",
+        "title": "Roof Restoration & Roofing Repairs Blue Mountains To ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.yellowpages.com.au/blue-mountains-np-nsw-2570/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Blue Mountains Np, NSW 2570",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://roofrestorationbluemountains.com.au/about/",
+        "domain": "roofrestorationbluemountains.com.au",
+        "title": "About Us | Roof Restoration Services Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.truelocal.com.au/blue-mountains-np-south-nsw-2785/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration in Blue Mountains Np South, NSW 2785",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://hipages.com.au/find/roofing_tiled_roofing/blue_mountains_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Tiling Specialists in Blue Mountains Region NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://roofingbluemountains.com.au/roofing-repairs/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Blue Mountains Roof Repair | #1 Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "http://www.bluemountainsroofingrepairs.com/services",
+        "domain": "bluemountainsroofingrepairs.com",
+        "title": "Blue Mountains Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://bluemountainsroofers.com.au/roof-replacement-blue-mountains/",
+        "domain": "bluemountainsroofers.com.au",
+        "title": "Roof Replacement Blue Mountains | Tile or Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://centralmountainsplumbing.com.au/roofing-guttering/",
+        "domain": "centralmountainsplumbing.com.au",
+        "title": "Roof Plumber Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-outer-west-and-blue-mountains",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Outer West and Blue Mountains, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.bluemountainsroofandgutters.com.au/",
+        "domain": "bluemountainsroofandgutters.com.au",
+        "title": "Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.facebook.com/colorbond/videos/a-roof-replacement-has-given-this-lake-macquarie-residence-a-fresh-contemporary/2065129190732970/",
+        "domain": "facebook.com",
+        "title": "A roof replacement has given this Lake Macquarie residence ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://kiteleys.com.au/news/video/",
+        "domain": "kiteleys.com.au",
+        "title": "Video",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://roofrestorationbluemountains.com.au/locations/blaxland/",
+        "domain": "roofrestorationbluemountains.com.au",
+        "title": "Roof Restoration Blaxland | Repairs & Replacement NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://m.bluemts.com.au/nearby.asp?mapfilter=762",
+        "domain": "m.bluemts.com.au",
+        "title": "Things Near Me | Roof and Guttering | Business Classifieds",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://jcltrades.com.au/roofing-blue-mountains/",
+        "domain": "jcltrades.com.au",
+        "title": "Roofing Blue Mountains | Colorbond Roofs and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.bluemountainstradies.com.au/detail-page/blue-mountains-roofing-repairs",
+        "domain": "bluemountainstradies.com.au",
+        "title": "Blue Mountains Roofing Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.yellowpages.com.au/blue-mountains-nsw-2570/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Blue Mountains, NSW 2570",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://hipages.com.au/find/roof_repairs/blue_mountains_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Blue Mountains Region ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.truelocal.com.au/blue-mountains-np-nsw-2570-nsw-2570-nsw-2570/roofing-construction-services?page=2",
+        "domain": "truelocal.com.au",
+        "title": "Roofing in Blue Mountains Np Nsw 2570 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://recbm.com.au/",
+        "domain": "recbm.com.au",
+        "title": "Roof & Gutter Cleaning, House Washing Blue Mountains | REC",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roofingbluemountains.com.au/repointing/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Blue Mountains Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://roofingbluemountains.com.au/repointing/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Blue Mountains Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://roofsure.com.au/roofing-blue-mountains",
+        "domain": "roofsure.com.au",
+        "title": "Roofing Blue Mountains | Repairs, Gutter Guard and Bushfire",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "http://www.bluemountainsroofingrepairs.com/about",
+        "domain": "bluemountainsroofingrepairs.com",
+        "title": "Leading the Blue Mountains Roofing Industry for Over 20 Years",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://bluemountainsroofers.com.au/service-areas/katoomba/",
+        "domain": "bluemountainsroofers.com.au",
+        "title": "Roofing Katoomba | Repairs, Restoration, Repointing",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofpaintingbluemountains.com.au/",
+        "domain": "roofpaintingbluemountains.com.au",
+        "title": "Roof Painters Blue Mountains | Professional Roof Painting ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://mountainroofing.com.au/",
+        "domain": "mountainroofing.com.au",
+        "title": "Mountain Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://roofcontractorsydney.com/locations/blue-mountains",
+        "domain": "roofcontractorsydney.com",
+        "title": "Roofing Services in Blue Mountains | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://roofrestorationbluemountains.com.au/locations/",
+        "domain": "roofrestorationbluemountains.com.au",
+        "title": "Areas We Service | Blue Mountains Roofing | All Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.instagram.com/reel/DetGNhMy5tJ/",
+        "domain": "instagram.com",
+        "title": "Beautifully renovated residential property in the Newcastle area.",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.yellowpages.com.au/blue-mountains-katoomba-nsw-2780/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration in Blue Mountains Katoomba, NSW 2780",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.facebook.com/razoredgemetalroofing/videos/ironstone-colorbond-total-roof-restoration/457073284916987/",
+        "domain": "facebook.com",
+        "title": "Total Roof Restoration in Wamberal NSW: Ironstone Colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://roofingbluemountains.com.au/painting-sealing/",
+        "domain": "roofingbluemountains.com.au",
+        "title": "Blue Mountains Roof Painting & Sealing",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "http://www.bluemountainsroofingrepairs.com/contact",
+        "domain": "bluemountainsroofingrepairs.com",
+        "title": "Get In Touch - Blue Mountains Roofing Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.instagram.com/reel/DA2Y2yVvI4Q/?hl=en",
+        "domain": "instagram.com",
+        "title": "A modern transformation featuring the sleek, timeless ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://bluemountainsroofers.com.au/about/",
+        "domain": "bluemountainsroofers.com.au",
+        "title": "How We Work - About Blue Mountains Roofers",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.friasroofing.com/",
+    "https://roofranger.com.au/locations/roof-restoration-blue-mountains/",
+    "https://stormroofingnsw.com/areas/blue-mountains/",
+    "https://www.bluemountainsmetalroofing.com.au/",
+    "https://primelineroofing.com.au/locations/bullaburra"
+  ],
+  "chosenAt": "2026-12-28T05:31:15.464Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-blue-mountains",
+    "ok": true,
+    "title": "Roofing Blue Mountains | Repairs for Bushfire Prone Homes",
+    "meta": "Roof repairs and restoration across the Blue Mountains, with gutter and ember protection advice for bushfire prone blocks and steep sites.",
+    "h1": "Roofing in Blue Mountains",
+    "headings": [
+      "H1: Roofing in Blue Mountains",
+      "H2: Roofing for Mountain Conditions",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Bushfire Prone Land and Ember Protection",
+      "H2: Leaf Litter, Frost and Steep Blocks",
+      "H2: Recent Jobs in Blue Mountains",
+      "H2: Suburbs We Cover in Blue Mountains",
+      "H2: Reviews From Local Customers",
+      "H3: Should I clear my gutters before bushfire season?",
+      "H3: How soon can you inspect a roof in the Blue Mountains?",
+      "H3: What does roof work typically cost in the Blue Mountains?",
+      "H3: What warranty comes with roof work in the Blue Mountains?",
+      "H3: What happens on the day of a roof job in the Blue Mountains?",
+      "H3: What maintenance keeps a roof in the Blue Mountains in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 879,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.friasroofing.com/",
+      "ok": true,
+      "title": "Frias Roofing | Roofers in the Blue Mountains",
+      "meta": "Frias Roofing provides roof replacements, roof repairs, Colorbond roofing, guttering and skylights across Hazelbrook and the Blue Mountains. Request a free estimate.",
+      "h1": "A better roof starts here.",
+      "headings": [
+        "H1: A better roof starts here.",
+        "H2: What we do.",
+        "H3: Roof replacements",
+        "H3: Roof repairs",
+        "H3: Guttering & skylights",
+        "H2: Picture the finish.",
+        "H3: Choose your finish",
+        "H2: Recent work",
+        "H3: A complete roof transformation",
+        "H3: Built for wet-weather confidence",
+        "H3: A sharper finish from every angle",
+        "H2: What others have to say.",
+        "H2: Frequently asked questions.",
+        "H2: Take the next step.",
+        "H3: Request a free estimate"
+      ],
+      "words": 595,
+      "faqs": 3,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofranger.com.au/locations/roof-restoration-blue-mountains/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://stormroofingnsw.com/areas/blue-mountains/",
+      "ok": true,
+      "title": "Blue Mountains Roof Replacement & Repairs | Storm Roofing",
+      "meta": "Roof replacement, repairs & gutters across the Blue Mountains — Penrith, Katoomba, Leura, Springwood & surrounds.",
+      "h1": "Storm Roofing Blue Mountains",
+      "headings": [
+        "H1: Storm Roofing Blue Mountains",
+        "H2: Roofing in the Blue Mountains",
+        "H3: Blue Mountains Quote",
+        "H2: Our Services in Blue Mountains",
+        "H2: Repairing Mountain Roofs After Rain and Wind",
+        "H3: Flashings and valleys",
+        "H3: Skylights and penetrations",
+        "H3: Tiles, fixings and storm damage",
+        "H3: Cold weather and condensation",
+        "H2: Our Metal Roofing in Pictures",
+        "H2: Replacing Tiles with Colorbond Steel",
+        "H3: Tile-to-metal conversions",
+        "H3: Steep pitches and heritage homes",
+        "H2: Bushfire-Prone Land and Ember Protection",
+        "H2: Blue Mountains Towns We Cover",
+        "H3: Discuss your Blue Mountains roof",
+        "H2: Frequently Asked Questions",
+        "H2: Get Your Free Quote",
+        "H2: Roofing in the Blue Mountains"
+      ],
+      "words": 1525,
+      "faqs": 1,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "PropertyValue",
+        "City",
+        "AdministrativeArea",
+        "OpeningHoursSpecification",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.bluemountainsmetalroofing.com.au/",
+      "ok": true,
+      "title": "Sydney & Blue Mountains Metal Roofing | Re-Roofing, Cladding, New-Roof",
+      "meta": "Sydney &amp; Blue Mountains Metal Roofing, pride ourselves on being one of the most experienced and reliable metal roofing companies in the industry, with over 20 years experience in new roofs, re-roofing and cladding for residential and commercial properties.\nOur highly skilled team of professional",
+      "h1": "SYDNEY & BLUE MOUNTAINS METAL ROOFING",
+      "headings": [
+        "H1: SYDNEY & BLUE MOUNTAINS METAL ROOFING",
+        "H5: Metal roofing & cladding experts",
+        "H2: We are the Metal Roofing Experts",
+        "H2: Why Choose Us?",
+        "H3: Why Choose Us?",
+        "H3: Free Consultations",
+        "H3: Expert Service",
+        "H3: Licensed & Insured",
+        "H4: Our Services",
+        "H2: Customer Reviews",
+        "H2: Get in Touch",
+        "H2: Suppliers"
+      ],
+      "words": 475,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://primelineroofing.com.au/locations/bullaburra",
+      "ok": true,
+      "title": "Roof Repairs Bullaburra NSW | Local Blue Mountains Roofer",
+      "meta": "Roof repairs in Bullaburra: roof leaks, storm damage, full restorations and metal roofing repairs across Bullaburra and the wider Mid Blue Mountains area.",
+      "h1": "Expert Roof Repairs in Bullaburra",
+      "headings": [
+        "H1: Expert Roof Repairs in Bullaburra",
+        "H2: Your Local Roof Repairs Specialists in Bullaburra",
+        "H2: Roof Repairs Services We Offer in Bullaburra",
+        "H2: Bullaburra Roofing Services at a Glance",
+        "H3: Roof Leak Detection & Repairs",
+        "H3: Metal Roof Repairs & Replacements",
+        "H3: Full Roof Restorations",
+        "H3: Roof Replacements & Re-Roofing",
+        "H3: Gutter, Flashing & Drainage Repairs",
+        "H3: Storm & Emergency Roof Repairs",
+        "H2: Why Bullaburra Homeowners Choose Primeline",
+        "H2: Before & After in Bullaburra",
+        "H2: Explore Our Roofing Services",
+        "H3: Metal Roofing",
+        "H3: Architectural Cladding",
+        "H3: Roof Restorations",
+        "H2: Roofing Questions from Bullaburra Homeowners",
+        "H3: Do you repair hail and storm damage on Bullaburra roofs?",
+        "H3: Should I restore or replace my older Bullaburra roof?",
+        "H3: How quickly can you get to a roof leak in Bullaburra?",
+        "H3: Do you provide free quotes for Bullaburra roof repairs?",
+        "H3: How much does roof repairs cost in Bullaburra?",
+        "H3: Do you handle emergency roof leaks in Bullaburra?",
+        "H3: Do you specialise in metal roofing in Bullaburra?",
+        "H3: How quickly can you attend a job in Bullaburra?",
+        "H3: Are you licensed and insured to work in Bullaburra?",
+        "H3: What roofing material is best for Bullaburra homes?",
+        "H3: Do you handle insurance claims for storm damage in Bullaburra?",
+        "H3: Can you replace a tile roof with metal or Colorbond in Bullaburra?",
+        "H3: How much does a full tile-to-Colorbond re-roof cost in Bullaburra?",
+        "H2: Related roofing services",
+        "H2: We also service nearby areas",
+        "H2: Roof Repairs in suburbs near Bullaburra",
+        "H2: Nearby Areas We Service",
+        "H2: Tile To Metal & Tile To Colorbond® Re-Roofs In Bullaburra",
+        "H3: Why Convert From Tile To Metal In Bullaburra ?",
+        "H3: Our Tile-To-Colorbond® Process",
+        "H3: Colorbond® Colours Popular In Bullaburra",
+        "H2: Pay Later For Your New Roof In Bullaburra",
+        "H3: Popular in Bullaburra"
+      ],
+      "words": 3948,
+      "faqs": 1,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "EducationalOccupationalCredential",
+        "GovernmentOrganization",
+        "Place",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a solid local roofing hub for the lower Blue Mountains, with bushfire, leaf litter and steep block content that the 4 ranking competitors only partly match. It still trails them on schema (none against 3 of 4 competitors using RoofingContractor or LocalBusiness markup), on depth (879 words against a competitor average of about 1,636), on storm and cold weather repair detail, and on real local proof, because all 4 job cards are still placeholders.",
+    "scoreNow": 54,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 16,
+        "max": 25,
+        "reason": "The page covers painting, repairs, restoration, cleaning, bushfire ember protection and mountain conditions. It misses the storm, flashing, valley and cold weather condensation repair topics that stormroofingnsw.com covers in 4 H3s, and the restore or replace decision that primelineroofing.com.au an"
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The H1 and FAQ heading carry 'roofing blue mountains' and 'blue mountains roofing' (140 each), but 'roofers blue mountains' (140) and 'local roofing repairs' (50) never appear, and the meta does not use the primary keyword."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "6 FAQs beat 3 of 4 competitors (3, 1 and 0), but primelineroofing.com.au answers 13, including storm damage, restore or replace and licensing questions this page skips."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "879 words is longer than 2 competitors (595 and 475) but well short of stormroofingnsw.com at 1,525 and primelineroofing.com.au at 3,948."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clean H1, 7 H2s and FAQ H3s, but 0 tables, so the cost, inspection and restore or replace answers have no extractable comparison block (no competitor has one either, which is an opening)."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types are detected, while 3 of 4 competitors use RoofingContractor or LocalBusiness, 2 use BreadcrumbList and 1 uses FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and photos before work, but no licence statement, no years in business and 4 empty job cards, while primelineroofing.com.au marks up its licence credential and shows before and after work."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary location keyword in H1",
+        "evidence": "H1: Roofing in Blue Mountains"
+      },
+      {
+        "topic": "Core services overview",
+        "evidence": "H2: Roofing for Mountain Conditions, with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Bushfire prone land and embers",
+        "evidence": "H2: Bushfire Prone Land and Ember Protection"
+      },
+      {
+        "topic": "Local conditions",
+        "evidence": "H2: Leaf Litter, Frost and Steep Blocks"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "Leak detection from $98 and roof painting from $999* (Terms and conditions apply)"
+      },
+      {
+        "topic": "Suburb coverage",
+        "evidence": "H2: Suburbs We Cover in Blue Mountains, listing Blaxland, Glenbrook and Springwood"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "6 H3 questions under Blue Mountains Roofing Questions, covering bushfire gutters, timing, cost, warranty, the job day and maintenance"
+      },
+      {
+        "topic": "Inspection process",
+        "evidence": "H2: Book a Roof Inspection: inspect the roof, photograph what we find and send a written quote"
+      },
+      {
+        "topic": "Leak detection offer",
+        "evidence": "Water showing on a ceiling? We find the source before anything is fixed."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "LocalBusiness or RoofingContractor, BreadcrumbList and FAQPage schema",
+        "why": "3 of 4 competitors use RoofingContractor or LocalBusiness, 2 use BreadcrumbList and 1 uses FAQPage. This page has none.",
+        "keywords": [
+          "roofing blue mountains",
+          "blue mountains roofing"
+        ],
+        "volume": 140,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local job write-ups",
+        "why": "4 job cards on the page are placeholders. frias roofing shows 3 named recent jobs and primeline shows before and after work in the suburb.",
+        "keywords": [
+          "roofing blue mountains"
+        ],
+        "volume": 140,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roofers wording and local roofer positioning",
+        "why": "'roofers blue mountains' has 140 searches and is not on the page. 2 competitors use 'roofers' or 'local roofer' in their titles.",
+        "keywords": [
+          "roofers blue mountains",
+          "local roofing repairs"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Storm, wind and rain damage on mountain roofs",
+        "why": "stormroofingnsw.com has a full H2 on repairing mountain roofs after rain and wind, and primeline answers a hail and storm FAQ.",
+        "keywords": [
+          "roof repairs blue mountains"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and experience statement",
+        "why": "Licensed and insured appears on 2 competitors, and primeline marks up its licence credential. This page states neither its licence nor its 25 years.",
+        "keywords": [
+          "blue mountains roofing"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Restore, repair or replace decision table",
+        "why": "primeline answers 'Should I restore or replace my older roof'. No competitor has a table, so a real comparison table is an open gap.",
+        "keywords": [
+          "roofing blue mountains"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cold weather, frost and condensation effects on tiles",
+        "why": "stormroofingnsw.com has an H3 on cold weather and condensation. This page only mentions frost in one sentence.",
+        "keywords": [
+          "blue mountains roofing"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Tile roof painting for mountain homes",
+        "why": "This is the business's core service. The page gives it one line, while competitors give their main service a full section with finishes and colours (frias 'Choose your finish').",
+        "keywords": [
+          "roofing blue mountains"
+        ],
+        "volume": 140,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Blaxland focused local detail",
+        "why": "'blue mountains roofing blaxland' has 20 searches. Blaxland is only listed by name, not written about.",
+        "keywords": [
+          "blue mountains roofing blaxland"
+        ],
+        "volume": 20,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Flashings and valleys in leaf litter areas",
+        "why": "stormroofingnsw.com covers flashings and valleys. The topic is owned by /roof-flashing-repairs, so mention it briefly and link there.",
+        "keywords": [
+          "roof repairs blue mountains"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Upper mountains coverage clarity",
+        "why": "stormroofingnsw.com lists the Blue Mountains towns it covers. This page only says to call for addresses further up the mountains.",
+        "keywords": [
+          "roofing blue mountains"
+        ],
+        "volume": 140,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing blue mountains",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "blue mountains roofing",
+        "volume": 140,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "FAQ heading and the Roofing for Mountain Conditions intro"
+      },
+      {
+        "keyword": "roofers blue mountains",
+        "volume": 140,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "opening paragraph and the trust section"
+      },
+      {
+        "keyword": "roof repairs blue mountains",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H3 Roof Repairs and Leaks and the new storm damage section"
+      },
+      {
+        "keyword": "local roofing repairs",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Recent Jobs in Blue Mountains section"
+      },
+      {
+        "keyword": "blue mountains roofing blaxland",
+        "volume": 20,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Suburbs We Cover in Blue Mountains section"
+      },
+      {
+        "keyword": "tile roof painting blue mountains",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 Roof Painting"
+      },
+      {
+        "keyword": "roof leak detection blue mountains",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "leak detection paragraph and the FAQ"
+      },
+      {
+        "keyword": "roof restoration blue mountains",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 Roof Restoration and the decision table"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Blue Mountains | Sydney Tile Roof Painting",
+      "meta": "Roofing in the Blue Mountains: tile roof painting, leak detection from $98 and roof repairs around Glenbrook, Blaxland and Springwood. Book a free inspection.",
+      "h1": "Roofing in the Blue Mountains: Tile Roof Painting and Repairs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing in Blue Mountains (opening paragraph)",
+        "what": "Open answer first with roofing in the Blue Mountains: tile roof painting, leak detection and repairs from Glenbrook to Springwood, written by licensed roofers blue mountains homeowners can book. Add the 25 years in business, and list the licence number as a client input until it is supplied."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Painting",
+        "what": "Expand into a full tile roof painting section for mountain homes: clean, prime and top coats on faded concrete and terracotta tiles, and why shade and moss mean cleaning comes first. Keep the from $999* price with its terms note."
+      },
+      {
+        "action": "add",
+        "section": "Storm and Wind Damage on Mountain Roofs",
+        "what": "Explain answer first how wind and heavy rain dislodge tiles and open leaks, and how we find the source from $98 before fixing it. Mention valley and flashing problems briefly and link to /roof-flashing-repairs, and link urgent cases to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Should You Repair, Restore or Replace a Mountain Tile Roof?",
+        "what": "Add a real table under this question heading comparing repair, restoration and replacement by when each applies and what is involved, with no invented prices. Mention replacement briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Leaf Litter, Frost and Steep Blocks",
+        "what": "Add an H3 on cold nights, frost and moisture wear on tiles and pointing further up the mountains, using only conditions stated on the page and confirmed with the client."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Blue Mountains",
+        "what": "Replace the 4 placeholders with real client jobs, each with suburb, problem and fix plus a photo, and use 'local roofing repairs' naturally in the intro. Leave a card out rather than invent one."
+      },
+      {
+        "action": "improve",
+        "section": "Suburbs We Cover in Blue Mountains",
+        "what": "Add a short paragraph per listed suburb (Blaxland, Glenbrook, Springwood) with real roof types and access notes from the client, so 'blue mountains roofing blaxland' fits naturally. Ask the client which upper mountains towns they serve before listing any."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Show real Google reviews from Blue Mountains customers where they exist, and add a licensed and insured line backed by the client's licence details."
+      },
+      {
+        "action": "add",
+        "section": "Blue Mountains Roofing Questions",
+        "what": "Add questions on whether we repair storm damage and whether we are licensed. For insurance questions, mention them briefly and link to /does-home-insurance-cover-roof-damage."
+      },
+      {
+        "action": "add",
+        "section": "Schema (non visible)",
+        "what": "Add RoofingContractor or LocalBusiness schema with areaServed set to the Blue Mountains suburbs and no street address, plus BreadcrumbList for Home > Areas > Blue Mountains and FAQPage that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does roof work cost in the Blue Mountains?",
+        "a": "There are two fixed starting points. Leak detection starts from $98 and roof painting starts from $999*, which covers clean, prime and top coats on a faded tile roof. Repairs and restorations are quoted in writing after we inspect the roof and photograph what we find. *Terms and conditions apply, so please call for further information."
+      },
+      {
+        "q": "How soon can you inspect a roof in the Blue Mountains?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is coming into the house, tell us when you book and we will do what we can to reach the Blue Mountains sooner. We inspect the roof, photograph what we find and send you a written quote."
+      },
+      {
+        "q": "Do you cover suburbs further up the Blue Mountains?",
+        "a": "We work across the lower Blue Mountains, including Blaxland, Glenbrook and Springwood. If your home is further up the mountains, call us on 0492 000 020 to check your address before booking. We plan every job around access, the block and the season, and we set up safe access for steep and sloping sites."
+      },
+      {
+        "q": "Should I clear my gutters before bushfire season?",
+        "a": "Yes. Much of the Blue Mountains is mapped as bushfire prone land, and embers carried ahead of a fire can lodge in gutters full of dry leaves. Clearing gutters and valleys before each fire season is one of the simplest protections. Our gutter cleaning service clears them by hand and checks the roof edge while we are up there."
+      },
+      {
+        "q": "What warranty comes with roof work in the Blue Mountains?",
+        "a": "Warranty depends on the job, so it is written into your quote. You see the warranty terms before you agree to anything. Every quote follows an inspection where we photograph what we find, so you can see the condition of the roof and exactly what the warranty applies to before any work begins."
+      },
+      {
+        "q": "What happens on the day of a roof job in the Blue Mountains?",
+        "a": "We turn up when we said we would and set up ladders and safety gear, including safe access on steep blocks. We protect the garden, complete the work and leave the site clean. When the job is done, we send you photos so you can see the finished roof without climbing up yourself."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "primelineroofing.com.au",
+        "note": "It covers the topic most deeply, with 3,948 words, 13 commercial FAQs (storm damage, restore or replace, licensing) and FAQPage plus licence credential schema."
+      },
+      {
+        "domain": "stormroofingnsw.com",
+        "note": "It gives mountain storm, flashing, valley and cold weather condensation repairs their own H3s, and uses a full schema graph with areaServed and BreadcrumbList."
+      },
+      {
+        "domain": "friasroofing.com",
+        "note": "It shows 3 named recent jobs and a finish selector, and uses 'Roofers in the Blue Mountains' in its title with RoofingContractor schema."
+      },
+      {
+        "domain": "bluemountainsmetalroofing.com.au",
+        "note": "It puts Blue Mountains in its domain and H1 and states licensed and insured clearly, though its content is thin at 475 words and focused on metal."
+      }
+    ]
+  },
+  "aiUsd": 0.1999,
+  "reportAt": "2026-12-28T05:32:35.960Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
