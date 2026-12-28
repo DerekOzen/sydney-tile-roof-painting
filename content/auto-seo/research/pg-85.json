@@ -1,0 +1,1382 @@
+{
+  "pageId": "pg-85",
+  "path": "/suburbs/roof-repairs-newtown",
+  "keyword": "roof repairs newtown",
+  "createdAt": "2026-12-28T06:32:21.929Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594955",
+  "serpDone": true,
+  "location": {
+    "code": 9189209,
+    "name": "Newtown, VIC"
+  },
+  "competitors": [
+    {
+      "url": "https://www.australianroofers.com/sydney/newtown/",
+      "domain": "australianroofers.com",
+      "title": "Best Roofing Companies in Newtown 2026",
+      "position": 2
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/areas/newtown/",
+      "domain": "innerwestroofrepairs.com.au",
+      "title": "Roof & Gutter Repairs in Newtown",
+      "position": 3
+    },
+    {
+      "url": "https://kesovroofing.com.au/roof-repairs-newtown/",
+      "domain": "kesovroofing.com.au",
+      "title": "Roof Repairs Newtown",
+      "position": 4
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-newtown/",
+      "domain": "spsroofing.com.au",
+      "title": "Roof Repairs Newtown | SPS Roofing - Free Quote",
+      "position": 5
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/newtown/roof-replacement",
+      "domain": "crownroofers.com.au",
+      "title": "Roof Replacement Newtown",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "ian's roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "vj roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brar roofing solution pty ltd reviews",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs newtown",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0485,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594955",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:36:20.287Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/newtown",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Newtown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.australianroofers.com/sydney/newtown/",
+        "domain": "australianroofers.com",
+        "title": "Best Roofing Companies in Newtown 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/newtown/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Repairs in Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://kesovroofing.com.au/roof-repairs-newtown/",
+        "domain": "kesovroofing.com.au",
+        "title": "Roof Repairs Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://spsroofing.com.au/roof-repairs-newtown/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Newtown | SPS Roofing - Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.crownroofers.com.au/suburbs/newtown/roof-replacement",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Replacement Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.arrowroofing.com.au/gallery/newtown/",
+        "domain": "arrowroofing.com.au",
+        "title": "Newtown - Sydney Roof Replacement Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://theroofingprofessionalswestside.com.au/newtown-in-sydneys-inner-west-has-unique-problems-with-their-roofs-and-here-is-an-innovative-roofing-repair-solution-for-a-faulty-roof-and-gutter-problem/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Innovate roof repair in Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.facebook.com/fb-answers/roof-repair-services-in-newtown/",
+        "domain": "facebook.com",
+        "title": "Roof Repair Services in Newtown",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://www.allroofingservices.com.au/newtown/",
+        "domain": "allroofingservices.com.au",
+        "title": "Looking for a Trusted Roofing Specialist in Newtown ?",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://monkeysroofing.com.au/areas/inner-west/newtown/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roof Repairs Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.sydney-roofing.com.au/roof-restoration-newtown/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Restoration Newtown - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://fivestarroofing.com.au/sydney/locations/roofing-newtown/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Roofing Newtown | Repairs, Restorations, Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.yellowpages.com.au/newtown-nsw-2042-nsw-2042/roof-restoration-repairs?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Newtown Nsw 2042, NSW 2042",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://a1gutters.com.au/roofing-newtown/",
+        "domain": "a1gutters.com.au",
+        "title": "Roofer in Newtown – Roof Repairs, Gutters & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://sydneyroofrestorers.com.au/services/newtown-nsw-2042/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Newtown Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.airtasker.com/au/services/roof-repair/newtown-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Newtown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://tomkatroofing.com.au/roof-repairs/newtown/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Newtown NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://nlroofing.com.au/roof-repairs-sydney/",
+        "domain": "nlroofing.com.au",
+        "title": "Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://dbzcontracting.com.au/service-areas/inner-west",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Inner West | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-newtown/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair Newtown 2042 - #1 Local Choice",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/roofing-contractors/location/nsw/sydney-region/inner-west/newtown/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roofing Contractors in Newtown (2042)",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://puremetalroofing.com.au/roof-repairs-newtown/",
+        "domain": "puremetalroofing.com.au",
+        "title": "Roof Repairs Newtown - Pure Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://kesovroofing.com.au/services/",
+        "domain": "kesovroofing.com.au",
+        "title": "Roofing Services Inner West Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/newtown-nsw-2042",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Newtown NSW 2042",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.service.com.au/find/roof-restoration/newtown-nsw?page=1",
+        "domain": "service.com.au",
+        "title": "Roof Restoration in Newtown, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in the Blacktown area",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://blroofingsolutions.com.au/locations/newtown",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Newtown | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://nuroofing.com.au/roofing-company-sydney/",
+        "domain": "nuroofing.com.au",
+        "title": "Roofing Company Sydney | Roof Installation, Tile, Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-newtown/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers in Newtown | Expert Tile & Metal Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://roofingcorp.net.au/roof-restoration/newington",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Restoration Newington",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://newcastleroofworx.com.au/",
+        "domain": "newcastleroofworx.com.au",
+        "title": "Newcastle Roof Worx - Roofing and Guttering Specialist",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.newcastleroofing.com.au/",
+        "domain": "newcastleroofing.com.au",
+        "title": "Newcastle Roofing Professionals: Roof Restoration, Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.newcastlecityroofing.com.au/",
+        "domain": "newcastlecityroofing.com.au",
+        "title": "Newcastle City Roofing - Roof Repairs, Replacement and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-newport/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Newport",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://omalleyroofing.com.au/roof-restoration-repairs-newport/",
+        "domain": "omalleyroofing.com.au",
+        "title": "Roof Repairs & Restoration Newport",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://hobsonsbayroofing.com.au/services/",
+        "domain": "hobsonsbayroofing.com.au",
+        "title": "Our Specialised Services | Hobsons Bay Roof Restoration ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://auscityroofing.com.au/roof-repairs-newtown/",
+        "domain": "auscityroofing.com.au",
+        "title": "Roof Repairs in Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.newlineroofing.com.au/",
+        "domain": "newlineroofing.com.au",
+        "title": "Roofing Services | Newline Roofing | New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-newtown/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.yellowpages.com.au/newtown-nsw-2042/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Newtown, NSW 2042",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/newtown/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Newtown",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://djroofingandrestoration.com.au/",
+        "domain": "djroofingandrestoration.com.au",
+        "title": "Roof Repair & Restoration | #1 Roofing Company In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "http://www.northernbeachesroofandguttercleaning.com/roof-gutter-cleaning-newport/",
+        "domain": "northernbeachesroofandguttercleaning.com",
+        "title": "Roof Repairs & Gutter Cleaning Newport",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://propertiesunlimitedgroup.com.au/roofing-services/newtown/",
+        "domain": "propertiesunlimitedgroup.com.au",
+        "title": "Roof Restoration in Newtown by Roofer ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://sydneywideroofingco.com.au/roof-restoration-newtown/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Restoration Newtown, 2042 | Terrace & Tiled ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.sydney-roofing.com.au/fascia-repairs-newport/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Fascia Repairs Newport - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://newcastleroofingsolutions.com.au/",
+        "domain": "newcastleroofingsolutions.com.au",
+        "title": "Newcastle Roof Repairs & Restoration | Expert Newcastle ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://newlookroofingau.com/",
+        "domain": "newlookroofingau.com",
+        "title": "New Look Roofing Logo",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://yourlocalroofers.com.au/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Your Local Roofers Sydney | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.newtechroofing.com.au/",
+        "domain": "newtechroofing.com.au",
+        "title": "New Tech Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://roofingnorthernbeaches.com.au/roofing-newport/",
+        "domain": "roofingnorthernbeaches.com.au",
+        "title": "Roofing Newport | Roof Repairs, Restoration & Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://newridgeroofrestoration.com.au/",
+        "domain": "newridgeroofrestoration.com.au",
+        "title": "New Ridge Roof Restoration: Roof Restoration, Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://nuroofing.com.au/",
+        "domain": "nuroofing.com.au",
+        "title": "NU Roofing | Roof Tiles | Roof repairs | Roof installations",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://northernbeachesroofing.com.au/service-areas/newport/",
+        "domain": "northernbeachesroofing.com.au",
+        "title": "Newport Roofing, Ocean Side and Pittwater Side",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://newmanroofingandhomeimprovements.com.au/",
+        "domain": "newmanroofingandhomeimprovements.com.au",
+        "title": "Newman Roofing & Home Improvements Pty Ltd",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.truelocal.com.au/newtown-nsw-2042-nsw-2042/roofing-contractors?page=2",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Newtown Nsw 2042, NSW 2042",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://roofinginnerwest.com.au/locations/roofing-services-in-newtown/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Roofing Services in Newtown - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://southsydneyroofing.com.au/roofers-in-newtown/",
+        "domain": "southsydneyroofing.com.au",
+        "title": "Roofers in Newtown NSW | Roof Repairs & Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.facebook.com/p/New-Roofing-Revival-100077107532580/",
+        "domain": "facebook.com",
+        "title": "New Roofing Revival | Campbelltown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://nlroofing.com.au/",
+        "domain": "nlroofing.com.au",
+        "title": "Home - Next Level Roofing | Trusted Sydney Roof Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://innerwestroofers.com.au/service-areas/newtown/",
+        "domain": "innerwestroofers.com.au",
+        "title": "Newtown Roof Repairs | Terrace Roofing Done Well",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-newington/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Newington - Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.newcastlecityroofing.com.au/roofing-services/roof-repairs/",
+        "domain": "newcastlecityroofing.com.au",
+        "title": "Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-newtown/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Newtown | 24/7 Emergency Leak ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.service.com.au/find/roof-repairs-cleaning/newington-nsw?page=1",
+        "domain": "service.com.au",
+        "title": "Roof Repairs in Newington, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://sydneyroofmend.com.au/areas/newtown/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Newtown NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/newport",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Newport NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://roofingexpert.com.au/roofing-newtown",
+        "domain": "roofingexpert.com.au",
+        "title": "Roofer Newtown | Terrace Roof Repairs & Leak Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://silverlineroofing.com.au/roof-repairs-newport/",
+        "domain": "silverlineroofing.com.au",
+        "title": "Roof Repairs in Newport",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.yellowpages.com.au/newtown-nsw-2042-nsw-2042/roofing-contractors?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in Newtown Nsw 2042, NSW 2042",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://easyguttersandroof.com/gutter-and-roofing-services-in-newtown/",
+        "domain": "easyguttersandroof.com",
+        "title": "Roof and Gutter Services in Newtown, Sydney | Free quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://plumbersnewtown.com.au/roof-gutter-repair/",
+        "domain": "plumbersnewtown.com.au",
+        "title": "Roof & Gutter Repairs Newtown | Roof Plumbing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://nuroofing.com.au/roof-repairs-sydney/",
+        "domain": "nuroofing.com.au",
+        "title": "Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.airtasker.com/au/services/roofing/newington-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Newington NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.newtechroofing.com.au/chatswood/",
+        "domain": "newtechroofing.com.au",
+        "title": "Roofing Contractor in Chatswood - New Tech Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://agraderoofing.com.au/locations/",
+        "domain": "agraderoofing.com.au",
+        "title": "Inner West & Eastern Suburbs Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.novaroofrepairs.com.au/",
+        "domain": "novaroofrepairs.com.au",
+        "title": "Roof Repairs Melbourne | Nova Roof Repairs — Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://newgenroofing.org/services/",
+        "domain": "newgenroofing.org",
+        "title": "Our Roofing and Building Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://blroofingsolutions.com.au/locations/newington",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Newington | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://cmroofingsydney.com.au/areas/newport/",
+        "domain": "cmroofingsydney.com.au",
+        "title": "Roofer Newport | Roof Repairs and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://novaplumbing.com.au/roofing/",
+        "domain": "novaplumbing.com.au",
+        "title": "Roof Repairs, Tiled Roofs & Gutters - Nova Plumbing & Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://vertexsydneyroofing.com.au/newport/",
+        "domain": "vertexsydneyroofing.com.au",
+        "title": "Roofer Newport | Roof Repairs & Re-roofing | Vertex",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://nuroofing.com.au/roofing-company-north-shore/",
+        "domain": "nuroofing.com.au",
+        "title": "Roofing Company North Shore | Roof Installation, Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.australianroofers.com/sydney/newtown/",
+    "https://www.innerwestroofrepairs.com.au/areas/newtown/",
+    "https://kesovroofing.com.au/roof-repairs-newtown/",
+    "https://spsroofing.com.au/roof-repairs-newtown/",
+    "https://www.crownroofers.com.au/suburbs/newtown/roof-replacement"
+  ],
+  "chosenAt": "2026-12-28T06:36:20.405Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-newtown",
+    "ok": true,
+    "title": "Roof Repairs Newtown | Terrace Roofs and Box Gutters",
+    "meta": "Newtown roof repairs for terrace roofs: box gutters, parapet flashings, slate and corrugated iron fixed on tight inner city sites.",
+    "h1": "Roof Repairs in Newtown",
+    "headings": [
+      "H1: Roof Repairs in Newtown",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Terrace Roofs, Parapets and Box Gutters",
+      "H2: Working on Tight Inner City Sites",
+      "H2: Recent Jobs in Newtown",
+      "H3: Are your roofers licensed and insured for work in Newtown?",
+      "H3: How do you get onto a terrace roof with no side access?",
+      "H3: How soon can you inspect a roof in Newtown?",
+      "H3: What does roof work typically cost in Newtown?",
+      "H3: What warranty comes with roof work in Newtown?",
+      "H3: What happens on the day of a roof job in Newtown?",
+      "H3: What maintenance keeps a roof in Newtown in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 799,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.australianroofers.com/sydney/newtown/",
+      "ok": true,
+      "title": "Roofers in Newtown NSW 2042: 9 Local Companies Compared (2026)",
+      "meta": "9 roofing companies based within 5 km of Newtown, each rated 4+ stars from 10+ Google reviews and ranked by our Trust Score. Compare them and get free quotes.",
+      "h1": "Best Roofing Companies in Newtown 2026",
+      "headings": [
+        "H1: Best Roofing Companies in Newtown 2026",
+        "H2: One request, the Sydney roofers you choose",
+        "H3: Tell us about the job",
+        "H3: Which firms would you like to hear from?",
+        "H3: Where should the quotes go?",
+        "H3: Request sent",
+        "H2: One request, up to 10 Sydney roofing companies",
+        "H2: Roof project cost estimator",
+        "H2: Roofers in Newtown, answered",
+        "H3: Who are the best roofers in Newtown?",
+        "H3: How did you choose these roofers?",
+        "H3: Which suburbs does this page cover?",
+        "H3: Do roofers need a licence in NSW?",
+        "H3: How do I get quotes from several Newtown roofers at once?",
+        "H2: Looking elsewhere?",
+        "H2: Built for Australian homeowners",
+        "H3: Real Google reviews",
+        "H3: Verified contact details",
+        "H3: Free to use",
+        "H2: Guides for homeowners, builders & renovators",
+        "H2: Compare Sydney roofers"
+      ],
+      "words": 3746,
+      "faqs": 10,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ItemList",
+        "RoofingContractor",
+        "AggregateRating",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/areas/newtown/",
+      "ok": true,
+      "title": "Roof & Gutter Repairs in Newtown 2042 | Inner West Roof Repairs",
+      "meta": "Roof and gutter repairs in Newtown 2042. Parapet frontages, hidden box gutters, and a lot of absentee owners. Open 24/7. Free quotes on 1300 169 810.",
+      "h1": "Roof & gutter repairs in Newtown",
+      "headings": [
+        "H1: Roof & gutter repairs in Newtown",
+        "H2: The roofs of Newtown",
+        "H3: What’s on the roofs here",
+        "H3: Get a free quote in Newtown",
+        "H2: Common roof repairs in Newtown",
+        "H3: Parapet box gutter repairs in Newtown",
+        "H3: Skillion and flashing repairs in Newtown",
+        "H3: Roofing for landlords, agents and shopfronts",
+        "H2: The same answers on every job",
+        "H2: Also nearby",
+        "H2: Common questions",
+        "H2: Roof or gutter trouble in Newtown?"
+      ],
+      "words": 958,
+      "faqs": 5,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Service",
+        "Place",
+        "PostalAddress",
+        "OfferCatalog",
+        "Offer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://kesovroofing.com.au/roof-repairs-newtown/",
+      "ok": true,
+      "title": "Roof Repairs Newtown | Kesov Roofing",
+      "meta": "Roof repairs in Newtown for leaks, flashings, gutters and rusted sheets. Metal and tiled roofs, 15+ years in the Inner West. Free quote.",
+      "h1": "Roof Repairs in Newtown",
+      "headings": [
+        "H1: Roof Repairs in Newtown",
+        "H1: Leaking roof in Newtown? We&#8217;ll find it and fix it.",
+        "H2: Roof repairs for Newtown terraces and homes",
+        "H4: OVER 15 YEARS EXPERIENCE",
+        "H4: BEST MATERIALS",
+        "H4: PROFESSIONAL STANDARDS",
+        "H2: How we handle roof repairs in Newtown",
+        "H2: Common roof problems we fix",
+        "H2: Terraces and shared walls",
+        "H2: Leaking roof repairs on Newtown&#8217;s older homes",
+        "H2: When to call for roof repairs in Newtown",
+        "H2: Newtown roof repairs: common questions",
+        "H2: Fixing roofs across Newtown and the Inner West for over 15 years",
+        "H2: What our customers say...",
+        "H3: Ready to get started?",
+        "H3: Need some friendly advice?",
+        "H4: Quick Links",
+        "H4: Service Areas",
+        "H4: Our Services",
+        "H4: Contact Us",
+        "H4: Interested in..."
+      ],
+      "words": 1371,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-newtown/",
+      "ok": true,
+      "title": "Roof Repairs Newtown | SPS Roofing - Free Quote",
+      "meta": "Need roof repairs in Newtown? SPS Roofing delivers 24/7 emergency repairs and a lifetime workmanship guarantee across the Inner West. Call 02 9067 9574.",
+      "h1": "Roof Repairs Newtown",
+      "headings": [
+        "H1: Roof Repairs Newtown",
+        "H2: Newtown's Trusted Team for Roof Repairs",
+        "H2: Roof Repair Services We Offer",
+        "H3: Roof Leak Repairs",
+        "H3: Re-Bedding & Re-Pointing",
+        "H3: Broken & Cracked Tile Repairs",
+        "H3: Emergency Roof Repairs",
+        "H3: Flashing & Party Wall Repairs",
+        "H3: Gutter Repairs & Replacement",
+        "H2: Reliability at Its Best",
+        "H2: Newtown's Terrace Houses Need Experienced Hands",
+        "H3: 20+",
+        "H3: Free",
+        "H3: Lifetime",
+        "H2: Common Roof Problems in Newtown Homes",
+        "H3: Leaking at the Party Wall",
+        "H3: Mortar Failure on Ridge Caps",
+        "H3: Ceiling Stains After Heavy Rain",
+        "H3: Blocked Gutters from Street Trees",
+        "H3: Cracked or Slipped Tiles",
+        "H3: Skylight Leaks",
+        "H2: Our Roof Repair Process in Newtown",
+        "H3: Book an Inspection",
+        "H3: Inspection & Honest Quote",
+        "H3: Repair & Sign-Off",
+        "H2: What Makes Us Different in Newtown",
+        "H3: Terrace House Specialists",
+        "H3: Free Written Quotes",
+        "H3: Lifetime Workmanship Guarantee",
+        "H3: Accurate Leak Detection",
+        "H3: 4.8 Stars Across 1,000+ Reviews",
+        "H3: Fully Licensed & Insured",
+        "H2: Trusted Across Sydney",
+        "H2: All Roofing Services We Offer in Newtown",
+        "H3: Box Gutter Replacement",
+        "H3: Gutter Cleaning",
+        "H3: Gutter & Downpipe",
+        "H3: Leaf Guard",
+        "H3: Roof Cleaning",
+        "H3: Roof Repairs"
+      ],
+      "words": 2003,
+      "faqs": 6,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "LocalBusiness",
+        "City",
+        "PostalAddress",
+        "FAQPage"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/newtown/roof-replacement",
+      "ok": false,
+      "error": "The site answered 402"
+    }
+  ],
+  "report": {
+    "summary": "Our Newtown page targets the right local term in its title, H1 and opening, and it covers terrace roofs, parapets, box gutters and tight site access well, but at 799 words with no schema, no table and four placeholder job entries it is thinner than the ranking pages (958 to 3,746 words). SPS Roofing and Kesov Roofing win on a named list of common Newtown roof problems, a step-by-step repair process and visible experience claims, and every competitor carries BreadcrumbList schema.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers terraces, parapets, box gutters, slate, corrugated iron and access, but has no common problems section, while SPS lists 6 problems and 6 repair services and Kesov has 2 problem sections."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "'Roof repairs newtown' (10 searches a month, commercial) appears in the title, H1 and opening, but close local variants such as terrace, party wall and ridge cap repairs in Newtown appear in no heading, while SPS and Kesov put them in 3 or more headings."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 7 FAQs, more than SPS (6), Inner West Roof Repairs (5) and Kesov (0), but fewer than australianroofers.com (10), and the maintenance answer is informational rather than decision support."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "The page has 799 words against 958, 1,371, 2,003 and 3,746 for the four competitors, and its four Recent Jobs entries are unfilled placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has 4 H2s, its service H3s sit above any H2 and it has 0 tables, while SPS has 9 H2s with grouped H3s and australianroofers.com has 1 table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while all 4 competitors use BreadcrumbList, 3 use FAQPage and 3 use a LocalBusiness, RoofingContractor or Service type."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and offers licence details in writing, but it does not show the 25 years in business and has no real local jobs, while SPS shows 20+ years and Kesov shows 15+ years."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Roof Repairs Newtown | Terrace Roofs and Box Gutters; H1: Roof Repairs in Newtown"
+      },
+      {
+        "topic": "Terrace roof construction and leak causes",
+        "evidence": "H2: Terrace Roofs, Parapets and Box Gutters, 'Leaks usually come from blocked or rusted box gutters and failed parapet flashings.'"
+      },
+      {
+        "topic": "Access on tight inner city sites",
+        "evidence": "H2: Working on Tight Inner City Sites, 'we often reach the roof through the house or from the rear lane'"
+      },
+      {
+        "topic": "Roof materials repaired like for like",
+        "evidence": "'slate, terracotta or corrugated iron... refix slates and sheets like for like'"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "'Leak detection from $98' and 'Roof painting from $999*' with terms note"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Licence and insurance answer",
+        "evidence": "FAQ: Are your roofers licensed and insured for work in Newtown?"
+      },
+      {
+        "topic": "Inspection timing and day-of-job process",
+        "evidence": "FAQs: How soon can you inspect a roof in Newtown? and What happens on the day of a roof job in Newtown?"
+      },
+      {
+        "topic": "Link up to the Inner West hub",
+        "evidence": "'Newtown is part of our roofing in the Inner West coverage'"
+      },
+      {
+        "topic": "Quote and booking form",
+        "evidence": "H2: Book a Roof Repair, with roof type and service selector"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Common roof problems on Newtown homes",
+        "why": "SPS has 6 problem H3s (party wall, ridge caps, ceiling stains, gutters, cracked tiles, skylights) and Kesov has 2 problem H2s. Our page has none, and these are the commercial scenarios behind 'roof repairs newtown' (10, commercial).",
+        "keywords": [
+          "roof repairs newtown",
+          "party wall roof leak newtown",
+          "cracked roof tiles newtown"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent jobs in Newtown",
+        "why": "Our 4 job slots are placeholders. Local proof is the main thing that separates a suburb page from a doorway page, and Inner West Roof Repairs and Kesov both describe what is on Newtown roofs.",
+        "keywords": [
+          "roof repairs newtown"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema: RoofingContractor or LocalBusiness, Service, BreadcrumbList, FAQPage",
+        "why": "All 4 competitors have BreadcrumbList, 3 have FAQPage and 3 have a business or Service type. We have none.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Which repair do I need table for terrace roofs",
+        "why": "australianroofers.com has 1 table and no competitor has a symptom to repair table, so this is an information gain opportunity. The Nifty rule requires one real table on every money page.",
+        "keywords": [
+          "terrace roof repairs newtown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Our roof repair process in Newtown",
+        "why": "SPS has a 3-step process (book, inspect and quote, repair and sign-off) and Kesov has 'How we handle roof repairs in Newtown'. Our process sits only inside one FAQ.",
+        "keywords": [
+          "roof repairs in newtown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Ridge cap re-bedding and re-pointing",
+        "why": "SPS has H3s for Re-Bedding & Re-Pointing and Mortar Failure on Ridge Caps. It is a core tile roof repair and fits the business's tile focus.",
+        "keywords": [
+          "ridge cap repairs newtown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Party wall and shared roof leaks",
+        "why": "SPS (Leaking at the Party Wall, Flashing & Party Wall Repairs) and Kesov (Terraces and shared walls) both cover it. Our page mentions party walls only once, in passing.",
+        "keywords": [
+          "party wall roof leak newtown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Years of experience shown on page",
+        "why": "SPS shows 20+ years and Kesov shows 15+ years. The client has 25 years in business, but the page never states it.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "When to call for a roof repair",
+        "why": "Kesov has 'When to call for roof repairs in Newtown' and SPS covers ceiling stains after heavy rain. This is provider-selection intent that our page does not answer.",
+        "keywords": [
+          "roof leak repairs newtown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Gutter repairs on Newtown homes",
+        "why": "SPS and Inner West Roof Repairs cover gutter repairs and street tree debris. Our page only says box gutters and valleys are cleared.",
+        "keywords": [
+          "gutter repairs newtown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs newtown",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "roof repairs in newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "H1 and the new process H2"
+      },
+      {
+        "keyword": "terrace roof repairs newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 Terrace Roofs, Parapets and Box Gutters, and the table heading"
+      },
+      {
+        "keyword": "party wall roof leak newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 in the new common problems section"
+      },
+      {
+        "keyword": "ridge cap repairs newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 in the new common problems section"
+      },
+      {
+        "keyword": "cracked roof tiles newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 in the new common problems section"
+      },
+      {
+        "keyword": "slate roof repairs newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Terrace Roofs section body"
+      },
+      {
+        "keyword": "box gutter repairs newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Terrace Roofs section body and a problem H3"
+      },
+      {
+        "keyword": "roof leak repairs newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "When to call section and FAQ"
+      },
+      {
+        "keyword": "gutter repairs newtown",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Common problems section"
+      },
+      {
+        "keyword": "roofers newtown",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Experience and trust paragraph"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Newtown NSW | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Newtown for terrace roofs: box gutters, parapets, slate and tiles fixed on tight sites. Leak detection from $98. Book a free inspection.",
+      "h1": "Roof Repairs in Newtown for Terraces and Older Homes"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Newtown (opening)",
+        "what": "Open with a one-sentence answer-first lead naming roof repairs in Newtown and the core offer, then state the 25 years in business and the written licence details. Move the four service H3s under a new H2 so the heading tree starts correctly."
+      },
+      {
+        "action": "add",
+        "section": "Common Roof Problems on Newtown Terraces",
+        "what": "Write 4 to 6 scenario H3s (party wall roof leak, ridge cap mortar failure, cracked or slipped tiles, blocked or rusted box gutters, ceiling stains after heavy rain). Each one gets a 2 to 4 sentence answer covering what it usually means and how we fix it. Mention flashing briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Which Roof Repair Does a Newtown Terrace Need?",
+        "what": "Add a semantic table with columns for what you are seeing, the likely cause, the repair, and the page that covers it. Use only fixes described on the page and no invented prices. For detailed costs, mention briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Terrace Roofs, Parapets and Box Gutters",
+        "what": "Expand to cover slate, terracotta and corrugated iron repairs separately, including why box gutters fail on terraces. For the background, mention briefly and link to /what-is-a-box-gutter."
+      },
+      {
+        "action": "add",
+        "section": "How We Handle Roof Repairs in Newtown",
+        "what": "Lay out the steps already stated on the page: book, inspect and photograph, written quote with warranty, the repair, then a clean site and photos sent. Use list markup for the steps."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Newtown",
+        "what": "Replace the 4 placeholders with real Newtown jobs from the client, each with the street area, the problem and the fix, plus photos. Remove any slot that has no real job behind it, and ask the client for job records."
+      },
+      {
+        "action": "improve",
+        "section": "Working on Tight Inner City Sites",
+        "what": "Add detail on rear lane access, protecting floors through the house and handling shared walls with neighbours. Mention urgent storm damage briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Newtown Roof Repair Questions",
+        "what": "Replace the informational maintenance FAQ with a commercial question such as whether we repair slate and party wall leaks. Keep every answer answer-first."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor or LocalBusiness with areaServed Newtown and no street address, plus Service, BreadcrumbList and a FAQPage that mirrors the visible FAQs word for word. Add AggregateRating only if it matches the connected Google Business Profile."
+      },
+      {
+        "action": "improve",
+        "section": "Coverage Around Newtown",
+        "what": "Keep the up-link to /inner-west-roofing-repairs and link to /our-services/roof-repair once in prose. Mention leak finding once with a link to /our-services/roof-leak-detection."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for work in Newtown?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts on your Newtown roof. Nothing goes ahead until you have seen them and agreed to the written quote, which also sets out the warranty for the job."
+      },
+      {
+        "q": "How do you get onto a terrace roof with no side access?",
+        "a": "Usually from the rear lane or through the house. When we come through the home we protect floors and walls first. Narrow streets, shared walls and no side access are common in Newtown, so we plan access with you before the day and confirm it in the quote."
+      },
+      {
+        "q": "How soon can you inspect a roof in Newtown?",
+        "a": "Usually within a few days, depending on the weather and how busy the week is. If water is coming into your home, tell us when you book and we will do what we can to get to Newtown sooner. We photograph what we find and send a written quote."
+      },
+      {
+        "q": "What does a roof repair cost in Newtown?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*. Repairs and restorations are quoted in writing after we inspect, because box gutters, parapets, slate and iron roofs vary from house to house. *Terms and conditions apply, please call for further information."
+      },
+      {
+        "q": "What warranty comes with a roof repair in Newtown?",
+        "a": "The warranty depends on the job, so it is written into your quote. You see the warranty terms before you agree to anything, along with the scope of the repair and the price. That way you know exactly what is covered on your Newtown roof before work begins."
+      },
+      {
+        "q": "What causes most leaks on Newtown terrace roofs?",
+        "a": "Most leaks come from blocked or rusted box gutters and failed parapet flashings. Terraces have parapets, box gutters and party walls, with slate, terracotta or corrugated iron roofs. We clear, reseal or replace the gutters and flashings, and refix slates and sheets like for like."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "spsroofing.com.au",
+        "note": "Lists 6 named Newtown roof problems and 6 repair services as H3s, shows a 3-step process and years of experience, and carries LocalBusiness and FAQPage schema across 2,003 words."
+      },
+      {
+        "domain": "kesovroofing.com.au",
+        "note": "Has dedicated sections on terraces and shared walls, leaks on older homes and when to call, which gives it 1,371 words of locally framed decision support."
+      },
+      {
+        "domain": "innerwestroofrepairs.com.au",
+        "note": "Describes what is actually on Newtown roofs and uses Service, OfferCatalog and FAQPage schema to make its offer machine-readable."
+      },
+      {
+        "domain": "australianroofers.com",
+        "note": "Offers a cost estimator table, 10 FAQs including NSW licence questions, and RoofingContractor with AggregateRating schema across 3,746 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1865,
+  "reportAt": "2026-12-28T06:37:26.107Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
