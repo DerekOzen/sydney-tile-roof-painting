@@ -2,9 +2,9 @@
   "pageId": "pg-5",
   "path": "/our-services/roof-leak-detection",
   "keyword": "roof leak detection and repairs sydney",
-  "createdAt": "2026-12-21T22:21:12.562Z",
+  "createdAt": "2026-12-28T03:51:42.433Z",
   "by": "Autopilot",
-  "serpTaskId": "se:249585703",
+  "serpTaskId": "se:249594685",
   "serpDone": true,
   "location": {
     "code": 1000286,
@@ -660,17 +660,17 @@
       "source": "competitor"
     }
   ],
-  "costUsd": 0.0608,
+  "costUsd": 0.012,
   "engine": "seranking",
   "market": "au",
   "language": "en",
   "device": "desktop",
-  "seTaskId": "249585703",
+  "seTaskId": "249594685",
   "seDone": false,
   "seCityUsed": true,
   "seCredits": 10,
   "serp": {
-    "at": "2026-12-21T22:25:52.691Z",
+    "at": "2026-12-28T03:56:05.956Z",
     "rows": [
       {
         "position": 1,
@@ -729,262 +729,262 @@
         "kind": "competitor"
       },
       {
-        "position": 12,
+        "position": 9,
+        "url": "https://www.roofandpowerco.com.au/services/roof-repairs",
+        "domain": "roofandpowerco.com.au",
+        "title": "Roof Repairs and Roof Leak Repairs in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
         "url": "https://plumberstou.com.au/services/accurate-roof-leak-detection-services/",
         "domain": "plumberstou.com.au",
         "title": "Roof Leak Detection Sydney",
         "kind": "competitor"
       },
       {
-        "position": 13,
+        "position": 14,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
         "url": "https://austoplineroofing.com.au/roof-repairs-sydney/",
         "domain": "austoplineroofing.com.au",
         "title": "Roof Leak & Repair Sydney | Fast, Reliable Service",
         "kind": "competitor"
       },
       {
-        "position": 14,
-        "url": "https://www.stpro.com.au/roof-leaks---repairs",
-        "domain": "stpro.com.au",
-        "title": "Roof Leak Repair Sydney",
+        "position": 16,
+        "url": "https://www.crownroofers.com.au/services/leak-detection-repair",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Leak Detection & Repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 15,
+        "position": 17,
         "url": "https://redleafroofrepairs.com.au/services/roof-leak-detection-sydney/",
         "domain": "redleafroofrepairs.com.au",
         "title": "Roof Leak Detection Sydney | Red Leaf Roof and ...",
         "kind": "competitor"
       },
       {
-        "position": 16,
-        "url": "https://www.aimlocal.com.au/services/roofing-services/roof-leak-detection-and-repair/",
-        "domain": "aimlocal.com.au",
-        "title": "Roof Leak Detection & Repair | Sydney, Central Coast & ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 17,
-        "url": "https://www.rapidroofservices.com.au/leaking-roof-repairs-sydney",
-        "domain": "rapidroofservices.com.au",
-        "title": "Leaking Roof Repairs Sydney",
-        "kind": "competitor"
-      },
-      {
         "position": 18,
+        "url": "https://www.stpro.com.au/roof-leaks---repairs",
+        "domain": "stpro.com.au",
+        "title": "Roof Leak Repair Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
         "url": "https://www.airtasker.com/au/services/roof-repair/sydney/",
         "domain": "airtasker.com",
         "title": "Top 10 Best Rated Roof Repairers in Sydney",
         "kind": "directory"
       },
       {
-        "position": 19,
-        "url": "https://roofranger.com.au/leaking-roof/",
-        "domain": "roofranger.com.au",
-        "title": "Leaking Roof & Roof Leak Repairs Sydney",
-        "kind": "competitor"
-      },
-      {
         "position": 20,
-        "url": "https://nuroofing.com.au/roof-leak-repairs-sydney/",
-        "domain": "nuroofing.com.au",
-        "title": "Roof Leak Repairs Sydney",
+        "url": "https://yourlocalroofers.com.au/services/roof-leak",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Roof Leak Detection & Repair Sydney - Expert Solutions",
         "kind": "competitor"
       },
       {
         "position": 21,
+        "url": "https://www.aimlocal.com.au/services/roofing-services/roof-leak-detection-and-repair/",
+        "domain": "aimlocal.com.au",
+        "title": "Roof Leak Detection & Repair | Sydney, Central Coast & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.rapidroofservices.com.au/leaking-roof-repairs-sydney",
+        "domain": "rapidroofservices.com.au",
+        "title": "Leaking Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
         "url": "https://aussieservices.com.au/roofing/roof-leak-detection/",
         "domain": "aussieservices.com.au",
         "title": "Roof Leak Detection Sydney | Find the Entry Point",
         "kind": "competitor"
       },
       {
-        "position": 22,
-        "url": "https://www.hillswaterproofing.com.au/leaking-roof-repair-sydney/",
-        "domain": "hillswaterproofing.com.au",
-        "title": "Fast Roof Leak Detection & Repairs (2026)",
+        "position": 24,
+        "url": "https://roofranger.com.au/leaking-roof/",
+        "domain": "roofranger.com.au",
+        "title": "Leaking Roof Repairs Across Sydney",
         "kind": "competitor"
       },
       {
-        "position": 23,
+        "position": 25,
+        "url": "https://www.youtube.com/watch?v=YNkPXYPkuqw",
+        "domain": "youtube.com",
+        "title": "Leak detection After 25 years of investigating roof leaks, what ...",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://nuroofing.com.au/roof-leak-repairs-sydney/",
+        "domain": "nuroofing.com.au",
+        "title": "Roof Leak Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
         "url": "https://dbzcontracting.com.au/services/roof-leak-repairs",
         "domain": "dbzcontracting.com.au",
         "title": "Roof Leak Repairs Sydney | Leak Detection & Repair",
         "kind": "competitor"
       },
       {
-        "position": 24,
+        "position": 28,
+        "url": "https://www.hillswaterproofing.com.au/leaking-roof-repair-sydney/",
+        "domain": "hillswaterproofing.com.au",
+        "title": "Fast Roof Leak Detection & Repairs (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
         "url": "https://prontoexpressplumbing.com.au/roof-leak-repairs-sydney/",
         "domain": "prontoexpressplumbing.com.au",
         "title": "Best Roof Leak Repairs Sydney",
         "kind": "competitor"
       },
       {
-        "position": 25,
-        "url": "https://www.sydneyroofers.net.au/",
-        "domain": "sydneyroofers.net.au",
-        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
-        "kind": "competitor"
-      },
-      {
-        "position": 26,
-        "url": "https://rapidplumbinggroup.com.au/residential/roof-gutter-plumbing/roof-leak-detection-repair",
-        "domain": "rapidplumbinggroup.com.au",
-        "title": "Roof Leak Detection & Repair Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 27,
-        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
-        "domain": "youtube.com",
-        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
-        "kind": "directory"
-      },
-      {
-        "position": 28,
+        "position": 30,
         "url": "https://www.jsjroofing.com.au/roofing-services/roof-leak-repairs/",
         "domain": "jsjroofing.com.au",
         "title": "Roof Leak Repairs Sydney | Urgent Leaks",
         "kind": "competitor"
       },
       {
-        "position": 29,
+        "position": 31,
         "url": "https://ttcr.com.au/roof-leak-detection/",
         "domain": "ttcr.com.au",
         "title": "Roof Leak Detection & Repairs in Sydney & NSW",
         "kind": "competitor"
       },
       {
-        "position": 30,
+        "position": 32,
         "url": "https://lrrs.com.au/",
         "domain": "lrrs.com.au",
         "title": "Leaky Roof Repair Specialist – Sydney's First Choice for Roof ...",
         "kind": "competitor"
       },
       {
-        "position": 31,
+        "position": 33,
         "url": "https://roofingcorp.net.au/services/roof-leak-detection-sydney",
         "domain": "roofingcorp.net.au",
         "title": "Roof Leak Detection Sydney | $99 Guaranteed",
         "kind": "competitor"
       },
       {
-        "position": 32,
-        "url": "https://proximityplumbing.com.au/roof-plumbing/",
-        "domain": "proximityplumbing.com.au",
-        "title": "Roof Repairs and Replacement Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 33,
-        "url": "https://qaco.com.au/roofing-service/emergency-roofing/",
-        "domain": "qaco.com.au",
-        "title": "Emergency Roofing - QACO",
-        "kind": "competitor"
-      },
-      {
         "position": 34,
-        "url": "https://roofleakrepairsydney.com.au/roof-leak-detection/",
-        "domain": "roofleakrepairsydney.com.au",
-        "title": "Leak Detection Experts - Roof Leak Repair Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 35,
         "url": "https://sydneywideroofingco.com.au/roof-leak-repair-sydney/",
         "domain": "sydneywideroofingco.com.au",
         "title": "Roof Leak Repair Sydney | From $99",
         "kind": "competitor"
       },
       {
+        "position": 35,
+        "url": "https://qaco.com.au/roofing-service/emergency-roofing/",
+        "domain": "qaco.com.au",
+        "title": "Emergency Roofing - QACO",
+        "kind": "competitor"
+      },
+      {
         "position": 36,
-        "url": "https://rrsc.com.au/leak-repair/",
-        "domain": "rrsc.com.au",
-        "title": "Leak Repair - RRSC -",
-        "kind": "competitor"
-      },
-      {
-        "position": 37,
-        "url": "https://everestroofrepairs.com.au/emergency-roof-repair-sydney-rightrepair/",
-        "domain": "everestroofrepairs.com.au",
-        "title": "Emergency Roof Repair Sydney | Fast Leak Help",
-        "kind": "competitor"
-      },
-      {
-        "position": 38,
-        "url": "https://aptroofing.com.au/",
-        "domain": "aptroofing.com.au",
-        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
-        "kind": "competitor"
-      },
-      {
-        "position": 39,
-        "url": "https://tomkatroofing.com.au/leaking-roof-repairs-sydney/",
-        "domain": "tomkatroofing.com.au",
-        "title": "Leaking Roof Repair Sydney- Free Quote",
-        "kind": "competitor"
-      },
-      {
-        "position": 40,
-        "url": "https://showtimecontracting.com.au/roof-leak-detection-sydney.html",
-        "domain": "showtimecontracting.com.au",
-        "title": "Roof Leak Detection Sydney | Find and Fix the Entry Point",
-        "kind": "competitor"
-      },
-      {
-        "position": 41,
-        "url": "https://roofrepairssydney.com.au/services/roof-leak-repairs/",
-        "domain": "roofrepairssydney.com.au",
-        "title": "Roof Leak Repairs Sydney: Leaks Traced and Fixed 24/7",
-        "kind": "competitor"
-      },
-      {
-        "position": 42,
-        "url": "https://actionroofing.com.au/roof-repairs/",
-        "domain": "actionroofing.com.au",
-        "title": "Roof Repairs Sydney | Leaking & Storm Roof Repairs",
-        "kind": "competitor"
-      },
-      {
-        "position": 43,
-        "url": "https://precisionleakdetectionsydney.com.au/services/roof-leak-detection-sydney/",
-        "domain": "precisionleakdetectionsydney.com.au",
-        "title": "Roof Leak Detection Sydney",
-        "kind": "competitor"
-      },
-      {
-        "position": 44,
         "url": "https://championplumbingdrains.com.au/roof-leaks/",
         "domain": "championplumbingdrains.com.au",
         "title": "Roof Leak Repairs Sydney | Same-Day, $0* Call-Out",
         "kind": "competitor"
       },
       {
-        "position": 45,
-        "url": "https://innersydneyroofing.com.au/roof-repairs-and-leak-detection/",
-        "domain": "innersydneyroofing.com.au",
-        "title": "Roof Repairs and Leak Detection",
+        "position": 37,
+        "url": "https://roofleakrepairsydney.com.au/roof-leak-detection/",
+        "domain": "roofleakrepairsydney.com.au",
+        "title": "Leak Detection Experts - Roof Leak Repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 46,
-        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
-        "domain": "youtube.com",
-        "title": "Sydney Roof repair mastery use it or lose it",
-        "kind": "directory"
+        "position": 38,
+        "url": "https://tomkatroofing.com.au/leaking-roof-repairs-sydney/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Leaking Roof Repair Sydney- Free Quote",
+        "kind": "competitor"
       },
       {
-        "position": 47,
+        "position": 39,
+        "url": "https://actionroofing.com.au/roof-repairs/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repairs Sydney | Leaking & Storm Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://roofrepairssydney.com.au/services/roof-leak-repairs/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Roof Leak Repairs Sydney: Leaks Traced and Fixed 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.plumbingdynamix.com.au/roof-leak-detection/",
+        "domain": "plumbingdynamix.com.au",
+        "title": "Roof Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
         "url": "https://pipeperfection.com.au/roof-repairs-restoration/",
         "domain": "pipeperfection.com.au",
         "title": "Leaking Roof Restoration Sydney - Roof Repairs Sydney",
         "kind": "competitor"
       },
       {
-        "position": 48,
+        "position": 43,
+        "url": "https://innersydneyroofing.com.au/roof-repairs-and-leak-detection/",
+        "domain": "innersydneyroofing.com.au",
+        "title": "Roof Repairs and Leak Detection",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://casamova.com/en/au/new-south-wales/city-of-sydney/roofing/roof-repairs",
+        "domain": "casamova.com",
+        "title": "Roof Repairs & Leak Detection in City of Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://precisionleakdetectionsydney.com.au/services/roof-leak-detection-sydney/",
+        "domain": "precisionleakdetectionsydney.com.au",
+        "title": "Roof Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
         "url": "https://blacktownroofers.com.au/roof-leak-detection/",
         "domain": "blacktownroofers.com.au",
         "title": "Roof Leak Detection - Roofers Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://alldayplumbing.com.au/plumber/roof-leak-repairs/",
+        "domain": "alldayplumbing.com.au",
+        "title": "Roof Leak Repairs Sydney | All Day Plumbing",
         "kind": "competitor"
       },
       {
@@ -996,45 +996,45 @@
       },
       {
         "position": 50,
-        "url": "https://alldayplumbing.com.au/plumber/roof-leak-repairs/",
-        "domain": "alldayplumbing.com.au",
-        "title": "Roof Leak Repairs Sydney | All Day Plumbing",
-        "kind": "competitor"
-      },
-      {
-        "position": 51,
-        "url": "https://yourlocalroofers.com.au/services/roof-leak",
-        "domain": "yourlocalroofers.com.au",
-        "title": "Roof Leak Detection & Repair Sydney - Expert Solutions",
-        "kind": "competitor"
-      },
-      {
-        "position": 52,
         "url": "https://redleafroofrepairs.com.au/roof-leak-repair-sydney/",
         "domain": "redleafroofrepairs.com.au",
         "title": "Roof Leak Repair Sydney | Red Leaf Roof and Gutters",
         "kind": "competitor"
       },
       {
-        "position": 53,
+        "position": 51,
         "url": "https://ontimetradie.com.au/services/roofing-services/roof-leak-detection-and-repair/",
         "domain": "ontimetradie.com.au",
         "title": "Roof Leak Detection and Repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 54,
+        "position": 52,
         "url": "https://repairmyroof.com.au/",
         "domain": "repairmyroof.com.au",
         "title": "Roof repairs, Sydney, Roof leak repair, Roof Restoration Sydney",
         "kind": "competitor"
       },
       {
-        "position": 55,
-        "url": "https://www.serviceheroes.com.au/services/roof-gutter-leak-repairs/",
-        "domain": "serviceheroes.com.au",
-        "title": "Sydney Roof & Gutter Leak Repairs",
+        "position": 53,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
         "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.sydneyroofers.net.au/roof-repairs-sydney",
+        "domain": "sydneyroofers.net.au",
+        "title": "Leaking Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
       },
       {
         "position": 56,
@@ -1045,198 +1045,198 @@
       },
       {
         "position": 57,
-        "url": "https://www.youtube.com/watch?v=_X91yGhHQ_Y",
-        "domain": "youtube.com",
-        "title": "roof repair sydney inner west upstream corner of flat colorbond ...",
-        "kind": "directory"
+        "url": "https://fairdinkumroofing.com.au/service/roof-leak-detection-in-sydney/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Roof Leak Detection in Sydney",
+        "kind": "competitor"
       },
       {
         "position": 58,
-        "url": "https://www.sydneyroofers.net.au/service/leaking-roof-repairs",
-        "domain": "sydneyroofers.net.au",
-        "title": "Leaking Roof Repairs",
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/castle-hill",
+        "domain": "roofingcorp.net.au",
+        "title": "Castle Hill - Roof Leak Detection & Repairs",
         "kind": "competitor"
       },
       {
         "position": 59,
-        "url": "https://makeitmetalroofing.com.au/services/roof-leak-repairs/sydney/",
-        "domain": "makeitmetalroofing.com.au",
-        "title": "Roof Leak Repairs Sydney | Found at the Source",
-        "kind": "competitor"
-      },
-      {
-        "position": 60,
-        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/parramatta",
-        "domain": "roofingcorp.net.au",
-        "title": "Roof Leak Detection & Repairs Parramatta",
-        "kind": "competitor"
-      },
-      {
-        "position": 61,
-        "url": "https://kangaroof.com.au/roof-repairs/",
-        "domain": "kangaroof.com.au",
-        "title": "Roof Repairs Sydney | Tile, Metal & Storm Damage - Kangaroof",
-        "kind": "competitor"
-      },
-      {
-        "position": 62,
         "url": "https://fixnflow.com.au/roof-plumber/roof-leak-repairs/",
         "domain": "fixnflow.com.au",
         "title": "Roof Leak Repairs Sydney | Find and Fix the Leak",
         "kind": "competitor"
       },
       {
-        "position": 63,
-        "url": "https://carltheroofer.com.au/roof-leaks-repair/",
-        "domain": "carltheroofer.com.au",
-        "title": "Comprehensive Solutions for All Roof Leaks in Sydney",
+        "position": 60,
+        "url": "https://kangaroof.com.au/roof-repairs/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Sydney | Tile, Metal & Storm Damage - Kangaroof",
         "kind": "competitor"
       },
       {
-        "position": 64,
-        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-revesby/",
-        "domain": "sydneywideroofingco.com.au",
-        "title": "Roof Leak Repair Revesby | 24/7 Emergency ...",
+        "position": 61,
+        "url": "https://everestroofrepairs.com.au/roof-leak-repair-austral-nsw/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Roof Leak Repair in Austral NSW | Local Roofing Experts",
         "kind": "competitor"
       },
       {
-        "position": 65,
+        "position": 62,
         "url": "https://tileandmetalroofing.com.au/roof-leak/",
         "domain": "tileandmetalroofing.com.au",
         "title": "Roof Leak Repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 66,
+        "position": 63,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-revesby/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Revesby | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.aptroofing.com.au/roof-repair-sydney-heavy-rain-checks-every-homeowner/",
+        "domain": "aptroofing.com.au",
+        "title": "Roof Repair Sydney: Heavy Rain Checks Every Homeowner!",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
         "url": "https://sydneyroofingandgutters.com.au/roof-leak-detection-and-repair-sydney/",
         "domain": "sydneyroofingandgutters.com.au",
         "title": "Roof Leak Detection and Repair Sydney",
         "kind": "competitor"
       },
       {
+        "position": 66,
+        "url": "https://www.wsggroup.com.au/roofing-services/roof-leak-detection-and-repair-services/",
+        "domain": "wsggroup.com.au",
+        "title": "Roof Leak Detection & Repair Sydney | WSG Group",
+        "kind": "competitor"
+      },
+      {
         "position": 67,
-        "url": "https://www.amsroofcare.com.au/roof-leak-repairs-sydney/",
-        "domain": "amsroofcare.com.au",
-        "title": "Roof Leak Repairs Sydney | Leaking Roof Specialists",
-        "kind": "competitor"
-      },
-      {
-        "position": 68,
-        "url": "https://sydneychoicewaterproofing.com.au/services/roof-leak-repair-in-sydney/",
-        "domain": "sydneychoicewaterproofing.com.au",
-        "title": "Roof Leak Repair Sydney | Fast Response",
-        "kind": "competitor"
-      },
-      {
-        "position": 69,
-        "url": "https://www.roofingdynamix.com.au/roof-leak-detection-sydney/",
-        "domain": "roofingdynamix.com.au",
-        "title": "Trusted Roof Leak Detection Sydney: Stop Damage",
-        "kind": "competitor"
-      },
-      {
-        "position": 70,
-        "url": "https://innovateroofing.com.au/services/roof-leak-detection-sydney",
-        "domain": "innovateroofing.com.au",
-        "title": "Advanced Leak Detection & Moisture Testing",
-        "kind": "competitor"
-      },
-      {
-        "position": 71,
         "url": "https://northshoreroofrepairs.com.au/roofing-services/leak-repair/",
         "domain": "northshoreroofrepairs.com.au",
         "title": "Roof Leak Detection & Repair North Shore",
         "kind": "competitor"
       },
       {
-        "position": 72,
-        "url": "https://tomkatroofing.com.au/roof-repairs-sydney/",
-        "domain": "tomkatroofing.com.au",
-        "title": "Roof Repairs Sydney - Leak & Storm Repairs",
+        "position": 68,
+        "url": "https://carltheroofer.com.au/roof-leaks-repair/",
+        "domain": "carltheroofer.com.au",
+        "title": "Comprehensive Solutions for All Roof Leaks in Sydney",
         "kind": "competitor"
       },
       {
-        "position": 73,
-        "url": "https://commercialandstrataroofinggroup.com.au/roof-leak-detection/",
-        "domain": "commercialandstrataroofinggroup.com.au",
-        "title": "Roof Leak Detection Sydney | Find & Repair ...",
+        "position": 69,
+        "url": "https://innovateroofing.com.au/services/roof-leak-detection-sydney",
+        "domain": "innovateroofing.com.au",
+        "title": "Advanced Leak Detection & Moisture Testing",
         "kind": "competitor"
       },
       {
-        "position": 74,
+        "position": 70,
         "url": "https://theroofingprofessionalswestside.com.au/what-to-do-if-you-have-a-lemon-roof/",
         "domain": "theroofingprofessionalswestside.com.au",
         "title": "Is it better to repair or replace a roof?",
         "kind": "competitor"
       },
       {
-        "position": 75,
-        "url": "https://zenithroofingsydney.com.au/services/roof-leak-detection-sydney/",
-        "domain": "zenithroofingsydney.com.au",
-        "title": "Roof Leak Detection Sydney | Find & Fix ...",
-        "kind": "competitor"
+        "position": 71,
+        "url": "https://www.youtube.com/watch?v=C1c7bw2WBCM",
+        "domain": "youtube.com",
+        "title": "What is the cost of small roof repair in Sydney",
+        "kind": "directory"
       },
       {
-        "position": 76,
+        "position": 72,
         "url": "https://nolimitbuilding.com.au/blog/roof-leak-repair-sydney-causes-costs/",
         "domain": "nolimitbuilding.com.au",
         "title": "Roof Leak Repair Sydney: Causes, Costs and What to Do",
         "kind": "competitor"
       },
       {
-        "position": 77,
-        "url": "https://qaco.com.au/roofing-service/roofing-repairs/",
-        "domain": "qaco.com.au",
-        "title": "Roofing Repairs - QACO",
+        "position": 73,
+        "url": "https://www.amsroofcare.com.au/leaking-roof-repairs/",
+        "domain": "amsroofcare.com.au",
+        "title": "Leaking Roof Repairs Sydney Northern Suburbs | Inner West",
         "kind": "competitor"
       },
       {
-        "position": 78,
-        "url": "https://ozleakdetection.com.au/services/leaking-roof-repair/",
-        "domain": "ozleakdetection.com.au",
-        "title": "Leaking Roof Repair Sydney",
+        "position": 74,
+        "url": "https://repairmyroof.com.au/services",
+        "domain": "repairmyroof.com.au",
+        "title": "Roof repairs, Sydney, Services, Roof leak repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 79,
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=C1c7bw2WBCM",
+        "domain": "youtube.com",
+        "title": "What is the cost of small roof repair in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
         "url": "https://fixedtoday.com.au/services/leaking-roof",
         "domain": "fixedtoday.com.au",
         "title": "Leaking Roof Repairs Sydney: Same-Day Leak Detection",
         "kind": "competitor"
       },
       {
-        "position": 80,
-        "url": "https://www.holymessrepairs.com.au/roof-leak-repair-sydney/",
-        "domain": "holymessrepairs.com.au",
-        "title": "Roof Leak Repair Sydney | Found, Fixed, Photos First",
+        "position": 77,
+        "url": "https://ozleakdetection.com.au/services/leaking-roof-repair/",
+        "domain": "ozleakdetection.com.au",
+        "title": "Leaking Roof Repair Sydney",
         "kind": "competitor"
       },
       {
-        "position": 81,
-        "url": "https://groupofroofers.com.au/roof-leak-detection/",
-        "domain": "groupofroofers.com.au",
-        "title": "Roof Leak Detection | Find and Fix Roof Leaks",
-        "kind": "competitor"
-      },
-      {
-        "position": 82,
+        "position": 78,
         "url": "https://apexplumbingservices.com.au/service/leaking-roof-repairs/",
         "domain": "apexplumbingservices.com.au",
         "title": "Leaking Roof Repairs Sydney | Roof Leak Plumbers | Apex",
         "kind": "competitor"
       },
       {
-        "position": 83,
+        "position": 79,
+        "url": "https://groupofroofers.com.au/roof-leak-detection/",
+        "domain": "groupofroofers.com.au",
+        "title": "Roof Leak Detection | Find and Fix Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
         "url": "https://www.foreverroofingsolutions.com.au/roof-leak-sydney/",
         "domain": "foreverroofingsolutions.com.au",
         "title": "Roof Leak Repairs Sydney - Forever Roofing Solutions",
         "kind": "competitor"
       },
       {
-        "position": 84,
+        "position": 81,
+        "url": "https://aussieservices.com.au/roofing/roof-repair/",
+        "domain": "aussieservices.com.au",
+        "title": "Roof Repairs Sydney | Roof Leak Repair, Storm Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/parramatta",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Parramatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
         "url": "https://southsydneyroofing.com.au/roof-leak-detection/",
         "domain": "southsydneyroofing.com.au",
         "title": "Roof Leak Detection Sydney | Expert Leak Finder & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://sydneychoicewaterproofing.com.au/services/roof-leak-repair-in-sydney/",
+        "domain": "sydneychoicewaterproofing.com.au",
+        "title": "Roof Leak Repair Sydney | Fast Response",
         "kind": "competitor"
       },
       {
@@ -1248,104 +1248,118 @@
       },
       {
         "position": 86,
-        "url": "https://www.youtube.com/watch?v=sryij8qu9h4",
-        "domain": "youtube.com",
-        "title": "leaking roof repair Sydney- how to locate a leak at chimneys",
-        "kind": "directory"
-      },
-      {
-        "position": 87,
-        "url": "https://www.aptroofing.com.au/roof-repair-sydney-heavy-rain-checks-every-homeowner/",
-        "domain": "aptroofing.com.au",
-        "title": "Roof Repair Sydney: Heavy Rain Checks Every Homeowner!",
-        "kind": "competitor"
-      },
-      {
-        "position": 88,
         "url": "https://www.roofleakrepairssydney.com.au/",
         "domain": "roofleakrepairssydney.com.au",
         "title": "https://www.roofleakrepairssydney.com.au/",
         "kind": "competitor"
       },
       {
+        "position": 87,
+        "url": "https://innovateroofing.com.au/services/roof-leak-detection-sydney",
+        "domain": "innovateroofing.com.au",
+        "title": "Advanced Leak Detection & Moisture Testing",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/leak-repair/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Leak Detection & Repair North Shore",
+        "kind": "competitor"
+      },
+      {
         "position": 89,
-        "url": "https://sydneyroofmend.com.au/services/roof-leak-repairs/",
-        "domain": "sydneyroofmend.com.au",
-        "title": "Roof leak detection and repairs in Sydney NSW | Ellis Services",
-        "kind": "competitor"
-      },
-      {
-        "position": 90,
-        "url": "https://sydneytileroofpainting.com.au/our-services/roof-leak-detection/",
-        "domain": "sydneytileroofpainting.com.au",
-        "title": "Roof Leak Detection and Repairs Sydney | Found and Fixed",
-        "kind": "own"
-      },
-      {
-        "position": 91,
-        "url": "https://abpmservices.com.au/",
-        "domain": "abpmservices.com.au",
-        "title": "Local Roof Plumbers Near Me",
-        "kind": "competitor"
-      },
-      {
-        "position": 92,
-        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-leak-repairs",
-        "domain": "roofingexpertsaustralia.com.au",
-        "title": "Roof Leak Repair Services Sydney | Diagnosis & Solutions",
-        "kind": "competitor"
-      },
-      {
-        "position": 93,
-        "url": "https://tradeteksolutions.com.au/services/roof-leak-repair",
-        "domain": "tradeteksolutions.com.au",
-        "title": "Roof Leak Repair Sydney | Leaking Roof Fixed Fast",
-        "kind": "competitor"
-      },
-      {
-        "position": 94,
         "url": "https://www.roofmaintenancesydney.com.au/services/roof-leak-repairs",
         "domain": "roofmaintenancesydney.com.au",
         "title": "Roof repairs in Sydney | Mel One",
         "kind": "competitor"
       },
       {
+        "position": 90,
+        "url": "https://showtimecontracting.com.au/roof-leak-detection-sydney.html",
+        "domain": "showtimecontracting.com.au",
+        "title": "Roof Leak Detection Sydney | Find and Fix the Entry Point",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-leak-detection/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Leak Detection and Repairs Sydney | Found and Fixed",
+        "kind": "own"
+      },
+      {
+        "position": 92,
+        "url": "https://sydneyroofmend.com.au/services/roof-leak-repairs/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof leak detection and repairs in Sydney NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-leak-repairs",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Roof Leak Repair Services Sydney | Diagnosis & Solutions",
+        "kind": "competitor"
+      },
+      {
         "position": 95,
+        "url": "https://www.mrroofer.com.au/roof-repair-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Repair Sydney - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
         "url": "https://sprroofing.com.au/services/roof-leak-repairs/",
         "domain": "sprroofing.com.au",
         "title": "Roof Leak Repairs Sydney | Find & Fix the Source",
         "kind": "competitor"
       },
       {
-        "position": 96,
-        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/leichhardt",
-        "domain": "roofingcorp.net.au",
-        "title": "Roof Leak Detection & Repairs Leichhardt",
+        "position": 97,
+        "url": "https://tradeteksolutions.com.au/services/roof-leak-repair",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Roof Leak Repair Sydney | Leaking Roof Fixed Fast",
         "kind": "competitor"
       },
       {
-        "position": 97,
+        "position": 98,
         "url": "https://sydneywideroofingco.com.au/roofing-north-sydney/",
         "domain": "sydneywideroofingco.com.au",
         "title": "Roof Repair & Leak Detection North Sydney",
         "kind": "competitor"
       },
       {
-        "position": 98,
-        "url": "https://www.roofingdynamix.com.au/services/roof-leak-detection/",
-        "domain": "roofingdynamix.com.au",
+        "position": 99,
+        "url": "https://www.bingleytrades.com.au/services/leak-detection",
+        "domain": "bingleytrades.com.au",
+        "title": "Roof Leak Detection Western Sydney - Bingley Trade Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://sydneylocalroofers.com.au/roof-leak-detection/",
+        "domain": "sydneylocalroofers.com.au",
         "title": "Roof Leak Detection Sydney",
         "kind": "competitor"
       },
       {
-        "position": 99,
-        "url": "https://www.sydneyroofers.net.au/roof-repairs-sydney",
-        "domain": "sydneyroofers.net.au",
-        "title": "Leaking Roof Repairs Sydney",
+        "position": 101,
+        "url": "https://roofshelter.com.au/roof-leak-repairs/",
+        "domain": "roofshelter.com.au",
+        "title": "Roof Leak Repairs Sydney - RoofShelter",
         "kind": "competitor"
       }
     ],
-    "ownPosition": 90
+    "ownPosition": 91
   },
   "chosen": [
     "https://roofingcorp.net.au/",
@@ -1354,7 +1368,7 @@
     "https://kangaroof.com.au/roof-leak-repair-sydney/",
     "https://roofrepairssydney.com.au/"
   ],
-  "chosenAt": "2026-12-21T22:25:52.801Z",
+  "chosenAt": "2026-12-28T03:56:07.423Z",
   "chosenBy": "Autopilot",
   "ours": {
     "url": "/our-services/roof-leak-detection",
@@ -1538,14 +1552,14 @@
         "H3: Do you work on terraces and apartment buildings?",
         "H3: Do you repair the roof as well?",
         "H3: Can you help after a storm or hail in Sydney?",
-        "H2: Roof leaking in Sydney? We'll pinpoint it.",
-        "H2: Australian Home & Business Owners Choose Us",
-        "H2: We&rsquo;re here to help!"
+        "H2: Roof leaking in Sydney? We'll pinpoint it."
       ],
-      "words": 1880,
+      "words": 4236,
       "faqs": 1,
       "schemaTypes": [
         "WebSite",
+        "Organization",
+        "LocalBusiness",
         "Plumber",
         "PostalAddress",
         "Service",
@@ -1554,9 +1568,7 @@
         "PriceSpecification",
         "VideoObject",
         "FAQPage",
-        "Question",
-        "Answer",
-        "BreadcrumbList"
+        "Question"
       ],
       "tables": 1
     },
@@ -1631,7 +1643,7 @@
         "H2: Roof repair questions, answered straight",
         "H2: Roof or gutter trouble? Talk to us today."
       ],
-      "words": 5491,
+      "words": 5492,
       "faqs": 10,
       "schemaTypes": [
         "RoofingContractor",
@@ -1651,139 +1663,113 @@
     }
   ],
   "report": {
-    "summary": "The page already matches or beats most ranking competitors on depth (2,041 words against a 1,429 to 2,566 range for four of five), FAQs (9 against 1 to 5 for four of five) and decision support, including the only symptom to source to fix table outside 1300findleak. It falls behind on structured data (none, while all 5 competitors carry RoofingContractor, Plumber or Service schema), visible trust proof such as experience and licence, a Sydney service area section and on-page reviews.",
-    "scoreNow": 71,
+    "summary": "The page already beats most ranking competitors on leak-specific depth, with a where-the-water-shows table, a four-step repair process, a temporary vs permanent comparison and 9 answer-first FAQs across 2,041 words. It falls behind on structured data (none, while all 5 competitors carry schema), visible trust proof (no licence, years or on-page reviews), and roof-type, storm, strata and Sydney-area coverage that competitors use to win the head terms.",
+    "scoreNow": 69,
     "scoreBreakdown": [
       {
         "area": "Topics and services covered",
         "points": 19,
         "max": 25,
-        "reason": "Covers who to call, detection methods, 6 leak sources, the fix process, temporary vs permanent and cost drivers, but lacks the service area section (4 of 5 competitors), roof types served (2 of 5) and a reviews section (4 of 5)."
+        "reason": "The page covers detection methods, 6 leak sources, the fix, temporary vs permanent repairs and costs, but it lacks the roof-type breakdown, storm, insurance and strata section, sarking and Sydney service-area coverage that 2 to 4 of the 5 competitors include."
       },
       {
         "area": "Keywords used",
-        "points": 16,
+        "points": 15,
         "max": 20,
-        "reason": "Uses 'roof leak detection', 'roof leak repair', 'leaking roof repair' and 'roof leak specialist' in copy, but 'roof leak repairs' (3,600), 'leaking roof repairs' (3,600) and 'sydney roof leak repairs' (210) do not appear as exact phrases in the visible text."
+        "reason": "The primary term sits in the title and H1, and 'roof leak repair', 'leaking roof repair', 'roof leak specialist' and 'who fixes roof leaks' appear in copy, but high-volume 'roof leak repairs' (3,600), 'leaking roof repairs' (3,600) and 'sydney roof leak repairs' (210) are not used as exact phrases."
       },
       {
         "area": "Questions answered (FAQs)",
         "points": 9,
         "max": 10,
-        "reason": "9 commercial FAQs against 10 on roofrepairssydney.com.au and 1 to 5 on the other four, though none asks about roof types covered or service area."
+        "reason": "The page answers 9 commercial FAQs, ahead of 4 competitors (1 to 5 each) and close to roofrepairssydney.com.au with 10."
       },
       {
         "area": "Depth and length",
-        "points": 9,
+        "points": 8,
         "max": 10,
-        "reason": "2,041 words sits above the 1,880 median of the 5 competitors and only below kangaroof (2,566) and the broader roofrepairssydney home page (5,491)."
+        "reason": "At 2,041 words the page is longer than roofingcorp (1,429) and tsrd (1,609) but shorter than kangaroof (2,566), 1300findleak (4,236) and roofrepairssydney (5,492)."
       },
       {
         "area": "Structure (headings, tables, comparison)",
         "points": 13,
         "max": 15,
-        "reason": "22 headings, a real symptom to source table and a temporary vs permanent comparison, against 0 tables on 4 of 5 competitors, but the temporary vs permanent block is not a semantic table."
+        "reason": "The page has 23 headings, 1 real table and a temporary vs permanent comparison, while only 1 of 5 competitors has a table, but it has no roof-type or detection-method decision table."
       },
       {
         "area": "Structured data (schema)",
         "points": 0,
         "max": 10,
-        "reason": "No schema detected, while all 5 competitors carry business schema and 3 of 5 add BreadcrumbList, FAQPage or Service with Offer."
+        "reason": "No schema was found on the page, while all 5 competitors carry RoofingContractor or LocalBusiness markup and 2 also carry FAQPage."
       },
       {
         "area": "Trust signals (licences, reviews, experience)",
         "points": 5,
         "max": 10,
-        "reason": "Shows 5.0 from 17 Google reviews and a photo proof promise, but no licence details, no 25 years of experience line and no review quotes, while 3 of 5 competitors show years in business and 2 of 5 show named reviews."
+        "reason": "The page shows a 5.0 rating from 17 Google reviews, but it has no licence, years in business, insurance or review quotes, while 3 competitors show experience (since 1994 or 1986), licensing or named reviews."
       }
     ],
     "have": [
       {
         "topic": "Who to call, roofer vs plumber",
-        "evidence": "H2: Who to Call When Your Roof Leaks, with a call a roofer / call a plumber / act quickly block"
+        "evidence": "H2: Who to Call When Your Roof Leaks, with the 'Call a roofer when / Call a plumber when' decision block"
       },
       {
         "topic": "Leak detection methods",
         "evidence": "H2: How We Find the Leak, H3: Water Testing, H3: Moisture Readings and Thermal Imaging"
       },
       {
-        "topic": "Common leak sources with a symptom table",
-        "evidence": "H2: The Most Common Roof Leak Sources, table 'Where the water shows / Likely source / How we fix it'"
+        "topic": "Leak source diagnosis table",
+        "evidence": "Table: Where the water shows / Likely source / How we fix it, 6 rows"
       },
       {
-        "topic": "Cracked tiles and ridge caps",
-        "evidence": "H3: Cracked Tiles and Ridge Caps"
-      },
-      {
-        "topic": "Flashings, valleys and penetrations",
-        "evidence": "H3: Flashings and Valleys, H3: Penetrations, Vents and Skylights"
+        "topic": "Common leak sources on tile roofs",
+        "evidence": "H3: Cracked Tiles and Ridge Caps, H3: Flashings and Valleys, H3: Penetrations, Vents and Skylights"
       },
       {
         "topic": "Repair process with photo proof",
-        "evidence": "H2: How We Fix the Leak for Good, steps Prove the source, Quote in writing, Fix the cause, Test and photograph"
+        "evidence": "H2: How We Fix the Leak for Good: Prove the source, Quote in writing, Fix the cause, Test and photograph"
       },
       {
         "topic": "Temporary vs permanent repairs",
-        "evidence": "H2: Temporary vs Permanent Leak Repairs"
+        "evidence": "H2: Temporary vs Permanent Leak Repairs, with a tarp and sealant vs replacement comparison"
       },
       {
-        "topic": "Pricing entry point and cost drivers",
-        "evidence": "H2: Roof Leak Repair Costs, 'Leak detection from $98' and 6 price factors"
+        "topic": "Price anchor and cost factors",
+        "evidence": "H2: Roof Leak Repair Costs: leak detection from $98, and 6 price factors"
       },
       {
-        "topic": "Commercial FAQs",
-        "evidence": "H2: Roof Leak FAQs with 9 questions including insurance, timing and raining conditions"
+        "topic": "Commercial FAQ set",
+        "evidence": "H2: Roof Leak FAQs, 9 questions including insurance, raining, timing and cost"
       },
       {
-        "topic": "Google review rating",
-        "evidence": "'5.0 See our 17 Google reviews' in the hero"
+        "topic": "Review rating",
+        "evidence": "5.0 See our 17 Google reviews"
+      },
+      {
+        "topic": "Contextual internal links",
+        "evidence": "Links to roof repairs, emergency roof repairs, flashing repair, causes, slate leak and cost guides in the prose"
       }
     ],
     "missing": [
       {
-        "topic": "Roof leak detection and repairs across Sydney (service area)",
-        "why": "4 of 5 competitors carry a Sydney service area section; supports 'sydney roof leak repairs' (210) and near me terms (1,300 each)",
+        "topic": "Structured data for the service and business",
+        "why": "All 5 competitors carry RoofingContractor or LocalBusiness schema and 2 carry FAQPage, while this page has none.",
         "keywords": [
-          "sydney roof leak repairs",
-          "leaking roof repairs near me",
-          "roof leak repairs near me"
+          "roof leak detection and repairs sydney"
         ],
-        "volume": 210,
-        "intent": "local",
-        "competitorsHaving": 4,
-        "priority": "high"
-      },
-      {
-        "topic": "Exact head phrases in copy",
-        "why": "'roof leak repairs' and 'leaking roof repairs' are the highest volume commercial leak terms at 3,600 each and are not on the page verbatim",
-        "keywords": [
-          "roof leak repairs",
-          "leaking roof repairs",
-          "leaky roof repairs",
-          "roof leakage repair"
-        ],
-        "volume": 3600,
+        "volume": null,
         "intent": "commercial",
         "competitorsHaving": 5,
         "priority": "high"
       },
       {
-        "topic": "Business schema, Service, FAQPage and BreadcrumbList",
-        "why": "All 5 competitors carry schema; 2 of 5 add FAQPage and 3 of 5 BreadcrumbList; this page has none",
-        "keywords": [
-          "roof leak repair services"
-        ],
-        "volume": 20,
-        "intent": "commercial",
-        "competitorsHaving": 5,
-        "priority": "high"
-      },
-      {
-        "topic": "Experience and licence proof",
-        "why": "3 of 5 competitors state years in business (since 1986, since 1994) and kangaroof leads with licensed and insured; the client has 25 years and a licence not shown here",
+        "topic": "Licence, insurance and years of experience shown on the page",
+        "why": "3 of 5 competitors show experience or licensing (since 1994, since 1986, licensed and insured), and the audience wants a licensed specialist.",
         "keywords": [
           "roof leak specialist",
-          "leaking roof specialist"
+          "leaking roof specialist",
+          "roof leak specialists"
         ],
         "volume": 70,
         "intent": "commercial",
@@ -1791,19 +1777,8 @@
         "priority": "high"
       },
       {
-        "topic": "Customer reviews on the page",
-        "why": "4 of 5 competitors show review sections; the page only shows a rating badge",
-        "keywords": [
-          "roof leak specialists"
-        ],
-        "volume": 70,
-        "intent": "commercial",
-        "competitorsHaving": 4,
-        "priority": "medium"
-      },
-      {
-        "topic": "Roof types we trace leaks on",
-        "why": "1300findleak and roofingcorp break out tiled, terracotta, slate and metal roofs; this page mentions them only as a price factor",
+        "topic": "Leak repairs by roof type (terracotta, concrete, slate tiles)",
+        "why": "1300findleak and roofingcorp split leak work by roof type, and 'tile roof repairs' (1,300) and 'roof tiles leaking repair' (90) signal tile-specific demand that fits this business.",
         "keywords": [
           "roof tiles leaking repair",
           "tile roof repairs"
@@ -1811,13 +1786,61 @@
         "volume": 90,
         "intent": "transactional",
         "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Exact-match commercial leak repair phrases",
+        "why": "'roof leak repairs' and 'leaking roof repairs' have 3,600 searches each and are used in the H1 or title by tsrd and kangaroof, but they are missing verbatim here.",
+        "keywords": [
+          "roof leak repairs",
+          "leaking roof repairs",
+          "leaky roof repairs",
+          "sydney roof leak repairs"
+        ],
+        "volume": 3600,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Customer reviews shown on the page",
+        "why": "4 of 5 competitors show review sections ('What people say', 'What Our Clients Say', Google reviews), while this page only shows a rating badge.",
+        "keywords": [
+          "roof leak repair services"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 4,
         "priority": "medium"
       },
       {
-        "topic": "What you get after the leak check",
-        "why": "kangaroof and roofingcorp explain the report, photos and price handed over; this page states it in steps but has no dedicated answer",
+        "topic": "Sydney areas covered for leak detection",
+        "why": "All 5 competitors carry a Sydney service-area section, while this page only says 'Sydney wide' and does not link to the suburb hubs.",
         "keywords": [
-          "roof leak detection"
+          "sydney roof leak repairs",
+          "leaking roof repair near me"
+        ],
+        "volume": 210,
+        "intent": "local",
+        "competitorsHaving": 5,
+        "priority": "medium"
+      },
+      {
+        "topic": "Storm, hail, strata and insurance leak support",
+        "why": "1300findleak has a full H2 on storms, strata and insurance, and kangaroof and tsrd cover storm response. This page has only one insurance FAQ.",
+        "keywords": [
+          "roof leak repair services"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "What you get after the leak inspection",
+        "why": "kangaroof ('What You Get After the Inspection') and roofingcorp ('You see the cause and the price') spell out the deliverable. This page implies it only through the process steps.",
+        "keywords": [
+          "roof leak detection and repairs sydney"
         ],
         "volume": null,
         "intent": "commercial",
@@ -1825,11 +1848,10 @@
         "priority": "medium"
       },
       {
-        "topic": "Leaks after storms and hail",
-        "why": "1300findleak and tsrd address storm and hail leaks; summarise and link to the emergency page rather than target it",
+        "topic": "Before and after project proof",
+        "why": "roofingcorp ('Same roof. Before us, and after.') and roofrepairssydney ('Recent roofs, photographed by the crew') show real jobs. This page has 2 image captions and no job write-ups.",
         "keywords": [
-          "fix roof leak",
-          "repair leak in roof"
+          "roof leak repair"
         ],
         "volume": 2900,
         "intent": "commercial",
@@ -1837,8 +1859,8 @@
         "priority": "medium"
       },
       {
-        "topic": "Wet sarking and ceiling damage from long running leaks",
-        "why": "tsrd has a sarking section; this page mentions wet battens and sarking only as a cost factor",
+        "topic": "Sarking and wet battens",
+        "why": "tsrd has a full H2 on roof sarking to stop leaks. This page mentions sarking only in passing.",
         "keywords": [
           "roof leaking repair"
         ],
@@ -1848,179 +1870,179 @@
         "priority": "low"
       },
       {
-        "topic": "Before and after photos of leak jobs",
-        "why": "roofingcorp and roofrepairssydney show before and after work; supports the photo proof promise",
+        "topic": "Why leaks are hard to find on Sydney roofs",
+        "why": "1300findleak opens with 'Why roof leaks in Sydney are so hard to find', which adds local information gain around wind driven rain and storms.",
         "keywords": [
-          "roof leak repair"
+          "fix roof leak"
         ],
         "volume": 2900,
         "intent": "commercial",
-        "competitorsHaving": 2,
+        "competitorsHaving": 1,
         "priority": "low"
       }
     ],
     "keywordsToTarget": [
       {
+        "keyword": "roof leak detection and repairs sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and opening sentence verbatim"
+      },
+      {
         "keyword": "roof leak repairs",
         "volume": 3600,
         "intent": "commercial",
         "inPage": false,
-        "where": "H2: How We Fix the Leak for Good, opening sentence"
+        "where": "H2: How We Fix the Leak for Good, first sentence"
       },
       {
         "keyword": "leaking roof repairs",
         "volume": 3600,
         "intent": "commercial",
         "inPage": false,
-        "where": "Intro paragraph under H1"
+        "where": "new section on roof types"
       },
       {
         "keyword": "leaky roof repairs",
         "volume": 3600,
         "intent": "commercial",
         "inPage": false,
-        "where": "H2: Temporary vs Permanent Leak Repairs, body sentence"
-      },
-      {
-        "keyword": "roof leakage repair",
-        "volume": 3600,
-        "intent": "commercial",
-        "inPage": false,
-        "where": "H2: The Most Common Roof Leak Sources, body sentence"
+        "where": "Temporary vs Permanent section"
       },
       {
         "keyword": "roof leak repair",
         "volume": 2900,
         "intent": "commercial",
         "inPage": true,
-        "where": "Intro and H2: How We Fix the Leak for Good"
-      },
-      {
-        "keyword": "leaking roof repair",
-        "volume": null,
-        "intent": "commercial",
-        "inPage": true,
-        "where": "H2: How We Fix the Leak for Good"
-      },
-      {
-        "keyword": "fix roof leak",
-        "volume": 2900,
-        "intent": "commercial",
-        "inPage": false,
-        "where": "New H2: Roof Types We Trace and Fix Leaks On"
-      },
-      {
-        "keyword": "repair leak in roof",
-        "volume": 2900,
-        "intent": "commercial",
-        "inPage": false,
-        "where": "FAQ: How long does roof leak repair take"
+        "where": "opening paragraph and repair section"
       },
       {
         "keyword": "roof leaking repair",
         "volume": 2900,
         "intent": "commercial",
         "inPage": false,
-        "where": "New H2: What You Get After Your Leak Check"
+        "where": "sarking and wet battens subsection"
+      },
+      {
+        "keyword": "fix roof leak",
+        "volume": 2900,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2: How We Fix the Leak for Good"
+      },
+      {
+        "keyword": "repair leak in roof",
+        "volume": 2900,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ on timing"
       },
       {
         "keyword": "sydney roof leak repairs",
         "volume": 210,
         "intent": "commercial",
         "inPage": false,
-        "where": "New H2: Roof Leak Detection and Repairs Across Sydney"
+        "where": "new areas section"
       },
       {
         "keyword": "roof tiles leaking repair",
         "volume": 90,
         "intent": "transactional",
         "inPage": false,
-        "where": "H3: Cracked Tiles and Ridge Caps"
+        "where": "new roof types section"
       },
       {
         "keyword": "roof leak specialist",
         "volume": 70,
         "intent": "commercial",
         "inPage": true,
-        "where": "H2: Who to Call When Your Roof Leaks"
+        "where": "Who to Call section and new trust section"
       },
       {
         "keyword": "leaking roof specialist",
         "volume": 70,
         "intent": "commercial",
         "inPage": false,
-        "where": "New trust section on experience and licence"
+        "where": "new trust section"
       },
       {
         "keyword": "who fixes roof leaks",
         "volume": 50,
         "intent": "informational",
         "inPage": true,
-        "where": "FAQ: Who fixes roof leaks?"
+        "where": "FAQ"
       },
       {
-        "keyword": "leaking roof repairs near me",
-        "volume": 1300,
-        "intent": "local",
+        "keyword": "leaking roof who to call",
+        "volume": 50,
+        "intent": "informational",
         "inPage": false,
-        "where": "Served by the Sydney service area section, never written as near me"
+        "where": "H2: Who to Call When Your Roof Leaks, first sentence"
+      },
+      {
+        "keyword": "leaking roof repair near me",
+        "volume": 1300,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage and schema areaServed, never written as near me"
       }
     ],
     "recommended": {
       "title": "Leak Detection & Repairs Sydney | Sydney Tile Roof Painting",
-      "meta": "Roof leak detection and repairs across Sydney from $98. We trace the source with water testing, photograph it and quote in writing before any roof leak repair.",
+      "meta": "Roof leak detection and repairs across Sydney. We trace the source with water testing, show you photos, then fix it. Leak detection from $98. Book a leak check.",
       "h1": "Roof Leak Detection and Repairs in Sydney"
     },
     "contentPlan": [
       {
-        "action": "improve",
-        "section": "Roof Leak Detection and Repairs in Sydney (intro)",
-        "what": "Open with one plain definition sentence naming roof leak detection and repairs in Sydney, then work in 'leaking roof repairs' naturally and add the 25 years in business line once the client confirms the wording."
-      },
-      {
         "action": "add",
-        "section": "Roof Leak Detection and Repairs Across Sydney",
-        "what": "List the regions served and link each to its existing location page with descriptive anchors (for example Roof Repairs in Baulkham Hills to /suburbs/roof-repairs-baulkham-hills), using 'sydney roof leak repairs' once in the lead sentence."
-      },
-      {
-        "action": "add",
-        "section": "Roof Types We Trace and Fix Leaks On",
-        "what": "Short answer first block on concrete, terracotta and slate tile roofs; for metal roofs mention briefly and link to /colorbond-roof-repair, and for slate detail link to /is-slate-roof-leak-repair-worth-it-for-older-homes."
-      },
-      {
-        "action": "add",
-        "section": "What You Get After Your Leak Check",
-        "what": "Answer first: photos of the source, a written repair quote with materials and price, no obligation, then what happens if you go ahead, using only facts already on the page."
+        "section": "Schema graph",
+        "what": "Add Service schema (roof leak detection and repair, areaServed Sydney, an Offer from $98 matching the visible price), RoofingContractor with areaServed and no streetAddress unless the client confirms it is shown publicly, BreadcrumbList, and FAQPage that mirrors the 9 visible FAQs word for word."
       },
       {
         "action": "add",
         "section": "Licensed Roof Leak Specialists With 25 Years on Sydney Roofs",
-        "what": "State the licence and 25 years in business, show real Google review quotes from the connected profile, and use 'leaking roof specialist' once; licence number is a client input, never invented."
+        "what": "Add a short trust block that uses 'leaking roof specialist', states 25 years in business, and shows the licence number and insurance once the client supplies them. Do not publish a placeholder number."
       },
       {
-        "action": "improve",
-        "section": "Temporary vs Permanent Leak Repairs",
-        "what": "Rebuild the VS block as a semantic table with a question heading and work in 'leaky roof repairs'; keep storm response brief and link to /emergency-roof-repairs."
+        "action": "add",
+        "section": "Leaking Roof Repairs on Terracotta, Concrete and Slate Tiles",
+        "what": "Explain how leak sources and roof tiles leaking repair differ by tile type, with a short semantic table (roof type, typical failure, repair). Mention slate briefly and link to the slate leak guide. Mention metal roofs in one line and link to /colorbond-roof-repair."
       },
       {
         "action": "improve",
         "section": "How We Fix the Leak for Good",
-        "what": "Lead with 'roof leak repairs' in the first sentence and add where wet sarking or battens are replaced when water has run for a while."
+        "what": "Open with an answer-first sentence using 'roof leak repairs' and 'fix roof leak'. Add a short H3 on wet sarking and battens that uses 'roof leaking repair'."
+      },
+      {
+        "action": "add",
+        "section": "What You Get After Your Leak Check",
+        "what": "Set out the deliverables already promised on the page: photos of the source, a written no-obligation repair quote and photos of the finished work. For full roof condition reporting, mention it briefly and link to /our-services/roof-condition-reports."
+      },
+      {
+        "action": "add",
+        "section": "Storm, Hail and Strata Roof Leaks",
+        "what": "Cover storm and hail leak jobs and what owners and strata managers need, including photos of the source for insurers. Mention urgent call-outs briefly and link to /emergency-roof-repairs instead of targeting emergency terms."
+      },
+      {
+        "action": "add",
+        "section": "What Sydney Customers Say",
+        "what": "Show real review excerpts pulled from the connected Google Business Profile behind the 17 reviews, ideally ones that mention leak jobs. Never write or paraphrase new reviews."
+      },
+      {
+        "action": "add",
+        "section": "Sydney Roof Leak Repairs Across Every Region",
+        "what": "Add a prose section using 'sydney roof leak repairs' that links in sentences to the suburb hubs (for example /suburbs/roofing-parramatta and /suburbs/roofing-hornsby), without targeting their place-name keywords."
       },
       {
         "action": "improve",
         "section": "Roof Leak Repair Costs",
-        "what": "Keep the $98 detection price and drivers only; mention briefly and link to /how-does-roof-leak-repair-cost-vary-by-roof-type for prices by roof type and /roof-repairs-cost-sydney for general repair costs."
-      },
-      {
-        "action": "add",
-        "section": "Schema",
-        "what": "Add RoofingContractor with areaServed Sydney and no street address unless the Business Profile shows it, a Service for roof leak detection with the $98 Offer, BreadcrumbList and FAQPage mirroring the 9 visible FAQs verbatim."
+        "what": "Keep the $98 detection price and the 6 factors. For dollar ranges, mention briefly and link to /how-does-roof-leak-repair-cost-vary-by-roof-type and /roof-repairs-cost-sydney rather than adding ranges here."
       },
       {
         "action": "improve",
-        "section": "The Most Common Roof Leak Sources",
-        "what": "Work 'roof leakage repair' into the lead sentence and keep causes detail linked to /what-are-the-causes-of-a-roof-leak; flashing detail stays linked to /roof-flashing-repairs."
+        "section": "Who to Call When Your Roof Leaks",
+        "what": "Rework the first sentence to answer 'leaking roof who to call' directly, then add a one-line definition of roof leak detection near the top for answer-first extraction."
       }
     ],
     "faq": [
@@ -2030,50 +2052,50 @@
       },
       {
         "q": "How do you find a roof leak?",
-        "a": "We start inside, mapping the stain and where it spreads, then check the roof section by section. Where the source is not obvious we water test, running water over one area at a time while someone watches inside, until the drip shows. We photograph the source before quoting any repair."
+        "a": "We start inside, mapping the stain and where it spreads, then check the roof section by section. Where the source is not obvious, we water test one small area at a time while someone watches inside until the drip shows. We photograph the source before we quote any repair."
       },
       {
         "q": "How much does roof leak detection cost in Sydney?",
-        "a": "Leak detection starts from $98 anywhere in Sydney, and your price is confirmed when you book, before we come out. The repair itself is priced on what we find, so we quote in writing after the leak is traced rather than guessing on the phone, with no obligation."
+        "a": "Roof leak detection starts from $98 anywhere in Sydney, and your price is confirmed when you book. The repair is priced on what we find, so we quote in writing after the leak is traced. What failed, roof type, height, access, matching materials and extent of damage all move the price."
       },
       {
         "q": "Why is the ceiling stain not under the leak?",
-        "a": "Water can run along a batten or the sarking for metres before it drips, so the stain on your ceiling is where the water ends up, not where it starts. That is why we trace it across tiles, ridges, valleys and flashings and prove the source on the roof before quoting."
+        "a": "Water can run along a batten or the sarking for metres before it drips, so the stain on your ceiling shows where the water ends up, not where it gets in. That is why we work from the inside out, then prove the exact source on the roof with water testing before quoting."
       },
       {
-        "q": "Is a temporary fix enough for a roof leak?",
-        "a": "A temporary fix is fine for days, not months. In a storm, a tarp or sealant over a split stops water getting in until the roof is dry enough to repair properly. A permanent repair replaces cracked tiles, re-beds the ridge or renews flashing, then is tested and photographed."
+        "q": "Is a tarp or sealant enough to stop a roof leak?",
+        "a": "Only for a short time. In a storm, a tarp over the damaged area or sealant over a split stops water getting in until the roof is dry. A temporary fix is fine for days, not months. A permanent repair replaces cracked tiles, re-beds the ridge or renews flashing, then gets tested."
       },
       {
-        "q": "What do I get after the leak check?",
-        "a": "You get photos showing exactly where the water gets in, shown to you before any work, and a written quote covering what we will repair, the materials and the price, with no obligation. If you go ahead, we fix the cause, then water test where conditions allow and send photos of the finished work."
+        "q": "What are the most common roof leak sources?",
+        "a": "Most leaks come from cracked tiles, failed ridge pointing, rusted or blocked valleys, lifted flashings around chimneys and walls, perished seals on vents, whirlybirds and skylights, and gutters overflowing back under the tiles. Where the water shows inside gives a strong clue, so we always look at the ceiling first."
       }
     ],
     "competitorNotes": [
       {
         "domain": "roofingcorp.net.au",
-        "note": "Shows experience since 1994, a before and after gallery, a credential in schema and a five region service area section with its Ermington base."
+        "note": "It shows experience ('Looking After Sydney Roofs Since 1994'), a reviews section, before and after roofs and a detection fee credited against the repair, all backed by RoofingContractor schema with a credential."
       },
       {
         "domain": "tsrd.com.au",
-        "note": "Leads with experience since 1986, named client reviews and a dedicated sarking section, backed by FAQPage and BreadcrumbList schema."
+        "note": "It puts 'Leaking Roof Repairs Sydney' verbatim in the H1, adds a sarking section, named client reviews, 'Experience since 1986' and FAQPage plus BreadcrumbList schema."
       },
       {
         "domain": "1300findleak.com.au",
-        "note": "Breaks detection down by roof type, covers storms, strata and insurance in its own section, and carries Service schema with an Offer and PriceSpecification."
+        "note": "At 4,236 words it breaks leak detection down by roof type, box gutters, balconies and strata, and has a storms, strata and insurance section with Service, Offer, VideoObject and FAQPage schema."
       },
       {
         "domain": "kangaroof.com.au",
-        "note": "Puts licensed, insured and Sydney based in a heading and explains what the customer receives after the inspection."
+        "note": "It leads with licensed and insured trust points, a no-upsell promise, a 'What You Get After the Inspection' section and a signs-of-a-hidden-leak section."
       },
       {
         "domain": "roofrepairssydney.com.au",
-        "note": "Covers seven named Sydney regions, shows Google reviews and crew photos, and answers 10 FAQs across 5,491 words."
+        "note": "At 5,492 words it groups problems by symptom, shows Google reviews and crew-photographed recent jobs, and covers seven named Sydney regions with Service, Offer and AdministrativeArea schema."
       }
     ]
   },
-  "aiUsd": 0.3296,
-  "reportAt": "2026-12-21T22:26:55.304Z",
+  "aiUsd": 0.359,
+  "reportAt": "2026-12-28T03:57:31.227Z",
   "model": "claude-opus-5-5",
   "brainVersion": "v4.29"
 }
