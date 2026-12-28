@@ -1,0 +1,1710 @@
+{
+  "pageId": "pg-66",
+  "path": "/suburbs/roofing-ryde",
+  "keyword": "roofing ryde",
+  "createdAt": "2026-12-28T05:53:35.918Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594889",
+  "serpDone": true,
+  "location": {
+    "code": 9194147,
+    "name": "Ryde, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://aaronsroofing.com.au/",
+      "domain": "aaronsroofing.com.au",
+      "title": "Aaron's Roofing: Roof Repairs Ryde & Hills District",
+      "position": 1
+    },
+    {
+      "url": "https://hmrsupplies.com.au/areas-we-service/ryde/",
+      "domain": "hmrsupplies.com.au",
+      "title": "Metal Roofing Supplies For Ryde Projects",
+      "position": 3
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-ryde/",
+      "domain": "topviewroofing.com.au",
+      "title": "Roof Repairs Ryde",
+      "position": 4
+    },
+    {
+      "url": "https://samsroofing.com.au/locations/ryde-macquarie-park/",
+      "domain": "samsroofing.com.au",
+      "title": "Roofers in Ryde | Repairs, Restoration & Gutters",
+      "position": 5
+    },
+    {
+      "url": "https://stevensroofingandbuilding.com.au/areas/ryde/",
+      "domain": "stevensroofingandbuilding.com.au",
+      "title": "Roofers Ryde | Roof Repairs & Colorbond ...",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "bunnings products search",
+      "volume": 12100,
+      "difficulty": 24,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "aarons",
+      "volume": 4400,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bunnings roofing sheets",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies near me",
+      "volume": 1900,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings products search free",
+      "volume": 1300,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supermarket",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies",
+      "volume": 1000,
+      "difficulty": 28,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings products catalogue",
+      "volume": 1000,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings roofing",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing supplies",
+      "volume": 590,
+      "difficulty": 21,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "lysaght geelong",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies sydney",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings townsville products",
+      "volume": 390,
+      "difficulty": 51,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies brisbane",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof metal near me",
+      "volume": 390,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing wollongong",
+      "volume": 320,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metroll geelong",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings hervey bay products",
+      "volume": 260,
+      "difficulty": 37,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing geelong",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "aaron and company",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing depot",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing supplies near me",
+      "volume": 170,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof suppliers near me",
+      "volume": 170,
+      "difficulty": 22,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing distributors near me",
+      "volume": 170,
+      "difficulty": 25,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing suppliers near me",
+      "volume": 170,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roofing supplies near me",
+      "volume": 110,
+      "difficulty": 24,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "no1 roofing unanderra",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies gold coast",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "anz roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies wollongong",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies melbourne",
+      "volume": 70,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies online",
+      "volume": 70,
+      "difficulty": 24,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies geelong",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "bunnings products search free pdf",
+      "volume": 40,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing supplies sydney",
+      "volume": 40,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies dandenong",
+      "volume": 40,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing ryde",
+      "volume": 20,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "bunnings rockingham catalogue",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies alexandria",
+      "volume": 20,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof tiles wollongong",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "colorbond geelong",
+      "volume": 20,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies bendigo",
+      "volume": 20,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies near me prices",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing ryde",
+      "volume": null,
+      "difficulty": null,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies ryde",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies sydney online",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing supplies wollongong",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies wollongong nsw",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies unanderra",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing sheets geelong",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies thomastown",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0542,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594889",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:57:30.152Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://aaronsroofing.com.au/",
+        "domain": "aaronsroofing.com.au",
+        "title": "Aaron's Roofing: Roof Repairs Ryde & Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/ryde-nsw-2112",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Ryde NSW 2112 | Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://hmrsupplies.com.au/areas-we-service/ryde/",
+        "domain": "hmrsupplies.com.au",
+        "title": "Metal Roofing Supplies For Ryde Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-ryde/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://samsroofing.com.au/locations/ryde-macquarie-park/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Ryde | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://stevensroofingandbuilding.com.au/areas/ryde/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Ryde | Roof Repairs & Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/ryde",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Ryde NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.tproofing.com.au/",
+        "domain": "tproofing.com.au",
+        "title": "TP Roofing: Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.truelocal.com.au/ryde-nsw-2112-nsw-2112-nsw-2112/roofing-construction-services",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in Ryde Nsw 2112 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://empireroofing.com.au/locations/ryde-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Ryde - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.truelocal.com.au/ryde-nsw-1680/roofing-contractors",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Ryde, NSW 1680",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://hipages.com.au/find/roofing/nsw/ryde",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Ryde NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://ryderoofing.com.au/contact/",
+        "domain": "ryderoofing.com.au",
+        "title": "Contact a Roofer in Ryde | Free Quote and Inspection",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.yellowpages.com.au/ryde-nsw-2114/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Ryde, NSW 2114",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.jsjroofing.com.au/service-areas/ryde/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://hookysroofing.sydney/ryde/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roof Repairs & Roofing Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://dbzcontracting.com.au/service-areas/ryde",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Ryde | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Ryde+New+South+Wales+2112",
+        "domain": "yelp.com",
+        "title": "THE BEST 10 ROOFING NEAR RYDE NEW SOUTH ...",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://kangaroof.com.au/locations/ryde-gladesville/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Ryde, Putney & Gladesville - Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://mcbrideroofing.com.au/",
+        "domain": "mcbrideroofing.com.au",
+        "title": "McBride Roofing: Roof replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://ryderoofrepairs.com.au/",
+        "domain": "ryderoofrepairs.com.au",
+        "title": "Roofing Ryde | Unparalleled Roofing Services in Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofernearme.com.au/service-areas",
+        "domain": "roofernearme.com.au",
+        "title": "Service Areas - Roofer Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/ryde",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://lrrs.com.au/roofing-services-ryde/",
+        "domain": "lrrs.com.au",
+        "title": "Roofing Services Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://oneoakroofrepairs.com.au/roof-repairs/ryde",
+        "domain": "oneoakroofrepairs.com.au",
+        "title": "Roof Repairs Ryde | Same-Day Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.northsideroofingrepairs.com.au/service-areas/ryde/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "Roof Restoration Ryde 2112 NSW - Northside Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-ryde/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://localroofingcompany.com.au/areas/ryde/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Ryde – Local Roofings",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://ryderoofing.com.au/roof-replacement-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Roof Replacement Ryde | Full Re-Roofing Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://icareroofing.com.au/locations/ryde",
+        "domain": "icareroofing.com.au",
+        "title": "Roofing Services Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.cambridgeroofing.au/",
+        "domain": "cambridgeroofing.au",
+        "title": "Cambridge Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.airtasker.com/au/services/roofing/ryde/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Ryde",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://roofrepairseastwood.com.au/roofers-in-ryde/",
+        "domain": "roofrepairseastwood.com.au",
+        "title": "Roofers in Ryde | Expert Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://empireroofing.com.au/locations/ryde-area-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Ryde Area - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://parramattaroofrestoration.com.au/services/ryde-nsw-2112/",
+        "domain": "parramattaroofrestoration.com.au",
+        "title": "Repair, Repointing, Gutters, Painting ... - Ryde Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://actionroofing.com.au/roof-repairs/north-ryde/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repair Service in North Ryde - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://aabacusroofing.com.au/roof-restoration-ryde/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Restoration Ryde NSW | Resealing & Repointing",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://promptroofingsydney.com.au/roof-replacement-ryde/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Affordable Roof Replacement in Ryde | Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://sydneyroofingcontractors.com.au/metal-roofers-ryde/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://roofingexpert.com.au/roofing-ryde",
+        "domain": "roofingexpert.com.au",
+        "title": "Roofer Ryde NSW | Roof Repairs, Gutters & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://activeroofing.net.au/roof-restoration/new-south-wales/ryde/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Restoration - Ryde, NSW - Activeroofing.net.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://kiteleys.com.au/",
+        "domain": "kiteleys.com.au",
+        "title": "Kiteleys Roofing: Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://ivyroofing.com.au/",
+        "domain": "ivyroofing.com.au",
+        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.mrroofer.com.au/ryde-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Ryde Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/ryde",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Restoration Experts in Ryde NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://ryderoofing.com.au/service-areas/ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Roofers in Ryde | Tile and Metal Roof Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://icareroofing.com.au/locations/north-ryde",
+        "domain": "icareroofing.com.au",
+        "title": "Roofing Services North Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/ryde/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Ryde | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.whereis.com/nsw/ryde-2112/category-roof-restoration---repairs",
+        "domain": "whereis.com",
+        "title": "https://www.whereis.com/nsw/ryde-2112/category-roo...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://aabacusroofing.com.au/roof-painting-ryde/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Painting Ryde & Epping - Aabacus Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.truelocal.com.au/ryde-nsw-2113/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Ryde, NSW 2113",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-ryde/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://empireroofing.com.au/locations/east-ryde-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in East Ryde - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://roofrepairseastwood.com.au/roofers-in-west-ryde/",
+        "domain": "roofrepairseastwood.com.au",
+        "title": "Roofers in West Ryde | Roof Repair & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.airtasker.com/au/services/roof-repair/ryde/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Ryde",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://activeroofing.net.au/roof-repairs/new-south-wales/ryde/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Repairs in Ryde, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.roofingdynamix.com.au/roofers-ryde/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers Ryde Stop Costly Damage | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.rooflines.com.au/areas-we-serve/ryde",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration in Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://commercialandstrataroofinggroup.com.au/roofing-ryde/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Roofing Ryde Sydney | Commercial & Strata Roof Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://ryderoofing.com.au/service-areas/huntleys-point/",
+        "domain": "ryderoofing.com.au",
+        "title": "Huntleys Point Roofing | Repairs and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://hookysroofing.sydney/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roofing Specialists Sydney | Roofing Contractors & Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.roofingexpertsaustralia.com.au/locations/ryde/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Ryde Roofing Specialists — Repairs & Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://aproofrestoration.com.au/locations/ryde/",
+        "domain": "aproofrestoration.com.au",
+        "title": "Roof Restoration Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.sydneyroofcleaningpros.com.au/locations/ryde-nsw-1680/",
+        "domain": "sydneyroofcleaningpros.com.au",
+        "title": "Roof Cleaning Ryde NSW | Expert Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://ryderoofing.com.au/about/",
+        "domain": "ryderoofing.com.au",
+        "title": "About Ryde Roofing | How Our Referral Service Works",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-ryde",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Ryde, Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://getfixed.com.au/roofers/ryde/",
+        "domain": "getfixed.com.au",
+        "title": "Best roofers in Ryde, NSW: top 3 checked (December 2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.roofingguttersolar.com.au/locations/ryde",
+        "domain": "roofingguttersolar.com.au",
+        "title": "Ryde - Roofing. Gutter. Solar",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://sydneyroofingpros.com/ryde-nsw/",
+        "domain": "sydneyroofingpros.com",
+        "title": "Roofing Contractor in Ryde, NSW - Sydney Roofing Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://serviceandrepair.com.au/nsw/ryde-2112/roofers/",
+        "domain": "serviceandrepair.com.au",
+        "title": "Roofers, roofing and gutters in Ryde, NSW 2112",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://aabacusroofing.com.au/roof-cleaning-ryde/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Cleaning Ryde, NSW | High-Pressure Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneyroofmend.com.au/areas/ryde/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Ryde NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://roof-restoration-in-sydney.com.au/",
+        "domain": "roof-restoration-in-sydney.com.au",
+        "title": "Sydney Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.roofingdynamix.com.au/roofers-west-ryde/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers West Ryde Stop Costly Damage | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://sydneylocalroofers.com.au/roof-repair/roof-repair-ryde/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Roof Repair Ryde",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.yourmatebook.com.au/sydney/roofing",
+        "domain": "yourmatebook.com.au",
+        "title": "Roofing & Gutters in Sydney NSW | YourMateBook",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://ryderoofing.com.au/service-areas/east-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "East Ryde Roof Repairs | Ridge, Leaks, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.ryderoofingworks.xyz/",
+        "domain": "ryderoofingworks.xyz",
+        "title": "Ryde Roofing Works | Metal Roofing, Gutters & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://ryderoofing.com.au/service-areas/west-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Repairs, Gutters, Re-Roofs - West Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://ryderoofing.com.au/service-areas/",
+        "domain": "ryderoofing.com.au",
+        "title": "Roofing Service Areas | Ryde and Hunters Hill",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://ryderoofing.com.au/service-areas/top-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Repairs Above Devlin Street - Top Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://ryderoofing.com.au/roof-repairs-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Leak and Tile Repairs - Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://ryderoofing.com.au/service-areas/gladesville/",
+        "domain": "ryderoofing.com.au",
+        "title": "Gladesville Roofing | Repairs, Tiles, Gutters - Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://ryderoofing.com.au/service-areas/henley/",
+        "domain": "ryderoofing.com.au",
+        "title": "Henley Roof Repairs | Parramatta River Frontage",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://ryderoofing.com.au/service-areas/marsfield/",
+        "domain": "ryderoofing.com.au",
+        "title": "Marsfield Roof Repairs and Gutter Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://ryderoofing.com.au/service-areas/north-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Roof Repairs North Ryde | Postwar Brick Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://ryderoofing.com.au/service-areas/denistone-east/",
+        "domain": "ryderoofing.com.au",
+        "title": "Roofers Denistone East | Tile and Gutter Repairs - Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://ryderoofing.com.au/service-areas/putney/",
+        "domain": "ryderoofing.com.au",
+        "title": "Putney Roofing | Riverside Repairs and Gutters - Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://ryderoofing.com.au/service-areas/macquarie-park/",
+        "domain": "ryderoofing.com.au",
+        "title": "Macquarie Park Roofing | Low-Pitch and Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://ryderoofing.com.au/roof-restoration-ryde/",
+        "domain": "ryderoofing.com.au",
+        "title": "Roof Restoration Ryde | Rebed, Repoint, Recoat",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://ryderoofing.com.au/service-areas/meadowbank/",
+        "domain": "ryderoofing.com.au",
+        "title": "Meadowbank Roofing | Strata, Flats and Houses - Ryde Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://ryderoofing.com.au/service-areas/melrose-park/",
+        "domain": "ryderoofing.com.au",
+        "title": "Melrose Park Roof Repairs and Gutter Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://ryderoofing.com.au/service-areas/denistone-west/",
+        "domain": "ryderoofing.com.au",
+        "title": "Denistone West Roofing | Repairs and Re-Roofing",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://aaronsroofing.com.au/",
+    "https://hmrsupplies.com.au/areas-we-service/ryde/",
+    "https://www.topviewroofing.com.au/roof-repairs-ryde/",
+    "https://samsroofing.com.au/locations/ryde-macquarie-park/",
+    "https://stevensroofingandbuilding.com.au/areas/ryde/"
+  ],
+  "chosenAt": "2026-12-28T05:57:30.252Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-ryde",
+    "ok": true,
+    "title": "Roofing Ryde | Eastwood and Gladesville Roof Repairs",
+    "meta": "Roof repairs and painting in Ryde, Eastwood and Gladesville for post war brick homes with tile roofs and river facing houses.",
+    "h1": "Roofing in Ryde",
+    "headings": [
+      "H1: Roofing in Ryde",
+      "H2: Roofing for Ryde, Eastwood and Gladesville",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Post War Brick Homes and Tile Roofs",
+      "H2: Repairs on River Facing Homes",
+      "H2: Recent Jobs in Ryde",
+      "H2: Suburbs We Cover in Ryde",
+      "H2: Reviews From Local Customers",
+      "H3: Do river facing homes need more roof maintenance?",
+      "H3: How soon can you inspect a roof in Ryde?",
+      "H3: What does roof work typically cost in Ryde?",
+      "H3: What warranty comes with roof work in Ryde?",
+      "H3: What happens on the day of a roof job in Ryde?",
+      "H3: What maintenance keeps a roof in Ryde in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 733,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://aaronsroofing.com.au/",
+      "ok": true,
+      "title": "Roof Repairs Ryde & Hills District | Aaron’s Roofing",
+      "meta": "Trusted roof repairs in Ryde, West Pennant Hills, the Hills District &amp; Pymble. Quality workmanship, honest pricing &amp; durable roofing solutions.",
+      "h1": "",
+      "headings": [
+        "H2: Aaron's Roofing",
+        "H2: Who We Are",
+        "H4: Sydney’s Trusted Roof Repair & Restoration Specialists",
+        "H6: Our Promise",
+        "H2: What We Offer",
+        "H2: Services",
+        "H2: Completed Projects",
+        "H2: Happy Clients",
+        "H2: Years of Experience",
+        "H2: Professional Team",
+        "H2: Protecting Sydney Homes, One Roof at a Time.",
+        "H2: Why Choose Us",
+        "H2: Let's Get in Touch"
+      ],
+      "words": 471,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hmrsupplies.com.au/areas-we-service/ryde/",
+      "ok": true,
+      "title": "Roofing Supplies & Metal Roofing Ryde | HMR Supplies",
+      "meta": "HMR Supplies supports roofing contractors and builders across Ryde with metal roofing supplies, flashings and roofing accessories.",
+      "h1": "Metal Roofing Supplies For Ryde Projects",
+      "headings": [
+        "H1: Metal Roofing Supplies For Ryde Projects",
+        "H2: Get in Touch With Our Roofing Experts Today!",
+        "H2: Supporting Roofing Projects Across Ryde",
+        "H2: Metal Roofing Products & Trade Supplies",
+        "H2: Products Available In Ryde",
+        "H3: METAL ROOFING SUPPLIES",
+        "H3: METAL FLASHINGS",
+        "H3: ACCESSORIES",
+        "H3: ARCHITECTURAL CLADDING",
+        "H3: RAINWATER GOODS",
+        "H2: Custom Flashings & Roofing Fabrication",
+        "H2: Supporting Roofing Contractors Across Sydney",
+        "H2: Located In Revesby, Supporting Ryde Roofing Projects",
+        "H2: Frequently Asked Questions",
+        "H3: Does HMR Supplies service Ryde?",
+        "H3: Is HMR Supplies located in Ryde?",
+        "H3: What roofing products are available for Ryde projects?",
+        "H3: Can custom flashings be manufactured for roofing projects?",
+        "H3: Does HMR Supplies support commercial roofing projects?",
+        "H3: Where is HMR Supplies located?",
+        "H2: Discuss Your Roofing Supply Requirements",
+        "H2: PRODUCTS",
+        "H2: MATERIALS",
+        "H2: SERVICES",
+        "H2: CONTACT US",
+        "H2: Enquire Now"
+      ],
+      "words": 1109,
+      "faqs": 7,
+      "schemaTypes": [
+        "WebSite",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-ryde/",
+      "ok": true,
+      "title": "Roof Repairs Ryde - Emergenct Roof Repairs - Top View Roofing",
+      "meta": "Our roof repair expert offers top-notch roof restorations, tile roof repairs, and metal roofing services in Ryde. Contact us for the best prices on all roof repairs!",
+      "h1": "Roof Repairs Ryde",
+      "headings": [
+        "H1: Roof Repairs Ryde",
+        "H4: Professional Roof Repairs",
+        "H2: Roofing Repair Experts in Ryde, NSW 2112",
+        "H2: What is Our Roof Repair Ryde Service?",
+        "H2: Our Roof Repair Ryde Process",
+        "H3: Comprehensive Inspection",
+        "H2: Roof Repair types in Ryde?",
+        "H3: Roof Repairs",
+        "H3: Cleaning and Prep Work",
+        "H3: Tile Repointing and Replacement",
+        "H3: Gutter Repairs",
+        "H3: Roof Sealing and Waterproofing",
+        "H3: Structural Assessments and Load-Bearing Support:",
+        "H2: Why Choose Our Roof Repair Ryde Service Providers?",
+        "H2: Contact Us for all your Ryde Roof Repairs",
+        "H4: Our Roof Repair Service in Ryde - FAQ’S",
+        "H4: List of Our Service Locations for Roofing services"
+      ],
+      "words": 1595,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://samsroofing.com.au/locations/ryde-macquarie-park/",
+      "ok": true,
+      "title": "Roofers in Ryde | Repairs, Restoration & Gutters | Sam&#x27;s Roofing",
+      "meta": "Roof repairs, restoration, replacement and gutter work across the Ryde &amp; Macquarie Park district. Based in Gladesville, licensed and insured. Free quote: 0404",
+      "h1": "Roofers in Ryde & Macquarie Park",
+      "headings": [
+        "H1: Roofers in Ryde & Macquarie Park",
+        "H2: We are based here",
+        "H2: The housing stock, and what it means for the roof",
+        "H2: Trees, and why gutters here fill faster than you expect",
+        "H2: Councils and heritage",
+        "H2: Faults we see most in Ryde and Macquarie Park",
+        "H2: Restore, repair or replace?",
+        "H2: Pricing in the district",
+        "H2: How to get us out",
+        "H2: Suburbs we cover in Ryde & Macquarie Park",
+        "H3: Gladesville",
+        "H3: Ryde",
+        "H3: Macquarie Park",
+        "H3: Hunters Hill",
+        "H3: West Ryde",
+        "H3: Eastwood",
+        "H3: Meadowbank",
+        "H2: Our work across Sydney",
+        "H2: Roofing in Ryde & Macquarie Park: common questions",
+        "H2: Book a free roof inspection in Ryde & Macquarie Park"
+      ],
+      "words": 2358,
+      "faqs": 6,
+      "schemaTypes": [
+        "QuantitativeValue",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "PropertyValue",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "AdministrativeArea",
+        "City",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://stevensroofingandbuilding.com.au/areas/ryde/",
+      "ok": true,
+      "title": "Roofers Ryde | Roof Repairs & Colorbond Roofing | Stevens",
+      "meta": "Local roofing in Ryde for roof repairs, restoration, Colorbond, roof replacement, guttering and maintenance. Call 0493 157357 for a free quote.",
+      "h1": "Roofing Ryde NSW",
+      "headings": [
+        "H1: Roofing Ryde NSW",
+        "H2: Roof repairs, re-roofing & gutters in Ryde",
+        "H2: Roofing work we do in Ryde",
+        "H3: Roof Repairs",
+        "H3: Roof Restoration",
+        "H3: Roof Replacement",
+        "H3: Colorbond Roofing",
+        "H3: Gutter Repairs",
+        "H3: Gutter Cleaning",
+        "H3: New Gutters",
+        "H3: Roof Maintenance",
+        "H2: Roof and gutter problems we regularly see",
+        "H2: Straight answers for Ryde homeowners",
+        "H2: Need a roofer in Ryde?",
+        "H3: Arrange a site visit",
+        "H3: Popular roofing services",
+        "H2: Need roofing work in Ryde?",
+        "H2: Tell Us About the Job"
+      ],
+      "words": 736,
+      "faqs": 0,
+      "schemaTypes": [
+        "PostalAddress",
+        "City",
+        "OpeningHoursSpecification",
+        "Service",
+        "RoofingContractor",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Ryde page has a sound local base: 733 words, 6 FAQs, sections on post war brick homes and river facing homes, a 10 suburb coverage list and a 5.0 rating from 17 Google reviews. It trails the strongest Ryde competitor (Sam's Roofing, 2,358 words) on depth, faults commonly seen, repair versus restore versus replace guidance and pricing detail, and it is the only ranking page with no schema, while its Recent Jobs section still holds placeholders.",
+    "scoreNow": 58,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "Covers painting, repairs, restoration, cleaning, local housing stock and river homes, but has no common faults section, no repair or restore or replace decision section and no inspection process, which Sam's Roofing, Stevens and Top View cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 15,
+        "max": 20,
+        "reason": "The primary keyword 'roofing ryde' (20 searches, navigational) is in the title and the H1 'Roofing in Ryde', but service plus Ryde phrases such as tile roof painting and leak detection in Ryde appear in only a few headings and sentences."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "6 FAQs, level with Sam's Roofing (6) and close to HMR (7), while 3 of 5 competitors have none, but answers are short and do not cover repair versus restore or how long a job takes."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "733 words against a competitor range of 471 to 2,358 and a median of 1,109, with Sam's (2,358) and Top View (1,595) going much deeper on local faults and process."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "A clear H1, 8 H2s and 10 H3s with question style FAQ headings, but 0 tables, and no question heading for a repair, restore or replace comparison that Sam's handles under its own H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while all 5 competitors carry schema, including RoofingContractor and Service (Stevens), FAQPage (HMR) and BreadcrumbList (4 of 5)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews and photos before work, but no licence detail, no 25 years of experience and 4 unfilled 'Job details to add' placeholders, while Aaron's leads with years of experience and completed projects."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Core services in Ryde",
+        "evidence": "H2: Roofing for Ryde, Eastwood and Gladesville, with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Local housing stock",
+        "evidence": "H2: Post War Brick Homes and Tile Roofs, covering concrete and terracotta tiles in Ryde, West Ryde, Eastwood and North Ryde"
+      },
+      {
+        "topic": "River facing homes",
+        "evidence": "H2: Repairs on River Facing Homes, covering Putney, Tennyson Point and Meadowbank"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Ryde, listing 10 suburbs from Denistone to West Ryde"
+      },
+      {
+        "topic": "Entry prices",
+        "evidence": "Leak detection from $98 and roof painting from $999* with terms noted"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews, with a link to the Google Business Profile"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "6 FAQs, including 'How soon can you inspect a roof in Ryde?' and 'What does roof work typically cost in Ryde?'"
+      },
+      {
+        "topic": "Inspection and quote process",
+        "evidence": "H2: Book a Roof Inspection: inspect the roof, photograph what we find and send a written quote"
+      },
+      {
+        "topic": "Job day process",
+        "evidence": "FAQ: What happens on the day of a roof job in Ryde?"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Common roof faults in Ryde",
+        "why": "Sam's Roofing and Stevens both carry a dedicated faults section, and it serves the problem scenario set a money page needs",
+        "keywords": [
+          "roofing ryde"
+        ],
+        "volume": 20,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or replace decision table",
+        "why": "Sam's has an H2 'Restore, repair or replace?' and Stevens lists replacement. No competitor uses a table, so a real table is a structural gap we can fill first",
+        "keywords": [
+          "roofing ryde"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness or RoofingContractor, Service, BreadcrumbList and FAQPage schema",
+        "why": "All 5 competitors carry schema and our page has none",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent Ryde jobs",
+        "why": "The page shows 4 placeholders. Aaron's has Completed Projects and Sam's has Our work across Sydney",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and 25 years of experience",
+        "why": "Aaron's leads with years of experience. The audience is people hiring a licensed specialist, yet the page shows neither fact",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Inspection and repair process steps",
+        "why": "Top View has an H2 on its repair process and comprehensive inspection, and Sam's has 'How to get us out'",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Ridge repointing and tile replacement detail",
+        "why": "Top View gives 'Tile Repointing and Replacement' its own H3. Our page mentions repointing only inside the post war homes paragraph",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Trees, leaf litter and gutters in Ryde",
+        "why": "Sam's has a full H2 on trees and gutters filling faster",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof leak detection in Ryde",
+        "why": "The page lists leak detection from $98 but gives it no section. Mention it briefly and link to the leak detection service page",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Pricing factors in Ryde",
+        "why": "Sam's has an H2 'Pricing in the district'. Our page has only one FAQ on cost",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Councils and heritage considerations",
+        "why": "Sam's covers councils and heritage. Write this only with facts the client confirms",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Roof inspection report",
+        "why": "The audience includes detailed structural roof reporting, the form offers 'Roof inspection report', and Top View covers structural assessments",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing ryde",
+        "volume": 20,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "roof painting ryde",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Painting H3 and the opening paragraph"
+      },
+      {
+        "keyword": "tile roof painting ryde",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "title and Roof Painting H3 copy"
+      },
+      {
+        "keyword": "roof repairs ryde",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Repairs and Leaks H3 and the faults section"
+      },
+      {
+        "keyword": "roof restoration ryde",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Restoration H3 and the repair or restore table"
+      },
+      {
+        "keyword": "roofers ryde",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Reviews or Book a Roof Inspection section"
+      },
+      {
+        "keyword": "roof leak detection ryde",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Repairs and Leaks H3, as a short mention with a link"
+      },
+      {
+        "keyword": "roof inspection ryde",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Book a Roof Inspection H2 and the inspection FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Ryde | Tile Roof Repairs | Sydney Tile Roof Painting",
+      "meta": "Roofing in Ryde, Eastwood and Gladesville: tile roof painting, leak detection from $98, repairs and restoration for post war homes. 5.0 from 17 Google reviews.",
+      "h1": "Roofing in Ryde: Tile Roof Painting and Repairs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing for Ryde, Eastwood and Gladesville",
+        "what": "Open with an answer first sentence that uses 'roofing Ryde' naturally and names the core offer: tile roof painting, repairs and restoration across the City of Ryde. Add 'roof painting Ryde' and 'roof repairs Ryde' within single sentences under each H3."
+      },
+      {
+        "action": "add",
+        "section": "Roof Faults We See Most Around Ryde",
+        "what": "List the faults already described on the page, such as cracked ridge pointing, porous tiles, rusted valleys and worn flashings on river blocks, each with what it means and how it is fixed. Use these as problem scenarios that lead to booking an inspection."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Ryde Tile Roof?",
+        "what": "Add a real table with columns for roof condition, recommended work and what the job includes, with no invented prices. For replacement, mention it briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Ryde",
+        "what": "Replace the 4 placeholders with real jobs from the client, each giving the suburb, what was found, what was fixed and an original photo. Hold the section until the client supplies them, and never fabricate jobs."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Repairs and Leaks",
+        "what": "Add a sentence on leak detection from $98 that finds the source before anything is fixed, then mention it briefly and link to /our-services/roof-leak-detection. Give ridge repointing and cracked tile replacement a sentence each."
+      },
+      {
+        "action": "add",
+        "section": "How a Ryde Roof Inspection Works",
+        "what": "Set out the steps already promised on the page: book a time, inspect, photograph what we find, send a written quote, then access and site protection on the day. If the client confirms the roof inspection report service, describe it here."
+      },
+      {
+        "action": "add",
+        "section": "Why Ryde Homeowners Choose Us",
+        "what": "Show the licence (number to be supplied by the client), 25 years in business and the 5.0 rating from 17 Google reviews. Keep to verified facts only."
+      },
+      {
+        "action": "improve",
+        "section": "What does roof work typically cost in Ryde?",
+        "what": "Expand the answer into what drives the price: roof size, tile type, the number of repairs and steep river block access. Keep the $98 and $999* entry figures with their terms, and mention briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Gutters, Leaves and Valleys in Ryde",
+        "what": "Briefly cover how leaf litter blocks valleys and gutters and how cleaning fits into a roof job. Add local tree detail only if the client confirms it."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add LocalBusiness (RoofingContractor) with areaServed set to the 10 Ryde suburbs and no street address, plus Service, BreadcrumbList (Home, Areas, Ryde) and a FAQPage that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does roof work cost in Ryde?",
+        "a": "It depends on the roof. Leak detection starts from $98 and tile roof painting from $999*, with terms and conditions applying. For any other work we inspect the roof, photograph what we find and send a written quote before anything starts, so you know the scope and price first."
+      },
+      {
+        "q": "Do river facing homes in Ryde need more roof maintenance?",
+        "a": "Usually, yes. Homes facing the Parramatta River around Putney, Tennyson Point and Meadowbank get more wind and moisture off the water, so flashings, fixings and gutters wear faster. Steep river blocks also need careful access, so they are worth checking more often than sheltered homes."
+      },
+      {
+        "q": "What does a tile roof restoration in Ryde include?",
+        "a": "On the post war brick homes common in Ryde, West Ryde, Eastwood and North Ryde, a restoration handles everything in one job: tile repairs, ridge repointing and, on concrete tiles, a sealer and two top coats. It deals with cracked pointing, porous tiles and rusted valleys together."
+      },
+      {
+        "q": "How soon can you inspect a roof in Ryde?",
+        "a": "We book Ryde inspections at the earliest time we have, and urgent leaks get priority, so mention a leak when you call. At the inspection we photograph what we find and then send a written quote, so you can see the problem before agreeing to any work."
+      },
+      {
+        "q": "Which Ryde suburbs do you cover?",
+        "a": "We work across the City of Ryde, including Denistone, Eastwood, Gladesville, Marsfield, Meadowbank, North Ryde, Putney, Ryde, Tennyson Point and West Ryde. Tell us your suburb and what you are seeing, and we will book a time to inspect the roof."
+      },
+      {
+        "q": "What warranty comes with roof work in Ryde?",
+        "a": "Each job carries its own warranty terms, and they are set out in writing on the quote before we start. You see exactly what is covered for your roof painting, repair or restoration before you agree to the work, with no surprises after the job is done."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "samsroofing.com.au",
+        "note": "At 2,358 words it covers housing stock, trees and gutters, councils and heritage, common faults, a restore, repair or replace section and district pricing, and backs it with LocalBusiness style schema including GeoCoordinates and OpeningHoursSpecification."
+      },
+      {
+        "domain": "topviewroofing.com.au",
+        "note": "Uses 1,595 words to explain its repair process and gives repointing, gutter repairs, sealing and structural assessments their own H3s."
+      },
+      {
+        "domain": "stevensroofingandbuilding.com.au",
+        "note": "Uses the H1 'Roofing Ryde NSW' with RoofingContractor and Service schema, plus a section on the roof and gutter problems it regularly sees."
+      },
+      {
+        "domain": "aaronsroofing.com.au",
+        "note": "Puts trust signals up front, with years of experience, completed projects and happy clients sections and Organization schema."
+      },
+      {
+        "domain": "hmrsupplies.com.au",
+        "note": "A metal roofing supplier, so its intent differs from ours, but it carries 7 FAQs with matching FAQPage schema and 1,109 words of Ryde specific copy."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "recommended title: Roofing Ryde | Tile Roof Repairs | Sydney Tile Roof Painting",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.1948,
+  "reportAt": "2026-12-28T05:58:37.803Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
