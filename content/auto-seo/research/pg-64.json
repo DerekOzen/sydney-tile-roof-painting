@@ -1,0 +1,2184 @@
+{
+  "pageId": "pg-64",
+  "path": "/suburbs/roofing-penrith",
+  "keyword": "roofing penrith",
+  "createdAt": "2026-12-28T05:48:05.702Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594883",
+  "serpDone": true,
+  "location": {
+    "code": 9193742,
+    "name": "Penrith, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://penrithroofingrepairs.com.au/",
+      "domain": "penrithroofingrepairs.com.au",
+      "title": "Roof Repairs Penrith | Fast & Reliable Roofing Services",
+      "position": 1
+    },
+    {
+      "url": "https://www.allqualityroofing.com.au/",
+      "domain": "allqualityroofing.com.au",
+      "title": "All Quality Roofing: Roof Restorations and Repairs Penrith",
+      "position": 2
+    },
+    {
+      "url": "https://ckroofingsolutions.com.au/",
+      "domain": "ckroofingsolutions.com.au",
+      "title": "CK Roofing Solutions | Expert Roofers in Sydney, Penrith ...",
+      "position": 3
+    },
+    {
+      "url": "https://penrithroofing.com.au/",
+      "domain": "penrithroofing.com.au",
+      "title": "CJM Roofing | Penrith Roofing Services Restoration and ...",
+      "position": 4
+    },
+    {
+      "url": "https://straightupmetalroofing.com.au/",
+      "domain": "straightupmetalroofing.com.au",
+      "title": "Penrith Metal Roofing - New Roofs - Re Roofs- Fascia & Gutters",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "bunnings penrith",
+      "volume": 22200,
+      "difficulty": 23,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing",
+      "volume": 6600,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair near me",
+      "volume": 5400,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs near me",
+      "volume": 5400,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof and repair",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and repairs",
+      "volume": 4400,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kfc roof",
+      "volume": 1900,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roofer near me",
+      "volume": 1600,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repairs near me",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks repairs near me",
+      "volume": 1300,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof fixers near me",
+      "volume": 880,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roofing contractors",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "no 1 roofing penrith",
+      "volume": 390,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "no1 roofing penrith",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne quality roofing",
+      "volume": 320,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "contractor for roof repair",
+      "volume": 320,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair contractor",
+      "volume": 320,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof repair near me",
+      "volume": 320,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof repairs near me",
+      "volume": 320,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing sydney",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof and gutter repairs near me",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof maintenance near me",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing maintenance near me",
+      "volume": 210,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all roof services",
+      "volume": 210,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing penrith",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof fix near me",
+      "volume": 170,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer in penrith",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer penrith",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in penrith",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers penrith",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing penrith nsw",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "penrith roofing",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair service",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair services",
+      "volume": 140,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "q roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "best roofing repair near me",
+      "volume": 110,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof bros penrith",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs penrith",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all roofing services pty ltd",
+      "volume": 110,
+      "difficulty": 13,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "penrith roof repairs",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs penrith",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing and gutters",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "local roofers",
+      "volume": 90,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repointing near me",
+      "volume": 90,
+      "difficulty": 23,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof specialist near me",
+      "volume": 90,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing installer near me",
+      "volume": 90,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "quality roofers",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "quality roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof 3 solutions",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roofing companies",
+      "volume": 90,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "straight up metal roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "top quality roofing and home improvements",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "colorbond roofing sydney",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "handyman roof repair near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "handyman roof repairs near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local roofing contractors",
+      "volume": 70,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "patio roof repair",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "patio roof repair near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair guy",
+      "volume": 70,
+      "difficulty": 12,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair handyman near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration penrith",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer kingston",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers kingston",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all aspects roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all roofing",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "penrith roof restoration",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration penrith nsw",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "top quality roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "c k roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ck roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all quality roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "commercial roofing sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "high quality roofworx",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kingdom roofers",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local roof repair",
+      "volume": 50,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local roof repairs",
+      "volume": 50,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "local roofing repair",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof installation services near me",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair quote",
+      "volume": 50,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair quotes",
+      "volume": 50,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs quote",
+      "volume": 50,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacement company",
+      "volume": 50,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair quote",
+      "volume": 50,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repair quotes",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "vertigo roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "all roof repair pty ltd",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "high quality roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "quality roofing contractors",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies penrith",
+      "volume": 40,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof cleaning penrith",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing penrith",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bellan roofing",
+      "volume": 20,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "cjm roofing reviews",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "affordable roofing sydney",
+      "volume": 10,
+      "difficulty": 12,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof servicing near me",
+      "volume": 10,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing penrith prices",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roofing penrith",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all quality roofing near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all quality roofing reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all quality roofing adelaide",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all quality roofing complaints",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "all quality roofing cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing sydney cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roofing sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0647,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594883",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:52:20.741Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://penrithroofingrepairs.com.au/",
+        "domain": "penrithroofingrepairs.com.au",
+        "title": "Roof Repairs Penrith | Fast & Reliable Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.allqualityroofing.com.au/",
+        "domain": "allqualityroofing.com.au",
+        "title": "All Quality Roofing: Roof Restorations and Repairs Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://ckroofingsolutions.com.au/",
+        "domain": "ckroofingsolutions.com.au",
+        "title": "CK Roofing Solutions | Expert Roofers in Sydney, Penrith ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://penrithroofing.com.au/",
+        "domain": "penrithroofing.com.au",
+        "title": "CJM Roofing | Penrith Roofing Services Restoration and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://straightupmetalroofing.com.au/",
+        "domain": "straightupmetalroofing.com.au",
+        "title": "Penrith Metal Roofing - New Roofs - Re Roofs- Fascia & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.bellanroofing.com.au/",
+        "domain": "bellanroofing.com.au",
+        "title": "Roof Repairs in Penrith | Bellan Roofing Pty Ltd",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://hipages.com.au/find/roofing/nsw/penrith",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Penrith NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Penrith+New+South+Wales+2750",
+        "domain": "yelp.com",
+        "title": "THE BEST 10 ROOFING NEAR PENRITH NEW SOUTH ...",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.no1roofing.com.au/roofing-supplies-penrith/",
+        "domain": "no1roofing.com.au",
+        "title": "penrith roofing & building supplies",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://roofranger.com.au/locations/roof-restoration-western-sydney/penrith/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Repairs & Restoration Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://silverleafroofing.com.au/",
+        "domain": "silverleafroofing.com.au",
+        "title": "Silverleaf Roofing: Roof Replacement in Penrith & Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.yellowpages.com.au/penrith-nsw-2750/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Penrith, NSW 2750",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://jimsroofing.com.au/locations/sydney/penrith/",
+        "domain": "jimsroofing.com.au",
+        "title": "Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://restoreroof.com.au/",
+        "domain": "restoreroof.com.au",
+        "title": "Restoration Services | Restore Roof Restorations | Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.abcseamless.com.au/blue-mountains/penrith",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.facebook.com/fb-answers/roofing-contractors-penrith/",
+        "domain": "facebook.com",
+        "title": "Roofing Contractors Penrith - Local Recommendations & ...",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://hitechmetalroofing.com.au/penrith/",
+        "domain": "hitechmetalroofing.com.au",
+        "title": "Roofing Penrith | Colorbond Re-Roofs & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://onestoproofing.com.au/all-service-areas/penrith/",
+        "domain": "onestoproofing.com.au",
+        "title": "Roofing Supplies Penrith | Roofing Material",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://impactmetalroofing.com/",
+        "domain": "impactmetalroofing.com",
+        "title": "Impact Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://jayjaybuilding.com.au/products/roofing-products/",
+        "domain": "jayjaybuilding.com.au",
+        "title": "Roofing Supplies Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.no1roofing.com.au/penrith-nsw-no1-roofing-and-building-supplies/",
+        "domain": "no1roofing.com.au",
+        "title": "Roofing & Building Supplies Penrith NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.rapidroofservices.com.au/roof-restoration-penrith",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations & Repairs In Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.airtasker.com/au/services/roofing/penrith-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Penrith",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://anythingroofing.au/",
+        "domain": "anythingroofing.au",
+        "title": "Anything Roofing in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.steelroofing.com.au/",
+        "domain": "steelroofing.com.au",
+        "title": "Steel Roofing Supply Centre: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.stratco.com.au/stores/penrith/",
+        "domain": "stratco.com.au",
+        "title": "Stratco Penrith | NSW | Home Improvement Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://apexsydroofing.com.au/",
+        "domain": "apexsydroofing.com.au",
+        "title": "Apex Roofing: Roof Restoration & Repairs Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.holliersroofing.com.au/",
+        "domain": "holliersroofing.com.au",
+        "title": "Holliers Roofing: Roof Work and Supplies in Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://topknotchroofing.com.au/service-areas/penrith/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Roofers Penrith | Metal Roofing & Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://jandssonsroofing.com.au/roofers-penrith.php",
+        "domain": "jandssonsroofing.com.au",
+        "title": "Roofers in Penrith - J&S Sons Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.roofrestorationpenrith.com/",
+        "domain": "roofrestorationpenrith.com",
+        "title": "Penrith Roof Restoration Experts - Roofs Painted",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-penrith/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://stevensroofingandbuilding.com.au/areas/penrith/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Penrith | Roof Repairs & Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.topratedroofers.com.au/roofers-penrith/",
+        "domain": "topratedroofers.com.au",
+        "title": "Top Rated Roofing Company Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.rhythmroofing.com.au/locations/roof-repair-penrith",
+        "domain": "rhythmroofing.com.au",
+        "title": "Roof Repair in Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.serviceseeking.com.au/roofers/nsw/penrith",
+        "domain": "serviceseeking.com.au",
+        "title": "$50-$100/Hr: Roofing Companies in PENRITH, NSW 2750",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://penrithroofing.com.au/penrith-roof-repairs/",
+        "domain": "penrithroofing.com.au",
+        "title": "Penrith Roof Repairs and Maintenance - CJM Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofinghawkesbury.com.au/services/penrith-nsw-2750/",
+        "domain": "roofinghawkesbury.com.au",
+        "title": "Repair, Repointing, Gutters ... - Penrith Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://dbzcontracting.com.au/service-areas/penrith",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Penrith | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://primelineroofing.com.au/locations/penrith",
+        "domain": "primelineroofing.com.au",
+        "title": "Roof Repairs Penrith | Leak Detection & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://jayroofingnsw.com/",
+        "domain": "jayroofingnsw.com",
+        "title": "Jay's Roofing - Professional Roof Restoration & Repair Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.peakmanufacturing.com.au/penrith",
+        "domain": "peakmanufacturing.com.au",
+        "title": "Metal Roofing Suppliers Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://tomkatroofing.com.au/roof-repair-penrit/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Penrith | Licensed Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://au.showmelocal.com/roofing-contractors-in-penrith-nsw",
+        "domain": "au.showmelocal.com",
+        "title": "Top 10 Best Roofing Contractors Near Me in Penrith NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.swrp.com.au/areas/penrith",
+        "domain": "swrp.com.au",
+        "title": "Roof Repairs & Restoration Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://duravex.com.au/penrith-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Penrith Roofing: Trust Duravex for Quality Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://jayjaybuilding.com.au/",
+        "domain": "jayjaybuilding.com.au",
+        "title": "Jay Jay Building Supplies - Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://zenithroofingsydney.com.au/roofing-company-penrith/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "Expert Roof Repairs Penrith | Roof Restoration & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://penrithroofers.com.au/services/",
+        "domain": "penrithroofers.com.au",
+        "title": "Roofing Services Penrith | Roof Repairs & Roofing Contractors",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://fivestarroofing.com.au/location/roofing-penrith/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Local Roofing in Penrith | Repair, Replacement, Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://tqnconstruct.com/services/roof-repairs/nsw/penrith/",
+        "domain": "tqnconstruct.com",
+        "title": "Roof Leak Detection & Repairs Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.truelocal.com.au/penrith-nsw-2751/roofing-construction-services",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in Penrith, NSW 2751",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://ourpenrith.com.au/businesses/roofing-guys-sydney/",
+        "domain": "ourpenrith.com.au",
+        "title": "Roofing Guys Penrith - Penrith Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://impactmetalroofing.com/metal-roofing-penrith/",
+        "domain": "impactmetalroofing.com",
+        "title": "Metal Roofing Penrith | Installation & Re Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.yellowpages.com.au/penrith-nsw-2751/roof-restoration-repairs?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Penrith, NSW 2751",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://activeroofing.net.au/roof-repairs/new-south-wales/penrith/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Repairs in Penrith, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Penrith+New+South+Wales+2750&start=60",
+        "domain": "yelp.com",
+        "title": "THE BEST 10 ROOFING NEAR PENRITH NEW SOUTH ...",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://servicetasker.com.au/find/roof-repairs/nsw/penrith-2750",
+        "domain": "servicetasker.com.au",
+        "title": "Roof Repair Specialists in Penrith, NSW | 21 Local Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://lp.straightupmetalroofing.com.au/roofing-penrith/",
+        "domain": "lp.straightupmetalroofing.com.au",
+        "title": "Roofing Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://roofrepairspenrith.com.au/",
+        "domain": "roofrepairspenrith.com.au",
+        "title": "Roof Repairs Penrith – Best Roofing Company in Penrith ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://roofrestorationpenrith.net.au/",
+        "domain": "roofrestorationpenrith.net.au",
+        "title": "Roof Restoration Penrith | Repairs & Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.serviceseeking.com.au/roof-installation/nsw/penrith",
+        "domain": "serviceseeking.com.au",
+        "title": "Best Roof Installation Services in Penrith, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/nsw/penrith",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Maintenance Services in Penrith NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.service.com.au/listing/materials-supplies-penrith-2750-nsw-jay-jay-building-supplies",
+        "domain": "service.com.au",
+        "title": "Roof Construction, Penrith, 2750, NSW, Jay Jay Building ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://penrithroofing.com.au/facia-guttering-professionals/",
+        "domain": "penrithroofing.com.au",
+        "title": "CJM Roofing | Facia & Guttering Professionals Penrith ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://penrithroofers.com.au/leonay-roofers/",
+        "domain": "penrithroofers.com.au",
+        "title": "Roofers Leonay | Penrith Roofing Specialists #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.yellowpages.com.au/penrith-nsw-2750/roof-restoration-repairs?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Penrith, NSW 2750",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://www.australianplanet.com/sydney/penrith/roofers",
+        "domain": "australianplanet.com",
+        "title": "Roofers in Penrith, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.truelocal.com.au/penrith-nsw-2750/roofing-materials",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Materials in Penrith, NSW 2750",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://penrithroofers.com.au/",
+        "domain": "penrithroofers.com.au",
+        "title": "Penrith Roofers | Roof Repairs, Restoration & Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://penrithmetalroofing.com.au/",
+        "domain": "penrithmetalroofing.com.au",
+        "title": "Residential & Commercial Roofing Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://roofingexpert.com.au/roofing-penrith",
+        "domain": "roofingexpert.com.au",
+        "title": "Roofer Penrith | Roof Repairs, Restoration & Storm Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.yellowpages.com.au/penrith-nsw-2751/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Penrith, NSW 2751",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://rooferspenrith.com.au/",
+        "domain": "rooferspenrith.com.au",
+        "title": "Penrith Roofers | Roof Repairs and Restoration NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://highclassroofing.com.au/suburbs/roof-repairs-penrith/",
+        "domain": "highclassroofing.com.au",
+        "title": "Roof Repairs Penrith NSW 2750 - High Class Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.truelocal.com.au/penrith-nsw-2750-nsw-2750-nsw-2750/roofing-materials",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Materials in Penrith Nsw 2750 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://hiroof.com.au/suburbs/penrith",
+        "domain": "hiroof.com.au",
+        "title": "Roof Repairs & Restoration Penrith | HiRoof",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://budgetroofpainting.com.au/roof-repairs-penrith/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Roof Repairs Penrith NSW 2750 | $0 Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://penrithroofers.com.au/roofing-services/",
+        "domain": "penrithroofers.com.au",
+        "title": "Roofing Services Penrith | Complete Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=rvDbsmj6MPw",
+        "domain": "youtube.com",
+        "title": "Awnings Penrith Stylemaster Patios Pty Ltd NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://roofrestorationpenrith.net.au/locations/roofing-services-in-penrith/",
+        "domain": "roofrestorationpenrith.net.au",
+        "title": "Roofing Services in Penrith",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://penrithmetalroofing.com.au/new-roof",
+        "domain": "penrithmetalroofing.com.au",
+        "title": "Penrith New Roofing | Get a Quote Now",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://rooferspenrith.com.au/service-areas/penrith/",
+        "domain": "rooferspenrith.com.au",
+        "title": "Repairs, Restoration, Re-Roof - Penrith Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.yellowpages.com.au/penrith-nsw-2750/roofing-materials",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Materials in Penrith, NSW 2750",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://penrithroofers.com.au/roof-repair/",
+        "domain": "penrithroofers.com.au",
+        "title": "Roof Repair - Penrith Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://roofrestorationpenrith.net.au/locations/roofing-services-in-meadows/",
+        "domain": "roofrestorationpenrith.net.au",
+        "title": "Roofing Services in Meadows",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://penrithmetalroofing.com.au/re-roofing",
+        "domain": "penrithmetalroofing.com.au",
+        "title": "Penrith Re-Roofing | Get a Quote Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://rooferspenrith.com.au/service-areas/",
+        "domain": "rooferspenrith.com.au",
+        "title": "Service Areas | Roofers Across Penrith and Nepean",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://penrithroofers.com.au/roof-replacement/",
+        "domain": "penrithroofers.com.au",
+        "title": "Roof Replacement Penrith | Complete Re-Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://rooferspenrith.com.au/roof-replacement-penrith/",
+        "domain": "rooferspenrith.com.au",
+        "title": "Roof Replacement Penrith | Re-Roofing in Tile or Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://penrithroofers.com.au/contact-us/",
+        "domain": "penrithroofers.com.au",
+        "title": "Contact Penrith Roofers | Request Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://rooferspenrith.com.au/roof-repairs-penrith/",
+        "domain": "rooferspenrith.com.au",
+        "title": "Roof Repairs Penrith | Leaks, Tiles, Ridge Caps",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://penrithroofingrepairs.com.au/",
+    "https://www.allqualityroofing.com.au/",
+    "https://ckroofingsolutions.com.au/",
+    "https://penrithroofing.com.au/",
+    "https://straightupmetalroofing.com.au/"
+  ],
+  "chosenAt": "2026-12-28T05:52:20.840Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-penrith",
+    "ok": true,
+    "title": "Roofing Penrith | Heat Tough Roof Painting and Repairs",
+    "meta": "Penrith roofing built for western Sydney heat: heat reflective coatings, repairs to sun damaged tiles and restoration in Glenmore Park and St Clair.",
+    "h1": "Roofing in Penrith",
+    "headings": [
+      "H1: Roofing in Penrith",
+      "H2: Roofing Across Penrith",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Extreme Western Sydney Heat and Roof Coatings",
+      "H2: Glenmore Park, Jordan Springs and St Clair Estates",
+      "H2: Roof Repairs in Penrith",
+      "H2: Recent Jobs in Penrith",
+      "H2: Suburbs We Cover in Penrith",
+      "H2: Reviews From Local Customers",
+      "H3: What roof colour is best for a hot Penrith summer?",
+      "H3: How soon can you inspect a roof in Penrith?",
+      "H3: What does roof work typically cost in Penrith?",
+      "H3: What warranty comes with roof work in Penrith?",
+      "H3: What happens on the day of a roof job in Penrith?",
+      "H3: What maintenance keeps a roof in Penrith in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 874,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://penrithroofingrepairs.com.au/",
+      "ok": true,
+      "title": "Roof Repairs Penrith | Fast & Reliable Roofing Services",
+      "meta": "Need roof repairs in Penrith? Get fast, reliable roofing services from Penrith Roofing &amp; Repairs. Call 0485 827 298 or get a quote today.",
+      "h1": "Roof Repairs Penrith",
+      "headings": [
+        "H1: Roof Repairs Penrith",
+        "H2: Fast, Reliable Roof Repairs Penrith Homeowners & Businesses Trust",
+        "H4: Fast response for urgent and emergency roof repairs",
+        "H4: Certified, experienced roofers",
+        "H4: Free, no-obligation roof inspections and upfront quotations",
+        "H4: Residential and commercial roofing expertise",
+        "H2: Complete Roofing Services Across Penrith & Surrounding Suburbs",
+        "H3: Roof Repairs Penrith",
+        "H3: Roof Replacement Penrith",
+        "H3: Roof Restoration Penrith",
+        "H3: Roof Installation Penrith",
+        "H2: What Customers Say About Our roofing Services",
+        "H2: Why Penrith Chooses Us for Roof Repairs & Roofing Services",
+        "H4: Years of experience and a team of certified roofing professionals",
+        "H4: Free, no-obligation roof inspection and upfront quote",
+        "H4: Only the highest quality roofing materials",
+        "H4: Expertise across all roof types",
+        "H4: Customised roofing solutions",
+        "H4: Available 24/7",
+        "H4: Full post-installation support",
+        "H4: Residential and commercial expertise",
+        "H4: Local Penrith team",
+        "H2: Our Roof Repair Process – Simple, Straightforward & Stress-Free",
+        "H2: Roof Repairs Penrith",
+        "H2: Frequently Asked Questions About Roof Repairs Penrith",
+        "H3: How do I know if my roof needs repairing or replacing?",
+        "H3: How much do roof repairs in Penrith cost?",
+        "H3: Do you offer emergency roof repairs in Penrith?",
+        "H3: What roofing materials do you work with?",
+        "H3: Are your roofers licensed and insured?",
+        "H3: Do you service areas outside of Penrith?",
+        "H2: Contact Penrith Roofing & Repairs Today For Quality Roofing Services"
+      ],
+      "words": 1961,
+      "faqs": 7,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.allqualityroofing.com.au/",
+      "ok": true,
+      "title": "Roof Restorations and Repairs Penrith | All Quality Roofing",
+      "meta": "Roof Restorations and repair specialists with 20+ years of experience. Quality without compromise—get a free quote today!",
+      "h1": "",
+      "headings": [
+        "H2: SYDNEY'S ROOFING SPECIALISTS",
+        "H2: WELCOME TO ALL QUALITY ROOFING",
+        "H2: OUR SERVICES INCLUDE",
+        "H2: Roof restorations",
+        "H2: ROOF REPAIRS",
+        "H2: ROOF SERVICES",
+        "H2: ROOF INSPECTION",
+        "H2: HEAR FROM OUR HAPPY CUSTOMERS",
+        "H2: NEED A QUOTE FOR QUALITY ROOFING SERVICES?"
+      ],
+      "words": 633,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ckroofingsolutions.com.au/",
+      "ok": true,
+      "title": "CK Roofing Solutions | Expert Roofers in Sydney, Penrith & Blue Mountains",
+      "meta": "Looking for reliable roofing services in Sydney, Penrith, or the Blue Mountains? CK Roofing Solutions offers expert roof repairs, installations, and maintenance. Contact us for a free quote!",
+      "h1": "Expert METAL Roofing Company SYDNEY WIDE & SURROUNDS",
+      "headings": [
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: We will install your roof using the best products with quality installation",
+        "H2: Residential Roofing",
+        "H2: Industrial Roofing",
+        "H2: Commercial Roofing",
+        "H2: We install Metal and Tile roofs along with Architectural Metal Cladding to new and existing properties",
+        "H3: Tiles Roofs",
+        "H3: Metal Roofs",
+        "H3: Metal Cladding",
+        "H3: Metal Cladding",
+        "H3: Fascia & Gutters",
+        "H3: Roof Restoration",
+        "H3: Tiles Roofs",
+        "H3: Metal Roofs",
+        "H3: Metal Cladding",
+        "H3: Fascia & Gutters",
+        "H3: Roof Restoration",
+        "H1: Expert METAL Roofing Company SYDNEY WIDE & SURROUNDS",
+        "H2: Get A Fast Quote Now!",
+        "H2: Why Use Us",
+        "H2: Metal & Tile Roofing Services"
+      ],
+      "words": 1406,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://penrithroofing.com.au/",
+      "ok": true,
+      "title": "CJM Roofing | Penrith Roofing Services Restoration and Repairs by CJM Roofing",
+      "meta": "Welcome to CJM Roofing your Penrith roofing restoration and repair specialists When it comes to roofing for your home or business then you need someone who is experienced with all roof types, affordable and reliable. Call us on 0414 253 874",
+      "h1": "CJM ROOFING PENRITH",
+      "headings": [
+        "H4: Professional maintenance",
+        "H4: Highly skilled tradesmen",
+        "H4: quality materials",
+        "H4: guaranteed to last",
+        "H1: CJM ROOFING PENRITH",
+        "H2: Roofing the right way",
+        "H4: See our work in action",
+        "H2: Facia & Guttering",
+        "H2: Restoration",
+        "H2: Commercial",
+        "H4: Request a Quote",
+        "H2: Making a change in the industry",
+        "H3: What our Clients say",
+        "H5: - Joanne D",
+        "H5: - R. O&#039;leary",
+        "H5: - W. Leung",
+        "H5: - C. Mead",
+        "H5: - T. Fox",
+        "H3: Get in Contact",
+        "H5: Our Location",
+        "H5: Contact Details",
+        "H4: Request a Quote"
+      ],
+      "words": 339,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://straightupmetalroofing.com.au/",
+      "ok": true,
+      "title": "Penrith Metal Roofing - New Roofs - Re Roofs- Fascia & Gutters",
+      "meta": "Penrith&#039;s Metal Roofing Specialists — Guaranteed 100% Customer Satisfaction. Experience first-class service in Penrith. Get a free quote!",
+      "h1": "",
+      "headings": [
+        "H2: Passionate About All Things Metal Roofing",
+        "H3: About us",
+        "H4: Affordable Pricing",
+        "H4: 25 Years Experience",
+        "H4: Fast Quote Turn Arounds",
+        "H4: High Quality Customer Care",
+        "H2: SUPPLIERS",
+        "H2: SERVICES",
+        "H4: Our Service Area",
+        "H3: Get a Free Roofing Quote"
+      ],
+      "words": 893,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a genuinely local Penrith page with western Sydney heat, estate and suburb detail, a fixed $98 leak detection price and 17 Google reviews, but it has no schema, no comparison table and 874 words against 1,961 on the top ranking Penrith roofing page. It also never shows licensing or the 25 years in business, and it leaves the 170 a month 'roofers penrith' cluster and the 70 a month 'roof restoration penrith' cluster out of its headings and copy.",
+    "scoreNow": 58,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers 4 service groups (painting, repairs and leaks, restoration, cleaning and gutters) plus local heat and estate sections, but it has no repair process, no repair or restore decision and no materials section, and penrithroofingrepairs.com.au covers all three."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "'roofing penrith' is in the title and 'Roof Repairs in Penrith' is an H2, but the H1 is not the exact head term and 'roofers penrith' (170), 'roof restoration penrith' (70) and 'roof cleaning penrith' (30) do not appear in any heading or sentence."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 7 on the strongest competitor and 0 on the other four, but most answers run under 40 words and none answers repair versus restore or what roof types are handled."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "874 words against 1,961 for penrithroofingrepairs.com.au and 1,406 for ckroofingsolutions.com.au, and the 4 Recent Jobs cards are still empty placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clean H1, H2 and H3 tree with 19 headings, but it has 0 tables and no question style comparison block (every competitor also has 0 tables, so a table would be a clear gain)."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of the 5 competitors carry BreadcrumbList and penrithroofingrepairs.com.au also carries FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and photos before any work, but no licence or insurance statement and no years in business, while competitors show '25 Years Experience' and 'Are your roofers licensed and insured?'."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local heat angle for Penrith roofs",
+        "evidence": "H2: Extreme Western Sydney Heat and Roof Coatings"
+      },
+      {
+        "topic": "Estate specific roof types",
+        "evidence": "H2: Glenmore Park, Jordan Springs and St Clair Estates"
+      },
+      {
+        "topic": "Tile repairs, ridges, valleys and storm damage",
+        "evidence": "H2: Roof Repairs in Penrith (cracked or slipped tiles, ridges rebedded and repointed, valley irons resealed)"
+      },
+      {
+        "topic": "Roof painting service and price",
+        "evidence": "H3: Roof Painting, 'Roof painting from $999*'"
+      },
+      {
+        "topic": "Leak detection price",
+        "evidence": "'Leak detection from $98, and we trace the water to its source before anything is fixed'"
+      },
+      {
+        "topic": "Roof restoration",
+        "evidence": "H3: Roof Restoration, 'Faded tile roofs brought back in one job'"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Penrith (17 suburbs from Caddens to Werrington)"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "H2: Reviews From Local Customers, 'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "6 H3 questions under 'Penrith Roofing Questions'"
+      },
+      {
+        "topic": "Inspection and quote process",
+        "evidence": "H2: Book a Roof Inspection, 'inspect the roof, photograph what we find and send a written quote'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Schema markup (LocalBusiness or Service with areaServed, BreadcrumbList, FAQPage)",
+        "why": "4 of 5 competitors carry BreadcrumbList and 1 carries FAQPage. Our page has none.",
+        "keywords": [
+          "roofing penrith"
+        ],
+        "volume": 170,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Roofers in Penrith wording",
+        "why": "A 170 a month cluster with difficulty 0 to 2 that sits in no heading or sentence on our page",
+        "keywords": [
+          "roofers penrith",
+          "roofers in penrith",
+          "roofer penrith",
+          "roofer in penrith"
+        ],
+        "volume": 170,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Licensed and experienced specialist proof",
+        "why": "2 competitors show certified roofers or 25 years experience. The client has a licence and 25 years in business, but neither appears on the page. The licence number is needed from the client.",
+        "keywords": [
+          "best roofing penrith"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof restoration in Penrith section",
+        "why": "A 70 a month cluster. 3 competitors give restoration its own section, while ours is a one line card.",
+        "keywords": [
+          "roof restoration penrith",
+          "roof restoration penrith nsw",
+          "penrith roof restoration"
+        ],
+        "volume": 70,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or repaint decision table",
+        "why": "The top competitor answers 'repair or replace' in its FAQ, and 0 of 5 competitors use a table, so a semantic table is a clear information gain",
+        "keywords": [
+          "roof repairs penrith",
+          "roofing penrith prices"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Step by step roof job process",
+        "why": "The top competitor has an H2 for its roof repair process. Ours is only a short FAQ answer.",
+        "keywords": [
+          "penrith roof repairs",
+          "roofing repairs penrith"
+        ],
+        "volume": 110,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof types and materials handled",
+        "why": "3 competitors list the materials and roof types they work with. Our page only lists them in the form options.",
+        "keywords": [
+          "roofing penrith nsw"
+        ],
+        "volume": 170,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Real Penrith job write ups",
+        "why": "The 4 job cards are placeholders. cjm (penrithroofing.com.au) shows a 'See our work in action' block.",
+        "keywords": [
+          "penrith roofing"
+        ],
+        "volume": 170,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof cleaning in Penrith",
+        "why": "A 30 a month local term. The cleaning card has no Penrith wording.",
+        "keywords": [
+          "roof cleaning penrith"
+        ],
+        "volume": 30,
+        "intent": "local",
+        "competitorsHaving": 0,
+        "priority": "low"
+      },
+      {
+        "topic": "Urgent leak and storm response",
+        "why": "The top competitor has an emergency FAQ and a 24/7 claim. Emergency repairs are owned by /emergency-roof-repairs, so mention this briefly and link only.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing penrith",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1 and the opening sentence"
+      },
+      {
+        "keyword": "roofers penrith",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Roofing Across Penrith section"
+      },
+      {
+        "keyword": "roofers in penrith",
+        "volume": 170,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new trust section"
+      },
+      {
+        "keyword": "roofer penrith",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "penrith roofing",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "FAQ heading and meta"
+      },
+      {
+        "keyword": "roofing penrith nsw",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "roof types section"
+      },
+      {
+        "keyword": "roof repairs penrith",
+        "volume": 110,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "H2 Roof Repairs in Penrith"
+      },
+      {
+        "keyword": "penrith roof repairs",
+        "volume": 110,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "process section"
+      },
+      {
+        "keyword": "roofing repairs penrith",
+        "volume": 110,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "decision table intro"
+      },
+      {
+        "keyword": "roof restoration penrith",
+        "volume": 70,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "new restoration H2"
+      },
+      {
+        "keyword": "roof restoration penrith nsw",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "restoration section body"
+      },
+      {
+        "keyword": "roof cleaning penrith",
+        "volume": 30,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Roof Cleaning and Gutters card text"
+      },
+      {
+        "keyword": "roofing penrith prices",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "cost FAQ and decision table"
+      },
+      {
+        "keyword": "best roofing penrith",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "trust section"
+      },
+      {
+        "keyword": "tile roofer near me",
+        "volume": 1600,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by suburb coverage and Business Profile, never written as near me"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Penrith | Tile Repairs | Sydney Tile Roof Painting",
+      "meta": "Roofing Penrith for tile roofs: leak detection from $98, cracked tile and ridge repairs, and heat reflective roof painting from $999*. Rated 5.0 on Google.",
+      "h1": "Roofing Penrith: Tile Roof Repairs, Painting and Restoration"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing Across Penrith",
+        "what": "Open with an answer first sentence that uses 'roofing Penrith' and 'roofers in Penrith' and states the core offer: tile roof repairs, leak detection from $98 and roof painting. Keep the heat angle after that lead."
+      },
+      {
+        "action": "add",
+        "section": "Why Penrith Homeowners Choose Licensed Tile Roof Specialists",
+        "what": "State that the business is licensed and has 25 years in business, and show the licence number once the client supplies it. Add photos before any work and the 5.0 Google rating. Do not claim 24/7 attendance unless the client confirms it."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Repaint Your Penrith Roof?",
+        "what": "Add a semantic table with these columns: roof condition, what we do, what is included and the starting price. Use only $98 leak detection and $999* painting, mark everything else as quoted after inspection and add a guide only note. For full replacement, mention it briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "add",
+        "section": "Roof Restoration in Penrith",
+        "what": "Expand the one line restoration card into a section on faded concrete and terracotta tiles in Glenmore Park and St Clair, covering clean, repairs, rebedding and coating. Use 'roof restoration Penrith' naturally."
+      },
+      {
+        "action": "add",
+        "section": "How a Penrith Roof Job Runs",
+        "what": "Write a numbered process: inspection, photos, written quote with warranty, the job day, and cleanup with photos sent. Reuse facts already on the page."
+      },
+      {
+        "action": "add",
+        "section": "Tile and Metal Roofs We Work On in Penrith",
+        "what": "Cover concrete tile, terracotta and metal roofs on Penrith homes, focused on painting and repair only. For Colorbond repairs, mention them briefly and link to /colorbond-roof-repair."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Penrith",
+        "what": "Replace the 4 placeholders with real client jobs giving the suburb, the problem, the fix and an original photo. Leave a card out rather than inventing one."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Cleaning and Gutters",
+        "what": "Add one sentence on roof cleaning in Penrith before coating, so 'roof cleaning penrith' sits in a real sentence."
+      },
+      {
+        "action": "improve",
+        "section": "Penrith Roofing Questions",
+        "what": "Lengthen each answer to 40 to 60 words, answer first. Add questions on urgent leaks (mention briefly and link to /emergency-roof-repairs) and on licensing."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add LocalBusiness with areaServed for Penrith suburbs and no street address, plus Service, BreadcrumbList, and FAQPage that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What does roofing in Penrith cost?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*, which covers a clean, prime and top coats on a faded tile roof. Repairs and restorations are quoted in writing after we inspect, so you see the full price before any work starts. Terms and conditions apply."
+      },
+      {
+        "q": "How soon can a roofer inspect my roof in Penrith?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is coming into your home, tell us when you book and we will do what we can to get to Penrith sooner. We photograph what we find and send you a written quote."
+      },
+      {
+        "q": "What roof colour is best for a hot Penrith summer?",
+        "a": "Lighter colours reflect more heat and keep the roof space cooler, which is why off-whites and light greys are popular in Penrith. A proper sealer and two top coats also stand up to the western Sydney sun far better than a single coat, so colour and coating system both matter."
+      },
+      {
+        "q": "Which roof repairs do Penrith homes need most?",
+        "a": "Most repair calls in Penrith are for cracked and slipped tiles, crumbling ridge pointing, rusted valleys and storm damage. We find the cause and photograph it, then replace tiles to match, rebed and repoint ridges, and reseal or replace valley irons so the roof is sound before any coating goes on."
+      },
+      {
+        "q": "What warranty comes with roof work in Penrith?",
+        "a": "Warranty depends on the job, so it is written into your quote. You see it before you agree to anything, along with photos of what we found on the roof and exactly what we plan to fix, paint or restore on your Penrith home."
+      },
+      {
+        "q": "Which Penrith suburbs do you cover?",
+        "a": "We work across the Penrith council area, including Caddens, Cambridge Park, Claremont Meadows, Colyton, Cranebrook, Emu Plains, Erskine Park, Glenmore Park, Jamisontown, Jordan Springs, Kingswood, Oxley Park, Penrith, South Penrith, St Clair, St Marys and Werrington. Tell us your suburb when you book an inspection."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "penrithroofingrepairs.com.au",
+        "note": "It runs 1,961 words with a dedicated repair process H2, 7 FAQs including licensed and insured and repair or replace, and FAQPage plus BreadcrumbList schema."
+      },
+      {
+        "domain": "allqualityroofing.com.au",
+        "note": "It puts 'Repairs Penrith' in its title and gives restoration, repairs and roof inspection their own H2 sections, even though the page is short at 633 words."
+      },
+      {
+        "domain": "ckroofingsolutions.com.au",
+        "note": "It separates residential, industrial and commercial roofing and lists roof types (tile, metal, fascia and gutters) as their own H3 blocks across 1,406 words."
+      },
+      {
+        "domain": "penrithroofing.com.au",
+        "note": "Its exact match Penrith domain and 'CJM ROOFING PENRITH' H1 carry it at only 339 words, with 5 named client reviews on the page."
+      },
+      {
+        "domain": "straightupmetalroofing.com.au",
+        "note": "It shows '25 Years Experience', supplier logos and a service area block as visible trust signals, plus Organization schema."
+      }
+    ]
+  },
+  "aiUsd": 0.2105,
+  "reportAt": "2026-12-28T05:53:29.094Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
