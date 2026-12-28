@@ -1,0 +1,1553 @@
+{
+  "pageId": "pg-57",
+  "path": "/suburbs/roofing-hornsby",
+  "keyword": "roofing hornsby",
+  "createdAt": "2026-12-28T05:35:52.801Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594862",
+  "serpDone": true,
+  "location": {
+    "code": 9193457,
+    "name": "Hornsby, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.donnellyroofrepairs.com.au/",
+      "domain": "donnellyroofrepairs.com.au",
+      "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+      "position": 1
+    },
+    {
+      "url": "https://www.roofinghornsby.com.au/",
+      "domain": "roofinghornsby.com.au",
+      "title": "Roofing Hornsby - Roof Repairs, Restoration & Replacement",
+      "position": 2
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-hornsby",
+      "domain": "ivyroofing.com.au",
+      "title": "Roofer in Hornsby - Roof Repairs",
+      "position": 3
+    },
+    {
+      "url": "https://www.northshoreroofs.com.au/roof-repairs-hornsby-and-thornleigh25a2707d",
+      "domain": "northshoreroofs.com.au",
+      "title": "Hornsby & Thornleigh Roof Repairs | Local Roofing Experts",
+      "position": 5
+    },
+    {
+      "url": "https://topknotchroofing.com.au/service-areas/hornsby/",
+      "domain": "topknotchroofing.com.au",
+      "title": "Roofers Hornsby | Metal Roofing & Gutters",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "cloud9 roofing",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof maintenance sydney",
+      "volume": 90,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in windsor",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nyc roofing",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing hornsby",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "roof repairs hornsby",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "north shore roof repairs",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs castle hill",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "donnelly roof repairs",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "hornsby roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "niland roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair hornsby",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof tilers",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration hornsby",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "north shore roofing and gutters",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing hornsby",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "north shore roofing solutions",
+      "volume": 10,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney gutter and roof repairs",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney reviews",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roofing hornsby",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "a1 hornsby roofing",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "free roofing hornsby",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "north shore roof repairs reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0523,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594862",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:40:56.286Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.roofinghornsby.com.au/",
+        "domain": "roofinghornsby.com.au",
+        "title": "Roofing Hornsby - Roof Repairs, Restoration & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-hornsby",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Hornsby - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://hipages.com.au/find/roofing/nsw/hornsby",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Hornsby NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.northshoreroofs.com.au/roof-repairs-hornsby-and-thornleigh25a2707d",
+        "domain": "northshoreroofs.com.au",
+        "title": "Hornsby & Thornleigh Roof Repairs | Local Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://topknotchroofing.com.au/service-areas/hornsby/",
+        "domain": "topknotchroofing.com.au",
+        "title": "Roofers Hornsby | Metal Roofing & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/hornsby-nsw-2077",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Hornsby NSW 2077",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://samsroofing.com.au/locations/hornsby-northern-district/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Hornsby | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://stevensroofingandbuilding.com.au/areas/hornsby/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Hornsby | Roof Repairs & Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.yellowpages.com.au/hornsby-nsw-2077/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Hornsby, NSW 2077",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://hookysroofing.sydney/hornsby/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roofing & Roof Repairs Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.rapidroofservices.com.au/roof-restoration-hornsby",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations & Repairs In Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.donnellyroofrepairs.com.au/roof-repairs-hornsby",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Roof Repairs | Hornsby, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://robertpridmoreroofing.com.au/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Robert Pridmore Roofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Hornsby+New+South+Wales+2077",
+        "domain": "yelp.com",
+        "title": "THE BEST 10 ROOFING NEAR HORNSBY NEW SOUTH ...",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.northsideroofingrepairs.com.au/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "Northside Roofing | Roof Repairs & Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.abcseamless.com.au/north-shore/hornsby/metal-roofing",
+        "domain": "abcseamless.com.au",
+        "title": "Metal Roofing and Colorbond in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://oneoakroofrepairs.com.au/roof-repairs/hornsby",
+        "domain": "oneoakroofrepairs.com.au",
+        "title": "Roof Repairs Hornsby | Same-Day Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.ausstyleroofing.com.au/hornsby-shire/",
+        "domain": "ausstyleroofing.com.au",
+        "title": "Metal Roofing Hornsby Shire",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.peakmanufacturing.com.au/hornsby",
+        "domain": "peakmanufacturing.com.au",
+        "title": "Hornsby Metal Roofing & Supplies",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.airtasker.com/au/services/roofing/hornsby-heights-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Hornsby Heights",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://empireroofing.com.au/locations/hornsby-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Hornsby | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://dbzcontracting.com.au/service-areas/hornsby",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Hornsby | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://tomkatroofing.com.au/roof-repair-hornsby/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repair Hornsby - Licensed Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.aimlocal.com.au/locations/roofing/hornsby/",
+        "domain": "aimlocal.com.au",
+        "title": "Roofers in Hornsby NSW 2077 | Expert Roof Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://localroofingcompany.com.au/areas/hornsby/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Hornsby – Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://proximityplumbing.com.au/roofing/hornsby/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Roof & Gutter Repairs Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-north-sydney-and-hornsby",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in North Sydney and Hornsby, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://actionroofing.com.au/roof-repairs/hornsby/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repairs in Hornsby - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.truelocal.com.au/hornsby-heights-nsw-2077-nsw-2077/roofing-construction-services",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in Hornsby Heights Nsw ...",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.abcseamless.com.au/north-shore/hornsby",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://hornsbyroofing.com.au/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "A1 Hornsby Roofing | Roof Repairs, Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://activeroofing.net.au/roof-repairs/new-south-wales/hornsby/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Repairs - Hornsby, NSW - Activeroofing.net.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://roofrepairshornsby.com.au/",
+        "domain": "roofrepairshornsby.com.au",
+        "title": "Roof Repairs Hornsby | Trusted Local Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://everythingmetalroofing.com.au/roof-replacement-hornsby/",
+        "domain": "everythingmetalroofing.com.au",
+        "title": "Roof replacement Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.northshoreroofs.com.au/metal-roofing-hornsby-and-thornleigh",
+        "domain": "northshoreroofs.com.au",
+        "title": "Metal Roofing Hornsby and Thornleigh",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.yellowpages.com.au/hornsby-nsw-2077/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Hornsby, NSW 2077",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://www.service.com.au/find/roof-construction/hornsby-heights-nsw",
+        "domain": "service.com.au",
+        "title": "Roof Construction in Hornsby Heights, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://www.donnellyroofrepairs.com.au/guttering-roof-plumbing-repairs",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Guttering & Roof Plumbing Services | Hornsby Heights, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.airtasker.com/au/services/roofing/hornsby-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Hornsby",
+        "kind": "directory"
+      },
+      {
+        "position": 47,
+        "url": "https://www.northsideroofingrepairs.com.au/service-areas/hornsby/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "Hornsby Roof Restoration Nearby | PH: 1800 952 385",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.ableroofingsydney.com.au/roof-restoration-hornsby/",
+        "domain": "ableroofingsydney.com.au",
+        "title": "Roof Restoration Hornsby - Able Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.tlhroofing.com.au/",
+        "domain": "tlhroofing.com.au",
+        "title": "TLH Roofing Pty Ltd specialists | Roofers in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.wordofmouth.com.au/nsw/hornsby/roofing-and-guttering",
+        "domain": "wordofmouth.com.au",
+        "title": "The 25 Best Roofing Experts in Hornsby, NSW (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/on-time-on-budget-and-another-happy-roofing-crew-for-roof-rangers-re-roof-in-hun/2189546575289254/",
+        "domain": "facebook.com",
+        "title": "On time, on budget and another happy roofing crew. For ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-hornsby/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers Hornsby | Roofing Repairs & Installation Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.sydney-roof-repairs.com.au/hornsby-roofing-quality-first/",
+        "domain": "sydney-roof-repairs.com.au",
+        "title": "Quality Roofers in Hornsby - Southern Cross Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.roofinghornsby.com.au/roofing-repairs-hornsby.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Roof Repairs Hornsby - Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://empireroofing.com.au/locations/hornsby-heights-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing & Roof Repairs Hornsby Heights | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.northshoreroofs.com.au/hornsby",
+        "domain": "northshoreroofs.com.au",
+        "title": "Hornsby Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.truelocal.com.au/hornsby-nsw-2077-nsw-2077/roofing-contractors",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Hornsby Nsw 2077, NSW 2077",
+        "kind": "directory"
+      },
+      {
+        "position": 59,
+        "url": "https://www.gutterlines.com.au/sydney/hornsby/",
+        "domain": "gutterlines.com.au",
+        "title": "Guttering Repairs & Replacement Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://roofrepairshornsby.com.au/contact-us/",
+        "domain": "roofrepairshornsby.com.au",
+        "title": "Get in Touch or Free Quote - Contact Roof Repairs Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://adkoroofing.com.au/locations/north-shore/roof-repairs-hornsby/",
+        "domain": "adkoroofing.com.au",
+        "title": "Roof Repairs Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/roof-repair/hornsby/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Tile Roof Repair in Hornsby | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.wsggroup.com.au/roofing/hornsby/",
+        "domain": "wsggroup.com.au",
+        "title": "Roof Repairs Hornsby | Local Roofing - WSG Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://activeroofing.net.au/roof-replacement/new-south-wales/hornsby/",
+        "domain": "activeroofing.net.au",
+        "title": "Roof Replacement - Hornsby, NSW - Activeroofing.net.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.roofingdynamix.com.au/roofers-hornsby/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers Hornsby Stop Costly Leaks | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.yellowpages.com.au/hornsby-nsw-2077-nsw-2077-nsw-2077/roof-restoration-repairs?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Hornsby Nsw 2077 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.ableroofingsydney.com.au/roof-repair-hornsby/",
+        "domain": "ableroofingsydney.com.au",
+        "title": "Roof Repair Hornsby - Able Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://roofrepairshornsby.com.au/services/",
+        "domain": "roofrepairshornsby.com.au",
+        "title": "Roofing Services Hornsby | Repairs, Replacement & Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.airtasker.com/au/services/roof-repair/hornsby-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Hornsby",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://hornsbyroofing.com.au/locations/pennant-hills-professional-roofers/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "Pennant Hills Professional Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.roofinghornsby.com.au/roof-replacement.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Roof Replacement Hornsby & North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.truelocal.com.au/hornsby-nsw-1630/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Hornsby, NSW 1630",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://aproofrestoration.com.au/locations/hornsby/",
+        "domain": "aproofrestoration.com.au",
+        "title": "Roof Restoration Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/hornsby/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Hornsby | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.yellowpages.com.au/hornsby-council-nsw/roof-cleaning",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Cleaning in Hornsby Council, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=rgnBLCd9V3g",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - What is the Mission?",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://www.roofinghornsby.com.au/roof-repairs.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Roof Repairs Hornsby & North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://sydneyroofmend.com.au/areas/hornsby/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Hornsby NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://hornsbyroofing.com.au/locations/hornsby-heights-roofing-professionals/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "Hornsby Heights Roofing Professionals",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://roofingtoday.com.au/hornsby-nsw/",
+        "domain": "roofingtoday.com.au",
+        "title": "Roofing Today Hornsby | Skylight Installation & Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=amSPQrmHigI",
+        "domain": "youtube.com",
+        "title": "Stratco Roofing | Maximus Corrugated Cladding",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://tradiesnearyou.com.au/trades/roofers/new-south-wales/hornsby/",
+        "domain": "tradiesnearyou.com.au",
+        "title": "Skilled Roofers in Hornsby, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.roofinghornsby.com.au/metal-roofing.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Metal Roofing Hornsby & North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://hornsbyroofing.com.au/locations/thornleigh-roof-restorations/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "Thornleigh Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=izvs4MWLYnA",
+        "domain": "youtube.com",
+        "title": "An Australian roof leak case study: underestimating foam wall ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://pureplumbingpros.com.au/plumber/videos/bushfire-sprinkler-install-hornsby",
+        "domain": "pureplumbingpros.com.au",
+        "title": "Bushfire Sprinkler System Install in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.roofinghornsby.com.au/new-roof-installation.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "New Roof Installation Hornsby & North Shore",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.donnellyroofrepairs.com.au/",
+    "https://www.roofinghornsby.com.au/",
+    "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-hornsby",
+    "https://www.northshoreroofs.com.au/roof-repairs-hornsby-and-thornleigh25a2707d",
+    "https://topknotchroofing.com.au/service-areas/hornsby/"
+  ],
+  "chosenAt": "2026-12-28T05:40:56.695Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-hornsby",
+    "ok": true,
+    "title": "Roofing Hornsby | Leaf Litter, Gutters and Roof Repairs",
+    "meta": "Hornsby Shire roofing where bushland leaf litter and shade cause blocked gutters, moss and leaks. Repairs, cleaning and gutter guard.",
+    "h1": "Roofing in Hornsby",
+    "headings": [
+      "H1: Roofing in Hornsby",
+      "H2: Roofing for Hornsby Shire",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Bushland Leaf Litter and Blocked Gutters",
+      "H2: Moss and Lichen on Shaded Roofs",
+      "H2: Recent Jobs in Hornsby",
+      "H2: Suburbs We Cover in Hornsby",
+      "H2: Reviews From Local Customers",
+      "H3: How often should gutters be cleaned near bushland?",
+      "H3: How soon can you inspect a roof in Hornsby?",
+      "H3: What does roof work typically cost in Hornsby?",
+      "H3: What warranty comes with roof work in Hornsby?",
+      "H3: What happens on the day of a roof job in Hornsby?",
+      "H3: What maintenance keeps a roof in Hornsby in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 784,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.donnellyroofrepairs.com.au/",
+      "ok": true,
+      "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+      "meta": "For expert roof repairs in Hornsby Heights, NSW, trust Donnelly Roof Repairs Pty Ltd. Click here for quality service and reliable solutions.",
+      "h1": "Expert Repairs for Tiled and Metal Roofs in Hornsby and Sydney's North Shore",
+      "headings": [
+        "H1: Expert Repairs for Tiled and Metal Roofs in Hornsby and Sydney's North Shore",
+        "H2: Your Local Roof Leak Specialists",
+        "H2: Roof Services",
+        "H3: Roof Leak Repairs",
+        "H3: Tiled Roofs",
+        "H3: Timber Repairs",
+        "H3: Guttering & Roof Plumbing",
+        "H2: Why Choose Donnelly Roof Repairs Pty Ltd?",
+        "H2: Testimonials"
+      ],
+      "words": 632,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.roofinghornsby.com.au/",
+      "ok": true,
+      "title": "Roofing Hornsby - Roof Repairs, Restoration & Replacement",
+      "meta": "North Shore Sydney’s Trusted roof  & gutter repair, restorations & installation services. Covering Hornsby, Wahroonga, Turramurra, St Ives, Chatswood & more",
+      "h1": "Roofing Hornsby – Expert Roofing solutions across Upper & Lower North Shore",
+      "headings": [
+        "H2: Professional Roofing Solutions in North Shore Sydney Areas",
+        "H2: Get a Quote?",
+        "H1: Roofing Hornsby – Expert Roofing solutions across Upper & Lower North Shore",
+        "H2: Expert Roofing Services Across Hornsby & North Shore Sydney",
+        "H3: And again, who is the target audience of Hornsby, Roofing Specialists?",
+        "H4: The services offered by the Roofing Specialists, Hornsby include:",
+        "H3: Our Roofing Services",
+        "H2: Comprehensive Roofing Solutions for Hornsby & North Shore",
+        "H3: Areas We Serve",
+        "H2: Local Roofing Experts Across Hornsby & the Entire North Shore",
+        "H3: Why Choose Roofing Hornsby?",
+        "H2: Trusted Roofing Experts for Hornsby & North Shore Sydney",
+        "H3: Testimonials",
+        "H2: What Do Our Clients Say About Our Work?",
+        "H3: FAQ",
+        "H2: Roofing FAQs for Hornsby & North Shore Residents",
+        "H3: Gallery",
+        "H3: Get a Free Roofing Quote in Hornsby & North Shore Today",
+        "H3: Need Roof Repairs? Send Us a Message Now!"
+      ],
+      "words": 1036,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "Organization",
+        "ContactPoint"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-hornsby",
+      "ok": true,
+      "title": "Roofer in Hornsby - Roof Repairs – Ivy Roofing Specialists",
+      "meta": "Looking for a professional roofer in Hornsby? Ivy Roofing offers expert roof repair services, including tile and metal roof repairs, leak investigations, and maintenance. With over 20 years of experience, our licensed team ensures your roof stays secure and compliant. Get expert service &amp; a free",
+      "h1": "Expert Roofer in Hornsby",
+      "headings": [
+        "H1: Expert Roofer in Hornsby",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing in Hornsby: What Local Homeowners Need to Know",
+        "H3: Hornsby at a Glance",
+        "H2: Roofing Services in Hornsby",
+        "H3: Roof Leak Investigation",
+        "H3: Tile Roof Repairs",
+        "H3: Reroofing",
+        "H3: Metal Roof Repairs",
+        "H3: Gutters and Downpipes",
+        "H3: Roof Restoration",
+        "H3: Strata and Commercial Roof Maintenance",
+        "H3: Emergency Repairs",
+        "H2: Need a Roofing Service?",
+        "H2: What Homeowners Say",
+        "H3: Roger Yexley",
+        "H3: Emanuel Tonna",
+        "H2: Why Hornsby Property Owners Choose Ivy Roofing Over the Rest",
+        "H2: Frequently Asked Questions About Roofing in Hornsby",
+        "H3: What are the most common roof problems in Hornsby?",
+        "H3: Do I need council approval for roof repairs in Hornsby?",
+        "H3: How does living near bushland affect my roof in Hornsby?",
+        "H3: How much does a roof inspection cost in Hornsby?",
+        "H3: Do you work with strata buildings near the Hornsby town centre?",
+        "H3: Can you help with insurance claims for storm damage in Hornsby?",
+        "H2: Get Your Free Roof Inspection in Hornsby",
+        "H2: We’re Local to Hornsby",
+        "H3: Nearby Suburbs We Service",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 2590,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.northshoreroofs.com.au/roof-repairs-hornsby-and-thornleigh25a2707d",
+      "ok": true,
+      "title": "Hornsby & Thornleigh Roof Repairs | Local Roofing Experts",
+      "meta": "Trusted roof repairs and restorations in Hornsby and Thornleigh. Colorbond, tile, and leak repairs from local roofing specialists. Call for an honest quote.",
+      "h1": "Roof Repairs Hornsby & Thornleigh",
+      "headings": [
+        "H1: Roof Repairs Hornsby & Thornleigh",
+        "H4: Roof Repairs North Shore,",
+        "H4: Metal Roof Repairs, & Leaking Roof Repairs",
+        "H4: SYDNEY'S NORTH SHORE PREMIER ROOFING COMPANY",
+        "H4: Please Note:",
+        "H4: If Dialling, Include The &quot;02&quot; 0280148161",
+        "H4: Roof Repairs Hornsby & Thornleigh In Sydney's North Shore:",
+        "H3: Fast Roof Repairs",
+        "H4: Roof Repairs",
+        "H4: Roof Leak Repairs",
+        "H4: Broken Roof Tiles",
+        "H4: Competitive Prices",
+        "H2: Roof Repairs",
+        "H2: Roof leaking or damaged?",
+        "H2: You need it sorted ASAP?",
+        "H2: ...............Call NOW!",
+        "H2: Services",
+        "H3: Roof Repairs",
+        "H3: Roof & Gutters",
+        "H3: Roof Installation",
+        "H2: We Also Service These Surrounding North Shore Suburbs",
+        "H1: Roof Repairs",
+        "H3: Get a Free Quote Today!",
+        "H2: Quality Roofing Services in Sydney's North Shore",
+        "H2: Recent Happy Clients",
+        "H5: Jenny Compain",
+        "H5: Fast response, great service and absolute pleasure to deal with. Work completed on time with no hassle. You guys roc",
+        "H2: North Shore Emergency Roofing Services",
+        "H5: Location",
+        "H5: Sydney's North Shore",
+        "H5: Shop 1 Level 1,",
+        "H5: 802-808 Pacific Highway, Gordon NSW 2072",
+        "H5: Contact Us",
+        "H5: 028014 8161"
+      ],
+      "words": 4580,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://topknotchroofing.com.au/service-areas/hornsby/",
+      "ok": true,
+      "title": "Roofers Hornsby | Metal Roofing & Gutters | Topknotch Roofing",
+      "meta": "Roofers in Hornsby for Colorbond roof replacement, gutters and leaf guard on tree-lined and sloping blocks. Licensed metal roofing team. Get a free quote.",
+      "h1": "Roofers in Hornsby",
+      "headings": [
+        "H1: Roofers in Hornsby",
+        "H2: Colorbond Roofs and Gutters Planned for Tree-Lined Streets",
+        "H2: Experienced Roofers in Hornsby",
+        "H2: Leaf-Filled Gutters and Overflow",
+        "H2: Homes on Bushfire-Prone Blocks",
+        "H2: Colorbond Roof Replacement in Hornsby",
+        "H2: What Affects Your Quote",
+        "H2: Our Roofing Services",
+        "H2: 01 Re-Roofing",
+        "H2: 02 Metal Roof Replacement",
+        "H2: 03 Fascia and Gutters",
+        "H2: 04 Gutter Leaf Guard",
+        "H2: Areas We Service",
+        "H2: Why Work With Topknotch Roofing?",
+        "H3: Metal Roofing Specialists",
+        "H3: Licensed",
+        "H2: Frequently Asked Questions",
+        "H2: 01 Will leaf guard stop me needing to clean my gutters?",
+        "H2: 02 Can you work on homes with steep driveways?",
+        "H2: 03 How long does a Colorbond roof replacement take?",
+        "H2: Protect Your Roofline Today!",
+        "H2: Testimonials",
+        "H2: Get a free quote",
+        "H4: 1000 +",
+        "H4: 10 +",
+        "H4: 10 +",
+        "H4: 2015",
+        "H2: Gallery",
+        "H2: Navigation",
+        "H2: Services",
+        "H2: Contact"
+      ],
+      "words": 1779,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "PropertyValue"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets roofing hornsby with a strong local angle (bushland leaf litter, moss on shaded roofs, 15 Hornsby Shire suburbs, 6 FAQs, 17 Google reviews). However, at 784 words it is the thinnest of the six pages compared, against a competitor median of 1,779 words, and it has no schema, no table, placeholder job entries and no detail on tile repairs, leak investigation, bushfire-prone blocks or storm damage.",
+    "scoreNow": 48,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers painting, repairs, restoration, cleaning, leaf litter and moss. It does not cover tile repair detail (ridge capping, rebedding), leak investigation steps, bushfire-prone blocks, storm damage or local housing stock, which 2 to 4 of the 5 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "roofing hornsby is in the title and as a close variant in the H1, but roof repairs hornsby (50), roof repair hornsby (50) and roof restoration hornsby (40) never appear as phrases in the body copy."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "6 FAQs matches Ivy Roofing's 6 and beats Topknotch's 3, but most answers are 15 to 30 words rather than 40 to 60, and the questions on council approval, bushfire and storm insurance that Ivy answers are missing."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "784 words against 632, 1,036, 1,779, 2,590 and 4,580 on competitor pages, so the page is below 4 of 5 competitors and less than a third of the length of Ivy Roofing's Hornsby page."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "The page has a clean H2/H3 tree with 18 headings, but it has 0 tables (Ivy has 1), no quote factors section like Topknotch, and 4 empty job placeholders."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while 4 of 5 competitors ship LocalBusiness, RoofingContractor, Organization or BreadcrumbList markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews, but it does not mention being licensed or the 25 years in business, and has no real local job write-ups. Topknotch and Ivy both show licensing and named testimonials."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title and H1",
+        "evidence": "Title: Roofing Hornsby | Leaf Litter, Gutters and Roof Repairs; H1: Roofing in Hornsby"
+      },
+      {
+        "topic": "Hornsby Shire service overview",
+        "evidence": "H2: Roofing for Hornsby Shire with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Bushland leaf litter and blocked valleys causing leaks",
+        "evidence": "H2: Bushland Leaf Litter and Blocked Gutters"
+      },
+      {
+        "topic": "Moss and lichen on shaded roofs",
+        "evidence": "H2: Moss and Lichen on Shaded Roofs"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Hornsby (15 suburbs from Asquith to Westleigh)"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "Leak detection from $98, Roof painting from $999* with terms note"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Local FAQs",
+        "evidence": "6 H3 questions under Hornsby Roofing Questions"
+      },
+      {
+        "topic": "Inspection and written quote process",
+        "evidence": "H2: Book a Roof Inspection: inspect the roof, photograph what we find and send a written quote"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Tile roof repairs in Hornsby (cracked tiles, ridge capping, rebedding and repointing)",
+        "why": "roof repairs hornsby and roof repair hornsby are 50 each with commercial intent; Ivy, Donnelly and North Shore Roofs all have a tile or roof repairs section",
+        "keywords": [
+          "roof repairs hornsby",
+          "roof repair hornsby"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Tile roof restoration process in Hornsby",
+        "why": "roof restoration hornsby has 40 searches; Ivy and roofinghornsby.com.au describe restoration, while our H3 has one line",
+        "keywords": [
+          "roof restoration hornsby"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "LocalBusiness or RoofingContractor schema with areaServed",
+        "why": "4 of 5 competitors carry business schema and our page has none",
+        "keywords": [
+          "roofing hornsby",
+          "hornsby roofing"
+        ],
+        "volume": 50,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "What affects your roof quote in Hornsby (comparison table)",
+        "why": "Topknotch has a What Affects Your Quote section and Ivy has a table; our cost FAQ is two sentences",
+        "keywords": [
+          "roofing hornsby"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof work on bushfire-prone blocks",
+        "why": "Topknotch has an H2 on bushfire-prone blocks and Ivy answers how bushland affects roofs; this is relevant to Berowra, Galston and Dural",
+        "keywords": [
+          "roofing hornsby"
+        ],
+        "volume": 50,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Hornsby housing stock and roof types",
+        "why": "Ivy's Hornsby at a Glance and What Local Homeowners Need to Know sections add local substance our page lacks",
+        "keywords": [
+          "hornsby roofing"
+        ],
+        "volume": 50,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Storm damage and insurance help",
+        "why": "Ivy answers an insurance claims FAQ and North Shore Roofs has an emergency section; mention briefly and link to /emergency-roof-repairs",
+        "keywords": [
+          "roof repairs hornsby"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Council approval for roof work in Hornsby",
+        "why": "Ivy answers this question and our FAQ set does not",
+        "keywords": [
+          "roofing hornsby"
+        ],
+        "volume": 50,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Real local job write-ups",
+        "why": "Our 4 job slots are placeholders, while Ivy and North Shore Roofs show named testimonials and Topknotch shows a gallery",
+        "keywords": [
+          "best roofing hornsby"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Steep blocks and access",
+        "why": "Topknotch answers a steep driveways question, which applies to sloping Hornsby Shire blocks",
+        "keywords": [
+          "roofing hornsby"
+        ],
+        "volume": 50,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing hornsby",
+        "volume": 50,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1 and the first sentence under the H1"
+      },
+      {
+        "keyword": "hornsby roofing",
+        "volume": 50,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "FAQ heading and the trust section"
+      },
+      {
+        "keyword": "roof repairs hornsby",
+        "volume": 50,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 on tile roof repairs"
+      },
+      {
+        "keyword": "roof repair hornsby",
+        "volume": 50,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "FAQ on cracked tiles or a sentence in the repairs section"
+      },
+      {
+        "keyword": "roof restoration hornsby",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "improved Roof Restoration section"
+      },
+      {
+        "keyword": "best roofing hornsby",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "reviews and trust section, as a natural sentence"
+      },
+      {
+        "keyword": "roof repairs near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by the suburb coverage list and schema areaServed, never written as near me"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Hornsby | Tile Repairs | Sydney Tile Roof Painting",
+      "meta": "Roofing in Hornsby Shire from a licensed tile roof specialist: leak detection from $98, tile repairs, restoration and painting for leafy, shaded bushland homes.",
+      "h1": "Roofing in Hornsby: Tile Roof Repairs, Restoration and Painting"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing for Hornsby Shire",
+        "what": "Open answer-first with roofing hornsby, the tile roof focus and that the business is licensed with 25 years in roofing. Expand each service H3 from one line to 80 to 120 words. Confirm with the client whether metal roof painting and gutter guard are offered, because the brief limits services to tile roof painting and roof repair."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs in Hornsby",
+        "what": "Use roof repairs hornsby in the first sentence. Cover cracked tiles, ridge capping, rebedding and repointing, and valley leaks caused by bushland debris. Mention cost briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Restoration",
+        "what": "Turn this into a full roof restoration hornsby section covering cleaning, moss treatment, repairs, repointing and recoating of concrete and terracotta tiles, and when restoration beats repair."
+      },
+      {
+        "action": "add",
+        "section": "What Changes the Price of Roof Work in Hornsby?",
+        "what": "Add a semantic table of cost factors: roof size, pitch and access on sloping blocks, tile type, number of broken tiles, and moss or debris load. Show only the confirmed from $98 and from $999* figures, with a guide only, not a quote note."
+      },
+      {
+        "action": "add",
+        "section": "Roof Leaks Under Tall Trees",
+        "what": "Explain how blocked valleys and cracked tiles cause ceiling stains in Hornsby homes. Mention leak detection briefly and link to /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "Roofs on Bushfire-Prone Blocks",
+        "what": "Explain why sealed ridges, intact tiles and clear gutters matter for homes near bushland in Berowra, Galston and Dural, without claiming any BAL certification the client has not confirmed."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Hornsby",
+        "what": "Replace the 4 placeholders with real client jobs (suburb, problem, fix, photo), or hide the section until real jobs are supplied. Never invent jobs."
+      },
+      {
+        "action": "improve",
+        "section": "Hornsby Roofing Questions",
+        "what": "Lengthen every answer to 40 to 60 words, answer-first. Add questions on council approval and storm damage. Mention emergencies briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Bushland Leaf Litter and Blocked Gutters",
+        "what": "Keep the Cherrybrook mention as a brief link to /suburbs/roof-repairs-cherrybrook. Do not target Cherrybrook or North Shore terms here, since /suburbs/roofing-north-shore owns them."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor (LocalBusiness) schema with areaServed for the 15 Hornsby Shire suburbs and no street address, plus BreadcrumbList, Service, and a FAQPage that mirrors the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How often should gutters be cleaned near bushland in Hornsby?",
+        "a": "Homes under heavy tree cover often need their gutters cleaned every few months, and before each fire season. Leaves, twigs and gum nuts collect in gutters and valleys all year, and once a valley blocks, water backs up under the tiles and shows up as a ceiling stain. Regular clearing stops that."
+      },
+      {
+        "q": "What does roof work typically cost in Hornsby?",
+        "a": "Leak detection starts from $98 and roof painting from $999*. All other work is priced on what we find when we inspect the roof, and you receive photos and a written quote before anything starts. *Terms and conditions apply, so please call for further information about what is included for your roof."
+      },
+      {
+        "q": "How soon can you inspect a roof in Hornsby?",
+        "a": "Call us and we will book the earliest time we have in Hornsby Shire. If water is coming in now, tell us when you call so we know it is urgent. We inspect the roof, photograph what we find and send you a written quote before any work begins."
+      },
+      {
+        "q": "What warranty comes with roof work in Hornsby?",
+        "a": "It depends on the work being done. The warranty for your job is set out in writing with your quote, before anything starts, so you know exactly what is covered. Ask us at the inspection and we will explain the terms that apply to your roof painting, repair or restoration."
+      },
+      {
+        "q": "What happens on the day of a roof job in Hornsby?",
+        "a": "We arrive at the agreed time and set up safe access. We protect gardens and paths, complete the work and clean up afterwards. Once the job is finished, we send you photos of the finished roof, so you can see the result even on parts of the roof you cannot reach yourself."
+      },
+      {
+        "q": "What maintenance keeps a roof in Hornsby in good shape?",
+        "a": "Keep gutters and valleys clear and trim overhanging branches. Have the roof checked every year or two, and after big storms. On shaded roofs, moss and lichen hold moisture against the tiles, so we treat the growth, wash it off at a pressure that suits the tiles, and recoat porous tiles where needed."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "At 2,590 words, it includes a Hornsby at a Glance section, 8 service H3s, 6 local FAQs on council approval, bushland, strata and insurance, named testimonials and a table."
+      },
+      {
+        "domain": "topknotchroofing.com.au",
+        "note": "It has dedicated sections on leaf-filled gutters, bushfire-prone blocks and what affects your quote, backed by licence and years-in-business stat blocks and rich schema."
+      },
+      {
+        "domain": "roofinghornsby.com.au",
+        "note": "It uses the exact keyword in its domain, title and H1, with an areas served section and an FAQ block across 1,036 words."
+      },
+      {
+        "domain": "northshoreroofs.com.au",
+        "note": "At 4,580 words, it carries RoofingContractor schema and has strong emergency and urgency messaging for leaking or damaged roofs."
+      },
+      {
+        "domain": "donnellyroofrepairs.com.au",
+        "note": "It positions itself as a local Hornsby Heights roof leak specialist, with LocalBusiness schema including opening hours and geo coordinates."
+      }
+    ]
+  },
+  "aiUsd": 0.1974,
+  "reportAt": "2026-12-28T05:42:08.927Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
