@@ -1,0 +1,1393 @@
+{
+  "pageId": "pg-55",
+  "path": "/suburbs/roofing-canterbury-bankstown",
+  "keyword": "roofing bankstown and canterbury",
+  "createdAt": "2026-12-28T05:32:50.872Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594856",
+  "serpDone": true,
+  "location": {
+    "code": 9192176,
+    "name": "Canterbury, VIC"
+  },
+  "competitors": [
+    {
+      "url": "https://www.jsjroofing.com.au/service-areas/canterbury-bankstown/",
+      "domain": "jsjroofing.com.au",
+      "title": "Roof Repairs Canterbury-Bankstown",
+      "position": 1
+    },
+    {
+      "url": "https://dbzcontracting.com.au/service-areas/canterbury-bankstown",
+      "domain": "dbzcontracting.com.au",
+      "title": "Roofing Canterbury-Bankstown | Roof Repairs & Re-roofs",
+      "position": 2
+    },
+    {
+      "url": "https://hmrsupplies.com.au/areas-we-service/bankstown/",
+      "domain": "hmrsupplies.com.au",
+      "title": "Roofing Supplies & Metal Roofing Bankstown",
+      "position": 4
+    },
+    {
+      "url": "https://polycarbonateroofingsydney.com.au/canterbury-bankstown",
+      "domain": "polycarbonateroofingsydney.com.au",
+      "title": "Polycarbonate Roofing Canterbury-Bankstown",
+      "position": 5
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/bankstown/colorbond-roofing",
+      "domain": "crownroofers.com.au",
+      "title": "Colorbond Roofing Bankstown — 10-Yr Guarantee",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "metal sheeting near me",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing metal suppliers",
+      "volume": 590,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roofing sheets near me",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof depot",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "steel roof suppliers",
+      "volume": 90,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "the roofing supermarket",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "building supplies bankstown",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof supplies online",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "canterbury roofing",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0491,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594856",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:37:49.542Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.jsjroofing.com.au/service-areas/canterbury-bankstown/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Canterbury-Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://dbzcontracting.com.au/service-areas/canterbury-bankstown",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Canterbury-Bankstown | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://hipages.com.au/find/roof_repairs/canterbury_bankstown_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Canterbury/Bankstown ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://hmrsupplies.com.au/areas-we-service/bankstown/",
+        "domain": "hmrsupplies.com.au",
+        "title": "Roofing Supplies & Metal Roofing Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://polycarbonateroofingsydney.com.au/canterbury-bankstown",
+        "domain": "polycarbonateroofingsydney.com.au",
+        "title": "Polycarbonate Roofing Canterbury-Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.crownroofers.com.au/suburbs/bankstown/colorbond-roofing",
+        "domain": "crownroofers.com.au",
+        "title": "Colorbond Roofing Bankstown — 10-Yr Guarantee",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.abcseamless.com.au/bankstown/canterbury",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Canterbury",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/metal-and-colorbond-roofing/location/nsw/sydney-region/canterbury-and-bankstown/bankstown/u/packages",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Metal & Colorbond Roofing Suppliers in Bankstown (2200)",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://stevensroofingandbuilding.com.au/areas/bankstown/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Bankstown | Roof Repairs & Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.roofingexpertsaustralia.com.au/locations/canterbury-bankstown",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Canterbury-Bankstown Roofing | Repairs & Re-Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.yellowpages.com.au/bankstown-nsw-2200-nsw-2200-nsw-2200/roofing-contractors?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in Bankstown Nsw 2200 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://alcoroofing.com.au/roofing-canterbury/",
+        "domain": "alcoroofing.com.au",
+        "title": "Roofing Canterbury | Local Roofers - Alco Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.truelocal.com.au/bankstown-nsw-2200-nsw-2200-nsw-2200-nsw-2200-nsw-2200-nsw-2200-nsw-2200/roofing-contractors",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Bankstown Nsw 2200 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://roofingcorp.net.au/roof-restoration/earlwood",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Restoration Earlwood",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Bankstown.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Bankstown - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://adko.com.au/locations/canterbury-bankstown/",
+        "domain": "adko.com.au",
+        "title": "Canterbury-Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://zenithroofingsydney.com.au/roofing-company-canterbury-bankstown/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "Professional Roof Repairs Canterbury",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://sydneywideroofingco.com.au/roofing-canterbury-bankstown/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Canterbury-Bankstown Roof Leak Detection & Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.abcseamless.com.au/bankstown",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://hipages.com.au/find/roofing/nsw/bankstown",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Bankstown NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/roofing-contractors/location/nsw/sydney-region/canterbury-and-bankstown/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roofing Contractors in Canterbury & Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/canterbury_bankstown_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Maintenance Services in Canterbury/Bankstown ...",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-canterbury/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair Canterbury | Metal, Tiled & Strata ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.uptonroofing.com.au/colorbond-roofing",
+        "domain": "uptonroofing.com.au",
+        "title": "Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.facebook.com/groups/httpswww.dailytelegraph.com.aunewslocaltheex/posts/29026776736985975/",
+        "domain": "facebook.com",
+        "title": "Roof and exterior cleaning services in Canterbury",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://duravex.com.au/bankstown-roofing/",
+        "domain": "duravex.com.au",
+        "title": "Bankstown Roofing Services for Long-Lasting Results",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://gospers.com.au/canterbury-bankstown-garages-sheds-1.html",
+        "domain": "gospers.com.au",
+        "title": "Canterbury-Bankstown Garages & Sheds",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.airtasker.com/au/services/roofing/bankstown-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Bankstown",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://dbzcontracting.com.au/service-areas/bankstown",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Bankstown | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/canterbury.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Canterbury - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.bloxmaintenanceworx.com.au/areas/bankstown/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Property Maintenance Bankstown | Blox",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://commercialandstrataroofinggroup.com.au/roofing-cantebury-bankstown/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Roofing Canterbury Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.gutterclearsolutions.com.au/areas-we-serve/canterbury-bankstown/",
+        "domain": "gutterclearsolutions.com.au",
+        "title": "Gutter Cleaning Canterbury-Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.localsearch.com.au/find/roof-restorations-repairs/bankstown-nsw-2200",
+        "domain": "localsearch.com.au",
+        "title": "The BEST Roof Restorations & Repairs in Bankstown NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://www.abcseamless.com.au/bankstown/canterbury/roof-repairs",
+        "domain": "abcseamless.com.au",
+        "title": "Roof Repairs in Canterbury",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-bankstown/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://buy.nsw.gov.au/notices/6D300218-BA9B-088D-101D605113792125/source/etrCN",
+        "domain": "buy.nsw.gov.au",
+        "title": "Canterbury Bankstown Council Roof, Gutter and Downpipe ...",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://roofinspectionreports.com.au/canterbury-bankstown-roof-inspection/",
+        "domain": "roofinspectionreports.com.au",
+        "title": "Canterbury Bankstown Roof Inspection",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://adkoroofing.com.au/locations/canterbury-bankstown/",
+        "domain": "adkoroofing.com.au",
+        "title": "Local Roofers Canterbury-Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://adko.com.au/",
+        "domain": "adko.com.au",
+        "title": "ADKO Trade Services: Roofing, Plumbing & Trade Services ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.uptonroofing.com.au/locations",
+        "domain": "uptonroofing.com.au",
+        "title": "Locations",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://sydneyroofrestorers.com.au/services/bankstown-nsw-2200/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Bankstown Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://gutterrepairsydney.com.au/areas/canterbury-bankstown/",
+        "domain": "gutterrepairsydney.com.au",
+        "title": "Gutter Repairs Canterbury-Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://stevensroofingandbuilding.com.au/areas/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Areas Covered | Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-bankstown/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Bankstown NSW | Red Leaf Roof and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://localroofingcompany.com.au/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Local Roofing Company – SYDNEY'S MOST TRUSTED ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://sydneyroofingcontractors.com.au/metal-roofers-bankstown/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://austekmetal.com.au/",
+        "domain": "austekmetal.com.au",
+        "title": "Austek Roofing: Roofing & Cladding Specialists in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.southerncrossroofing.com.au/",
+        "domain": "southerncrossroofing.com.au",
+        "title": "Southern Cross Roofing - Expert Roofing Solutions for Every ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://gutterclean.com.au/local/canterbury-bankstown-gutter-cleaning/",
+        "domain": "gutterclean.com.au",
+        "title": "Canterbury–Bankstown District Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://m.yelp.com/search?find_desc=Roofing&find_loc=Bankstown%2C+NSW",
+        "domain": "m.yelp.com",
+        "title": "Best Roofing near Bankstown New South Wales, Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://ckroofingsolutions.com.au/",
+        "domain": "ckroofingsolutions.com.au",
+        "title": "CK Roofing Solutions | Expert Roofers in Sydney, Penrith ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.mcluckiemetalroofing.com.au/locations/bankstown-guttering",
+        "domain": "mcluckiemetalroofing.com.au",
+        "title": "Downpipes & Guttering in Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.tandemtrades.com.au/",
+        "domain": "tandemtrades.com.au",
+        "title": "Professional Metal Roofing Expert/Contractors&Carpentry ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/roofing/roofing-contractors/location/nsw/sydney-region/canterbury-and-bankstown/bankstown/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roofing Contractors in Bankstown (2200)",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.airtasker.com/au/services/roofing/canterbury-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Canterbury NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.roofingsolutions.com.au/",
+        "domain": "roofingsolutions.com.au",
+        "title": "Combined Roofing Australia — Heritage & Metal Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.serviceseeking.com.au/roofers/nsw/bankstown",
+        "domain": "serviceseeking.com.au",
+        "title": "Roofing Companies in BANKSTOWN, NSW 2200",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://allsydneyroofing.com.au/",
+        "domain": "allsydneyroofing.com.au",
+        "title": "All Sydney Roofing Services: Roof Repairs & Restoration ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.probuildroofs.com.au/",
+        "domain": "probuildroofs.com.au",
+        "title": "Sydney's Trusted & Reliable Roofing Specialist",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://tomkatroofing.com.au/roof-repair-bankstown/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Bankstown | Experienced Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://hipages.com.au/find/guttering/canterbury_bankstown_region",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Guttering in Canterbury/Bankstown Suburbs NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.whereis.com/bankstown-nsw-2200/roof-restoration-repairs",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in Bankstown, NSW 2200",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.austechbuilding.com.au/",
+        "domain": "austechbuilding.com.au",
+        "title": "Roofing Services Sydney | Austech Roofing And Building",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://bunchysroofing.com.au/",
+        "domain": "bunchysroofing.com.au",
+        "title": "Tile Roof Repairs Sutherland Shire | Bunchy's Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://roofreplacementsydney.com.au/roof-replacement-bankstown/",
+        "domain": "roofreplacementsydney.com.au",
+        "title": "Roof Replacement Bankstown, Sydney NSW - Best Priced ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://dbzcontracting.com.au/service-areas",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Service Areas Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.canterburytimbers.com.au/",
+        "domain": "canterburytimbers.com.au",
+        "title": "Canterbury Timber: Sydney's Largest Timber & Building ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://skycoroofing.com.au/",
+        "domain": "skycoroofing.com.au",
+        "title": "SkyCo Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://bankstownroofingrepairs.com.au/contact-us/",
+        "domain": "bankstownroofingrepairs.com.au",
+        "title": "Contact Us - 02 9011 2119 - Bankstown Roofing & Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://kangaroof.com.au/",
+        "domain": "kangaroof.com.au",
+        "title": "Kangaroof: Roof Repairs & Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.facebook.com/groups/775743686459474/posts/1984233695610461/",
+        "domain": "facebook.com",
+        "title": "Tim Nguyen Roof Restoration services in Campsie",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://roofinggoats.com.au/",
+        "domain": "roofinggoats.com.au",
+        "title": "Roofing Goats | Roof Replacement & Re-Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://blroofingsolutions.com.au/locations/canterbury",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Canterbury | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.truelocal.com.au/bankstown-nsw-2200-nsw-2200/roofing-contractors?page=4",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Bankstown Nsw 2200, NSW 2200",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://sydneyroofingpros.com/bankstown-nsw/",
+        "domain": "sydneyroofingpros.com",
+        "title": "Roofing Contractor in Bankstown, NSW - Sydney Roofing Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.jsjroofing.com.au/",
+        "domain": "jsjroofing.com.au",
+        "title": "JSJ Roofing | Sydney Roof Repairs, Leaks and Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://vertecroofing.com.au/roof-repairs/roof-repairs-caterbury-backstown",
+        "domain": "vertecroofing.com.au",
+        "title": "Roof Repairs Caterbury Backstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://sydneyroofmend.com.au/areas/canterbury-bankstown/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Canterbury-Bankstown NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://budgetroofpainting.com.au/roofing-canterbury-bankstown/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Canterbury-Bankstown Roofers | Painting, Repairs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.mrroofer.com.au/bankstown-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Bankstown Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-bankstown/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Bankstown | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://alcoroofing.com.au/locations/",
+        "domain": "alcoroofing.com.au",
+        "title": "Areas We Service | Sydney Roofers - Alco Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-bankstown/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.yellowpages.com.au/bankstown-nsw-2200/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Bankstown, NSW 2200",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://innerwestroofers.com.au/service-areas/canterbury/",
+        "domain": "innerwestroofers.com.au",
+        "title": "Canterbury Roof Repairs | Gutters and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://roofcontractorsydney.com/locations/canterbury-bankstown",
+        "domain": "roofcontractorsydney.com",
+        "title": "Roofing Services in Canterbury-Bankstown | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://yourlocalroofers.com.au/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Your Local Roofers Sydney | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.abcseamless.com.au/bankstown/panania",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Panania",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.samspropertycare.com.au/service-areas/bankstown-and-georges-river",
+        "domain": "samspropertycare.com.au",
+        "title": "Property Services Bankstown & Georges River | Sam's",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.jballtrades.com.au/services/roofing/",
+        "domain": "jballtrades.com.au",
+        "title": "Roofing Penrith, Blacktown - Sydney Builders - JB All Trades",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/a-massive-thank-you-to-the-mayor-of-canterbury-bankstown-for-the-kind-words-duri/1522065016133285/",
+        "domain": "facebook.com",
+        "title": "A massive thank you to the Mayor of Canterbury",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.mcluckiemetalroofing.com.au/locations/bankstown-metal-roofing",
+        "domain": "mcluckiemetalroofing.com.au",
+        "title": "Metal Roofing in Bankstown",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://a1gutters.com.au/roofing-bankstown/",
+        "domain": "a1gutters.com.au",
+        "title": "Roofer in Bankstown – Roof Repairs, Gutters & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 100,
+        "url": "https://anythingroofing.au/",
+        "domain": "anythingroofing.au",
+        "title": "Anything Roofing in Western Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.jsjroofing.com.au/service-areas/canterbury-bankstown/",
+    "https://dbzcontracting.com.au/service-areas/canterbury-bankstown",
+    "https://hmrsupplies.com.au/areas-we-service/bankstown/",
+    "https://polycarbonateroofingsydney.com.au/canterbury-bankstown",
+    "https://www.crownroofers.com.au/suburbs/bankstown/colorbond-roofing"
+  ],
+  "chosenAt": "2026-12-28T05:37:50.061Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-canterbury-bankstown",
+    "ok": true,
+    "title": "Roofing Bankstown and Canterbury | Bungalow Roof Repairs",
+    "meta": "Bankstown and Canterbury roofing for Californian bungalows and post war brick homes. Tile repairs, repointing and storm damage fixes.",
+    "h1": "Roofing in Canterbury Bankstown",
+    "headings": [
+      "H1: Roofing in Canterbury Bankstown",
+      "H2: Roofing Across Canterbury Bankstown",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Californian Bungalows and Post War Tile Roofs",
+      "H2: Repairs After Summer Storms",
+      "H2: Recent Jobs in Canterbury Bankstown",
+      "H2: Suburbs We Cover in Canterbury Bankstown",
+      "H2: Reviews From Local Customers",
+      "H3: Should I paint the terracotta roof on my bungalow?",
+      "H3: How soon can you inspect a roof in Canterbury Bankstown?",
+      "H3: What does roof work typically cost in Canterbury Bankstown?",
+      "H3: What warranty comes with roof work in Canterbury Bankstown?",
+      "H3: What happens on the day of a roof job in Canterbury Bankstown?",
+      "H3: What maintenance keeps a roof in Canterbury Bankstown in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 836,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.jsjroofing.com.au/service-areas/canterbury-bankstown/",
+      "ok": true,
+      "title": "Roof Repairs Canterbury-Bankstown | JSJ Roofing",
+      "meta": "Roofers for roof repairs and replacements in Canterbury-Bankstown: Bankstown, Yagoona and Greenacre and nearby. Free inspection for home owners.",
+      "h1": "Roof repairs in Canterbury-Bankstown",
+      "headings": [
+        "H1: Roof repairs in Canterbury-Bankstown",
+        "H2: Where we work in Canterbury-Bankstown",
+        "H2: What we’ve been fixing in Canterbury-Bankstown",
+        "H2: The work we do most here",
+        "H2: Serving Canterbury-Bankstown",
+        "H2: Recent work in Canterbury-Bankstown",
+        "H2: What happens on inspection day",
+        "H2: Strata buildings in Canterbury-Bankstown",
+        "H2: Canterbury-Bankstown: common questions",
+        "H3: Which suburbs in Canterbury-Bankstown do you cover?",
+        "H3: What roof work do you do most in Canterbury-Bankstown?",
+        "H3: Is the inspection free?",
+        "H3: Do I need to be home for the inspection?",
+        "H3: How soon will I get a quote?",
+        "H3: Are you licensed and insured?",
+        "H2: Get a quote in Canterbury-Bankstown",
+        "H2: Book a free roof inspection"
+      ],
+      "words": 1192,
+      "faqs": 3,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PropertyValue",
+        "EducationalOccupationalCredential",
+        "GovernmentOrganization",
+        "PostalAddress",
+        "City",
+        "State",
+        "Place",
+        "OpeningHoursSpecification",
+        "Action",
+        "EntryPoint",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://dbzcontracting.com.au/service-areas/canterbury-bankstown",
+      "ok": true,
+      "title": "Roofing Canterbury-Bankstown | Roof Repairs & Re-roofs | DBZ",
+      "meta": "Roofing in Canterbury-Bankstown: Bankstown, Canterbury, Campsie, Lakemba, Revesby and Padstow. Roof repairs, re-roofs and gutters. Call 0481 735 805.",
+      "h1": "Roofing in Canterbury-Bankstown",
+      "headings": [
+        "H1: Roofing in Canterbury-Bankstown",
+        "H2: Get a free quote",
+        "H2: Roofing in Canterbury-Bankstown: what to know",
+        "H3: Suburbs we cover",
+        "H2: Services in Canterbury-Bankstown",
+        "H3: Roofing in Canterbury-Bankstown",
+        "H2: Popular jobs in Canterbury-Bankstown",
+        "H3: Roof replacement in Canterbury-Bankstown",
+        "H3: Tile to Colorbond in Canterbury-Bankstown",
+        "H3: Colorbond & metal roofing in Canterbury-Bankstown",
+        "H3: Commercial & industrial roofing in Canterbury-Bankstown",
+        "H3: Strata roofing in Canterbury-Bankstown",
+        "H3: Metal pergolas & patios in Canterbury-Bankstown",
+        "H3: Repairs, gutters and smaller jobs",
+        "H2: Common roof issues in Canterbury-Bankstown",
+        "H3: Asbestos sheeting",
+        "H3: Walk-up units and strata",
+        "H3: Storm-season leaks",
+        "H2: Roofing in Canterbury-Bankstown: questions",
+        "H2: Nearby areas",
+        "H2: Need help with your roof?"
+      ],
+      "words": 816,
+      "faqs": 4,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "Place",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "RoofingContractor",
+        "ImageObject",
+        "PropertyValue",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://hmrsupplies.com.au/areas-we-service/bankstown/",
+      "ok": true,
+      "title": "Roofing Supplies & Metal Roofing Bankstown | HMR Supplies",
+      "meta": "HMR Supplies supports roofing contractors, builders and trades across Bankstown with metal roofing supplies, flashings and roofing accessories.",
+      "h1": "Metal Roofing Supplies For Bankstown Projects",
+      "headings": [
+        "H1: Metal Roofing Supplies For Bankstown Projects",
+        "H2: Supporting Roofing Projects Across Bankstown",
+        "H2: Metal Roofing Products & Trade Supplies",
+        "H2: Products Available In Bankstown",
+        "H3: METAL ROOFING SUPPLIES",
+        "H3: METAL FLASHINGS",
+        "H3: ACCESSORIES",
+        "H3: ARCHITECTURAL CLADDING",
+        "H3: RAINWATER GOODS",
+        "H2: Custom Flashings & Roofing Fabrication",
+        "H2: Supporting Trade & Roofing Professionals Across Sydney",
+        "H2: Located In Revesby, Supporting Bankstown Roofing Projects",
+        "H2: Frequently Asked Questions",
+        "H3: Does HMR Supplies service Bankstown?",
+        "H3: Is HMR Supplies located in Bankstown?",
+        "H3: What roofing products are available for Bankstown projects?",
+        "H3: Can custom flashings be manufactured for roofing projects?",
+        "H3: Does HMR Supplies support commercial roofing projects?",
+        "H3: Where is HMR Supplies located?",
+        "H2: Discuss Your Roofing Supply Requirements",
+        "H2: PRODUCTS",
+        "H2: MATERIALS",
+        "H2: SERVICES",
+        "H2: CONTACT US",
+        "H2: Enquire Now"
+      ],
+      "words": 904,
+      "faqs": 7,
+      "schemaTypes": [
+        "WebSite",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://polycarbonateroofingsydney.com.au/canterbury-bankstown",
+      "ok": true,
+      "title": "Polycarbonate Roofing Canterbury-Bankstown | Supplied & Installed",
+      "meta": "Polycarbonate roofing specialists for Canterbury-Bankstown: Bankstown, Campsie, Revesby, Padstow and nearby. We supply, install, replace and remove. Free quotes.",
+      "h1": "Polycarbonate roofing in Canterbury-Bankstown.",
+      "headings": [
+        "H1: Polycarbonate roofing in Canterbury-Bankstown.",
+        "H2: Polycarbonate roofing, Bankstown to Canterbury.",
+        "H2: Install, replace, remove.",
+        "H3: Installation",
+        "H3: Replacement",
+        "H3: Disposal",
+        "H2: What we fit in Canterbury-Bankstown.",
+        "H2: Why Canterbury-Bankstown goes with us.",
+        "H3: Specialists",
+        "H3: One local team",
+        "H3: Free quotes",
+        "H2: A job in Strathfield.",
+        "H2: Canterbury-Bankstown polycarbonate FAQs.",
+        "H2: We're just around the corner.",
+        "H2: Polycarbonate roofing in Canterbury-Bankstown?"
+      ],
+      "words": 709,
+      "faqs": 7,
+      "schemaTypes": [
+        "Service",
+        "AdministrativeArea",
+        "RoofingContractor",
+        "City",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.crownroofers.com.au/suburbs/bankstown/colorbond-roofing",
+      "ok": false,
+      "error": "The site answered 402"
+    }
+  ],
+  "report": {
+    "summary": "The page already covers the core local story better than most rivals, with Californian bungalow and post war tile roof detail, storm repairs, a 19 suburb list, 6 FAQs and 17 Google reviews at 5.0. It falls behind on structured data (0 schema types against 9 to 12 on every competitor), a visible licence and insurance statement, a decision table, real job write-ups (four placeholders), and the exact phrase 'roofing bankstown and canterbury'.",
+    "scoreNow": 56,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "Covers painting, repairs and leaks, restoration, cleaning and gutters, storms and housing types, but misses strata buildings (2 of 4 competitors), inspection day detail as its own section (1 of 4) and real recent jobs (4 placeholder cards)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "The primary keyword 'roofing bankstown and canterbury' never appears verbatim, the H1 reads 'Canterbury Bankstown', and 'canterbury roofing' (40 searches) is only a close variant, while the 8 other listed keywords are metal supply terms with the wrong intent for a roof painting business."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "6 FAQs against 3 to 7 on competitors, covering cost, timing, warranty and the job day, but no licence or insurance question, which JSJ answers."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "836 words against 1,192 on JSJ and 709 to 904 on the others, with four empty job cards adding no real substance."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 10,
+        "max": 15,
+        "reason": "Clear H2 and H3 tree with 7 H2s and FAQ H3s, matching competitors, but 0 tables, so the paint versus clean terracotta decision is prose only."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while all 4 competitors carry 9 to 12 types, including RoofingContractor, Service, BreadcrumbList and FAQPage on DBZ and the polycarbonate site."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "Shows 5.0 from 17 Google reviews and photos before work, but no licence statement or 25 years in business on the page, and no real local job proof, where JSJ shows credentials in schema and an FAQ."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Area services overview",
+        "evidence": "H2: Roofing Across Canterbury Bankstown, with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Local housing stock",
+        "evidence": "H2: Californian Bungalows and Post War Tile Roofs (Earlwood, Canterbury, Campsie bungalows; Bankstown, Revesby, Padstow post war brick)"
+      },
+      {
+        "topic": "Storm damage scenarios",
+        "evidence": "H2: Repairs After Summer Storms, listing new water stains, tiles in the garden, overflowing gutters, branches on the roof"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Canterbury Bankstown, 19 suburbs from Ashbury to Yagoona"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews, with a link to the Google Business Profile"
+      },
+      {
+        "topic": "Starting prices",
+        "evidence": "Leak detection from $98 and roof painting from $999*, terms and conditions apply"
+      },
+      {
+        "topic": "Terracotta paint or leave decision",
+        "evidence": "FAQ: Should I paint the terracotta roof on my bungalow?"
+      },
+      {
+        "topic": "What happens on the job",
+        "evidence": "FAQ: What happens on the day of a roof job in Canterbury Bankstown?"
+      },
+      {
+        "topic": "Warranty in writing",
+        "evidence": "FAQ: What warranty comes with roof work in Canterbury Bankstown?"
+      },
+      {
+        "topic": "Booking form with roof type",
+        "evidence": "H2: Book a Roof Inspection, form with concrete, terracotta, metal or not sure"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Primary keyword verbatim in H1, title and opening",
+        "why": "The page owns 'roofing bankstown and canterbury' but only uses 'Canterbury Bankstown'; DBZ and JSJ lead with the area name in title and H1",
+        "keywords": [
+          "roofing bankstown and canterbury",
+          "canterbury roofing"
+        ],
+        "volume": 40,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema (RoofingContractor, Service, BreadcrumbList, FAQPage)",
+        "why": "All 4 competitors carry 9 to 12 schema types; this page has none",
+        "keywords": [
+          "roofing bankstown and canterbury"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and insurance statement",
+        "why": "JSJ answers 'Are you licensed and insured?' and marks credentials in schema; the client holds a licence but the number is not on the page",
+        "keywords": [
+          "licensed roofer bankstown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent jobs in the area",
+        "why": "JSJ has two recent work sections and the polycarbonate site shows a named job; our four job cards are placeholders",
+        "keywords": [
+          "roof restoration bankstown"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Paint, restore or clean decision table",
+        "why": "No competitor has a table, so a real table is a clear gap to win; the page already has the facts (glazed terracotta left unpainted, concrete tiles sealed and two top coats)",
+        "keywords": [
+          "tile roof painting bankstown",
+          "terracotta roof restoration canterbury"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Strata and walk-up unit roofs",
+        "why": "JSJ and DBZ both have a strata section for Canterbury-Bankstown walk-ups; only include if the client confirms strata tile roof work",
+        "keywords": [
+          "strata roof repairs bankstown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Inspection day and quote timing",
+        "why": "JSJ has 'What happens on inspection day' plus FAQs on being home and quote speed",
+        "keywords": [
+          "roof inspection bankstown"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience in the area",
+        "why": "Client has 25 years in business, not shown; JSJ and the polycarbonate site lead with local experience",
+        "keywords": [
+          "roofer canterbury"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Nearby council areas",
+        "why": "DBZ links to nearby areas; our page links only to all areas",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Asbestos roof handling",
+        "why": "DBZ covers asbestos sheeting as a common local issue; the client audience mentions compliance-driven asbestos removal, so confirm the offer before writing anything",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing bankstown and canterbury",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "canterbury roofing",
+        "volume": 40,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Roofing Across Canterbury Bankstown section, one natural sentence"
+      },
+      {
+        "keyword": "roof painting bankstown",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H3: Roof Painting"
+      },
+      {
+        "keyword": "tile roof painting canterbury",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Californian Bungalows section"
+      },
+      {
+        "keyword": "roof restoration bankstown",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H3: Roof Restoration and recent jobs"
+      },
+      {
+        "keyword": "roof repairs bankstown",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H3: Roof Repairs and Leaks"
+      },
+      {
+        "keyword": "roof inspection canterbury",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Inspection day section and booking H2"
+      },
+      {
+        "keyword": "terracotta roof restoration",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "decision table heading"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Bankstown and Canterbury | Sydney Tile Roof Painting",
+      "meta": "Roofing in Bankstown and Canterbury: tile roof painting, repairs, leak detection and restoration for bungalows and post war homes. 5.0 from 17 Google reviews.",
+      "h1": "Roofing in Bankstown and Canterbury"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing in Bankstown and Canterbury (H1 and opening)",
+        "what": "Change the H1 to the owned phrase and open with one answer-first sentence: roofing bankstown and canterbury by a tile roof painting specialist, covering painting, repairs, leak detection and restoration from Earlwood to Padstow. Add the 25 years in business as a fact."
+      },
+      {
+        "action": "improve",
+        "section": "Roofing Across Canterbury Bankstown",
+        "what": "Expand each H3 into 2 to 3 sentences of local detail and work 'canterbury roofing' into one sentence. For leaks, mention briefly and link to /our-services/roof-leak-detection; for general repairs link to /our-services/roof-repair."
+      },
+      {
+        "action": "add",
+        "section": "Paint, Restore or Leave Your Tile Roof?",
+        "what": "A real table under this question heading: roof type (glazed terracotta, unglazed terracotta, concrete tiles) against the usual treatment the page already states, with a 'guide only, not a quote' note and no new prices."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Canterbury Bankstown",
+        "what": "Replace the four placeholder cards with real jobs supplied by the client: suburb, roof type, what was found and fixed, with its own photo. Hide the section until real jobs exist."
+      },
+      {
+        "action": "add",
+        "section": "Licensed and Insured Roofers Working Locally",
+        "what": "State the licence and insurance with the real licence number from the client, plus 25 years in business; never invent a number."
+      },
+      {
+        "action": "add",
+        "section": "What Happens When We Inspect Your Roof",
+        "what": "Explain the visit: booking, whether you need to be home, photos of what we find, and a written quote, using only timings the client confirms."
+      },
+      {
+        "action": "add",
+        "section": "Strata and Walk Up Unit Roofs",
+        "what": "Only if the client confirms strata tile roof work: how inspections and quotes work for strata managers in Bankstown and Campsie walk-ups."
+      },
+      {
+        "action": "improve",
+        "section": "Repairs After Summer Storms",
+        "what": "Keep the local signs list, then mention urgent help briefly and link to /emergency-roof-repairs rather than covering emergency response here."
+      },
+      {
+        "action": "improve",
+        "section": "Canterbury Bankstown Roofing Questions",
+        "what": "Add a licence and insurance FAQ and a cost FAQ that links to /roof-repairs-cost-sydney for detail, then mirror every visible FAQ verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor with areaServed for the 19 suburbs (no street address unless the Business Profile shows one), Service, BreadcrumbList and FAQPage matching the visible page."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you do roofing in Bankstown and Canterbury?",
+        "a": "Yes. We handle roof repairs, painting, restoration and cleaning across the Canterbury Bankstown council area, from Earlwood and Campsie to Bankstown, Revesby and Padstow. Much of the work is on Californian bungalows and post war tile roofs, and we photograph the roof before any work starts."
+      },
+      {
+        "q": "Should I paint the terracotta roof on my bungalow?",
+        "a": "Unglazed terracotta can be painted, but on many bungalows a clean, repair and repoint keeps the original character. Glazed and heritage terracotta is often best cleaned and left unpainted. When we inspect, we show you both options so you can choose what suits your home."
+      },
+      {
+        "q": "How much does roof work cost in Canterbury Bankstown?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*. Repairs and restorations are quoted in writing after we inspect, because every roof is priced on what we find. *Terms and conditions apply, so please call for further information."
+      },
+      {
+        "q": "How soon can you inspect my roof?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is coming into your home, let us know and we will do what we can to get to Canterbury Bankstown sooner, then photograph what we find and send a written quote."
+      },
+      {
+        "q": "What should I look for after a summer storm?",
+        "a": "Look for new water stains on ceilings, tiles or ridge caps in the garden, gutters overflowing in heavy rain and branches resting on the roof. These usually mean slipped or cracked tiles or lifted ridge caps. Make the roof safe first, then have it fixed properly once it is dry."
+      },
+      {
+        "q": "What warranty comes with roof work?",
+        "a": "Warranty depends on the job, so it is written into your quote. You see the warranty terms before you agree to anything, along with photos of what we found on the roof and what we plan to fix."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "jsjroofing.com.au",
+        "note": "Longest page at 1,192 words with two recent work sections, an inspection day section, a strata section and a licensed and insured FAQ backed by credential schema."
+      },
+      {
+        "domain": "dbzcontracting.com.au",
+        "note": "Uses FAQPage, Service and BreadcrumbList schema and a 'Common roof issues' section covering asbestos sheeting, walk-up strata and storm-season leaks, plus nearby area links."
+      },
+      {
+        "domain": "hmrsupplies.com.au",
+        "note": "A metal roofing supplier, not a service rival, but it ranks with 7 FAQs, Article and FAQPage schema, which explains why the keyword list is full of supply terms we should not chase."
+      },
+      {
+        "domain": "polycarbonateroofingsydney.com.au",
+        "note": "Short page at 709 words but it shows a named local job and marks up the council area with AdministrativeArea and Service schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1685,
+  "reportAt": "2026-12-28T05:41:42.887Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
