@@ -1,0 +1,1538 @@
+{
+  "pageId": "pg-96",
+  "path": "/can-you-paint-over-old-roof-paint",
+  "keyword": "can you paint over old roof paint what to check first",
+  "createdAt": "2026-12-28T06:52:42.339Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594988",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://jimsroofing.com.au/can-you-paint-a-metal-roof-guide-for-homeowners/",
+      "domain": "jimsroofing.com.au",
+      "title": "Can You Paint a Metal Roof? A Guide for Homeowners",
+      "position": 1
+    },
+    {
+      "url": "https://www.rapidroofservices.com.au/how-long-does-roof-paint-last",
+      "domain": "rapidroofservices.com.au",
+      "title": "How Long Does Roof Paint Last?",
+      "position": 3
+    },
+    {
+      "url": "https://thinkingpaint.com.au/restore-faded-colorbond-roof-guide/",
+      "domain": "thinkingpaint.com.au",
+      "title": "Can You Paint a Colorbond Roof? Primer & Paint Guide",
+      "position": 5
+    },
+    {
+      "url": "https://singhroofingsupplies.com.au/blog/how-to-paint-a-colorbond-roof-from-wash-down-to-top-coat/",
+      "domain": "singhroofingsupplies.com.au",
+      "title": "How to Paint a Colorbond Roof From Wash Down to Top ...",
+      "position": 6
+    },
+    {
+      "url": "https://upscalepainting.com.au/paint-over-old-paint/",
+      "domain": "upscalepainting.com.au",
+      "title": "Can You Paint Over Old Paint? The Surface Test & Prep ...",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "colorbond roof paint",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof painting",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting colorbond roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting colorbond roofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint colorbond roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint a steel roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint tin roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted steel roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repainting metal roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint colorbond",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting colorbond",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint colorbond",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint a colorbond roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint colorbond roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint colorbond roofing",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint colorbond roofs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting corrugated iron roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painted tin roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting roof tin",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting zincalume",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can colorbond be painted",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can i paint colorbond",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint colorbond",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint a colorbond roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to paint colorbond roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint over colorbond",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting over colorbond",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0515,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594988",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:56:04.062Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://jimsroofing.com.au/can-you-paint-a-metal-roof-guide-for-homeowners/",
+        "domain": "jimsroofing.com.au",
+        "title": "Can You Paint a Metal Roof? A Guide for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.youtube.com/watch?v=GMVgNs0uZvs",
+        "domain": "youtube.com",
+        "title": "Can a Homeowner Repaint Their Metal Roof? Paint, Tools ...",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.rapidroofservices.com.au/how-long-does-roof-paint-last",
+        "domain": "rapidroofservices.com.au",
+        "title": "How Long Does Roof Paint Last?",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.facebook.com/groups/metalroofspecialists/posts/2962547347431340/",
+        "domain": "facebook.com",
+        "title": "Proper process for repainting a metal roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://thinkingpaint.com.au/restore-faded-colorbond-roof-guide/",
+        "domain": "thinkingpaint.com.au",
+        "title": "Can You Paint a Colorbond Roof? Primer & Paint Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://singhroofingsupplies.com.au/blog/how-to-paint-a-colorbond-roof-from-wash-down-to-top-coat/",
+        "domain": "singhroofingsupplies.com.au",
+        "title": "How to Paint a Colorbond Roof From Wash Down to Top ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://upscalepainting.com.au/paint-over-old-paint/",
+        "domain": "upscalepainting.com.au",
+        "title": "Can You Paint Over Old Paint? The Surface Test & Prep ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://fortified.com.au/can-you-paint-a-metal-roof/",
+        "domain": "fortified.com.au",
+        "title": "Can You Paint a Metal Roof? Preparation and Risks ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://fortified.com.au/can-you-paint-a-metal-roof/",
+        "domain": "fortified.com.au",
+        "title": "Can You Paint a Metal Roof? Preparation and Risks ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://abcpaintdeco.com.au/colorbond-roof-painting-perth/",
+        "domain": "abcpaintdeco.com.au",
+        "title": "Colorbond Roof Painting in Perth: When It Is Worth It",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://wmpaintinganddecorating.com.au/blog/is-your-roof-ready-for-repainting-a-wollongong-homeowner-s-checklist/",
+        "domain": "wmpaintinganddecorating.com.au",
+        "title": "Is Your Roof Ready for Repainting? A Wollongong ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://ipswichroofandgutters.com.au/the-process-of-roof-painting/",
+        "domain": "ipswichroofandgutters.com.au",
+        "title": "The Process Of Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://granddesignpainting.com.au/blog/want-to-paint-your-roof/",
+        "domain": "granddesignpainting.com.au",
+        "title": "Can You Paint a Roof Yourself? Camden Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/137cnaq/painting_a_tin_roof/",
+        "domain": "reddit.com",
+        "title": "Painting a tin roof : r/AusRenovation",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.resene.com.au/Tech-Experts/roof.htm",
+        "domain": "resene.com.au",
+        "title": "How to Paint and Coat Roofs – Q&As",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://magicgutter.com.au/when-should-i-repaint-my-roof-7-clear-signs-its-time/",
+        "domain": "magicgutter.com.au",
+        "title": "When Should I Repaint My Roof? 7 Clear Signs It's Time",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://theroofingprofessionalswestside.com.au/faq-how-do-i-get-my-roof-painted/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Painting roofs in Sydney - why you should think twice",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://allroofrestorationadelaide.com.au/can-old-roof-tiles-be-painted/",
+        "domain": "allroofrestorationadelaide.com.au",
+        "title": "Can old roof tiles be painted?",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.homeone.com.au/articles/roof_repair/can_you_paint_over_a_roof_with_multiple_layers_of_existing_paint",
+        "domain": "homeone.com.au",
+        "title": "Can You Paint Over A Roof With Multiple Layers Of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.v-arc.com.au/2021/04/painting-metal-roof-to-alter-its-color.html",
+        "domain": "v-arc.com.au",
+        "title": "Can I paint my metal roof to alter its color? - V Arc",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.leakyroof.com.au/blog/poor-roof-paint-application",
+        "domain": "leakyroof.com.au",
+        "title": "Roof Paint Flaking or Peeling in Canberra | Leaky Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.myboysen.com/paint-techtalk-with-lettie-how-do-i-repaint-my-roof-that-has-painted-and-unpainted-areas/",
+        "domain": "myboysen.com",
+        "title": "Paint TechTalk With Lettie: How Do I Repaint My Roof That ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://likepainting.com.au/painting-colorbond-and-roof-sheeting/",
+        "domain": "likepainting.com.au",
+        "title": "Can You Paint Colorbond? What to Check First | Like Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://kraudeltpainting.com.au/paint-over-old-paint/",
+        "domain": "kraudeltpainting.com.au",
+        "title": "Can You Paint Over Old Paint? A Brisbane Painter's Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://austarpainting.com.au/blog/is-it-safe-to-paint-an-old-or-damaged-roof/",
+        "domain": "austarpainting.com.au",
+        "title": "Is It Safe to Paint an Old or Damaged Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://roofrestorersperth.com.au/posts/painting-over-old-roof-paint/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Can You Paint Over Old Roof Paint? When It Works",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://kingsroofing.co.nz/can-i-paint-over-a-rusted-metal-roof-safely/",
+        "domain": "kingsroofing.co.nz",
+        "title": "Can I Paint Over a Rusted Metal Roof Safely?",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://topglaze.com.au/how-to-paint-your-own-roof-from-prep-to-primer/",
+        "domain": "topglaze.com.au",
+        "title": "How to Paint Your Own Roof, From Prep to Primer",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.youtube.com/watch?v=ZhepIwJHPM0",
+        "domain": "youtube.com",
+        "title": "How to properly prepare and paint new IBR roofing",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://bgcoatings.com.au/blog/roof-paint-right-system/",
+        "domain": "bgcoatings.com.au",
+        "title": "Roof Paint: Choose the Right System for Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://duravex.com.au/top-mistakes-to-avoid-while-roof-painting-lessons-from-the-pros/",
+        "domain": "duravex.com.au",
+        "title": "Roof Painting: Top Mistakes to Avoid and Lessons from the ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://urbnroofing.com.au/roof-paint-how-to-prepare-roof-painting-in-increasing-curb-appeal-and-protect-your-home/",
+        "domain": "urbnroofing.com.au",
+        "title": "How to prepare roof painting in Increasing Curb Appeal",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=roof-painting-versus-replacement",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "Roof Painting Versus Replacement: Which Fits?",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.facebook.com/Enhancedpaintandroofrestoration/posts/i-just-need-my-roof-paintedwe-hear-this-all-the-timebut-before-we-recommend-pain/1923519832320073/",
+        "domain": "facebook.com",
+        "title": "“I just need my roof painted.” We hear this all the time. But ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://westpropainting.com.au/signs-that-indicate-that-your-roof-requires-a-new-paint/",
+        "domain": "westpropainting.com.au",
+        "title": "Signs That Indicate That Your Roof Requires a New Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.fullcirclerefinishing.com/can-you-paint-over-previously-painted-tin-or-tile-roofs/",
+        "domain": "fullcirclerefinishing.com",
+        "title": "CAN YOU PAINT OVER PREVIOUSLY PAINTED TIN OR ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://roofingshellharbour.com.au/blog/colorbond-roof-painting-shellharbour/",
+        "domain": "roofingshellharbour.com.au",
+        "title": "Colorbond Roof Painting: When It's Worth Doing",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.haymespaint.com.au/blogs/painting-colour-tips/best-paint-system-for-corrugated-iron-roofs-and-walls",
+        "domain": "haymespaint.com.au",
+        "title": "Best Paint System for Corrugated Iron Roofs and Walls",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.masterstrokebyresene.com/ask-an-expert/what-to-know-about-repainting-a-roof/",
+        "domain": "masterstrokebyresene.com",
+        "title": "What to know about repainting a corrugated COLORSTEEL ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://thinkingpaint.com.au/the-best-way-to-paint-a-metal-roof-a-complete-guide/",
+        "domain": "thinkingpaint.com.au",
+        "title": "The Best Way to Paint a Metal Roof: A Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://pridal.com.au/how-to-maintain-paint-on-colorbond-roofing-between-repaints/",
+        "domain": "pridal.com.au",
+        "title": "Maintain Colorbond Roof Paint Between Repaints (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://nutech.com.au/wp-content/uploads/2025/02/Recoating-Previously-Painted-Roof-Surfaces.pdf",
+        "domain": "nutech.com.au",
+        "title": "Roof Coating Guide - NuTech Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.reddit.com/r/diynz/comments/1f4qg26/advice_painting_over_roof_paint_and_spray_paint/",
+        "domain": "reddit.com",
+        "title": "Advice: painting over roof paint and spray paint : r/diynz",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://www.hobarthandyman.com.au/roof-painting-hobart-restoration-guide/",
+        "domain": "hobarthandyman.com.au",
+        "title": "Roof Painting Hobart : Do You Need Restoration?",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.wixpainting.com.au/signs-your-roof-needs-repainting-mackay",
+        "domain": "wixpainting.com.au",
+        "title": "8 Signs Your Roof Needs Repainting in Mackay",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://pakenhamroofrestoration.com.au/peeling-roof-paint-pakenham/",
+        "domain": "pakenhamroofrestoration.com.au",
+        "title": "Peeling roof paint: what to check before paying for another coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.vivifyroofing.com.au/roof-painting/can-you-repaint-colorbond-roofs/",
+        "domain": "vivifyroofing.com.au",
+        "title": "Can You Repaint Colorbond Roofs - Painting COLORBOND",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.serviceseeking.com.au/industry-insights/blog/how-to-paint-roof",
+        "domain": "serviceseeking.com.au",
+        "title": "How to paint a roof",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://roofrestoration.co.nz/roof-care-maintenance-restoration/roof-painting-coating-systems/roof-painting-for-ageing-roof-coatings-how-to-know-when-your-existing-finish-is-ready-for-renewal/",
+        "domain": "roofrestoration.co.nz",
+        "title": "Roof Painting for Ageing Roof Coatings: How to Know When ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://unitedroofrestorations.com.au/repainting-your-roof-heres-what-you-need-to-know-first/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Repainting Your Roof? Here's What You Need to Know First",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.roofdoctors.com.au/metal-roofing-roof-painting-mistakes-must-avoid/",
+        "domain": "roofdoctors.com.au",
+        "title": "Metal Roofing? Here Are The Roof Painting Mistakes You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://pakenhampremierpainters.com.au/metal-roof-painting-pakenham/",
+        "domain": "pakenhampremierpainters.com.au",
+        "title": "Metal Roof Painting - Pakenham Premier Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.mhiroofing.com.au/the-right-way-to-paint-a-metal-roof",
+        "domain": "mhiroofing.com.au",
+        "title": "The Right Way to Paint a Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://oz-roof.com.au/can-you-paint-a-metal-roof/",
+        "domain": "oz-roof.com.au",
+        "title": "Can You Paint a Metal Roof? Expert Guide for a Perfect ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://warepaintingroofs.com.au/common-mistakes-when-painting-roofs/",
+        "domain": "warepaintingroofs.com.au",
+        "title": "Common Roof Painting Mistakes to Avoid | Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://aproofing.com.au/resources/metal-roof-painting-services/",
+        "domain": "aproofing.com.au",
+        "title": "Metal Roof Painting and What It Involves",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.suntuffcoatings.com.au/essential-guide-to-roof-paint-restoration/",
+        "domain": "suntuffcoatings.com.au",
+        "title": "How Long Does Roof Paint Last? Complete Restoration ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.premierpaintinggroup.com.au/blog/all-you-need-to-know-about-roof-repaintingan-ultimate-guide/",
+        "domain": "premierpaintinggroup.com.au",
+        "title": "You Need to Know About Roof Repainting-An Ultimate Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://rainbowroofing.com.au/how-to-determine-if-your-roof-needs-restoring/",
+        "domain": "rainbowroofing.com.au",
+        "title": "Determining if your roof needs a Perth Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://globalcote.com.au/how-to-apply-paint-to-previously-painted-surfaces/",
+        "domain": "globalcote.com.au",
+        "title": "How to Apply Paint to Previously Painted Surfaces",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.dulux.com.au/how-to/surface-preparation/repainting-interior-and-weather-affected-surfaces/",
+        "domain": "dulux.com.au",
+        "title": "Repainting interior and weather affected surfaces",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://duravex.com.au/the-complete-guide-for-roof-painting-in-sydney/",
+        "domain": "duravex.com.au",
+        "title": "Transform Your Home: Roof Painting Guide Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.portervac.com.au/if-your-roof-is-looking-worn-can-you-repaint-it-or-extend-its-life-with-sealant/",
+        "domain": "portervac.com.au",
+        "title": "How To Repair a Worn Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://roofwest.com.au/2018/10/16/my-roof-is-faded-can-i-paint-it/",
+        "domain": "roofwest.com.au",
+        "title": "My Roof Is Faded – Can I Paint It?",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://briscoroofing.net.au/metal-roof-painting-process/",
+        "domain": "briscoroofing.net.au",
+        "title": "Metal Roof Painting Process - How We Paint a Tin Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://zenithroofingsydney.com.au/uncategorized/when-is-roof-painting-required-and-what-is-the-process/",
+        "domain": "zenithroofingsydney.com.au",
+        "title": "When is Roof Painting Required and What is the Process?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.colourmepainting.com.au/9-things-you-need-to-know-about-house-roof-painting",
+        "domain": "colourmepainting.com.au",
+        "title": "9 Things You Need to Know About House Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://brisbaneroofandpaint.com.au/blog/painting-metal-roofs-a-step-by-step-professional-guide/",
+        "domain": "brisbaneroofandpaint.com.au",
+        "title": "Painting Metal Roofs: A Step-by-Step Professional Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://setex.com.au/top-tips-to-prepare-your-roof-for-painting/",
+        "domain": "setex.com.au",
+        "title": "Top Tips to Prepare Your Roof for Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.resene.com.au/homeown/painting-your-home/paintingroofs5.htm",
+        "domain": "resene.com.au",
+        "title": "Repainting - existing roof paint in poor condition",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.everythingroofing.com.au/can-you-paint-a-colorbond-roof",
+        "domain": "everythingroofing.com.au",
+        "title": "Can You Paint A Colorbond Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://roofguardroofing.com.au/guide-to-roof-painting-and-sealing/",
+        "domain": "roofguardroofing.com.au",
+        "title": "A Guide to Roof Painting and Sealing",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.facebook.com/61578552216755/posts/previously-painted-roofs-read-this-first-if-your-roof-has-been-coated-before-thi/122098901216951740/",
+        "domain": "facebook.com",
+        "title": "READ THIS FIRST ⚠️ If your roof has been coated before ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://adelaidepainters.website3.me/what-are-the-signs-that-your-roof-needs-repainting",
+        "domain": "adelaidepainters.website3.me",
+        "title": "What Are the Signs That Your Roof Needs Repainting?",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://forum.homeone.com.au/viewtopic.php?f=18&t=37230",
+        "domain": "forum.homeone.com.au",
+        "title": "Colorbond roof overpainting - homeone Forum",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://shinecoating.com.au/mistakes-to-avoid-when-painting-a-colorbond-roof/",
+        "domain": "shinecoating.com.au",
+        "title": "5 Mistakes To Avoid When Painting A Colorbond Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.trucoatroofing.com.au/roof-restoration/",
+        "domain": "trucoatroofing.com.au",
+        "title": "Roof Restoration - TruCoat Roofing Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://qqcpm.com.au/how-to-paint-a-roof/",
+        "domain": "qqcpm.com.au",
+        "title": "How to Paint a Roof: Step-by-Step Guide for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://zammitroofing.com.au/articles/can-you-paint-a-metal-roof/",
+        "domain": "zammitroofing.com.au",
+        "title": "Colouring In: Can You Paint a Metal Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://hipages.com.au/article/how_to_paint_metal_roof",
+        "domain": "hipages.com.au",
+        "title": "How to paint a metal roof the right way",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneytileroofpainting.com.au/can-you-paint-over-old-roof-paint/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Can You Paint Over Old Roof Paint? What to Check First",
+        "kind": "own"
+      },
+      {
+        "position": 82,
+        "url": "https://www.rapidroofservices.com.au/can-you-paint-a-colorbond-roof",
+        "domain": "rapidroofservices.com.au",
+        "title": "Can You Paint A Colorbond Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.permacoat.com.au/blog/upgrade-your-metal-roof-with-a-fresh-coat-of-paint/",
+        "domain": "permacoat.com.au",
+        "title": "Metal Roof Painting & Restoration Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrestoration.co.nz/roof-care-maintenance-restoration/roof-painting-coating-systems/repainting-an-older-roof-how-to-know-when-a-coating-system-is-the-smart-choice/",
+        "domain": "roofrestoration.co.nz",
+        "title": "Repainting an Older Roof: How to Know When a Coating ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://roofwest.com.au/2020/02/05/what-colour-should-i-have-my-roof-painted/",
+        "domain": "roofwest.com.au",
+        "title": "What Colour Should I Have My Roof Painted? - Bunbury",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.reddit.com/r/diynz/comments/xcx42g/painted_roof_last_year_now_rust_is_showing_through/",
+        "domain": "reddit.com",
+        "title": "Painted roof last year, now rust is showing through. : r/diynz",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://wmpaintinganddecorating.com.au/blog/before-you-paint-your-roof/",
+        "domain": "wmpaintinganddecorating.com.au",
+        "title": "Before You Paint Your Roof, Read This First",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.paintright.com.au/advice/exterior-projects/roof-restoration",
+        "domain": "paintright.com.au",
+        "title": "PaintRight - Roof Restoration! | Exterior Projects",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.premierpainting.com.au/blog/how-to-paint-a-roof/",
+        "domain": "premierpainting.com.au",
+        "title": "How to Paint a Roof - Roof Painting Tips & Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.colourmepainting.com.au/painting-colorbond-roof-guide-from-seasoned-roof-painters",
+        "domain": "colourmepainting.com.au",
+        "title": "Painting Colorbond Roof: Guide from Seasoned Roof Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://ghroofpainting.com.au/can-you-paint-a-rusty-metal-roof/",
+        "domain": "ghroofpainting.com.au",
+        "title": "Can You Paint a Rusty Metal Roof? Expert Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://adelaidepainters.weebly.com/blog/can-you-apply-new-roof-paint-over-an-existing-coating",
+        "domain": "adelaidepainters.weebly.com",
+        "title": "Can You Apply New Roof Paint Over an Existing Coating?",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://budgetroofpainting.com.au/what-should-you-know-before-painting-an-old-metal-roof/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "What Should You Know Before Painting an Old Metal Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://brisbaneroofingco.com.au/the-complete-guide-to-preparing-for-roof-painting-in-brisbane/",
+        "domain": "brisbaneroofingco.com.au",
+        "title": "The Complete Guide To Preparing For Roof Painting In ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://roofrepairquote.com.au/understanding-the-roof-painting-process/",
+        "domain": "roofrepairquote.com.au",
+        "title": "Understanding the Roof Painting Process",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.roofdoctors.com.au/5-common-mistakes-to-avoid-when-painting-metal-roof/",
+        "domain": "roofdoctors.com.au",
+        "title": "5 Common Mistakes To Avoid When Painting A Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://sydneytileroofpainting.com.au/is-a-particular-technique-used-for-painting-rusty-corrugated-roofs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Painting a Rusty Corrugated Iron Roof | Technique",
+        "kind": "own"
+      },
+      {
+        "position": 98,
+        "url": "https://www.permacoat.com.au/blog/colorbond-roof-painting-is-it-possible-and-when-does-it-make-sense/",
+        "domain": "permacoat.com.au",
+        "title": "When Colorbond Roof Painting Makes Sense",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 81
+  },
+  "chosen": [
+    "https://jimsroofing.com.au/can-you-paint-a-metal-roof-guide-for-homeowners/",
+    "https://www.rapidroofservices.com.au/how-long-does-roof-paint-last",
+    "https://thinkingpaint.com.au/restore-faded-colorbond-roof-guide/",
+    "https://singhroofingsupplies.com.au/blog/how-to-paint-a-colorbond-roof-from-wash-down-to-top-coat/",
+    "https://upscalepainting.com.au/paint-over-old-paint/"
+  ],
+  "chosenAt": "2026-12-28T06:56:05.380Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/can-you-paint-over-old-roof-paint",
+    "ok": true,
+    "title": "Can You Paint Over Old Roof Paint? What to Check First",
+    "meta": "When new roof paint can go over old paint, how adhesion is tested and when the old coating has to come off first.",
+    "h1": "Can You Paint Over Old Roof Paint?",
+    "headings": [
+      "H1: Can You Paint Over Old Roof Paint?",
+      "H2: When Recoating Over Old Paint Works",
+      "H2: Testing Adhesion",
+      "H2: When Old Paint Must Come Off",
+      "H2: Why Recoats Over Failing Paint Peel",
+      "H2: Cost of Stripping vs Recoating",
+      "H2: When to Call a Professional Roofer",
+      "H3: Can I paint over old roof paint?",
+      "H3: How do I test old roof paint?",
+      "H3: Do I need a primer over old paint?"
+    ],
+    "words": 351,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://jimsroofing.com.au/can-you-paint-a-metal-roof-guide-for-homeowners/",
+      "ok": true,
+      "title": "Can You Paint a Metal Roof? A Guide for Homeowners",
+      "meta": "Paint a metal roof isn&#039;t just about a new colour; it&#039;s a practical investment, especially with our tough Australian weather. Ask Jims Roofing Services",
+      "h1": "",
+      "headings": [
+        "H2: Why Paint Your Metal Roof?",
+        "H2: Is Your Roof Ready for Paint?",
+        "H2: How We Paint Your Metal Roof (It&#8217;s More Than Just a Coat!)",
+        "H3: Why Trust Jim&#8217;s Roofing Services?",
+        "H3: Ready for a Roof Makeover?"
+      ],
+      "words": 763,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.rapidroofservices.com.au/how-long-does-roof-paint-last",
+      "ok": true,
+      "title": "How Long Does Roof Paint Last?",
+      "meta": "Roof paint often lasts around 10–15 years. Learn how often to repaint, signs of coating failure and what affects roof paint lifespan in Sydney.",
+      "h1": "How Long Does Roof Paint Last?",
+      "headings": [
+        "H1: How Long Does Roof Paint Last?",
+        "H2: How Often Should You Get Your Roof Painted?",
+        "H2: Roof Paint Condition: When To Take Action",
+        "H2: What Affects How Long Roof Paint Lasts?",
+        "H3: Surface Preparation",
+        "H3: The Coating System",
+        "H3: Application Conditions",
+        "H3: Weather Exposure And Location",
+        "H2: Signs Your Roof May Need Repainting",
+        "H3: Peeling Or Flaking Paint",
+        "H3: Widespread Fading",
+        "H3: Blistering Or Bubbling",
+        "H3: Exposed Or Deteriorated Areas",
+        "H2: How Long Does Paint Last On Concrete Roof Tiles?",
+        "H2: How Long Does Paint Last On A Metal Or Colorbond Roof?",
+        "H2: Do Terracotta Roof Tiles Need Regular Painting?",
+        "H2: Is A Roof Paint Warranty The Same As Its Lifespan?",
+        "H2: How Can You Help Roof Paint Last Longer?",
+        "H2: Should You Repaint Before Selling Your Home?",
+        "H3: Should You Paint Your Roof Before Selling?",
+        "H3: Can You Paint Terracotta Roof Tiles?",
+        "H3: How To Remove Moss And Lichen From Roof Tiles",
+        "H3: How To Install Roof Flashing",
+        "H3: What Is Roof Flashing And Why Is It Important?",
+        "H3: What Roof Type Is Best For Sydney? Tiled Or Metal?",
+        "H3: What Does A Whirlybird Do?",
+        "H3: How Much Does It Cost To Paint A Roof?",
+        "H3: How To Replace A Roof Tile",
+        "H3: Best Roof Colour To Reflect Heat"
+      ],
+      "words": 1925,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://thinkingpaint.com.au/restore-faded-colorbond-roof-guide/",
+      "ok": true,
+      "title": "Can You Paint a Colorbond Roof? Primer & Paint Guide",
+      "meta": "Find out when a faded Colorbond roof can be repainted, how rust affects primer choice, and how to estimate the roof coating you’ll need.",
+      "h1": "How to Paint a Colorbond Roof: Restore, Repaint, and Protect",
+      "headings": [
+        "H1: How to Paint a Colorbond Roof: Restore, Repaint, and Protect",
+        "H2: How do you restore a faded Colorbond roof?",
+        "H3: Step 1: Assessing Surface Oxidation and Chalking",
+        "H3: Step 2: Choosing the Correct Metal Primer",
+        "H3: Step 3: Selecting UV-Resistant Topcoats for the Australian Climate",
+        "H3: Step 4: Application Techniques for a Professional Finish",
+        "H3: Cost vs. Value: Why Restoration Beats Replacement",
+        "H3: Does painting a Colorbond roof void the BlueScope warranty?",
+        "H2: Roof Refresh, Thermal HRC, or a first restoration?",
+        "H2: FAQ",
+        "H3: Long-Term Protection with Thinking Paint",
+        "H2: Related articles",
+        "H3: Terracotta Roof Tiles vs Concrete: How to Tell Them Apart and Coat Them Right",
+        "H3: Loose Ridge Caps? When to Use Roof Tile Bedding Mortar or Flexible Pointing",
+        "H3: How to Paint a Concrete Driveway: Choosing a Coating That Lasts",
+        "H2: Your cart"
+      ],
+      "words": 1643,
+      "faqs": 6,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://singhroofingsupplies.com.au/blog/how-to-paint-a-colorbond-roof-from-wash-down-to-top-coat/",
+      "ok": true,
+      "title": "How to Paint a Colorbond Roof From Wash Down to Top Coat - Singh Roofing Supplies",
+      "meta": "Painting a Colorbond roof? Follow the Dulux Acratex system: wash, de-chalk, treat rust, prime and apply two membrane coats for a lasting finish.",
+      "h1": "How to Paint a Colorbond Roof From Wash Down to Top Coat",
+      "headings": [
+        "H1: How to Paint a Colorbond Roof From Wash Down to Top Coat",
+        "H1: How to Paint a Colorbond Roof From Wash Down to Top Coat",
+        "H4: Table of Contents",
+        "H2: The stages at a glance",
+        "H3: Stage 1: Inspect first, and know the no-go signs",
+        "H4: Signs it is a paint job:",
+        "H4: Signs to stop and rethink:",
+        "H3: Stage 2: Wash down and de-chalk properly",
+        "H3: Stage 3: Treat corrosion at screws, laps and cut ends",
+        "H3: Stage 4: Prime to suit the roof&#8217;s condition",
+        "H3: Stage 5: Top coat with roof membrane",
+        "H3: Stage 6: The details that decide the look",
+        "H2: Can you paint a metal roof yourself?",
+        "H2: Frequently asked questions",
+        "H4: Singh Roofing Supplies",
+        "H2: Share this article",
+        "H2: Related Topics",
+        "H2: colorbond , repaint , roof repaint",
+        "H2: Get a Quote"
+      ],
+      "words": 1653,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://upscalepainting.com.au/paint-over-old-paint/",
+      "ok": true,
+      "title": "Can You Paint Over Old Paint? The Surface Test & Prep Guide | Upscale Painting",
+      "meta": "Can you paint over old paint? Yes, if it&#039;s clean, dull and sound. Use our 60-second surface test and step-by-step prep protocol from Sydney&#039;s Dulux Accredited painters.",
+      "h1": "Can you paint over old paint? The surface test &#038; prep guide",
+      "headings": [
+        "H1: Can you paint over old paint? The surface test &#038; prep guide",
+        "H2: Can you paint directly onto old paint? (the 60-second surface test)",
+        "H3: How to read your results",
+        "H2: How to prep old paint for repainting (the 4-step protocol)",
+        "H2: How to paint over enamel paint without sanding",
+        "H3: Check your work: the cross-hatch test",
+        "H2: What&#8217;s the best paint to cover old paint? (and hiding dark colours)",
+        "H2: Professional secrets: the 80/20 rule and how the pros apply paint",
+        "H2: Painting over old paint in Sydney? Talk to Upscale",
+        "H2: Ready for a free quote with Esmayel?"
+      ],
+      "words": 1854,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The page gives the right short answer (recoat only over clean, firmly bonded paint; strip anything peeling, flaking or chalky) but at 351 words, with 3 FAQs, no table and no schema, it is far thinner than the ranking pages, which run 763 to 1,925 words. Competitors win on a step by step surface test with ways to read the results, a prep sequence, decision tables and full Article/BlogPosting schema, none of which this page has yet.",
+    "scoreNow": 41,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 12,
+        "max": 25,
+        "reason": "Covers 6 core topics (when recoating works, tape test, must come off, why recoats peel, strip vs recoat, call a pro), but each is 1 to 3 sentences, while 3 of 5 competitors add result reading, prep steps and coating compatibility checks."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "\"Can you paint over old roof paint\" sits in the H1 and the opening, and \"what to check first\" is in the title, but the checking angle never appears in a heading or body sentence, and none of the 29 supplied keywords fit (all are Colorbond or metal terms owned by other pages)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "3 short FAQs against 6 on thinkingpaint.com.au and a full FAQ section on singhroofingsupplies.com.au, and each answer is under 25 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "351 words against a competitor average of about 1,570 words (range 763 to 1,925)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "6 H2s and 3 H3s with a contents list, but 0 tables, while 3 of 5 competitors use a table and upscalepainting.com.au puts its test under a question style H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while all 5 competitors carry Article or BlogPosting markup, 4 add BreadcrumbList and 4 add Person."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "Has a named author byline and a visible updated date, but does not mention the 25 years in business or the licence, and has no photos of real recoat or strip jobs."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Direct answer up front",
+        "evidence": "You can recoat over old roof paint if it is still firmly bonded. If it is peeling, flaking or chalky, it has to come off first."
+      },
+      {
+        "topic": "When recoating works",
+        "evidence": "H2: When Recoating Over Old Paint Works"
+      },
+      {
+        "topic": "Tape adhesion test",
+        "evidence": "H2: Testing Adhesion, press tape firmly onto a clean, dry area and pull it off sharply"
+      },
+      {
+        "topic": "Signs the old paint must come off",
+        "evidence": "H2: When Old Paint Must Come Off, list covering peeling, blisters, heavy chalking and paint lifting at tile edges"
+      },
+      {
+        "topic": "Why recoats over failing paint fail",
+        "evidence": "H2: Why Recoats Over Failing Paint Peel"
+      },
+      {
+        "topic": "Strip vs recoat trade off",
+        "evidence": "H2: Cost of Stripping vs Recoating"
+      },
+      {
+        "topic": "When to hire a professional",
+        "evidence": "H2: When to Call a Professional Roofer, inspect, photograph and quote in writing, free"
+      },
+      {
+        "topic": "Short FAQ block",
+        "evidence": "H3: Can I paint over old roof paint? / How do I test old roof paint? / Do I need a primer over old paint?"
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "A \"what to check first\" inspection checklist",
+        "why": "This is the page's own keyword angle and it is not delivered; upscalepainting.com.au, singhroofingsupplies.com.au and thinkingpaint.com.au all open with an inspect or assess step",
+        "keywords": [
+          "can you paint over old paint what to check first",
+          "what to check before painting over old roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "How to read the tape test results",
+        "why": "upscalepainting.com.au has an H3 on reading results; our page gives only one outcome (paint on the tape)",
+        "keywords": [
+          "roof paint tape test"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Recoat or strip decision table",
+        "why": "3 of 5 competitors use a table; the page's strip vs recoat answer is two sentences of prose",
+        "keywords": [
+          "strip or recoat roof paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Clean and dry roof before testing",
+        "why": "thinkingpaint.com.au and singhroofingsupplies.com.au both treat wash down and de-chalking as a separate step before any judgement on the coating",
+        "keywords": [
+          "clean roof before recoating"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cross-hatch or second adhesion check",
+        "why": "upscalepainting.com.au adds a cross-hatch test as a second check after the surface test",
+        "keywords": [
+          "roof paint adhesion test"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Check the tiles and pointing under the paint",
+        "why": "Competitors give \"signs to stop and rethink\" before painting; for a tile roof, that means cracked tiles and failed pointing, which need repair before any recoat",
+        "keywords": [
+          "recoat roof tiles over old paint"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Identify the roof material and existing coating",
+        "why": "thinkingpaint.com.au and rapidroofservices.com.au split their answers by concrete tile, terracotta and metal; the page never says the check differs by tile type",
+        "keywords": [
+          "painting over old paint on concrete roof tiles"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Weather and moisture conditions for recoating",
+        "why": "rapidroofservices.com.au covers application conditions as an H3; the page mentions \"dry\" only in the tape test",
+        "keywords": [
+          "when to recoat a roof"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Asbestos check on older roofs",
+        "why": "The audience includes compliance driven asbestos work, and an old coated roof may be asbestos; a safety check belongs in a pre-paint list",
+        "keywords": [
+          "check roof for asbestos before painting"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "can you paint over old paint what to check first",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2 for the new inspection checklist section"
+      },
+      {
+        "keyword": "can you paint over old roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1, opening sentence and first FAQ"
+      },
+      {
+        "keyword": "paint over old roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title and intro"
+      },
+      {
+        "keyword": "what to check before painting over old roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "checklist section intro sentence"
+      },
+      {
+        "keyword": "roof paint tape test",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Testing Adhesion H2 body and FAQ"
+      },
+      {
+        "keyword": "roof paint adhesion test",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Testing Adhesion H3 on a second check"
+      },
+      {
+        "keyword": "recoat roof tiles over old paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "When Recoating Over Old Paint Works section"
+      },
+      {
+        "keyword": "strip or recoat roof paint",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "heading above the decision table"
+      },
+      {
+        "keyword": "old roof paint peeling",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "When Old Paint Must Come Off section"
+      }
+    ],
+    "recommended": {
+      "title": "Paint Over Old Roof Paint Sydney | Sydney Tile Roof Painting",
+      "meta": "Can you paint over old roof paint? What to check first on Sydney tile roofs: adhesion tests, chalking, peeling and when the old coating must be stripped.",
+      "h1": "Can You Paint Over Old Roof Paint? What to Check First"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "What to Check First Before Painting Over Old Roof Paint",
+        "what": "Lead with a 40 to 60 word answer, then give a numbered checklist: is the roof clean and dry, is the coating bonded (tape test), any peeling, blistering or heavy chalking, cracked tiles or failed pointing, and is it concrete, terracotta or another material. Cover chalking briefly and link to /why-do-some-roof-paints-exhibit-chalking, and link pointing checks to /how-to-tell-if-your-roof-needs-repointing."
+      },
+      {
+        "action": "improve",
+        "section": "Testing Adhesion",
+        "what": "Expand the tape test into clear steps on a cleaned, dry area. Add an H3 on reading the results (clean tape, specks of paint, whole flakes) and what each result means for recoat or strip. Mention metal roof adhesion briefly and link to /is-there-a-way-to-enhance-paint-adhesion-on-metal-roofs."
+      },
+      {
+        "action": "add",
+        "section": "Recoat or Strip: Which Does Your Roof Need?",
+        "what": "Add a real semantic table with columns for what you see on the roof, what it usually means, and recoat or strip. Base each row only on the conditions already named on the page. Keep it free of prices."
+      },
+      {
+        "action": "improve",
+        "section": "When Old Paint Must Come Off",
+        "what": "Turn each bullet into a short answer first line explaining why that sign rules out a recoat. Cover blistering in one line and link to /how-do-you-deal-with-bubbling-or-blistering-in-the-roof-paint."
+      },
+      {
+        "action": "improve",
+        "section": "Why Recoats Over Failing Paint Peel",
+        "what": "Explain that a new coat cannot hold down an old one that is lifting, and that the whole system then fails together. Mention common prep errors briefly and link to /what-mistakes-should-you-avoid-when-painting-roof-tiles."
+      },
+      {
+        "action": "improve",
+        "section": "Cost of Stripping vs Recoating",
+        "what": "Keep this to the time and effort trade off with no invented figures. Mention costs briefly and link to /roof-restoration-cost-sydney for pricing."
+      },
+      {
+        "action": "add",
+        "section": "Does the Tile Type Change the Check?",
+        "what": "Give a short note that concrete and terracotta tiles are assessed differently. Mention glazed terracotta briefly and link to /can-you-paint-glazed-terracotta-roof-tiles. Mention a metal or Colorbond roof in one line and link to /can-you-paint-a-colorbond-roof."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer FAQ",
+        "what": "Expand to 6 questions with 40 to 60 word answer first replies. Answer the primer question briefly and link to /is-it-important-to-prime-your-roof-before-painting, then mirror the visible FAQs verbatim in FAQPage schema."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the client confirmed trust facts (25 years in business and the licence, once the licence number is supplied). Add a line on checking older roofs for asbestos and link to /why-is-painting-an-asbestos-roof-dangerous."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add BlogPosting with author Person and dateModified, plus BreadcrumbList for Home > Roofing Blog > this page, and FAQPage matching the visible questions."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you paint over old roof paint?",
+        "a": "Yes, you can paint over old roof paint if the existing coating is clean, sound and firmly bonded to the roof. After a thorough clean and the right primer, the new coats bond to the old. If the old paint is peeling, flaking or chalky, it has to come off first, or the new coat will fail with it."
+      },
+      {
+        "q": "How do I test old roof paint before recoating?",
+        "a": "Use a tape test on a clean, dry area. Press tape firmly onto the coating and pull it off sharply. If paint comes away on the tape, the old coating is not well bonded and is not a sound base for new paint. A clean strip of tape suggests the coating is holding well."
+      },
+      {
+        "q": "Do I need a primer when painting over old roof paint?",
+        "a": "Usually, yes. After the roof is thoroughly cleaned, the right primer goes on so the new coats bond properly to the old coating. Always follow the specification of the coating system being used, because the primer and topcoats are designed to work together as one system on the roof."
+      },
+      {
+        "q": "When does old roof paint have to come off first?",
+        "a": "Old roof paint has to come off when you see peeling or flaking areas, blisters across the roof, heavy chalking that comes off on your hand, or paint lifting at the tile edges. Each of these means the existing coating is no longer firmly stuck, so it cannot hold a new coat."
+      },
+      {
+        "q": "Why does new roof paint peel over old paint?",
+        "a": "A new coat is only as good as what it sits on. When fresh paint goes over a coating that is already failing, the old and new layers lift together as one system. This usually happens within a few summers, which is why failing paint must be removed before recoating."
+      },
+      {
+        "q": "Is recoating cheaper than stripping old roof paint?",
+        "a": "Recoating over sound, well bonded paint is quicker and cheaper than stripping. Stripping takes longer, but it is the only lasting option when the old paint is failing. A roof painting specialist can inspect the roof, photograph what they find and give you a free written quote for the right approach."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "upscalepainting.com.au",
+        "note": "Builds the whole page around a named 60 second surface test, with an H3 on reading the results and a second cross-hatch check, which is exactly the \"what to check first\" angle our page only touches on."
+      },
+      {
+        "domain": "thinkingpaint.com.au",
+        "note": "Assesses oxidation and chalking as Step 1 before any paint decision, includes 6 FAQs and a table, and carries full Article, Person and BreadcrumbList schema."
+      },
+      {
+        "domain": "singhroofingsupplies.com.au",
+        "note": "Splits inspection into \"signs it is a paint job\" and \"signs to stop and rethink\", a clear go or no go structure our page lacks."
+      },
+      {
+        "domain": "rapidroofservices.com.au",
+        "note": "Covers condition triggers in depth (peeling, fading, blistering, exposed areas) at 1,925 words with a table, and separates concrete tile, terracotta and metal answers."
+      },
+      {
+        "domain": "jimsroofing.com.au",
+        "note": "Uses an \"Is Your Roof Ready for Paint?\" readiness section plus BlogPosting and Person schema, and is still more than twice our word count at 763 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1898,
+  "reportAt": "2026-12-28T06:57:16.500Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
