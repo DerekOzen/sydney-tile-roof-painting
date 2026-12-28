@@ -1,0 +1,1772 @@
+{
+  "pageId": "pg-77",
+  "path": "/suburbs/roof-repairs-brookvale",
+  "keyword": "roof repairs brookvale",
+  "createdAt": "2026-12-28T06:12:55.603Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594931",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://hookysroofing.sydney/brookvale/",
+      "domain": "hookysroofing.sydney",
+      "title": "Professional & Affordable Roof Repairs Brookvale",
+      "position": 1
+    },
+    {
+      "url": "https://skydogroofing.com.au/",
+      "domain": "skydogroofing.com.au",
+      "title": "Sky Dog Roofing: Roof Repairs & Replacements Sydney",
+      "position": 2
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-brookvale/",
+      "domain": "ivyroofing.com.au",
+      "title": "Roof Repairs Brookvale | Commercial & Home",
+      "position": 3
+    },
+    {
+      "url": "https://dbzcontracting.com.au/service-areas/northern-beaches",
+      "domain": "dbzcontracting.com.au",
+      "title": "Roofing Northern Beaches | Roof Repairs & Re-roofs",
+      "position": 5
+    },
+    {
+      "url": "https://tomkatroofing.com.au/roof-repairs/brookvale/",
+      "domain": "tomkatroofing.com.au",
+      "title": "Roof Repairs Brookvale",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofers repair near me",
+      "volume": 5400,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "corrugated iron",
+      "volume": 4400,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing supplies",
+      "volume": 1000,
+      "difficulty": 28,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing replacement near me",
+      "volume": 880,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "apartment roofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sky roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "slate roofing sydney",
+      "volume": 210,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "skyline roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skyline roofing",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing supplies near me",
+      "volume": 170,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "golden ridge roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sky high roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skyhigh roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cloud9 roofing",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ridgeway roofing brookvale",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "anything roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cloud roofing",
+      "volume": 110,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sky dog roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "slate roofing australia",
+      "volume": 90,
+      "difficulty": 19,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "slate roof specialists",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "rocky roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing and guttering sydney",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skyview roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof and guttering",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "slate roof repairs sydney",
+      "volume": 50,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "first class slate roofing",
+      "volume": 50,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing prices",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing sunshine coast",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "golden roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kiteleys roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof dog",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofoz",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skydog roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skylight repair sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skyway roofing",
+      "volume": 50,
+      "difficulty": 24,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "skyways roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "slate roofer near me",
+      "volume": 50,
+      "difficulty": 10,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "slick roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "nsw slate roofing",
+      "volume": 40,
+      "difficulty": 33,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roofing northern beaches",
+      "volume": 20,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "slate roof repairs near me",
+      "volume": 20,
+      "difficulty": 54,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs brookvale",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "city to surf roofing",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "the slate roofing company",
+      "volume": 10,
+      "difficulty": 63,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "mx roofing",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "best slate roof repairs sydney",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0536,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594931",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:17:58.379Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://hookysroofing.sydney/brookvale/",
+        "domain": "hookysroofing.sydney",
+        "title": "Professional & Affordable Roof Repairs Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://skydogroofing.com.au/",
+        "domain": "skydogroofing.com.au",
+        "title": "Sky Dog Roofing: Roof Repairs & Replacements Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-brookvale/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Brookvale | Commercial & Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/brookvale-nsw-2100",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Brookvale NSW 2100",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://dbzcontracting.com.au/service-areas/northern-beaches",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Northern Beaches | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://tomkatroofing.com.au/roof-repairs/brookvale/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.ausstyleroofing.com.au/brookvale-metal-roofing/",
+        "domain": "ausstyleroofing.com.au",
+        "title": "Brookvale Metal Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.yellowpages.com.au/brookvale-nsw-2100/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Brookvale, NSW 2100",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://so1roofing.com.au/emergency-roofing-brookvale/",
+        "domain": "so1roofing.com.au",
+        "title": "Emergency Roof Repairs Brookvale | SO1 Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://actionroofing.com.au/roof-repairs/brookvale/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Repair Brookvale - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://northernbeachesroofing.com.au/service-areas/brookvale/",
+        "domain": "northernbeachesroofing.com.au",
+        "title": "Brookvale Roof Repairs and Gutter Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://hipages.com.au/find/skylights/nsw/brookvale",
+        "domain": "hipages.com.au",
+        "title": "Best Skylight Installers in Brookvale NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://roofrepairssydney.com.au/",
+        "domain": "roofrepairssydney.com.au",
+        "title": "Roof Repairs Sydney | Local Roofers for Leaks & Gutters, 24/7",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://monkeysroofing.com.au/areas/northern-beaches/brookvale/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roof Repairs Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.truelocal.com.au/brookvale-nsw-2100-nsw-2100/roof-restoration-repairs?page=3",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Brookvale Nsw 2100, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://empireroofing.com.au/locations/brookvale-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Brookvale | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://skydogroofing.com.au/suburbs/roofing-in-brookvale/",
+        "domain": "skydogroofing.com.au",
+        "title": "Roofing in Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.abcseamless.com.au/northern-beaches/brookvale",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.jsjroofing.com.au/",
+        "domain": "jsjroofing.com.au",
+        "title": "JSJ Roofing | Sydney Roof Repairs, Leaks and Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.service.com.au/find/roof-ventilation/brookvale-nsw?page=6",
+        "domain": "service.com.au",
+        "title": "Roof Ventilation in Brookvale, NSW - Page 6",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://theroofingprofessionalswestside.com.au/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Sydney Roof Repairs - Let the professionals repair your roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_near=prestige-roofing-and-cladding-supplies-brookvale",
+        "domain": "yelp.com",
+        "title": "The Best 10 Roofing near Prestige Roofing and Cladding ...",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://heritageslateroofing.com.au/",
+        "domain": "heritageslateroofing.com.au",
+        "title": "Heritage Roofing Group | Slate Roofing Sydney | Slate Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.allroofingservices.com.au/",
+        "domain": "allroofingservices.com.au",
+        "title": "All Roofing Services: Sydney Roofers | Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://roofingnorthernbeaches.com.au/roofing-brookvale/",
+        "domain": "roofingnorthernbeaches.com.au",
+        "title": "Roofing Brookvale | Roof Repairs & Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://plumberbrookvale.com.au/roof-gutter-repair/",
+        "domain": "plumberbrookvale.com.au",
+        "title": "Roof & Gutter Repairs Brookvale | Roof Plumbing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.bsroofingrepairs.com.au/",
+        "domain": "bsroofingrepairs.com.au",
+        "title": "Licensed/Professional Roofing Services Sydney: Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://roofingcorp.net.au/",
+        "domain": "roofingcorp.net.au",
+        "title": "RoofingCorp | Sydney Roof Leak Detection & Repair Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://hookysroofing.sydney/dee-why/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roof Repairs Dee Why",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://swiftscope.com.au/directory/sky-dog-roofing-brookvale-2ac689",
+        "domain": "swiftscope.com.au",
+        "title": "Sky Dog Roofing | Roofer in Brookvale - SwiftScope",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.cloud9roofing.com.au/",
+        "domain": "cloud9roofing.com.au",
+        "title": "Roofing Contractor & Guttering | Sydney Northern Beaches ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.firstclassslate.com.au/areas-serviced-eastern-suburbs/",
+        "domain": "firstclassslate.com.au",
+        "title": "Slate Roofing Experts | Eastern Suburbs NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://northernbeachesroofers.com.au/roofers/roofers-brookvale/",
+        "domain": "northernbeachesroofers.com.au",
+        "title": "Expert Roofing Services in Brookvale NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.austechbuilding.com.au/roofing-brookvale/",
+        "domain": "austechbuilding.com.au",
+        "title": "Roof Repairs Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://so1roofing.com.au/roofing-services-brookvale/",
+        "domain": "so1roofing.com.au",
+        "title": "Roofing Services Brookvale - SO1 Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://srrm.com.au/",
+        "domain": "srrm.com.au",
+        "title": "Sydney Roof Repairs and Maintenance | Your Trusted Local ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://skydogroofing.com.au/locations/northern-beaches/",
+        "domain": "skydogroofing.com.au",
+        "title": "Roofing Northern Beaches | Sky Dog Roofing, Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repair Services Across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.rooftopservices.com.au/",
+        "domain": "rooftopservices.com.au",
+        "title": "Roofing | Rooftop Services | New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://nearme.com.au/best/best-roof-plumbers-brookvale-2100",
+        "domain": "nearme.com.au",
+        "title": "Best Roof Plumbers in Brookvale NSW: 6 Compared",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://highroofing.com.au/",
+        "domain": "highroofing.com.au",
+        "title": "High Roofing: Roof Repair in Plumpton NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://kangaroof.com.au/",
+        "domain": "kangaroof.com.au",
+        "title": "Kangaroof: Roof Repairs & Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.rapidroofservices.com.au/",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations Sydney | Restoring Sydney Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://theroofmates.com.au/",
+        "domain": "theroofmates.com.au",
+        "title": "The Roof Mates",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/brookvale/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.archiepreecegroup.com.au/services/roofing-services/",
+        "domain": "archiepreecegroup.com.au",
+        "title": "Roofing Services Sydney Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.mrroofer.com.au/brookvale-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Brookvale Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.pakuroofservices.com.au/",
+        "domain": "pakuroofservices.com.au",
+        "title": "Paku Roof Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://auscityroofing.com.au/roof-repairs-brookvale/",
+        "domain": "auscityroofing.com.au",
+        "title": "Expert Roof Repairs in Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://kangarooroofrepairs.com.au/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Roof Repair and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in the Blacktown area",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://brarroofingsolutionptyltd.com/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Brar Roofing Solution: Roof Restoration & Repairs Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://yourlocalroofers.com.au/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Your Local Roofers Sydney | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.joesroofing.com.au/",
+        "domain": "joesroofing.com.au",
+        "title": "Joe's Roofing and Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.sydneyroofers.net.au/",
+        "domain": "sydneyroofers.net.au",
+        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://actionroofing.com.au/",
+        "domain": "actionroofing.com.au",
+        "title": "Sydney Roofers | Roof Restoration, Repairs & Re-Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://skydogroofing.com.au/contact/",
+        "domain": "skydogroofing.com.au",
+        "title": "Contact Sky Dog Roofing | Roof Quotes, Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://www.advancedroofrestoration.com.au/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Cleaning and Roof Restoration near Castle Hill ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://smtre.com.au/",
+        "domain": "smtre.com.au",
+        "title": "Sydney Metal & Tiled Roofing Experts: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://dbzcontracting.com.au/service-areas/eastern-suburbs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Eastern Suburbs | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://hipages.com.au/find/roofing/nsw/brookvale",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Brookvale NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.roofingdynamix.com.au/roofers-brookvale/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Roofers Brookvale: Trusted Fix for Costly Leaks | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.truelocal.com.au/brookvale-dc-nsw-2100/roofing-contractors?page=4",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Contractors in Brookvale Dc, NSW 2100",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://blroofingsolutions.com.au/locations/marrickville",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Marrickville | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.service.com.au/find/roof-tilers-slaters/brookvale-nsw?page=2",
+        "domain": "service.com.au",
+        "title": "Roof Tilers in Brookvale, NSW - Page 2 | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://aptroofing.com.au/projects/",
+        "domain": "aptroofing.com.au",
+        "title": "Projects Gallery and Portfolio",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://vertexsydneyroofing.com.au/brookvale/",
+        "domain": "vertexsydneyroofing.com.au",
+        "title": "Roofer Brookvale | Roof Repairs & Metal Roofing | Vertex",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://ivyroofing.com.au/",
+        "domain": "ivyroofing.com.au",
+        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrestohq.com.au/roofers/australia/new-south-wales/brookvale/",
+        "domain": "roofrestohq.com.au",
+        "title": "All Roofers in Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.instagram.com/reel/DeGXE75kanh/",
+        "domain": "instagram.com",
+        "title": "Whatever the job calls for, we'll help you find the right materials. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://auscityroofing.com.au/brookvale-trusted-skylight-repair-service/",
+        "domain": "auscityroofing.com.au",
+        "title": "Brookvale Trusted Skylight Repair Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://skydogroofing.com.au/about/",
+        "domain": "skydogroofing.com.au",
+        "title": "About Sky Dog Roofing | Licensed Roofers, Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://monkeysroofing.com.au/areas/eastern-suburbs/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roofing Services Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.rooflines.com.au/",
+        "domain": "rooflines.com.au",
+        "title": "Roofline Sydney | Experts in Roof Restoration, Repair & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://roofingnorthernbeaches.com/roofing-brookvale",
+        "domain": "roofingnorthernbeaches.com",
+        "title": "Roofing Brookvale | Roof Repairs, Re-Roofs & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.roofingdynamix.com.au/locations/roofing-brookvale/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Roof Repair Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.truelocal.com.au/brookvale-dc-nsw-2100/roofing-construction-services?page=3",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in Brookvale Dc, NSW 2100",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.mrroofer.com.au/brookvale-roof-cleaning/",
+        "domain": "mrroofer.com.au",
+        "title": "Brookvale Roof Cleaning - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.service.com.au/find/roof-ventilation/brookvale-nsw?page=2",
+        "domain": "service.com.au",
+        "title": "Roof Ventilation in Brookvale, NSW - Page 2",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://resoluteroofing.com.au/roofing-brookvale.html",
+        "domain": "resoluteroofing.com.au",
+        "title": "Roof Maintenance & Restoration in Brookvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-rouse-hill",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Rouse Hill - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/roof-repair/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Tile Roof Repairs North Shore Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://hookysroofing.sydney/brookvale/",
+    "https://skydogroofing.com.au/",
+    "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-brookvale/",
+    "https://dbzcontracting.com.au/service-areas/northern-beaches",
+    "https://tomkatroofing.com.au/roof-repairs/brookvale/"
+  ],
+  "chosenAt": "2026-12-28T06:17:58.888Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-brookvale",
+    "ok": true,
+    "title": "Roof Repairs Brookvale | Homes and Light Commercial Roofs",
+    "meta": "Brookvale roof repairs for homes and light commercial buildings: metal roof leaks, rusted screws, gutters and storm damage on the Northern Beaches.",
+    "h1": "Roof Repairs in Brookvale",
+    "headings": [
+      "H1: Roof Repairs in Brookvale",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Homes Next to the Light Industrial Area",
+      "H2: Metal Roof Leaks and Rusted Fixings",
+      "H2: Recent Jobs in Brookvale",
+      "H3: Are your roofers licensed and insured for work in Brookvale?",
+      "H3: Do you repair roofs on small commercial buildings in Brookvale?",
+      "H3: How soon can you inspect a roof in Brookvale?",
+      "H3: What does roof work typically cost in Brookvale?",
+      "H3: What warranty comes with roof work in Brookvale?",
+      "H3: What happens on the day of a roof job in Brookvale?",
+      "H3: What maintenance keeps a roof in Brookvale in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 770,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://hookysroofing.sydney/brookvale/",
+      "ok": true,
+      "title": "Roofing & Roof Repairs Brookvale | Hooky&#039;s Roofing",
+      "meta": "Our skilled team brings the expertise needed to provide fast, affordable roof repairs for residential and commercial properties throughout Brookvale.",
+      "h1": "Professional & Affordable Roof Repairs Brookvale",
+      "headings": [
+        "H2: Brookvale",
+        "H1: Professional & Affordable Roof Repairs Brookvale",
+        "H2: Roof Leak Repairs in Brookvale",
+        "H2: Zinc Roofing and Cladding",
+        "H2: COLORBOND Roofing Installation &#038; Replacement",
+        "H2: Metal Roof Replacement",
+        "H2: Roof Tiles",
+        "H2: Roof Inspections",
+        "H2: Metal Roofing",
+        "H2: New Roofs",
+        "H2: Roof Replacement",
+        "H2: Colorbond and Zinc Standing Seam",
+        "H2: Roof Extensions",
+        "H2: Commercial Roofing",
+        "H2: Cladding",
+        "H2: Velux Skylights",
+        "H2: Tile Re-roofing",
+        "H2: Insulation",
+        "H2: Gutters &#038; Rainwater Goods",
+        "H2: Roof Leak Detection in Brookvale",
+        "H2: Broken Roof Tile Repairs in Brookvale",
+        "H2: Certified experts to assist with your roof",
+        "H2: Speak to our team to discover more about our services",
+        "H4: Roofing FAQ's",
+        "H4: What roofing services does Hooky&#039;s Roofing offer in Brookvale?",
+        "H4: Why should I choose metal roofing for my home in Brookvale?",
+        "H4: What types of roofing materials do you supply?"
+      ],
+      "words": 1604,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://skydogroofing.com.au/",
+      "ok": true,
+      "title": "Roof Repairs & Replacements Sydney | Sky Dog Roofing",
+      "meta": "Licensed Sydney roofers (lic. 478300C) based in Brookvale. Leak detection, roof repairs, replacements and Colorbond roofing. Call 0414 011 888.",
+      "h1": "Roof repairs and replacements in Sydney",
+      "headings": [
+        "H1: Roof repairs and replacements in Sydney",
+        "H2: Real roofing solutions",
+        "H3: Hundreds of projects a year. Results that speak for themselves.",
+        "H2: Our four core values",
+        "H3: Functionality",
+        "H3: Longevity",
+        "H3: Visual appeal",
+        "H3: Customer experience",
+        "H2: Repair or replace",
+        "H3: Leak Detection & Repairs",
+        "H4: Repair",
+        "H3: Roof Replacements",
+        "H4: Replace",
+        "H2: More services",
+        "H3: Colorbond Roofing",
+        "H3: Wall Cladding & Makeovers",
+        "H3: Roof Safety Anchors",
+        "H3: Inspections & Reports",
+        "H3: Residential Roofing",
+        "H3: Commercial Roofing",
+        "H2: Introducing Sky Dog Gutter Care",
+        "H3: Why fix when you can prevent?",
+        "H2: Why Sky Dog Roofing",
+        "H3: Licensed, insured and accountable for every roof.",
+        "H2: Where we work",
+        "H3: Local to the North, available across Sydney.",
+        "H2: Trusted across Sydney",
+        "H4: 5",
+        "H2: Meet Mike",
+        "H2: Straight answers",
+        "H3: How do I know if my roof is repairable or not?",
+        "H3: What roofing materials do you specialise in?",
+        "H3: What are the benefits of a metal roof?",
+        "H3: Do you offer warranties on your roofing work?",
+        "H3: How often should my gutters be cleaned?",
+        "H2: Need help with your roof?"
+      ],
+      "words": 1237,
+      "faqs": 6,
+      "schemaTypes": [
+        "Place",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "WebPage",
+        "RoofingContractor",
+        "EducationalOccupationalCredential",
+        "GovernmentOrganization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-brookvale/",
+      "ok": true,
+      "title": "Roof Repairs Brookvale | Commercial & Home | Ivy Roofing",
+      "meta": "Roof repairs Brookvale 2100 for warehouses, showrooms, units and homes: metal and skylight repairs, leak tracing, strata reports. Call 02 9674 4556.",
+      "h1": "Expert Roofer in Brookvale",
+      "headings": [
+        "H1: Expert Roofer in Brookvale",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing in Brookvale: What Local Property Owners Need to Know",
+        "H3: Brookvale at a Glance",
+        "H2: Roofing Services in Brookvale",
+        "H3: Commercial Leak Investigation",
+        "H3: Commercial Metal Roof Repairs",
+        "H3: Skylight Sheet Replacement",
+        "H3: Strata and Commercial Maintenance",
+        "H3: Residential Tile Repairs",
+        "H3: Gutters and Box Gutters",
+        "H3: Roof Restoration",
+        "H3: Emergency Make-Safe",
+        "H2: Need a Roofing Service?",
+        "H2: What Property Owners Say",
+        "H3: T B",
+        "H3: Mick Mintoff",
+        "H2: Why Brookvale Homeowners Choose Ivy Roofing Over the Rest",
+        "H2: Frequently Asked Questions About Roofing in Brookvale",
+        "H3: How are low-pitch metal roofs on Brookvale warehouses checked for ponding and loose fasteners?",
+        "H3: Can roof work on a Brookvale business unit be done around trading hours and deliveries?",
+        "H3: Who pays for a roof leak in a Brookvale industrial strata complex, the owner or the owners corporation?",
+        "H3: What should owners of an older house near Brookvale look for on a tile roof?",
+        "H3: Does salt air from nearby beaches affect metal roofing in Brookvale?",
+        "H3: Can brittle skylight sheets on a Brookvale warehouse be replaced without shutting the business?",
+        "H2: Book a Brookvale Roof Inspection",
+        "H2: We’re Local to Brookvale",
+        "H3: Nearby Suburbs We Service",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 2798,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "RoofingContractor",
+        "Place",
+        "OpeningHoursSpecification",
+        "EducationalOccupationalCredential",
+        "ProgramMembership",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://dbzcontracting.com.au/service-areas/northern-beaches",
+      "ok": true,
+      "title": "Roofing Northern Beaches | Roof Repairs & Re-roofs | DBZ",
+      "meta": "Roofing on the Northern Beaches: Manly, Dee Why, Collaroy, Narrabeen, Mona Vale and Avalon Beach. Coastal re-roofs, repairs, gutters. Call 0481 735 805.",
+      "h1": "Roofing in the Northern Beaches",
+      "headings": [
+        "H1: Roofing in the Northern Beaches",
+        "H2: Get a free quote",
+        "H2: Roofing on the Northern Beaches: what to know",
+        "H3: Suburbs we cover",
+        "H2: Services in Northern Beaches",
+        "H3: Roofing in Northern Beaches",
+        "H2: Popular jobs in Northern Beaches",
+        "H3: Roof replacement in Northern Beaches",
+        "H3: Tile to Colorbond in Northern Beaches",
+        "H3: Colorbond & metal roofing in Northern Beaches",
+        "H3: Commercial & industrial roofing in Northern Beaches",
+        "H3: Strata roofing in Northern Beaches",
+        "H3: Metal pergolas & patios in Northern Beaches",
+        "H3: Repairs, gutters and smaller jobs",
+        "H2: Common roof issues in Northern Beaches",
+        "H3: Surf-side corrosion",
+        "H3: Bush fire prone land",
+        "H3: Leaves in gutters before summer",
+        "H2: Roofing in Northern Beaches: questions",
+        "H2: Nearby areas",
+        "H2: Need help with your roof?"
+      ],
+      "words": 894,
+      "faqs": 4,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "Place",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "RoofingContractor",
+        "ImageObject",
+        "PropertyValue",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tomkatroofing.com.au/roof-repairs/brookvale/",
+      "ok": true,
+      "title": "Roof Repairs Brookvale | Tomkat Roofing",
+      "meta": "Roof repairs in Brookvale for homes and industrial units. Tomkat Roofing fixes leaking metal roofs, flat roofs, gutters and cracked tiles. Free quotes.",
+      "h1": "Roof Repairs Brookvale",
+      "headings": [
+        "H1: Roof Repairs Brookvale",
+        "H2: Get Your Free Roofing Quote Today!",
+        "H2: Trusted Roof Repair Services in Brookvale",
+        "H2: Our Complete Roof Repair Services",
+        "H3: Ridge Capping Repairs",
+        "H3: Metal & Colorbond Roof Repairs",
+        "H3: Tile Roof Repairs",
+        "H3: Flat Roof Repairs",
+        "H3: Leaking Roof Repairs",
+        "H3: Storm Damage Roof Repairs",
+        "H3: Gutter, Flashing & Downpipe Repairs",
+        "H2: Book a Roof Repair in Brookvale",
+        "H2: Benefits of Our Professional Roof Repairs",
+        "H3: Extend Roof Lifespan",
+        "H3: Prevent Costly Replacements",
+        "H3: Improve Energy Efficiency & Insulation",
+        "H3: Protect Home Value and Safety",
+        "H2: Why Timely Roof Repairs Matter?",
+        "H2: Our Roof Repair Process",
+        "H2: 01",
+        "H3: Initial Consultation",
+        "H2: 02",
+        "H3: Proposal and Quote",
+        "H2: 03",
+        "H3: Project Execution",
+        "H2: 04",
+        "H3: Clean-up",
+        "H2: Types of Roof Problems We Fix",
+        "H3: Leaking Roofs & Water Damage",
+        "H3: Broken & Missing Tiles",
+        "H3: Damaged Flashing & Ridge Caps",
+        "H3: Rust & Corrosion Repairs",
+        "H3: Gutter & Downpipe Issues",
+        "H2: Why Choose Tomkat Roofing for Your Next Project",
+        "H3: Licensed, Insured and Certified",
+        "H3: 20+ Years of Industry Experience",
+        "H3: Award-Winning Business",
+        "H3: Clear Warranties",
+        "H2: What Our Happy Clients Are Saying",
+        "H2: Serving Sydney-Wide!"
+      ],
+      "words": 2527,
+      "faqs": 4,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Brookvale page is a solid local start, with 7 commercial FAQs (more than any competitor), clear entry prices and a light industrial angle, but at 770 words it is the thinnest page in the set (competitors 894 to 2,798) and has no schema, no table and placeholder job slots. It also leans heavily on metal roofs while 3 of 5 competitors cover tile roof repairs, broken tiles and ridge capping, which is this business's core tile specialism.",
+    "scoreNow": 47,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers 4 service cards plus metal leaks and gutters, while competitors list 7 to 15 repair types, including tile repairs and broken tiles (3 of 5), storm damage or make-safe (2), strata (2) and skylights (2)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "'Roof repairs in Brookvale' appears in the H1 and opening, but tile roof repair, broken tile, ridge capping and storm damage terms used by 3 of 5 competitors are absent, and the copy skews to metal roofs."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "7 commercial FAQs beat every competitor (0 to 6), but none covers repair vs replace, strata responsibility or tile damage, which Sky Dog and Ivy answer."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "770 words against a competitor average of about 1,810 words, with Ivy at 2,798 and Tomkat at 2,527, and service cards of one line each."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "There are 0 tables (Ivy has 1), no repair process or repair vs replace section (Tomkat and Sky Dog have both), and services are H3s without an H2 parent."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while 4 of 5 competitors carry RoofingContractor, BreadcrumbList or FAQPage markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and licence details in writing, but its 4 job slots are placeholders, it quotes no reviews and it does not mention experience, while Tomkat shows 20+ years and Ivy quotes named reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Brookvale roof repairs head term",
+        "evidence": "H1: Roof Repairs in Brookvale; opening line 'Roof repairs in Brookvale for homes and light commercial buildings'"
+      },
+      {
+        "topic": "Service overview",
+        "evidence": "H3s: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Local light industrial context",
+        "evidence": "H2: Homes Next to the Light Industrial Area"
+      },
+      {
+        "topic": "Metal roof leaks and salt-driven rust",
+        "evidence": "H2: Metal Roof Leaks and Rusted Fixings, 'salt from the beaches speeds up rust'"
+      },
+      {
+        "topic": "Entry pricing",
+        "evidence": "Leak detection from $98, roof painting from $999* with terms note"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Licence and insurance",
+        "evidence": "FAQ: licence and insurance details in writing with every quote"
+      },
+      {
+        "topic": "What happens on the job",
+        "evidence": "FAQ: What happens on the day of a roof job in Brookvale?"
+      },
+      {
+        "topic": "Link up to the Northern Beaches hub",
+        "evidence": "Coverage Around Brookvale: 'roofing in Northern Beaches coverage'"
+      },
+      {
+        "topic": "Quote form with roof type",
+        "evidence": "Book a Roof Repair form: Concrete Tiles, Terracotta Tiles, Metal or Colorbond"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Tile roof repairs and broken or cracked tiles",
+        "why": "3 of 5 competitors (Hooky's, Ivy, Tomkat) have a tile repair section, and tile roofs are this business's core specialism, yet the page focuses on metal",
+        "keywords": [
+          "tile roof repairs brookvale",
+          "broken roof tiles brookvale"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or replace decision table",
+        "why": "Sky Dog runs a Repair or replace section and Ivy carries the only table in the set. This page has 0 tables, and Nifty rules require one on every money page.",
+        "keywords": [
+          "roof repairs brookvale"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real Brookvale jobs and quoted reviews",
+        "why": "Ivy and Tomkat show named reviews, while this page's 4 Recent Jobs slots are still placeholders",
+        "keywords": [
+          "roof repairs brookvale"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Page schema",
+        "why": "4 of 5 competitors carry RoofingContractor, BreadcrumbList or FAQPage, and this page has none",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Ridge capping, pointing and flashing repairs",
+        "why": "Tomkat has Ridge Capping and Flashing sections, and Hooky's and Ivy cover related tile work. Flashing is owned by /roof-flashing-repairs, so mention it briefly and link.",
+        "keywords": [
+          "ridge capping repairs brookvale"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Strata and apartment roofs",
+        "why": "Ivy and DBZ both cover strata roofs, and apartment roofing has 480 searches",
+        "keywords": [
+          "apartment roofing"
+        ],
+        "volume": 480,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Local roof conditions in Brookvale",
+        "why": "Ivy (Brookvale at a Glance, salt air FAQ) and DBZ (surf-side corrosion, leaves in gutters) go deeper than this page's single salt sentence",
+        "keywords": [
+          "roof repairs brookvale"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Step by step repair process",
+        "why": "Tomkat lays out a 4-step process, while this page only covers it in one FAQ",
+        "keywords": [
+          "roof repairs brookvale"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Skylight sheet repairs",
+        "why": "Ivy covers skylight sheet replacement and Hooky's covers Velux skylights",
+        "keywords": [
+          "skylight repairs brookvale"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Gutter and downpipe repairs detail",
+        "why": "Tomkat, Hooky's and Ivy each have a gutter section, while this page has a one-line card",
+        "keywords": [
+          "gutter repairs brookvale"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Nearby suburbs served from Brookvale",
+        "why": "Ivy and DBZ list nearby suburbs. The Northern Beaches hub owns that list, so link to it instead of repeating it.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs brookvale",
+        "volume": 10,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "roofers repair near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage signals and schema areaServed, never written as 'near me'"
+      },
+      {
+        "keyword": "tile roof repairs brookvale",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 section on tile repairs"
+      },
+      {
+        "keyword": "broken roof tiles brookvale",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "tile repairs section and an FAQ"
+      },
+      {
+        "keyword": "ridge capping repairs brookvale",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H3 under the tile repairs section"
+      },
+      {
+        "keyword": "apartment roofing",
+        "volume": 480,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "strata and apartment roofs section"
+      },
+      {
+        "keyword": "roof leak repairs brookvale",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Roof Repairs and Leaks card and metal leaks section"
+      },
+      {
+        "keyword": "gutter repairs brookvale",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "expanded gutters section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Brookvale | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Brookvale for tile and metal roofs: broken tiles, ridge capping, rusted screws and storm leaks. Leak detection from $98, photos before any work.",
+      "h1": "Roof Repairs in Brookvale"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Brookvale (opening)",
+        "what": "Open answer-first with roof repairs in Brookvale for tile and metal roofs, and mention the business's 25 years in roofing (from client notes, to confirm). Add one plain sentence defining what a roof repair covers here."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs for Brookvale Homes",
+        "what": "Cover broken and cracked tiles, slipped tiles and ridge capping rebedding and pointing on the concrete and terracotta tile homes around Brookvale. Mention flashings briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Should You Repair or Replace Your Brookvale Roof?",
+        "what": "Add a semantic table comparing a spot repair, a restoration and a replacement by roof condition and when each applies. Mark it 'guide only, not a quote' and include no invented prices beyond the $98 and $999* already on the page."
+      },
+      {
+        "action": "improve",
+        "section": "Metal Roof Leaks and Rusted Fixings",
+        "what": "Keep the salt air and fixings detail, add low-pitch roofs and ponding, and link to /colorbond-roof-repair for full metal roof repairs instead of expanding metal content here."
+      },
+      {
+        "action": "improve",
+        "section": "Homes Next to the Light Industrial Area",
+        "what": "Keep the local angle. For workshop and warehouse roofs, mention them briefly and link to /commercial-roof-repairs instead of targeting commercial terms on this page."
+      },
+      {
+        "action": "add",
+        "section": "Storm Damage on Brookvale Roofs",
+        "what": "Explain the storm damage seen locally (lifted tiles, blown flashings, blocked box gutters) and what happens after a call. For urgent cases, mention briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Strata and Apartment Roofs in Brookvale",
+        "what": "Explain how repairs on unit blocks and strata complexes are quoted and reported with photos for owners corporations. Claim nothing about strata law beyond confirmed facts."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Brookvale",
+        "what": "Replace the 4 placeholder slots with real Brookvale jobs from the client, each giving the street area, roof type, problem and fix with a unique photo. Leave a slot out rather than fill it."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Quote 2 to 3 real reviews from the connected Google Business Profile, ideally from Northern Beaches customers, alongside the 5.0 from 17 reviews."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor with areaServed Brookvale and no street address, plus BreadcrumbList (Home, Areas, Northern Beaches, Brookvale) and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does roof leak detection cost in Brookvale?",
+        "a": "Leak detection in Brookvale starts from $98. We find where the water is getting in before anything is fixed, photograph what we find and send you a written quote. Roof painting starts from $999*, and all other repairs are priced on what the inspection shows. *Terms and conditions apply."
+      },
+      {
+        "q": "Do you repair roofs on small commercial buildings in Brookvale?",
+        "a": "Yes. Brookvale mixes homes with a busy light industrial area, and we repair metal roofs on workshops and small commercial buildings as well as houses. Commercial work is planned around your trading hours, so your business can keep running while we replace screws and seals, treat rust or change failed sheets."
+      },
+      {
+        "q": "Why do metal roofs in Brookvale leak and rust?",
+        "a": "Metal roofs leak at fixings, laps and flashings. Over time screws loosen and washers perish, and salt from the nearby beaches speeds up rust. We fix this by replacing screws and seals, treating rust and replacing any failed sheets. If you are unsure where water is getting in, leak detection starts from $98."
+      },
+      {
+        "q": "Are your roofers licensed and insured for work in Brookvale?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts on your Brookvale roof. The warranty for your job is also set out in writing with the quote, so you know exactly what is covered before we begin."
+      },
+      {
+        "q": "How soon can you inspect a roof in Brookvale?",
+        "a": "Call us on 0492 000 020 and we will book the earliest time we have in Brookvale. If water is coming in now, tell us when you call. We inspect the roof, photograph what we find and send a written quote before any work is done."
+      },
+      {
+        "q": "What happens on the day of a roof repair in Brookvale?",
+        "a": "We arrive at the agreed time, set up safe access and protect your gardens and paths. We then carry out the repair, clean up the site and send you photos of the finished roof, so you can see exactly what was done even if you cannot get up there yourself."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "Ivy has the deepest Brookvale page at 2,798 words, with a 'Brookvale at a Glance' section, 8 service H3s including skylights, strata and make-safe, hyper-local FAQs on warehouses and strata responsibility, a table and RoofingContractor schema."
+      },
+      {
+        "domain": "tomkatroofing.com.au",
+        "note": "Tomkat lists 7 repair types including ridge capping, tile and storm damage, sets out a 4-step process, and states 20+ years of experience and clear warranties."
+      },
+      {
+        "domain": "hookysroofing.sydney",
+        "note": "Hooky's has dedicated Brookvale sections for leak detection and broken roof tile repairs across 1,604 words."
+      },
+      {
+        "domain": "skydogroofing.com.au",
+        "note": "Sky Dog frames the choice as repair or replace, shows licence credentials in EducationalOccupationalCredential schema and marks up its FAQs with FAQPage."
+      },
+      {
+        "domain": "dbzcontracting.com.au",
+        "note": "DBZ covers Northern Beaches conditions such as surf-side corrosion, bushfire prone land and leaf-filled gutters, with Service and FAQPage schema."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "storm damage roof repairs brookvale",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      },
+      {
+        "keyword": "Storm damage repairs in Brookvale",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      }
+    ]
+  },
+  "aiUsd": 0.211,
+  "reportAt": "2026-12-28T06:22:08.505Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
