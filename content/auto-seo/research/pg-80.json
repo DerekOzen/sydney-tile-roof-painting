@@ -1,0 +1,1305 @@
+{
+  "pageId": "pg-80",
+  "path": "/suburbs/roof-repairs-cherrybrook",
+  "keyword": "roof repairs cherrybrook",
+  "createdAt": "2026-12-28T06:22:23.888Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594940",
+  "serpDone": true,
+  "location": {
+    "code": 9244215,
+    "name": "Cherrybrook, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofranger.com.au/locations/hills-district/cherrybrook/",
+      "domain": "roofranger.com.au",
+      "title": "Roof Restoration Cherrybrook",
+      "position": 1
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-cherrybrook/",
+      "domain": "topviewroofing.com.au",
+      "title": "Roof Repairs Cherrybrook - Roof Leaks",
+      "position": 2
+    },
+    {
+      "url": "https://www.aimlocal.com.au/locations/roofing/cherrybrook/",
+      "domain": "aimlocal.com.au",
+      "title": "Roof Repairs Cherrybrook",
+      "position": 3
+    },
+    {
+      "url": "https://a1gutters.com.au/roofing-cherrybrook/",
+      "domain": "a1gutters.com.au",
+      "title": "Roofer in Cherrybrook – Roof Repairs, Gutters & More",
+      "position": 5
+    },
+    {
+      "url": "https://duravex.com.au/roofing-services-cherrybrook/",
+      "domain": "duravex.com.au",
+      "title": "Cherrybrook Roofing Services | Duravex Roofing Group",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs cherrybrook",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0481,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594940",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:26:11.756Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://roofranger.com.au/locations/hills-district/cherrybrook/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Restoration Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-cherrybrook/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Cherrybrook - Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.aimlocal.com.au/locations/roofing/cherrybrook/",
+        "domain": "aimlocal.com.au",
+        "title": "Roof Repairs Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.truelocal.com.au/cherrybrook-nsw-2126-nsw-2126/roof-restoration-repairs?page=4",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Cherrybrook Nsw 2126, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://a1gutters.com.au/roofing-cherrybrook/",
+        "domain": "a1gutters.com.au",
+        "title": "Roofer in Cherrybrook – Roof Repairs, Gutters & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://hipages.com.au/find/roof_repairs_restoration_seal_and_paint/nsw/cherrybrook",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Restoration Experts in Cherrybrook NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://duravex.com.au/roofing-services-cherrybrook/",
+        "domain": "duravex.com.au",
+        "title": "Cherrybrook Roofing Services | Duravex Roofing Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.airtasker.com/au/services/roof-repair/cherrybrook-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Cherrybrook",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/cherrybrook",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://kingg.com.au/roof-restoration-cherrybrook/",
+        "domain": "kingg.com.au",
+        "title": "Roof Restoration Cherrybrook | Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://brarroofingsolutionptyltd.com/roofing-cherrybrook/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Roofing Cherrybrook | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/cherrybrook-nsw-2126",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Cherrybrook NSW 2126",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://empireroofing.com.au/locations/cherrybrook-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://kangaroof.com.au/locations/hills-district/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Hills District | Expert Roofers - Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.serviceseeking.com.au/roofers/nsw/cherrybrook",
+        "domain": "serviceseeking.com.au",
+        "title": "Roofing Companies in CHERRYBROOK, NSW 2126",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://impactroofrestorations.com.au/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Roofing Contractor in Cherrybrook | Expert Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://topnotchrestorations.com/roof-restoration-cherrybrook/",
+        "domain": "topnotchrestorations.com",
+        "title": "Roof Restoration Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.yellowpages.com.au/cherrybrook-nsw/roof-restoration-repairs?page=5",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Cherrybrook, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://www.rapidroofservices.com.au/roof-restoration-cherrybrook",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations & Roof Painting Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.abcseamless.com.au/hills-district/cherrybrook",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://roofinghillsdistrict.com.au/services/cherrybrook-nsw-2126/",
+        "domain": "roofinghillsdistrict.com.au",
+        "title": "Cherrybrook Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://tileroofinghillsdistrict.com.au/location/tile-roofing-cherrybrook",
+        "domain": "tileroofinghillsdistrict.com.au",
+        "title": "Tile Roofing Cherrybrook | Re-Pointing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.facebook.com/cherryroof.home/",
+        "domain": "facebook.com",
+        "title": "Cherry Roof | North Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://tomkatroofing.com.au/roof-installation/cherrybrook/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Installation Cherrybrook | Licensed ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://roofingcorp.net.au/roof-painting/cherrybrook",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Painting Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://dbzcontracting.com.au/service-areas/hornsby",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Hornsby | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.advancedroofrestoration.com.au/service-areas/roof-restoration-cherrybrook/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Restoration Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://hipages.com.au/find/roofing/nsw/cherrybrook",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Cherrybrook NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://gutterrepairsydney.com.au/gutter-repair-cherrybrook/",
+        "domain": "gutterrepairsydney.com.au",
+        "title": "Gutter Repairs Cherrybrook NSW 2126 | Leaks, Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.jsjroofing.com.au/service-areas/blacktown/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof repairs in the Blacktown area",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://thehillsdistrictroofers.com.au/roofers-cherrybrook/",
+        "domain": "thehillsdistrictroofers.com.au",
+        "title": "Roofers Cherrybrook | Reliable Cherrybrook Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.bsroofingrepairs.com.au/",
+        "domain": "bsroofingrepairs.com.au",
+        "title": "Licensed/Professional Roofing Services Sydney: Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.mrroofer.com.au/cherrybrook-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Cherrybrook Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://oneoakroofrepairs.com.au/roof-repairs/turramurra",
+        "domain": "oneoakroofrepairs.com.au",
+        "title": "Roof Repairs Turramurra | Same-Day Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://impactroofrestorations.com.au/emergency-roofing/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Emergency Roof Repairs Cherrybrook NSW | 24/7 Fast ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://yourlocalroofers.com.au/",
+        "domain": "yourlocalroofers.com.au",
+        "title": "Your Local Roofers Sydney | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.service.com.au/find/roofing/cherrybrook-nsw",
+        "domain": "service.com.au",
+        "title": "Roofing in Cherrybrook, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://aboveallroofrestoration.com.au/roof-repairs/new-south-wales/cherrybrook/",
+        "domain": "aboveallroofrestoration.com.au",
+        "title": "Roof repairs in Cherrybrook, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://taniosroofinggroup.com.au/cherrybrook",
+        "domain": "taniosroofinggroup.com.au",
+        "title": "Re-Roofing in Cherrybrook | Tile to Colorbond & Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://kangaroof.com.au/locations/castle-hill-baulkham-hills/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Castle Hill & Baulkham Hills | Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.yellowpages.com.au/cherrybrook-nsw-2126/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Cherrybrook, NSW 2126",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://silverleafroofing.com.au/",
+        "domain": "silverleafroofing.com.au",
+        "title": "Silverleaf Roofing: Roof Replacement in Penrith & Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://primelineroofing.com.au/locations/cranebrook",
+        "domain": "primelineroofing.com.au",
+        "title": "Roof Repairs Cranebrook NSW | Local Roofer You Can Trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://robertpridmoreroofing.com.au/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Robert Pridmore Roofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.wsggroup.com.au/roofing/cherrybrook/",
+        "domain": "wsggroup.com.au",
+        "title": "Roof Repairs Cherrybrook | Local Roofing - WSG Group",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.gutterlines.com.au/sydney/cherrybrook/",
+        "domain": "gutterlines.com.au",
+        "title": "Guttering Repairs & Replacement Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://kangarooroofrepairs.com.au/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Roof Repair and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://novacoatpainting.com.au/roof-painting-cherrybrook",
+        "domain": "novacoatpainting.com.au",
+        "title": "Painters & Roof Painting Cherrybrook | Nova Coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://fix-about.com.au/",
+        "domain": "fix-about.com.au",
+        "title": "Fixabout Handyman Services — Castle Hill & the Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://hqroofworx.com.au/",
+        "domain": "hqroofworx.com.au",
+        "title": "Roof Restorations & Repairs Penrith | Western Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://roofingcorp.net.au/roof-cleaning/cherrybrook",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://jnb-roofing.com.au/",
+        "domain": "jnb-roofing.com.au",
+        "title": "Jnb Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://abc-roofing.com.au/",
+        "domain": "abc-roofing.com.au",
+        "title": "sydney's most trusted roofing & building team",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.probuildroofs.com.au/",
+        "domain": "probuildroofs.com.au",
+        "title": "Sydney's Trusted & Reliable Roofing Specialist",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://roofrepairscastlehill.com.au/in/cherrybrook/",
+        "domain": "roofrepairscastlehill.com.au",
+        "title": "Cherrybrook's Leading Roofing Experts You Can Trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://impactroofrestorations.com.au/roof-repairs/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Roof Repairs Cherrybrook NSW | Trusted Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://roofingtoday.com.au/cherrybrook-nsw/",
+        "domain": "roofingtoday.com.au",
+        "title": "Roofing Contractors Cherrybrook NSW - Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.sydneyroofers.net.au/",
+        "domain": "sydneyroofers.net.au",
+        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://oneoakroofrepairs.com.au/roof-repairs/hornsby",
+        "domain": "oneoakroofrepairs.com.au",
+        "title": "Roof Repairs Hornsby | Same-Day Sydney Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.advancedroofrestoration.com.au/service-areas/roof-painting-cherrybrook/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Painting Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://anythingroofing.au/",
+        "domain": "anythingroofing.au",
+        "title": "Anything Roofing in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.rooflines.com.au/areas-we-serve/cherrybrook",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration Cherrybrook",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.mrroofer.com.au/cherrybrook-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Cherrybrook Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://hillsdistrictroofers.com.au/service-areas/cherrybrook/",
+        "domain": "hillsdistrictroofers.com.au",
+        "title": "Cherrybrook Roofing | Tile and Metal Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://jandssonsroofing.com.au/roofers-cherrybrook.php",
+        "domain": "jandssonsroofing.com.au",
+        "title": "Roofing Services in Cherrybrook | J&S Sons Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://empireroofing.com.au/locations/chatswood-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Chatswood | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://heartwoodhomes.com.au/",
+        "domain": "heartwoodhomes.com.au",
+        "title": "Roof Repairs & Carpentry Sydney | Heart Wood Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://impactroofrestorations.com.au/leaking-roofs/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Leaking Roof Repairs Cherrybrook NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://www.instagram.com/reel/DeGXE75kanh/",
+        "domain": "instagram.com",
+        "title": "Whatever the job calls for, we'll help you find the right materials. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://impactroofrestorations.com.au/gutter-repair/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Gutter Repair Cherrybrook NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.tlhroofing.com.au/",
+        "domain": "tlhroofing.com.au",
+        "title": "TLH Roofing Pty Ltd specialists | Roofers in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://hipages.com.au/connect/roofernearme",
+        "domain": "hipages.com.au",
+        "title": "Roofer Near Me - CHATSWOOD NSW 2067",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://heartwoodhomes.com.au/roof-repair/",
+        "domain": "heartwoodhomes.com.au",
+        "title": "Roof Repairs Sydney - Tile, Metal & Leak | Heart Wood",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://roofrepairschatswood.com.au/in/north-willoughby/",
+        "domain": "roofrepairschatswood.com.au",
+        "title": "Roof Repairs North Willoughby",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.rooflines.com.au/",
+        "domain": "rooflines.com.au",
+        "title": "Roofline Sydney | Experts in Roof Restoration, Repair & More",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=0JGk9LQKqKw",
+        "domain": "youtube.com",
+        "title": "are Google reviews reliable for finding good roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://impactroofrestorations.com.au/residential-roofing/",
+        "domain": "impactroofrestorations.com.au",
+        "title": "Residential Roofing Experts in Cherrybrook NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://roofranger.com.au/locations/hills-district/cherrybrook/",
+    "https://www.topviewroofing.com.au/roof-repairs-cherrybrook/",
+    "https://www.aimlocal.com.au/locations/roofing/cherrybrook/",
+    "https://a1gutters.com.au/roofing-cherrybrook/",
+    "https://duravex.com.au/roofing-services-cherrybrook/"
+  ],
+  "chosenAt": "2026-12-28T06:26:13.097Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-cherrybrook",
+    "ok": true,
+    "title": "Roof Repairs Cherrybrook | Bushland Edge Roofing",
+    "meta": "Cherrybrook roof repairs for homes on the bushland edge: leaf filled gutters, moss on shaded tiles and leaking valleys fixed by local roofers.",
+    "h1": "Roof Repairs in Cherrybrook",
+    "headings": [
+      "H1: Roof Repairs in Cherrybrook",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Bushland Edges and Leaf Filled Gutters",
+      "H2: Moss and Lichen on Shaded Roofs",
+      "H2: Recent Jobs in Cherrybrook",
+      "H3: Are your roofers licensed and insured for work in Cherrybrook?",
+      "H3: Should I clear my Cherrybrook gutters before summer?",
+      "H3: How soon can you inspect a roof in Cherrybrook?",
+      "H3: What does roof work typically cost in Cherrybrook?",
+      "H3: What warranty comes with roof work in Cherrybrook?",
+      "H3: What happens on the day of a roof job in Cherrybrook?",
+      "H3: What maintenance keeps a roof in Cherrybrook in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 770,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://roofranger.com.au/locations/hills-district/cherrybrook/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-cherrybrook/",
+      "ok": true,
+      "title": "Roof Repairs Cherrybrook - Roof Leaks - Top View Roofing",
+      "meta": "Our team is experts in tile roof repairs, roof fixes, and all types of metal roofing in Cherrybrook. Contact us for any of your roof leak repair needs!",
+      "h1": "Roof Repairs Cherrybrook",
+      "headings": [
+        "H1: Roof Repairs Cherrybrook",
+        "H4: Professional Roof Repairs",
+        "H2: Roofing Repair Experts in Cherrybrook, NSW 2126",
+        "H2: What is Our Roof Repair Cherrybrook Service?",
+        "H2: Our Roof Repair Cherrybrook Process",
+        "H3: Comprehensive Inspection",
+        "H2: Roof Repair types in Cherrybrook?",
+        "H3: Roof Repairs",
+        "H3: Cleaning and Prep Work",
+        "H3: Tile Repointing and Replacement",
+        "H3: Gutter Repairs",
+        "H3: Roof Sealing and Waterproofing",
+        "H3: Structural Assessments and Load-Bearing Support:",
+        "H2: Why Choose Our Roof Repair Cherrybrook Service Providers?",
+        "H2: Contact Us for all your Cherrybrook Roof Repairs",
+        "H4: Our Roof Repair Service in Cherrybrook - FAQ’S",
+        "H4: List of Our Service Locations for Roofing services"
+      ],
+      "words": 1458,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.aimlocal.com.au/locations/roofing/cherrybrook/",
+      "ok": true,
+      "title": "Roof Repairs Cherrybrook | Local Roofing | AIM LOCAL",
+      "meta": "Roof leaking in Cherrybrook? AIM LOCAL handles roof leaks, broken tiles, Colorbond, gutters and storm damage for local homes.",
+      "h1": "Roofing Services in Cherrybrook",
+      "headings": [
+        "H1: Roofing Services in Cherrybrook",
+        "H2: Need Emergency Help? We’re On Our Way - Anytime, Day or Night!",
+        "H2: Roofing services in Cherrybrook",
+        "H2: What we see in Cherrybrook",
+        "H2: How a Cherrybrook job works",
+        "H2: Nearby suburbs we also service",
+        "H2: Related services",
+        "H3: Speak With Our Cherrybrook Roofing Team",
+        "H3: Roofing Services We Provide in Cherrybrook",
+        "H2: Why Choose AIM LOCAL for Roofing in Cherrybrook?",
+        "H3: Experienced Roofing Professionals",
+        "H3: Detailed Roof Assessments",
+        "H3: Honest Pricing From the Start",
+        "H3: Respectful On-Site Work",
+        "H2: Get Roofing Help in Cherrybrook Today",
+        "H3: Get in Touch",
+        "H2: Frequently Asked Questions"
+      ],
+      "words": 685,
+      "faqs": 7,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Service",
+        "LocalBusiness",
+        "Place"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://a1gutters.com.au/roofing-cherrybrook/",
+      "ok": true,
+      "title": "Cherrybrook - A1 Gutters & Roofing",
+      "meta": "A1 Gutters &amp; Roofing are your local roofer in Cherrybrook. We offer roof repairs, roof restoration, reroof, gutter cleaning, gutter replacement and downpipe services across Sydney. Call today for a free quote.",
+      "h1": "Roofer in Cherrybrook &ndash; Roof Repairs, Gutters & More",
+      "headings": [
+        "H1: Roofer in Cherrybrook &ndash; Roof Repairs, Gutters & More",
+        "H2: Roofing Services in Cherrybrook",
+        "H3: Roof Repairs (Cherrybrook)",
+        "H3: Roof Restoration (Cherrybrook)",
+        "H3: Roof Replacement (Cherrybrook)",
+        "H3: Roof Installer (Cherrybrook)",
+        "H3: Reroof (Cherrybrook)",
+        "H2: Roof Repairs & Roof Restoration in Cherrybrook",
+        "H2: Gutter Cleaning, Gutter Repair & Gutter Replacement in Cherrybrook",
+        "H3: Gutter Cleaning (Cherrybrook)",
+        "H3: Gutter Clean (Cherrybrook)",
+        "H3: Gutter Repair (Cherrybrook)",
+        "H3: Gutter Replacement (Cherrybrook)",
+        "H2: Downpipe Repair & Downpipe Replacement in Cherrybrook",
+        "H2: Why Cherrybrook Locals Choose A1 Gutters & Roofing",
+        "H2: Get a Free Quote from Your Local Cherrybrook Roofer",
+        "H2: Fix Now. Pay Later.",
+        "H2: Roof care you can trust."
+      ],
+      "words": 806,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "WebPage",
+        "WebSite",
+        "RoofingContractor",
+        "City",
+        "PostalAddress",
+        "OfferCatalog",
+        "Offer",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://duravex.com.au/roofing-services-cherrybrook/",
+      "ok": true,
+      "title": "Cherrybrook Roofing Services | Duravex Roofing Group",
+      "meta": "Seeking expert Cherrybrook Roofing Services? Look no further than Duravex, specialists in roof repair and restoration.",
+      "h1": "Roofing Cherrybrook",
+      "headings": [
+        "H1: Roofing Cherrybrook",
+        "H2: Cherrybrook Roofing Services",
+        "H3: Professional and Reasonably-Priced Cherrybrook Roofing Services",
+        "H4: Why Select Us?",
+        "H4: Why Is Your Roof So Important?",
+        "H3: Looking For A Reliable And Cost-Effective Roofing Contractor in Cherrybrook?",
+        "H4: Roofing Companies in Cherrybrook",
+        "H4: We Are Your Local Roofers in Cherrybrook.",
+        "H4: Local Cherrybrook Roofers",
+        "H4: Why Select Duravex Roofing Group &#8211; Dulux Acratex Accredited Applicator for Your Roofing Requirements in Cherry",
+        "H3: Contact Us Right Now!",
+        "H3: Expert & Professionals",
+        "H3: High Quality Work",
+        "H3: Ontime Finishing",
+        "H3: 24x7 Emergency",
+        "H3: Flexible Solutions",
+        "H3: Trusted Brands",
+        "H2: With Our Skills We Guarantee Project Success!",
+        "H5: Let's Talk About Your Upcoming Project"
+      ],
+      "words": 1292,
+      "faqs": 0,
+      "schemaTypes": [
+        "SiteNavigationElement",
+        "BreadcrumbList",
+        "ListItem",
+        "Service",
+        "Review",
+        "Product",
+        "AggregateRating",
+        "Person",
+        "Rating",
+        "CreativeWork",
+        "ImageObject",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets roof repairs cherrybrook in the title, H1 and body, has 7 FAQs, real Google rating signals (5.0 from 17 reviews) and genuine local angles on bushland leaf litter and shaded moss, but at 770 words it trails the two longest competitors (1,458 and 1,292 words), carries no schema at all, has no table and leaves its four Recent Jobs slots as placeholders. Competitors win on a step by step repair process, named tile repair types (repointing, tile replacement, sealing, structural assessment) and Service, LocalBusiness and FAQPage schema, so the gap is depth, structure and markup rather than keyword targeting.",
+    "scoreNow": 55,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "Covers 4 services (painting, repairs and leaks, restoration, cleaning and gutters), leak detection and 2 local conditions, but misses the repair process and named tile repair types that Top View Roofing lists in 6 H3s and A1 Gutters in 5."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "The only listed keyword, roof repairs cherrybrook (10 searches), appears in the title, H1 and body, but repair specific terms such as cracked tiles, ridge capping and valley repairs appear only in passing and never in headings."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "7 FAQs matches AIM LOCAL's 7 and beats the 3 competitors with 0, though 2 of the 7 lean towards gutter maintenance rather than repair decisions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "770 words against a competitor average of about 1,060 (1,458, 685, 806 and 1,292), with the 4 Recent Jobs entries still showing placeholder text."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "Has 4 H2s and an FAQ block but 0 tables, service H3s that sit above the first H2, and no process section, while Top View Roofing and AIM LOCAL both run a dedicated process H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema detected, while 3 of 4 competitors carry Service or LocalBusiness markup, AIM LOCAL adds FAQPage and Duravex adds AggregateRating."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews and licence and insurance details on quotes, but no licence number, no mention of 25 years in business and no completed local jobs, while Duravex names a Dulux Acratex accreditation."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in H1 and title",
+        "evidence": "H1: Roof Repairs in Cherrybrook; title: Roof Repairs Cherrybrook | Bushland Edge Roofing"
+      },
+      {
+        "topic": "Leaking valleys and cracked tiles",
+        "evidence": "Roof Repairs and Leaks: Leaking valleys and cracked tiles repaired."
+      },
+      {
+        "topic": "Leak detection with a starting price",
+        "evidence": "Water showing on a ceiling? We find the source before anything is fixed. Leak detection from $98"
+      },
+      {
+        "topic": "Bushland leaf litter blocking gutters and valleys",
+        "evidence": "H2: Bushland Edges and Leaf Filled Gutters"
+      },
+      {
+        "topic": "Moss and lichen on shaded tiles",
+        "evidence": "H2: Moss and Lichen on Shaded Roofs"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Licence and insurance on quotes",
+        "evidence": "We provide our licence and insurance details in writing with every quote"
+      },
+      {
+        "topic": "What happens on the day",
+        "evidence": "H3: What happens on the day of a roof job in Cherrybrook?"
+      },
+      {
+        "topic": "Link to the Hornsby hub",
+        "evidence": "Cherrybrook is part of our roofing in Hornsby coverage"
+      },
+      {
+        "topic": "Photos before work",
+        "evidence": "Photos before any work; inspect the roof, photograph what we find and send a written quote"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Step by step Cherrybrook roof repair process",
+        "why": "Top View Roofing and AIM LOCAL both give the process its own H2; our page only mentions it in one FAQ answer",
+        "keywords": [
+          "roof repairs cherrybrook"
+        ],
+        "volume": 10,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Named tile repair types (cracked tile replacement, ridge capping repointing and rebedding, valley repairs, sealing)",
+        "why": "Top View Roofing lists 6 repair type H3s and A1 Gutters 5; our page names repairs in one line",
+        "keywords": [
+          "tile roof repairs cherrybrook",
+          "cracked roof tiles cherrybrook"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Service, LocalBusiness and FAQPage schema",
+        "why": "3 of 4 competitors carry Service or LocalBusiness schema and AIM LOCAL adds FAQPage; our page has none",
+        "keywords": [
+          "roof repairs cherrybrook"
+        ],
+        "volume": 10,
+        "intent": "navigational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real completed jobs in Cherrybrook",
+        "why": "Recent Jobs section shows 4 placeholders; local proof is what separates a suburb page from a doorway",
+        "keywords": [
+          "roof repairs cherrybrook"
+        ],
+        "volume": 10,
+        "intent": "navigational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "No competitor has a table, so a real table is information gain; Nifty rule requires one on every money page",
+        "keywords": [
+          "roof repair cherrybrook"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Experience and why choose us",
+        "why": "All 4 competitors have a Why Choose section; our page never mentions 25 years in business",
+        "keywords": [
+          "roofer cherrybrook"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "What we see on Cherrybrook roofs (common faults)",
+        "why": "AIM LOCAL runs a What we see in Cherrybrook H2; ours covers moss and gutters but not tile and valley faults",
+        "keywords": [
+          "roof leak repairs cherrybrook"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Structural roof reporting",
+        "why": "Top View Roofing has a structural assessments H3 and the client audience includes detailed structural roof reports",
+        "keywords": [
+          "roof inspection cherrybrook"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Storm and urgent leak response",
+        "why": "AIM LOCAL and Duravex both lead with emergency help; this topic belongs to /emergency-roof-repairs, so mention briefly and link",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs cherrybrook",
+        "volume": 10,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "roof repair cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair process H2"
+      },
+      {
+        "keyword": "roofer cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "why choose us section"
+      },
+      {
+        "keyword": "tile roof repairs cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair types H2"
+      },
+      {
+        "keyword": "roof leak repairs cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "common faults section"
+      },
+      {
+        "keyword": "cracked roof tiles cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair types H3"
+      },
+      {
+        "keyword": "ridge capping repairs cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair types H3"
+      },
+      {
+        "keyword": "roof inspection cherrybrook",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Cherrybrook | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Cherrybrook for tile roofs on the bushland edge: cracked tiles, leaking valleys and ridge caps fixed, leak detection from $98, 5.0 on Google.",
+      "h1": "Roof Repairs in Cherrybrook"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Cherrybrook (opening)",
+        "what": "Open with one answer first sentence defining roof repairs in Cherrybrook as finding and fixing tile, valley and gutter faults on bushland edge homes, then add a short line on 25 years in business."
+      },
+      {
+        "action": "add",
+        "section": "Tile Roof Repairs We Carry Out in Cherrybrook",
+        "what": "Add an H2 with H3s for cracked tile replacement, ridge capping repointing and rebedding, valley repairs and gutter repairs, each with a 2 to 3 sentence answer first explanation. For valley and flashing detail, mention briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "How a Cherrybrook Roof Repair Works",
+        "what": "Turn the inspection, photos, written quote and on the day steps already on the page into a numbered process under its own H2."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Cherrybrook Roof?",
+        "what": "Add a real table comparing repair, restoration and replacement by when each applies and what is involved, with no invented prices; for replacement mention briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Cherrybrook",
+        "what": "Replace the 4 placeholders with real Cherrybrook jobs from the client (problem, fix, photo), or hide the section until real jobs are supplied."
+      },
+      {
+        "action": "improve",
+        "section": "Moss and Lichen on Shaded Roofs",
+        "what": "Fix the stray lowercase get a roof repair quote fragment and explain how trapped moisture leads to cracked tiles and leaks, linking leak detection to /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "Why Cherrybrook Homeowners Book Us",
+        "what": "State 25 years in business, the 5.0 rating from 17 Google reviews, photos before work and written licence and insurance details. Ask the client for the licence number before publishing it."
+      },
+      {
+        "action": "improve",
+        "section": "Cherrybrook Roof Repair Questions",
+        "what": "Rewrite each answer answer first at 40 to 60 words, and in the cost answer mention briefly and link to /roof-repairs-cost-sydney rather than expanding on pricing here."
+      },
+      {
+        "action": "add",
+        "section": "Storm Damage and Urgent Leaks",
+        "what": "Add one short paragraph saying urgent leaks are handled through our emergency service, and mention briefly and link to /emergency-roof-repairs. Do not claim 24 hour attendance unless the client confirms it."
+      },
+      {
+        "action": "add",
+        "section": "Schema (no visible heading)",
+        "what": "Add Service, LocalBusiness with areaServed Cherrybrook and no street address, BreadcrumbList and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for work in Cherrybrook?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts on your Cherrybrook roof. Nothing goes ahead until you have seen them, along with the photos we take during the inspection and the written scope of the repair."
+      },
+      {
+        "q": "How soon can you inspect a roof in Cherrybrook?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is already coming into your Cherrybrook home, tell us when you book and we will do what we can to get there sooner. We inspect, photograph what we find and send you a written quote."
+      },
+      {
+        "q": "What does roof repair cost in Cherrybrook?",
+        "a": "Two prices are fixed starting points: leak detection from $98 and roof painting from $999*. Repairs and restorations are quoted in writing after we inspect, because the cost depends on what we find on the roof. *Terms and conditions apply, so please call us for further information before booking."
+      },
+      {
+        "q": "Why do leaf filled gutters cause roof leaks in Cherrybrook?",
+        "a": "Homes backing onto bushland collect leaves and gum nuts in gutters and valleys all year. When they block, water backs up under the tiles and finds its way inside. Clearing them before each fire season also removes the dry leaves that can catch embers."
+      },
+      {
+        "q": "What warranty comes with roof repairs in Cherrybrook?",
+        "a": "Warranty depends on the job, so it is written into your quote for each repair. You see the warranty terms before you agree to anything, along with photos of what we found on your Cherrybrook roof and a written description of the work we will carry out."
+      },
+      {
+        "q": "What happens on the day of a roof repair in Cherrybrook?",
+        "a": "We turn up when we said we would, set up ladders and safety gear and protect the garden. We then complete the repair, leave the site clean and send you photos of the finished work, so you can see exactly what was fixed on your Cherrybrook roof."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "topviewroofing.com.au",
+        "note": "Gives 1,458 words with a dedicated process H2 and 6 named repair type H3s, including tile repointing, sealing and structural assessments."
+      },
+      {
+        "domain": "aimlocal.com.au",
+        "note": "Pairs 7 FAQs with FAQPage, Service and LocalBusiness schema and adds What we see in Cherrybrook and How a Cherrybrook job works sections."
+      },
+      {
+        "domain": "a1gutters.com.au",
+        "note": "Uses RoofingContractor and OfferCatalog schema and splits every service (repairs, restoration, replacement, gutters, downpipes) into its own Cherrybrook heading."
+      },
+      {
+        "domain": "duravex.com.au",
+        "note": "Shows a named Dulux Acratex accreditation and marks up reviews with AggregateRating schema across 1,292 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1797,
+  "reportAt": "2026-12-28T06:27:23.865Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
