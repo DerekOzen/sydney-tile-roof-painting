@@ -1,0 +1,1481 @@
+{
+  "pageId": "pg-112",
+  "path": "/how-to-protect-concrete-roof-from-rain",
+  "keyword": "protecting a concrete tile roof from rain",
+  "createdAt": "2026-12-28T07:22:26.383Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595045",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.residentialreports.com.au/wp-content/uploads/2022/03/CSIRO-Information-Sheet-for-Concrete-Roof-Tiles.pdf.pdf",
+      "domain": "residentialreports.com.au",
+      "title": "CSIRO Information Sheet for Concrete Roof Tiles",
+      "position": 1
+    },
+    {
+      "url": "https://zaf.sika.com/en/residential-and-homeimprovement/step-by-step-diy-projects/how-to-waterproof-a-tiled-roof.html",
+      "domain": "zaf.sika.com",
+      "title": "How to Waterproof a Tiled Roof - Sika South Africa",
+      "position": 2
+    },
+    {
+      "url": "https://spsroofing.com.au/how-to-tarp-a-roof/",
+      "domain": "spsroofing.com.au",
+      "title": "How to Tarp a Roof After Storm Damage | Step-by-Step Guide",
+      "position": 4
+    },
+    {
+      "url": "https://shieldcoat.com.au/solutions/concrete-tiles/",
+      "domain": "shieldcoat.com.au",
+      "title": "Concrete Tile Coatings | Primers & Topcoats",
+      "position": 5
+    },
+    {
+      "url": "https://www.monier.com.au/inspiration/articles/how-roof-tiles-can-withstand-major-storms/",
+      "domain": "monier.com.au",
+      "title": "How roof tiles can withstand major storms",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cement roof tile",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement tile roof",
+      "volume": 590,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement tiles roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles cement",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tarp",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tarping",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tarps",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tarp",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tarps",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarp for roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarp for roofing",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarp roofs",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarpaulin for roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarpaulin on roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarpaulin roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarped roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tarping roof",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing tile roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cover roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cement tile roof paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting a concrete tile roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting cement roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting concrete roof tiles",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting concrete tile roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how long do cement roof tiles last",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how long do concrete roof tiles last",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how long do concrete tile roofs last",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how long does concrete tile roof last",
+      "volume": 70,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "seal concrete roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing concrete roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing concrete tile roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.052,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595045",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T07:26:54.318Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.residentialreports.com.au/wp-content/uploads/2022/03/CSIRO-Information-Sheet-for-Concrete-Roof-Tiles.pdf.pdf",
+        "domain": "residentialreports.com.au",
+        "title": "CSIRO Information Sheet for Concrete Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://zaf.sika.com/en/residential-and-homeimprovement/step-by-step-diy-projects/how-to-waterproof-a-tiled-roof.html",
+        "domain": "zaf.sika.com",
+        "title": "How to Waterproof a Tiled Roof - Sika South Africa",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.facebook.com/groups/trustedtradiesmelbourne/posts/1949033905513201/",
+        "domain": "facebook.com",
+        "title": "Hi All, Just curious, should there be a waterproof lining",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://spsroofing.com.au/how-to-tarp-a-roof/",
+        "domain": "spsroofing.com.au",
+        "title": "How to Tarp a Roof After Storm Damage | Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://shieldcoat.com.au/solutions/concrete-tiles/",
+        "domain": "shieldcoat.com.au",
+        "title": "Concrete Tile Coatings | Primers & Topcoats",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.monier.com.au/inspiration/articles/how-roof-tiles-can-withstand-major-storms/",
+        "domain": "monier.com.au",
+        "title": "How roof tiles can withstand major storms",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://steemit.com/heatreflective/@sydneypro/aussie-roof-maintenance-tiled-roofs",
+        "domain": "steemit.com",
+        "title": "Aussie Roof Maintenance: Tiled Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://roofingshellharbour.com.au/blog/cracked-roof-tile-repair/",
+        "domain": "roofingshellharbour.com.au",
+        "title": "Cracked Roof Tiles: Seal, Replace or Leave Them?",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://duravex.com.au/the-ultimate-guide-to-cement-tile-roof-restoration/",
+        "domain": "duravex.com.au",
+        "title": "Cement Tile Roof Restoration for Longevity and Style",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.youtube.com/watch?v=7azyem9ljqA",
+        "domain": "youtube.com",
+        "title": "How to Repair Concrete Roof Leakage WITHOUT Removing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://www.facebook.com/groups/128543023862066/posts/28156077364015256/",
+        "domain": "facebook.com",
+        "title": "How to minimize wind and rain under clay roof tiles with hand- ...",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://baysideroofrestorations.com.au/blog/protect-tile-roof-from-storm-cyclone-damage/",
+        "domain": "baysideroofrestorations.com.au",
+        "title": "How to Protect Your Tile Roof from Storm Damage in QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/102is7b/how_to_rainproof_this_roof/",
+        "domain": "reddit.com",
+        "title": "How to rain-proof this roof? : r/AusRenovation",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://royceroofing.com.au/what-is-the-best-waterproof-roof-sealant/",
+        "domain": "royceroofing.com.au",
+        "title": "Roof Sealant for Tiled Roofs: What to Use",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://evobuild.com.au/how-to-avoid-roof-tiles-leakage/",
+        "domain": "evobuild.com.au",
+        "title": "How to Avoid Roof Tiles Leakage",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=how-to-stop-roof-tile-erosion",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "How to Stop Roof Tile Erosion Before It Spreads",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.leakyroof.com.au/blog/guide-to-roof-tile-painting-and-coatings",
+        "domain": "leakyroof.com.au",
+        "title": "Roof Tile Painting Guide - Coatings, Prep & Colour Selection",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.allflow.net/diy-installation-guide-tiled-roof",
+        "domain": "allflow.net",
+        "title": "DIY Installation Guide: Tiled Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://scginternational.com/concrete-roof-tiles-melbourne-guide/",
+        "domain": "scginternational.com",
+        "title": "Concrete Roof Tiles Melbourne: Lifespan, Cost & Care Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.youtube.com/watch?v=XmMiF11QWVE",
+        "domain": "youtube.com",
+        "title": "How Does Heavy Rainfall Affect A Tile Roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://roofshield.com.au/leaking-roof-tile-clips-causes-solutions-and-expert-tips-for-prevention/",
+        "domain": "roofshield.com.au",
+        "title": "Leaking Roof Tile Clips: Causes, Solutions, and Expert ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://trueroof.com.au/blog/roof-maintenance-roof-sealing/",
+        "domain": "trueroof.com.au",
+        "title": "Concrete roof tile maintenance, roof sealing and painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.custom-coatings.com/sealing-your-tile-roof-to-prevent-spring-shower-damage/",
+        "domain": "custom-coatings.com",
+        "title": "Sealing Your Tile Roof To Prevent Spring Shower Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.weekand.com/home-garden/article/coat-concrete-barrel-roof-tiles-18008060.php",
+        "domain": "weekand.com",
+        "title": "How to Coat Concrete Barrel Roof Tiles - Week",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.atomicprojects.com.au/blog/concrete-roof-waterproofing-sydney",
+        "domain": "atomicprojects.com.au",
+        "title": "Concrete Roof Waterproofing in Sydney: Signs, Systems, ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://kwrroofing.com.au/kwr-services/tiled-roof-storm-preparation/",
+        "domain": "kwrroofing.com.au",
+        "title": "Tiled Roof Storm Preparation Guide for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.facebook.com/craftypanda/videos/how-to-prevent-rain-and-humidity-under-the-roof-tiles/1352485715880465/",
+        "domain": "facebook.com",
+        "title": "How to prevent rain and humidity under the roof tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.rmroofing.com.au/roof-tile-clips",
+        "domain": "rmroofing.com.au",
+        "title": "Roof Tile Clipping | RM ROOFING",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://stormcallroofing.com.au/roof-underlayment-brisbane/",
+        "domain": "stormcallroofing.com.au",
+        "title": "Roof Tile Underlayment in Brisbane: Why It Matters",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://gutterandroofrepairs.com.au/the-best-way-to-tarp-a-leaking-roof-in-an-emergency/",
+        "domain": "gutterandroofrepairs.com.au",
+        "title": "The Best Way To Tarp A Leaking Roof In An Emergency",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://bataragroup.com/articles/concrete-roof-waterproofing-a-technical-guide-to-prevent-roof-leaks",
+        "domain": "bataragroup.com",
+        "title": "Concrete Roof Waterproofing: A Technical Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.conpro.com.au/advice/roofs/",
+        "domain": "conpro.com.au",
+        "title": "Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://projex.com.au/blog/guide-waterproofing-concrete-house-roofs/",
+        "domain": "projex.com.au",
+        "title": "The Ultimate Guide to Waterproofing Concrete House Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.youtube.com/watch?v=DBu3PB7w8oo",
+        "domain": "youtube.com",
+        "title": "How to Seal Roof Tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://www.refresh.com.au/how-to-prepare-your-roof-for-rain",
+        "domain": "refresh.com.au",
+        "title": "How To Prepare Your Roof For Rain",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://brisbanetileroofrestorations.com.au/understanding-roof-tile-damage-causes-and-prevention/",
+        "domain": "brisbanetileroofrestorations.com.au",
+        "title": "Understanding Roof Tile Damage: Causes and Prevention",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.eprr.com.au/the-ultimate-guide-to-roof-tiles/",
+        "domain": "eprr.com.au",
+        "title": "Roof Tiles Guide – Concrete, Cement & Terracotta | EPRR",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.facebook.com/fb-answers/how-to-seal-concrete-roof-tiles/",
+        "domain": "facebook.com",
+        "title": "How to Seal Concrete Roof Tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://roofrestorersperth.com.au/posts/temporary-roof-leak-fixes/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Temporary Roof Leak Fixes That Actually Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://actionroofing.com.au/can-roofing-be-done-in-the-rain/",
+        "domain": "actionroofing.com.au",
+        "title": "Can Roofing Be Done in the Rain",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofrestorationnorthernsuburbs.com.au/can-you-walk-on-roof-tiles/",
+        "domain": "roofrestorationnorthernsuburbs.com.au",
+        "title": "Can You Walk on Roof Tiles? Safety Guide for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.aptroofing.com.au/installation-and-maintenance-of-roof-tiles/",
+        "domain": "aptroofing.com.au",
+        "title": "Tips for Installation and Maintenance of Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://goldenraintreegardens.com/keeping-a-roof-over-your-head/",
+        "domain": "goldenraintreegardens.com",
+        "title": "Keeping A Roof Over Your Head - Golden Raintree Gardens",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.youtube.com/watch?v=vXWMj_TbDp4",
+        "domain": "youtube.com",
+        "title": "How To Tarp A Roof | Severe Weather Guide",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://waterproofingfew.com.au/concrete-roof-waterproofing-methods/",
+        "domain": "waterproofingfew.com.au",
+        "title": "Waterproof Solutions for Flat Concrete Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.bayset.com.au/bayset-systems/roofing-systems/trafficable-exposed-concrete/waterproofing-concrete-roof-trafficable-411/",
+        "domain": "bayset.com.au",
+        "title": "Waterproofing Concrete Roof - Trafficable - 411",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.monier.com.au/faqs/",
+        "domain": "monier.com.au",
+        "title": "Monier Roofing FAQs | Roofing Questions Answered",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=how-to-restore-concrete-roof-tiles",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "How to Restore Concrete Roof Tiles Properly",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.thewaterproofers.com.au/services/waterproofing-roofs/",
+        "domain": "thewaterproofers.com.au",
+        "title": "Waterproofing Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.titanwaterproofing.com.au/how-to-waterproof-a-flat-concrete-roof/",
+        "domain": "titanwaterproofing.com.au",
+        "title": "How to waterproof a flat concrete roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://tomkatroofing.com.au/how-to-repair-concrete-roof-tiles/",
+        "domain": "tomkatroofing.com.au",
+        "title": "How to Repair Concrete Roof Tiles - A Homeowner Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://melbourneroofers.au/blog/how-to-waterproof-a-tiled-roof/",
+        "domain": "melbourneroofers.au",
+        "title": "How to Waterproof a Tiled Roof in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://roofshield.com.au/comprehensive-guide-to-roof-sealers-old-tile-sealers-and-roof-primer-coatings/",
+        "domain": "roofshield.com.au",
+        "title": "Comprehensive Guide to Roof Sealers, Old Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://toproofrestorationadelaide.com.au/blog/how-do-i-stop-my-roof-leaking-in-heavy-rains/",
+        "domain": "toproofrestorationadelaide.com.au",
+        "title": "Stop Roof Leaks in Heavy Rain | Expert Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.leakyroof.com.au/blog/how-to-fix-tile-roof-leaks",
+        "domain": "leakyroof.com.au",
+        "title": "How to Fix Tile Roof Leaks in Canberra",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.doityourself.com/stry/how-to-waterproof-a-concrete-roof",
+        "domain": "doityourself.com",
+        "title": "How to Waterproof a Concrete Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://tarphireaustralia.com.au/how-to-install-roof-tarp-in-8-easy-steps/",
+        "domain": "tarphireaustralia.com.au",
+        "title": "How to Tarp a Roof Leak (Step-by-Step Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://stormcallroofing.com.au/storm-proofing-your-roof-tips/",
+        "domain": "stormcallroofing.com.au",
+        "title": "Storm-Proofing Your Roof: Tips for Aussie Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.youtube.com/watch?v=pZ0nv37ApjU",
+        "domain": "youtube.com",
+        "title": "How To Tarp Your Roof in the Rain (Step by Step Guide)",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.roofingexpertsaustralia.com.au/services/roof-types/concrete-tile-roofing/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Concrete Tile Roofing Sydney: Restore, Recoat & Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.tarphire.com.au/ways-to-cover-a-roof-with-tarpaulin/",
+        "domain": "tarphire.com.au",
+        "title": "Ways to cover a roof with a tarpaulin",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.facebook.com/groups/8497268800299509/posts/30066025309663880/",
+        "domain": "facebook.com",
+        "title": "How to protect a roof during heavy rain",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://www.tarpsandall.com.au/blog/how-to-tarp-a-roof-before-the-next-storm-in-australia/",
+        "domain": "tarpsandall.com.au",
+        "title": "How to Tarp a Roof Before the Next Storm in Australia -",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.youtube.com/watch?v=LNc-VrpDaNs",
+        "domain": "youtube.com",
+        "title": "How To Repair A Concrete Tile Roof Leak",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.weekand.com/home-garden/article/seal-roof-tiles-18026572.php",
+        "domain": "weekand.com",
+        "title": "How To Seal Roof Tiles - Weekand",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://amesresearch.com/articles/how-to-waterproof-concrete-roofs-/",
+        "domain": "amesresearch.com",
+        "title": "How to Waterproof Concrete Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://sydneytileroofpainting.com.au/how-to-protect-concrete-roof-from-rain/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Protecting a Concrete Tile Roof From Rain",
+        "kind": "own"
+      },
+      {
+        "position": 68,
+        "url": "https://www.youtube.com/watch?v=kYBsgUwJv3s",
+        "domain": "youtube.com",
+        "title": "Top 5 Tips to Maintain Your Tile Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://topglaze.com.au/blog/how-to-stop-a-leaking-roof-during-heavy-rains/",
+        "domain": "topglaze.com.au",
+        "title": "How to Stop a Leaking Roof in a Storm | Emergency Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://metropolitanroofrepair.com.au/waterproof-membrane-protecting-your-roof-from-leaks/",
+        "domain": "metropolitanroofrepair.com.au",
+        "title": "Roof Membranes: Protecting Your Roof From Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.mraroofing.com.au/articles/how-to-stop-a-leaking-roof-during-heavy-rain.html",
+        "domain": "mraroofing.com.au",
+        "title": "How to Stop a Leaking Roof During Heavy Rain",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://stormcallroofing.com.au/roof-tiles-waterproof-porosity/",
+        "domain": "stormcallroofing.com.au",
+        "title": "Are Your Roof Tiles Waterproof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=0xm2cDwlOc8",
+        "domain": "youtube.com",
+        "title": "How to Seal Dektites to a Tiled Roof | Patio & Carport ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.roofingexpertsaustralia.com.au/blog/concrete-tile-roof-restoration-step-by-step/",
+        "domain": "roofingexpertsaustralia.com.au",
+        "title": "Concrete Tile Roof Restoration: Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://honchosupplies.com.au/blogs/ultimate-guide-to-concrete-weather-protection",
+        "domain": "honchosupplies.com.au",
+        "title": "The ultimate guide to concrete weather protection products",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.facebook.com/fb-answers/protecting-tiles-from-weather-damage/",
+        "domain": "facebook.com",
+        "title": "Protecting Tiles From Weather Damage",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneyroofingandgutters.com.au/guides/how-to-stop-a-leaking-roof-during-heavy-rains/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "How to Stop a Leaking Roof During Heavy Rains",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=YHf2ugePmuY",
+        "domain": "youtube.com",
+        "title": "Why Sealing Roof Tiles Waterproofs, Reduces Degradation & ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://metropolitanroofrepair.com.au/how-to-fix-a-leaking-roof-after-heavy-rain/",
+        "domain": "metropolitanroofrepair.com.au",
+        "title": "How to Fix a Leaking Roof After Heavy Rain",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://coolwaterproofroofs.com.au/concrete-roof-coating/",
+        "domain": "coolwaterproofroofs.com.au",
+        "title": "Waterproof & Heat-Reflective Coating for Concrete Roofs and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=aOQxbcZkqxA",
+        "domain": "youtube.com",
+        "title": "How to TILE A ROOF with Clay or Concrete Tiles - New Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://stormcallroofing.com.au/roof-drainage-tiled-roofs/",
+        "domain": "stormcallroofing.com.au",
+        "title": "How Proper Roof Drainage Protects Tiled Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://delsolroofing.com/blog/effective-sealing-for-concrete-roof-tiles/",
+        "domain": "delsolroofing.com",
+        "title": "Effective Sealing for Concrete Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://xceltiling.com.au/blog/waterproofing-outdoor-tiled-areas",
+        "domain": "xceltiling.com.au",
+        "title": "The Best Waterproofing Solutions for Outdoor Tiled Areas",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://ritepriceroofing.com.au/post/concrete-roof-tile--cost-benefits--maintenance-guide",
+        "domain": "ritepriceroofing.com.au",
+        "title": "Concrete Roof Tile | Cost, Benefits & Maintenance Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.facebook.com/fb-answers/how-to-protect-concrete-roof-from-rain/",
+        "domain": "facebook.com",
+        "title": "How to Protect Concrete Roof From Rain",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=u6etrxz6Aoc",
+        "domain": "youtube.com",
+        "title": "How to Waterproof a Concrete Slab Roof using Bitumen ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=x8LGpl0G1oc",
+        "domain": "youtube.com",
+        "title": "How to Waterproof Your Roof Like a Pro and Avoid Leaks",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://stormcallroofing.com.au/concrete-roof-tiles-brisbane/",
+        "domain": "stormcallroofing.com.au",
+        "title": "Everything You Need to Know About Concrete Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=9O_5wkwiSfc",
+        "domain": "youtube.com",
+        "title": "Seal Pro - How to waterproof your tile roof & ridges",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.facebook.com/groups/1319588831850962/posts/2577335212742978/",
+        "domain": "facebook.com",
+        "title": "What protects a roof before tile installation?",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=Nntt86acJUs",
+        "domain": "youtube.com",
+        "title": "How To Tarp A Concrete Tile Roof | Canyon State Roofing & ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=ZgPognf921c",
+        "domain": "youtube.com",
+        "title": "Tile Roof Leak Repair Using Henry's Tar and Mesh ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=ARU-Ma5PEe4",
+        "domain": "youtube.com",
+        "title": "How to tarp a tile roof",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://stormcallroofing.com.au/roof-tile-security-in-storms/",
+        "domain": "stormcallroofing.com.au",
+        "title": "Roof Tile Security: Protecting Your Home from Storm ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=dcklVwoUBMw",
+        "domain": "youtube.com",
+        "title": "Concrete Roof Tile Waterproofing Pretoria East",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 67
+  },
+  "chosen": [
+    "https://www.residentialreports.com.au/wp-content/uploads/2022/03/CSIRO-Information-Sheet-for-Concrete-Roof-Tiles.pdf.pdf",
+    "https://zaf.sika.com/en/residential-and-homeimprovement/step-by-step-diy-projects/how-to-waterproof-a-tiled-roof.html",
+    "https://spsroofing.com.au/how-to-tarp-a-roof/",
+    "https://shieldcoat.com.au/solutions/concrete-tiles/",
+    "https://www.monier.com.au/inspiration/articles/how-roof-tiles-can-withstand-major-storms/"
+  ],
+  "chosenAt": "2026-12-28T07:26:54.583Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/how-to-protect-concrete-roof-from-rain",
+    "ok": true,
+    "title": "Protecting a Concrete Tile Roof From Rain",
+    "meta": "Why concrete roof tiles soak up water as they age, and how sealing, membrane coats and clear valleys and gutters protect a Sydney tile roof from rain.",
+    "h1": "How to Protect a Concrete Tile Roof From Rain",
+    "headings": [
+      "H1: How to Protect a Concrete Tile Roof From Rain",
+      "H2: Why Concrete Tiles Absorb Water",
+      "H2: Sealing and Membrane Coats",
+      "H2: Keeping Valleys and Gutters Clear",
+      "H2: When to Call a Professional Roofer",
+      "H3: Do concrete roof tiles need sealing?",
+      "H3: Can rain damage concrete tiles?",
+      "H3: What else protects a tile roof from rain?"
+    ],
+    "words": 309,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.residentialreports.com.au/wp-content/uploads/2022/03/CSIRO-Information-Sheet-for-Concrete-Roof-Tiles.pdf.pdf",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "",
+      "headings": [],
+      "words": 25071,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://zaf.sika.com/en/residential-and-homeimprovement/step-by-step-diy-projects/how-to-waterproof-a-tiled-roof.html",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://spsroofing.com.au/how-to-tarp-a-roof/",
+      "ok": true,
+      "title": "How to Tarp a Roof After Storm Damage | Step-by-Step Guide",
+      "meta": "Roof damaged by storm? Step-by-step guide to tarp a roof safely in Australia, including tile, metal, and flat roofs. Covers costs, no-nail methods, FAQs, and when to call a licensed roofer.",
+      "h1": "How to Tarp a Roof After Storm Damage",
+      "headings": [
+        "H1: How to Tarp a Roof After Storm Damage",
+        "H2: Why You Might Need to Tarp Your Roof",
+        "H2: Safety First: Before You Begin",
+        "H2: Tools and Materials You&#8217;ll Need",
+        "H2: Step-by-Step Guide: How to Tarp a Roof",
+        "H3: Step 1: Assess and Measure from the Ground First",
+        "H3: Step 2: Clear and Prepare the Surface",
+        "H3: Step 3: Position the Tarp",
+        "H3: Step 4: Secure the Top Edge at the Ridge",
+        "H3: Step 5: Fasten the Sides and Bottom",
+        "H3: Step 6: Inspect After Every Rain Event",
+        "H2: How to Tarp a Roof Without Nails or Screws",
+        "H2: Tarping Tips by Roof Type",
+        "H3: Tile Roofs (Terracotta and Concrete)",
+        "H3: Metal and Colorbond Roofs",
+        "H3: Flat and Low-Pitch Roofs",
+        "H2: Typical Costs and Timeframes",
+        "H2: When to Call a Professional",
+        "H2: Frequently Asked Questions",
+        "H2: Get Fast, Professional Help from SPS Roofing",
+        "H2: SPS Sydney have been delivering an unparalleled service for over 15 years",
+        "H4: Box Gutter Replacement",
+        "H4: Gutter Cleaning",
+        "H4: Gutter & Downpipe Replacement",
+        "H4: Leaf Guard",
+        "H4: Roof Cleaning",
+        "H4: Roof Repairs",
+        "H4: Emergency Roof Repairs",
+        "H4: Roof Leak Detection",
+        "H4: Roof Replacements",
+        "H4: Roof Painting",
+        "H4: Roof Restorations",
+        "H4: Metal Roofing",
+        "H4: Gutter Services",
+        "H4: Strata Roofing",
+        "H4: Commercial Roofing",
+        "H2: Our Process",
+        "H5: 1. Inspection",
+        "H5: 2. Meet Project Manager",
+        "H5: 3. Job Commences"
+      ],
+      "words": 2588,
+      "faqs": 7,
+      "schemaTypes": [
+        "Article",
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://shieldcoat.com.au/solutions/concrete-tiles/",
+      "ok": true,
+      "title": "Concrete Tile Coatings | Primers & Topcoats | Shieldcoat",
+      "meta": "Protect and restore your concrete tiled roof with Shieldcoat’s innovative primers and coatings. Our solutions offer durability, a no-fade warranty, and are safe for drinking water collection.",
+      "h1": "Concrete Tiles",
+      "headings": [
+        "H1: Concrete Tiles",
+        "H2: Innovative, Tailored Solutions for Concrete Roofs",
+        "H3: Why choose shieldcoat",
+        "H2: A Complete System for Durable, Leak-Proof Concrete Tiles",
+        "H3: Stop Leaks, Before They Start",
+        "H3: Safe Drinking Water Collection",
+        "H3: Fading is a Thing of the Past",
+        "H2: What you need to know to get started",
+        "H3: Stop Leaks, Before They Start",
+        "H3: Safe Drinking Water Collection",
+        "H3: Fading is a Thing of the Past",
+        "H3: Unmatched Warranty on Re-coating",
+        "H3: Versatile Primers for Diverse Needs",
+        "H3: Reinforce with Flexible Pointing",
+        "H2: Related PRODUCTS",
+        "H3: Fillabond",
+        "H3: Shieldseal CT401",
+        "H3: Roofbond Roof Membrane",
+        "H3: Thermobond HRC",
+        "H3: Mouldshield K",
+        "H2: FAQ",
+        "H3: How does Shieldcoat protect against colour fading?",
+        "H3: Can drinking water be collected from a treated roof?",
+        "H3: What is the right primer for my concrete tiles?",
+        "H3: What is the process for restoring a concrete tiled roof?"
+      ],
+      "words": 772,
+      "faqs": 5,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "Country",
+        "Brand",
+        "PostalAddress",
+        "ContactPoint",
+        "WebSite",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.monier.com.au/inspiration/articles/how-roof-tiles-can-withstand-major-storms/",
+      "ok": true,
+      "title": "Why choose terracotta tiles | Monier Blog",
+      "meta": "Literally meaning ‘baked earth’, Terracotta roof tiles can last for centuries. While there are a multitude of reasons to choose Monier’s Terracotta roof tiles, here are the top five reasons why Monier’s Terracotta tiles are worth the investment.",
+      "h1": "How roof tiles can withstand major storms",
+      "headings": [
+        "H1: How roof tiles can withstand major storms",
+        "H4: Future proofing your home for harsh weather",
+        "H3: Similar articles",
+        "H2: Great news for homeowners with roof tiles!",
+        "H2: Tough testing conditions",
+        "H2: Why tiles win the storm wars"
+      ],
+      "words": 494,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question in 309 words with 4 H2s and 3 short FAQs, while the ranking competitors go much deeper: SPS Roofing has 2,588 words, 7 FAQs, a table and Article schema, and Shieldcoat has 772 words with FAQPage schema. It also has no schema and no table, and it leaves out ridge capping and pointing, cracked tiles, storm tarping and tile lifespan, all of which competitors or the keyword data cover.",
+    "scoreNow": 37,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 11,
+        "max": 25,
+        "reason": "The page covers 4 topics (why tiles absorb water, sealing and membrane coats, valleys and gutters, when to call a pro), but misses ridge pointing, cracked tiles, temporary tarping and tile lifespan, which SPS, Shieldcoat and the CSIRO sheet cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "The primary phrase appears in the title and H1, but informational terms from the data such as 'how long do concrete roof tiles last' (70) and 'tarp roofs' (390) appear nowhere on the page."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 4,
+        "max": 10,
+        "reason": "There are 3 one-line FAQ answers against 7 on SPS Roofing and 5 on Shieldcoat, and none of ours meets the 40 to 60 word answer-first length."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 309 words the page is shorter than all three web competitors (494, 772 and 2,588 words) and far below the 25,071-word CSIRO sheet."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "There are 4 H2s, a jump-link menu and a quick answer block, but no table, while SPS uses 1 table and 6 step H3s and Shieldcoat uses 3 themed H3 groups."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while SPS carries Article, BreadcrumbList and Person, and Shieldcoat carries FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "A named author and an updated date are shown, but the page does not mention the licence or the business's 25 years of experience, while SPS states its 15+ years."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Why concrete tiles absorb water",
+        "evidence": "H2: Why Concrete Tiles Absorb Water, 'UV and weather wear it away, exposing porous concrete that soaks up rain'"
+      },
+      {
+        "topic": "Sealing and membrane coat system",
+        "evidence": "H2: Sealing and Membrane Coats, 'A clean, then a sealer that soaks into the tile, then two membrane top coats'"
+      },
+      {
+        "topic": "Valleys and gutters as water paths",
+        "evidence": "H2: Keeping Valleys and Gutters Clear"
+      },
+      {
+        "topic": "Moss growth and extra weight when wet",
+        "evidence": "'soaks up rain, grows moss and gets heavier when wet'"
+      },
+      {
+        "topic": "Storm season timing",
+        "evidence": "'clear them before storm season and after big winds'"
+      },
+      {
+        "topic": "When to call a professional",
+        "evidence": "H2: When to Call a Professional Roofer, 'steep, high, fragile or wet'"
+      },
+      {
+        "topic": "Free written inspection and quote",
+        "evidence": "'we inspect, photograph what we find and quote in writing, free'"
+      },
+      {
+        "topic": "Ridges as part of rain protection",
+        "evidence": "FAQ: What else protects a tile roof from rain? 'Sound ridges, clear valleys and clear gutters'"
+      },
+      {
+        "topic": "Named author and freshness date",
+        "evidence": "'Amir Aboueemehrizi Updated 13 December 2026'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Ridge capping bedding and flexible pointing",
+        "why": "Shieldcoat has a section called 'Reinforce with Flexible Pointing'. Our page mentions ridges in only one FAQ line, even though cracked pointing is a main way rain gets in.",
+        "keywords": [
+          "ridge capping and rain",
+          "flexible pointing concrete tiles"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How long concrete roof tiles last",
+        "why": "70 searches a month across 4 variants in the data, all informational. It fits this page and no other page owns it.",
+        "keywords": [
+          "how long do concrete roof tiles last",
+          "how long do concrete tile roofs last",
+          "how long do cement roof tiles last"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Temporary protection after storm damage (tarping)",
+        "why": "'tarp roofs' has 390 informational searches. SPS ranks with a full tarping guide that includes a tile roof section.",
+        "keywords": [
+          "tarp roofs"
+        ],
+        "volume": 390,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Cracked and slipped tiles letting rain in",
+        "why": "SPS and the CSIRO sheet cover tile damage as a leak path. Our page does not mention it.",
+        "keywords": [
+          "cracked concrete tiles rain"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Comparison table of rain protection measures",
+        "why": "SPS uses a table. A table of measures, what each protects and when to do it gives readers a liftable summary.",
+        "keywords": [
+          "protecting a concrete tile roof from rain"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Flashings, valley irons and sarking",
+        "why": "These are the hidden water paths covered in the CSIRO sheet. Our page covers only valleys and gutters.",
+        "keywords": [
+          "valley irons",
+          "roof flashing rain"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How tiles stand up to storms and heavy rain",
+        "why": "Monier ranks with a page on how tiles withstand major storms. Our page touches on storm season in only one line.",
+        "keywords": [
+          "can rain damage concrete tiles"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Rainwater tank collection from coated roofs",
+        "why": "Shieldcoat covers safe drinking water collection twice. It is a real question for owners who collect rain off a sealed roof.",
+        "keywords": [
+          "rainwater collection coated roof"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Signs the tile surface has worn through",
+        "why": "Our page explains the cause but gives no checklist of visible signs, while SPS starts with 'Assess and Measure from the Ground First'.",
+        "keywords": [
+          "signs concrete tiles absorbing water"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "protecting a concrete tile roof from rain",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1 and opening sentence"
+      },
+      {
+        "keyword": "how long do concrete roof tiles last",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on tile lifespan"
+      },
+      {
+        "keyword": "how long do concrete tile roofs last",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "how long do cement roof tiles last",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "lifespan section body"
+      },
+      {
+        "keyword": "tarp roofs",
+        "volume": 390,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new H2 on temporary storm protection"
+      },
+      {
+        "keyword": "can rain damage concrete tiles",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "do concrete roof tiles need sealing",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "FAQ, linking to the service page for the sealing work"
+      }
+    ],
+    "recommended": {
+      "title": "Rainproofing Concrete Roof Tiles | Sydney Tile Roof Painting",
+      "meta": "How to protect a concrete tile roof from rain in Sydney: why tiles soak up water, sealing and membrane coats, ridges, valleys, gutters and tarping explained.",
+      "h1": "How to Protect a Concrete Tile Roof From Rain"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Why Concrete Tiles Absorb Water",
+        "what": "Open with a 40 to 60 word answer-first definition of how rain gets into a concrete tile roof. Then add the visible signs that the surface coat has worn: faded colour, dark patches after rain and moss."
+      },
+      {
+        "action": "add",
+        "section": "Ridge Capping, Pointing and Cracked Tiles",
+        "what": "Explain how cracked pointing and broken or slipped tiles let rain past the tiles. Mention repairs briefly and link to /how-to-repair-broken-roof-tiles."
+      },
+      {
+        "action": "improve",
+        "section": "Sealing and Membrane Coats",
+        "what": "Keep this focused on why sealing helps tiles shed water. Mention the work itself briefly and link to /our-services/concrete-tile-roof-painting. Leave paint choice to /which-paint-works-best-for-painting-concrete-roof-tiles."
+      },
+      {
+        "action": "add",
+        "section": "Which Rain Protection Does Your Roof Need?",
+        "what": "Add a semantic table with the columns measure, what it protects against and when to do it, covering sealing and recoating, ridge pointing, tile replacement, and valley and gutter clearing. Do not include prices."
+      },
+      {
+        "action": "add",
+        "section": "How Long Do Concrete Roof Tiles Last?",
+        "what": "Answer the lifespan question first, then explain how a worn surface coat shortens tile life and how recoating helps. Link to /how-often-should-you-repaint-a-roof-in-sydney-signs-schedules-and-local-climate-factors."
+      },
+      {
+        "action": "add",
+        "section": "Temporary Protection After Storm Damage",
+        "what": "Explain in plain terms when people tarp roofs after a storm and why walking on wet concrete tiles is risky. Link to /our-services/roof-repair for the permanent fix. Do not claim emergency attendance unless the client confirms it."
+      },
+      {
+        "action": "improve",
+        "section": "Keeping Valleys and Gutters Clear",
+        "what": "Add valley irons and flashings as hidden water paths. Mention moss and algae briefly and link to /how-can-you-prevent-algae-growth-on-your-roof, and link cleaning to /which-roof-cleaning-method-is-safest-for-tiles."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "State the licence and the 25 years of experience, and link leak tracing to /how-to-find-a-roof-leak. Keep the free written quote line."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Expand to 6 questions with 40 to 60 word answer-first replies, and add Article, BreadcrumbList, Person and FAQPage schema that matches the visible text word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do concrete roof tiles need sealing?",
+        "a": "New concrete tiles have a coloured surface coat that sheds water. Once UV and weather wear that coat away, the porous concrete soaks up rain. Sealing and recoating close the surface again so water runs off. The usual system is a clean, then a penetrating sealer, then two membrane top coats."
+      },
+      {
+        "q": "Can rain damage concrete tiles?",
+        "a": "Yes, over time. When the surface coat has worn and the tiles turn porous, rain soaks into the concrete. That water feeds moss, makes the tiles heavier when wet and speeds up wear over the years. Sealing and recoating the tiles help them shed water again."
+      },
+      {
+        "q": "What else protects a tile roof from rain?",
+        "a": "Sound ridges, clear valleys and clear gutters. Sealed tiles can still leak if water cannot get away. Leaves in valleys and gutters dam the water and push it back under the tiles in heavy rain, so clear them before storm season and again after big winds."
+      },
+      {
+        "q": "Why do concrete tiles grow moss?",
+        "a": "Once the surface coat wears away, the exposed porous concrete soaks up rain and stays damp for longer. That moisture lets moss grow on the tiles. Sealing and two membrane top coats close the surface so water runs off rather than soaking in, which helps the tiles stay drier."
+      },
+      {
+        "q": "When should I call a professional roofer?",
+        "a": "Call a professional when the roof is steep, high, fragile or wet, or when you want the job done once and done properly. Sydney Tile Roof Painting inspects the roof, photographs what it finds and gives a written quote free of charge, so you can see the condition before deciding."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "spsroofing.com.au",
+        "note": "SPS covers storm tarping in 2,588 words, with step H3s, a tile roof section, a costs table, 7 FAQs and Article plus Person schema."
+      },
+      {
+        "domain": "shieldcoat.com.au",
+        "note": "Shieldcoat covers flexible pointing, primers and rainwater collection, and supports 5 FAQs with FAQPage schema."
+      },
+      {
+        "domain": "monier.com.au",
+        "note": "Monier backs up how tiles survive major storms with testing claims from a tile manufacturer, which builds brand authority."
+      },
+      {
+        "domain": "residentialreports.com.au",
+        "note": "The CSIRO information sheet gives 25,071 words of technical depth on concrete tile performance and maintenance."
+      }
+    ]
+  },
+  "aiUsd": 0.1791,
+  "reportAt": "2026-12-28T07:28:00.828Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
