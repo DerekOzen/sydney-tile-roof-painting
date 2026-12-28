@@ -1,0 +1,1614 @@
+{
+  "pageId": "pg-30",
+  "path": "/is-chemical-roof-cleaning-safe-for-all-roof-tile-types",
+  "keyword": "is chemical roof cleaning safe tile types compared",
+  "createdAt": "2026-12-28T04:43:11.554Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594775",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://evolvingelements.com.au/best-roof-cleaners/",
+      "domain": "evolvingelements.com.au",
+      "title": "Best Roof Cleaners For Tile, Colorbond & Terracotta",
+      "position": 1
+    },
+    {
+      "url": "https://optiklean.com.au/roof-pressure-cleaning-metal-vs-tile-roof-techniques/",
+      "domain": "optiklean.com.au",
+      "title": "Roof Pressure Cleaning: Metal vs Tile Roof Techniques",
+      "position": 4
+    },
+    {
+      "url": "https://www.waspindustries.com.au/roof-cleaning-in-newcastle-pressure-washing-vs-soft-washing-tile-roofs/",
+      "domain": "waspindustries.com.au",
+      "title": "Pressure Washing vs. Soft Washing Tile Roofs Newcastle",
+      "position": 5
+    },
+    {
+      "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+      "domain": "bunnings.com.au",
+      "title": "How To Clean Roof Tiles",
+      "position": 6
+    },
+    {
+      "url": "https://www.assuredroofing.com.au/blog/how-to-clean-roof-tiles",
+      "domain": "assuredroofing.com.au",
+      "title": "How to Clean Roof Tiles Safely | Soft Wash vs Pressure Wash",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cleaning a tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tiled roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile washing",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "washing roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning colorbond roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof cleaner",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roofs",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washer roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washer roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing the roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a colorbond roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean colorbond roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof cleaner bunnings",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a tiled roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof cleaner",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof wash",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clean terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaner",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tiles cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roofs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "mold roof cleaner",
+      "volume": 70,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss roof cleaner",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaner for moss",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof mold cleaner",
+      "volume": 70,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof mold remover",
+      "volume": 70,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof mould cleaner",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power wash roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing tile roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure clean roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure cleaning tile roofs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash tile roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing a tile roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen on colorbond roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "polycarbonate roof cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaner tool",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning spray",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning tools",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spray on roof cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing tile",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0554,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594775",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:47:23.599Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://evolvingelements.com.au/best-roof-cleaners/",
+        "domain": "evolvingelements.com.au",
+        "title": "Best Roof Cleaners For Tile, Colorbond & Terracotta",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.facebook.com/groups/530130624630862/posts/1396439767999939/",
+        "domain": "facebook.com",
+        "title": "Is there any preferred chemical you use for cleaning tile ...",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.youtube.com/watch?v=PzJTpwMihM4",
+        "domain": "youtube.com",
+        "title": "How To Clean Roof Tiles - DIY At Bunnings",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://optiklean.com.au/roof-pressure-cleaning-metal-vs-tile-roof-techniques/",
+        "domain": "optiklean.com.au",
+        "title": "Roof Pressure Cleaning: Metal vs Tile Roof Techniques",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.waspindustries.com.au/roof-cleaning-in-newcastle-pressure-washing-vs-soft-washing-tile-roofs/",
+        "domain": "waspindustries.com.au",
+        "title": "Pressure Washing vs. Soft Washing Tile Roofs Newcastle",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+        "domain": "bunnings.com.au",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.assuredroofing.com.au/blog/how-to-clean-roof-tiles",
+        "domain": "assuredroofing.com.au",
+        "title": "How to Clean Roof Tiles Safely | Soft Wash vs Pressure Wash",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://samedayjetwash.com/guides/does-roof-cleaning-damage-tiles",
+        "domain": "samedayjetwash.com",
+        "title": "Does Roof Cleaning Damage Tiles? The Honest Answer",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://elite.com.au/tile-roof-cleaning/",
+        "domain": "elite.com.au",
+        "title": "Tile Roof Cleaning vs Colorbond Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.youtube.com/watch?v=NAqAb1y3ZSw",
+        "domain": "youtube.com",
+        "title": "How to Safely Soft Wash a Tile Roof #roofcleaning #howto",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://evobuild.com.au/cleaning-roof-tiles-the-ultimate-guide/",
+        "domain": "evobuild.com.au",
+        "title": "Cleaning Roof Tiles: The Ultimate Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.weekand.com/home-garden/article/tile-roof-cleaning-products-18044891.php",
+        "domain": "weekand.com",
+        "title": "Tile Roof Cleaning Products - Week",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://commercialroofers.net.au/commercial-roof-cleaning-products/",
+        "domain": "commercialroofers.net.au",
+        "title": "Commercial Roof Cleaning Products: How to Choose",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://roofrestorersperth.com.au/posts/soft-washing-vs-pressure-cleaning-roof/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Soft Washing vs Pressure Cleaning Roof Tiles in Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.refresh.com.au/colorbond-vs-tile-roof",
+        "domain": "refresh.com.au",
+        "title": "Colorbond vs Tile Roof: Your Ultimate Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://gutterpromelbourne.com.au/tiles-vs-colorbond/",
+        "domain": "gutterpromelbourne.com.au",
+        "title": "Tiles Vs Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.bio-shield.com.au/pages/cleaning-concrete-tile-roofs",
+        "domain": "bio-shield.com.au",
+        "title": "How to Clean Concrete Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://rhinopressurecleaning.com.au/ultimate-guide-to-roof-cleaning-from-metal-to-tiles/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "The Ultimate Guide to Roof Cleaning: From Metal to Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://duravex.com.au/cement-tile-roofing-vs-other-roofing-materials/",
+        "domain": "duravex.com.au",
+        "title": "Cement Tile Roofing Vs. Other Roofing Materials:",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://evolvingelements.com.au/soft-wash-vs-pressure-cleaning-roof-tiles/",
+        "domain": "evolvingelements.com.au",
+        "title": "Soft Wash Vs Pressure Cleaning Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.youtube.com/watch?v=pEEYh-tDvbQ",
+        "domain": "youtube.com",
+        "title": "What's The Best Method To Clean This Old Roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://soakdexteriorcleaning.com.au/blog/pressure-washing-roof-tiles-safe/",
+        "domain": "soakdexteriorcleaning.com.au",
+        "title": "Can Pressure Washing Damage Roof Tiles?",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.architectureanddesign.com.au/editorial/features/roof-tiles-the-pros-and-cons-of-a-tiled-roof",
+        "domain": "architectureanddesign.com.au",
+        "title": "Roof Tiles: Top 8 Roofing Tiles Available in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://wollongonglocalroofers.com.au/durable-roof-types/",
+        "domain": "wollongonglocalroofers.com.au",
+        "title": "Most Durable Roof Types for Australian Conditions | Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://baysideroofrestorations.com.au/blog/the-risks-of-pressure-washing-tile-roofs/",
+        "domain": "baysideroofrestorations.com.au",
+        "title": "The Risks of Pressure Washing Tile Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.overthetoproofing.com.au/colorbond-vs-tile-roofing-which-is-best-for-queensland-homes",
+        "domain": "overthetoproofing.com.au",
+        "title": "Which is Best for Queensland Homes?",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.leakyroof.com.au/blog/guide-to-roofing-materials",
+        "domain": "leakyroof.com.au",
+        "title": "Guide to Roofing Materials for Australian Homes - Leaky Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.monier.com.au/inspiration/why-tiles/which-roof-tiles-are-the-best/",
+        "domain": "monier.com.au",
+        "title": "Which roof tiles are the best | Monier Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://pressclean.com.au/guides/how-to-clean-roof-tiles/",
+        "domain": "pressclean.com.au",
+        "title": "How to Clean Roof Tiles: Concrete & Terracotta, Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.smartchoiceroofrestorations.com.au/understanding-different-roof-cleaning-methods/",
+        "domain": "smartchoiceroofrestorations.com.au",
+        "title": "Understanding Different Roof Cleaning Methods",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://guttercleaningmelbourne.com.au/blog/different-roof-tiles-can-make-gutter-cleaning-easier/",
+        "domain": "guttercleaningmelbourne.com.au",
+        "title": "Different Roof Tiles can make Gutter Cleaning easier",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://azroof.com/best-materials-for-tile-roofs",
+        "domain": "azroof.com",
+        "title": "Best Materials for Tile Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://sydneytileroofpainting.com.au/is-chemical-roof-cleaning-safe-for-all-roof-tile-types/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Is Chemical Roof Cleaning Safe for All Tile Types?",
+        "kind": "own"
+      },
+      {
+        "position": 34,
+        "url": "https://www.youtube.com/watch?v=BKdm8Qd2uBo",
+        "domain": "youtube.com",
+        "title": "How To Properly Clean Your Concrete Tile Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://www.rapidroofservices.com.au/colorbond-roof-vs-tile-roof-what-is-best-for-your-home",
+        "domain": "rapidroofservices.com.au",
+        "title": "Colorbond Roof vs Tile Roof: What's Best For Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://roofguardroofing.com.au/cleaning-roof-tiles-your-complete-guide/",
+        "domain": "roofguardroofing.com.au",
+        "title": "Cleaning Roof Tiles: Your Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://vivaroofrestoration.com.au/colorbond-vs-tile-roof-what-do-homeowners-prefer/",
+        "domain": "vivaroofrestoration.com.au",
+        "title": "Colorbond vs Tile Roof: What Do Homeowners Prefer?",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://tomkatroofing.com.au/roof-maintenance-for-different-materials-tile-metal/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tile vs Metal Roof Maintenance: What You Need to Do",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://eufouria.com.au/guide-to-roof-tile-types-in-australia-and-how-to-repair-them/",
+        "domain": "eufouria.com.au",
+        "title": "Guide to Roof Tile Types in Australia and How to Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://evobuild.com.au/step-by-step-guide-on-how-to-clean-roof-tiles/",
+        "domain": "evobuild.com.au",
+        "title": "How to Clean Roof Tiles: A Step By Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://evolvingelements.com.au/roof-tile-cleaning-systems/",
+        "domain": "evolvingelements.com.au",
+        "title": "Roof Tile Cleaning Systems | Professional Methods",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://stormcallroofing.com.au/which-tile-roof-is-best-weighing-the-pros-cons-of-different-materials/",
+        "domain": "stormcallroofing.com.au",
+        "title": "Which Tile Roof Is Best? Weighing the Pros & Cons of ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://duravex.com.au/ultimate-roof-tile-cleaning-a-step-by-step-guide-for-sparkling-results/",
+        "domain": "duravex.com.au",
+        "title": "Ultimate Roof Tile Cleaning A Guide for Sparkling Results",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.youtube.com/watch?v=jwOzvueDjZg",
+        "domain": "youtube.com",
+        "title": "Which Roof Cleaning Method is Best For You?",
+        "kind": "directory"
+      },
+      {
+        "position": 45,
+        "url": "https://www.lateralbuildingdesign.com.au/types-of-roofing-materials-to-consider/",
+        "domain": "lateralbuildingdesign.com.au",
+        "title": "Types of Roofing Materials to Consider",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://roofrestorationsouthperth.com.au/best-roofing-materials/",
+        "domain": "roofrestorationsouthperth.com.au",
+        "title": "6 Best Roofing Materials: How to Find the Right Match for ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.certifiedroofing.com.au/roof-material-types/",
+        "domain": "certifiedroofing.com.au",
+        "title": "Roof Material Types",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://apexsydroofing.com.au/resources/tile-vs-metal-roofing-which-material-offers-greater-longevity-and-lower-maintenance/",
+        "domain": "apexsydroofing.com.au",
+        "title": "Tile vs. Metal Roofing: Which Material Offers Greater ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://westlinkcommercialcleaning.com.au/how-to-clean-roof-tiles/",
+        "domain": "westlinkcommercialcleaning.com.au",
+        "title": "High Pressure vs Soft Wash: Which Saves Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.amazingroofrestoration.com.au/material-options-choose-roof/",
+        "domain": "amazingroofrestoration.com.au",
+        "title": "What Material Options Should You Choose for your Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://toproofrestorationadelaide.com.au/blog/roof-tile-types-explained/",
+        "domain": "toproofrestorationadelaide.com.au",
+        "title": "Roof Tile Types Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://roofrestorersperth.com.au/posts/colorbond-vs-tile-roof-perth/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Colorbond vs Tile Roofs in Perth: Which Is Better?",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.wrightcrewroofing.com.au/blog/metal-vs-tile-what-is-best-for-australian-weather",
+        "domain": "wrightcrewroofing.com.au",
+        "title": "https://www.wrightcrewroofing.com.au/blog/metal-vs...",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://vicwideroofcleaning.co/blog/does-roof-cleaning-damage-tiles/",
+        "domain": "vicwideroofcleaning.co",
+        "title": "Does roof cleaning damage tiles? | VicWide Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.shepherdtileroofing.com/blog/clean-tile-roof-safely/",
+        "domain": "shepherdtileroofing.com",
+        "title": "Clean Tile Roof Safely: Tips for Damage-Free Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://baysideroofrestorations.com.au/blog/types-of-roofing-material-benefits/",
+        "domain": "baysideroofrestorations.com.au",
+        "title": "Different Types of Roofing Materials and Their Benefits",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://waterattack.com.au/blog/roof-tile-cleaning/",
+        "domain": "waterattack.com.au",
+        "title": "How To Clean & Restore Roof Tiles Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://vertecroofing.com.au/roof-tile-types/",
+        "domain": "vertecroofing.com.au",
+        "title": "Roof Tile Types: What Are My Roof Tiling Options?",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://sydneyroofingandgutters.com.au/guides/3-ways-to-clean-a-tile-roof/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "3 Ways to Clean a Tile Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://topglaze.com.au/blog/why-does-your-roof-tiles-need-a-cleaning/",
+        "domain": "topglaze.com.au",
+        "title": "Why Roof Tile Cleaning Matters | Benefits & How Often",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.permacoat.com.au/blog/high-pressure-vs-soft-wash-roof-cleaning-which-is-better-for-perth-roofs/",
+        "domain": "permacoat.com.au",
+        "title": "High-Pressure vs Soft Wash Cleaning Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.youtube.com/watch?v=HZsMTH4xa-A",
+        "domain": "youtube.com",
+        "title": "The SAFEST Way to SOFT WASH a Roof (full tutorial)",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://www.monier.com.au/inspiration/articles/how-to-choose-the-best-roof-for-your-location/",
+        "domain": "monier.com.au",
+        "title": "How to choose the best roof for your location",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.m3m.com.sg/what-type-of-roofing-tiles-is-best-for-your-home/",
+        "domain": "m3m.com.sg",
+        "title": "What Type of Roofing Tiles is Best for Your Home?",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.washrite.com.au/blog-item/what-is-the-best-thing-to-clean-a-roof-with",
+        "domain": "washrite.com.au",
+        "title": "What Is the Best Thing to Clean a Roof With?",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://dolphinroofing.com.au/blog/best-methods-for-tile-roof-cleaning/",
+        "domain": "dolphinroofing.com.au",
+        "title": "Best Methods for Tile Roof Cleaning | Things No One Tells ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://toowongroofing.com.au/top-roofing-materials-compared-metal-and-tile/",
+        "domain": "toowongroofing.com.au",
+        "title": "Top Roofing Materials Compared: Metal and Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.melbournequalityroofing.com.au/blog/post/guide-to-understand-different-types-of-roof-tiles/",
+        "domain": "melbournequalityroofing.com.au",
+        "title": "Guide to Understand Different Types of Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=SmKK6u3muWs",
+        "domain": "youtube.com",
+        "title": "What Chemicals Do Professional Roof Cleaners Actually Use?",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://canberralocalroofers.com.au/colorbond-vs-tile-roof-which-is-best-for-your-home/",
+        "domain": "canberralocalroofers.com.au",
+        "title": "Colorbond vs. Tile Roof Showdown: Choosing the Best ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://innovateroofing.com.au/blog/colorbond-vs-tile-roofing",
+        "domain": "innovateroofing.com.au",
+        "title": "Colorbond vs Tile Roofing: Which is Best for Sydney Homes?",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://sydneytileroofpainting.com.au/which-roof-cleaning-method-is-safest-for-tiles/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "How to Clean Roof Tiles Safely | Methods Compared",
+        "kind": "own"
+      },
+      {
+        "position": 73,
+        "url": "https://pressurecleaningguys.com.au/blog/the-ultimate-guide-to-roof-cleaningpressure-clean-your-tile-roof/",
+        "domain": "pressurecleaningguys.com.au",
+        "title": "Pressure Clean Your Tile Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://theslateroofingcompany.com.au/uncategorised/5-key-types-of-roofing-materials/",
+        "domain": "theslateroofingcompany.com.au",
+        "title": "5 key types of roofing materials",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://roofrepairquote.com.au/a-complete-guide-to-various-types-of-roof-tiles/",
+        "domain": "roofrepairquote.com.au",
+        "title": "Types of Roof Tiles in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://tomkatroofing.com.au/different-types-of-roof-tiles/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Different Types of Roof Tiles Explained for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://evobuild.com.au/roof-tile-material-types-their-pros-cons-and-costs/",
+        "domain": "evobuild.com.au",
+        "title": "Roof Tile Material Types & Their Pros, Cons, and Costs",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://singhroofing.com.au/the-right-cleaning-method-for-different-rooftop-types/",
+        "domain": "singhroofing.com.au",
+        "title": "The Right Cleaning Method For Different Rooftop Types",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=FlMOW2fZbcU",
+        "domain": "youtube.com",
+        "title": "HOW TO CLEAN A CONCRETE ROOF WITHOUT PRESSURE ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.rooflife-oregon.com/blog/ten-types-roof-tiles/",
+        "domain": "rooflife-oregon.com",
+        "title": "Roof Tile Types: Explanation + Pros & Cons of Each",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.dk-roofingsolutions.com/article/30/which-roof-tiles-are-best/",
+        "domain": "dk-roofingsolutions.com",
+        "title": "Which Roof Tile Should I Use on My House? Pros and Cons",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=1QWdIlYIFCw&vl=en",
+        "domain": "youtube.com",
+        "title": "The only roof tile cleaning guide you need to watch",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.dragonroofing.com.au/blog/which-tiled-roofing-is-most-weather-resistant",
+        "domain": "dragonroofing.com.au",
+        "title": "Which Tiled Roofing Is Most Weather Resistant?",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.allcoastroofing.com.au/blog/choosing-best-roofing-material-australia-climate-tile-or-colorbond/",
+        "domain": "allcoastroofing.com.au",
+        "title": "Choosing the Best Roofing Material for Australia's Climate",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://colonyroofers.com/learningcenter/roofing-tiles-compared-best",
+        "domain": "colonyroofers.com",
+        "title": "Roofing Tiles Compared: Which Types of Tiles are Best?",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/shorts/MXQacBRsbYg",
+        "domain": "youtube.com",
+        "title": "Proof That Our Low Pressure Cleaning Doesn't Damage Your ...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://roofrightrestorations.com.au/blog/tile-vs-slate-which-is-best",
+        "domain": "roofrightrestorations.com.au",
+        "title": "RoofRight Restorations- Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://budgetroofpainting.com.au/which-roof-material-is-the-most-fire-resistant/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Which Roofing Material Resists Fire Best?",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://elrroofing.com.au/",
+        "domain": "elrroofing.com.au",
+        "title": "ELR Roofing | Colorbond Roofing Specialists Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=zBVm2ILD0Yo",
+        "domain": "youtube.com",
+        "title": "What Chemical Is Used To Clean Roof Tiles?",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://distinctiveroofing.net/blog/roof-tile-types/",
+        "domain": "distinctiveroofing.net",
+        "title": "Roof Tile Types Guide To Style Materials And Advantages",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.youtube.com/watch?v=_xOn7dNHYvg",
+        "domain": "youtube.com",
+        "title": "Which type of Tile Roof is the most DURABLE: Clay, Concrete, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=5HsrkIdnugo",
+        "domain": "youtube.com",
+        "title": "Why Pressure Washing Roofs Is Usually a Bad Idea",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://evobuild.com.au/how-to-choose-the-right-roof-tiles/",
+        "domain": "evobuild.com.au",
+        "title": "How to Choose the Right Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=1AqgQz9S304",
+        "domain": "youtube.com",
+        "title": "Why Pressure Washing Can Destroy Roof Tiles",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 33
+  },
+  "chosen": [
+    "https://evolvingelements.com.au/best-roof-cleaners/",
+    "https://optiklean.com.au/roof-pressure-cleaning-metal-vs-tile-roof-techniques/",
+    "https://www.waspindustries.com.au/roof-cleaning-in-newcastle-pressure-washing-vs-soft-washing-tile-roofs/",
+    "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+    "https://www.assuredroofing.com.au/blog/how-to-clean-roof-tiles"
+  ],
+  "chosenAt": "2026-12-28T04:47:23.728Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/is-chemical-roof-cleaning-safe-for-all-roof-tile-types",
+    "ok": true,
+    "title": "Is Chemical Roof Cleaning Safe? Tile Types Compared",
+    "meta": "How roof cleaning chemicals work, how concrete, terracotta and slate react and how gardens and water tanks are protected.",
+    "h1": "Is Chemical Roof Cleaning Safe for All Tile Types?",
+    "headings": [
+      "H1: Is Chemical Roof Cleaning Safe for All Tile Types?",
+      "H2: How Roof Cleaning Chemicals Work",
+      "H2: Concrete, Terracotta and Slate Compared",
+      "H2: Protecting Gardens and Water Tanks",
+      "H2: When to Call a Professional Roofer",
+      "H3: Is chemical roof cleaning safe?",
+      "H3: Will roof cleaning chemicals kill my plants?",
+      "H3: Do I need to disconnect my water tank?"
+    ],
+    "words": 362,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://evolvingelements.com.au/best-roof-cleaners/",
+      "ok": true,
+      "title": "Best Roof Cleaners For Tile, Colorbond & Terracotta",
+      "meta": "Compare the best roof cleaners for concrete tile, terracotta and Colorbond roofs. Learn how to choose safe cleaning chemistry without damaging roof surfaces.",
+      "h1": "",
+      "headings": [
+        "H2: Why Choosing the Best Roof Cleaners Matters",
+        "H2: Step 1 – Identify Your Roof Type",
+        "H3: 1. Concrete Roof Tiles",
+        "H3: 2. Terracotta / Clay Roof Tiles",
+        "H3: 3. Colorbond & Other Metal Roofs",
+        "H2: Step 2 – Diagnose What You’re Trying to Remove",
+        "H2: Step 3 – Understand the Main Roof Cleaning Methods",
+        "H3: Soft Washing",
+        "H3: Pressure Washing",
+        "H3: Biocidal Leave-On Treatments",
+        "H3: Manual & Mild Detergent Cleaning",
+        "H2: Best Cleaners for Concrete Tile Roofs",
+        "H3: Recommended Cleaners",
+        "H3: Avoid",
+        "H2: Best Cleaners for Terracotta & Clay Roofs",
+        "H3: Recommended Cleaners",
+        "H3: Avoid",
+        "H2: Best Cleaners for Colorbond & Metal Roofs",
+        "H3: Recommended Cleaners",
+        "H3: Avoid",
+        "H2: Quick Comparison Table",
+        "H2: Safety, Runoff & Environment",
+        "H2: Final Decision Framework",
+        "H3: Leave A Comment Cancel reply"
+      ],
+      "words": 1220,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://optiklean.com.au/roof-pressure-cleaning-metal-vs-tile-roof-techniques/",
+      "ok": true,
+      "title": "Roof Pressure Cleaning: Metal vs Tile Roof Techniques",
+      "meta": "If you’re opting for roof cleaning, here’s a guide for a metal or tile roof. The techniques differ, so discover the type you want for your roof. Read on for more details.",
+      "h1": "Categories",
+      "headings": [
+        "H2: Pressure Cleaning Metal Roofs",
+        "H2: Pressure Cleaning Tile Roof",
+        "H2: Comparing Both Techniques",
+        "H3: Leave a Reply Cancel reply",
+        "H1: Categories",
+        "H1: Recent Posts",
+        "H1: Archives"
+      ],
+      "words": 805,
+      "faqs": 0,
+      "schemaTypes": [
+        "CommentAction",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.waspindustries.com.au/roof-cleaning-in-newcastle-pressure-washing-vs-soft-washing-tile-roofs/",
+      "ok": true,
+      "title": "Pressure Washing vs. Soft Washing Tile Roofs Newcastle",
+      "meta": "Explore two cleaning methods, pressure washing vs soft washing &amp; compare their effects on tile roofs, considering mould, preferred techniques and costs.",
+      "h1": "",
+      "headings": [
+        "H2: Frequently Asked Questions ( FAQs):",
+        "H3: Q1. Is pressure washing safe for all types of tile roofs?",
+        "H3: Q2: How often should I have my tile roof cleaned in Newcastle?",
+        "H3: Q3: What cleaning solutions are used in soft washing?",
+        "H3: Q4: Which cleaning method is more cost effective in the long run?",
+        "H2: Effects of Weather & Mould on Tile Roofs",
+        "H2: Pressure Washing vs. Soft Washing",
+        "H4: Pressure Washing:",
+        "H4: Soft Washing:",
+        "H2: Duration of the Cleaning Process",
+        "H2: Restoring and Preserving Roof Appearance",
+        "H2: Balancing Expense and Value",
+        "H2: Conclusion",
+        "H3: Wasp Industries Service Areas"
+      ],
+      "words": 1158,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.assuredroofing.com.au/blog/how-to-clean-roof-tiles",
+      "ok": true,
+      "title": "How to Clean Roof Tiles Safely | Soft Wash vs Pressure Wash",
+      "meta": "How to clean roof tiles safely: soft wash vs pressure wash, killing moss and lichen properly, DIY risks, and what roof cleaning costs in Melbourne.",
+      "h1": "",
+      "headings": [
+        "H2: Why moss and lichen actually matter",
+        "H2: Pressure washing vs soft washing (the part that ruins roofs)",
+        "H2: How we clean a tile roof properly",
+        "H2: Can you clean your own roof tiles?",
+        "H2: Killing moss properly (not just knocking it off)",
+        "H2: What roof cleaning costs in Melbourne",
+        "H2: When cleaning is not enough",
+        "H2: Sources and methodology",
+        "H3: Where the numbers come from",
+        "H3: How we worked them out",
+        "H3: Worried about your roof?",
+        "H2: Frequently asked questions",
+        "H3: Ryan Airey",
+        "H2: Keep reading",
+        "H3: Melbourne roof maintenance calendar: what each month does to your roof",
+        "H3: Melbourne rainfall by suburb, and what it means for your roof",
+        "H3: Hail damage on Melbourne roofs: what breaks, what doesn’t, and what to do"
+      ],
+      "words": 1804,
+      "faqs": 6,
+      "schemaTypes": [
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "City",
+        "State",
+        "PropertyValue",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "ImageObject",
+        "WebSite",
+        "WebPage"
+      ],
+      "tables": 2
+    }
+  ],
+  "report": {
+    "summary": "The page gives a correct answer-first verdict and a useful three-row tile comparison table, but at 362 words it is roughly a third of the length of the ranking pages (805 to 1,804 words), it carries no schema, and it never explains what is actually in roof cleaning chemicals or what to avoid on each tile type. Competitors win on depth: named cleaning methods, per-tile 'recommended and avoid' lists, a safety and runoff section, and, in the strongest case (assuredroofing.com.au), 6 FAQs, 2 tables, sources and rich schema.",
+    "scoreNow": 42,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 13,
+        "max": 25,
+        "reason": "The page covers 4 topics (how chemicals work, 3 tile types, runoff, when to call a pro), while competitors also cover cleaning solution types, leave-on biocides versus wash-off treatments, what to avoid per tile, mould versus lichen and moss, and cleaning frequency."
+      },
+      {
+        "area": "Keywords used",
+        "points": 8,
+        "max": 20,
+        "reason": "The page uses 'chemical roof cleaning' and 'roof cleaning chemicals' but none of the 590-volume informational terms such as 'cleaning a tile roof', 'washing roof tiles' or 'cleaning tiled roof', and it names no chemical or biocide types, which 2 of 4 competitors do."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 short FAQs with one-line answers, against 6 on assuredroofing.com.au and 4 question headings on waspindustries.com.au; none of its answers reaches 40 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 362 words against a competitor range of 805 to 1,804 words (average about 1,250)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has 4 H2s, a key takeaways block, a contents list and 1 comparison table, against up to 9 H2s with H3 subsections and 2 tables on the leading competitor; the H2s are also statements rather than questions."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page carries no schema types, while 3 of 4 competitors carry WebPage plus BlogPosting, Person or Service schema."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a named author and an updated date, but it does not mention the business's licence or 25 years of experience, and it carries no Person schema; assuredroofing.com.au adds a sources and methodology section."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Direct answer on safety",
+        "evidence": "Chemical roof cleaning is safe for most tiles when the right product is used at the right strength."
+      },
+      {
+        "topic": "How the treatments work",
+        "evidence": "H2: How Roof Cleaning Chemicals Work, which says they are sprayed on, left to work and rinsed at low pressure"
+      },
+      {
+        "topic": "Tile type comparison table",
+        "evidence": "H2: Concrete, Terracotta and Slate Compared, with a 3-row table (how it reacts, care needed)"
+      },
+      {
+        "topic": "Garden, pet and pond protection",
+        "evidence": "H2: Protecting Gardens and Water Tanks: water beds before and after, cover plants and fish ponds, keep pets inside"
+      },
+      {
+        "topic": "Rainwater tank disconnection",
+        "evidence": "Disconnect rainwater tanks before treatment and until the roof has rinsed clean"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways block near the top of the page"
+      },
+      {
+        "topic": "Call to a professional",
+        "evidence": "H2: When to Call a Professional Roofer, with the link 'book soft wash roof cleaning'"
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What is actually in roof cleaning chemicals (biocides, chlorine-based washes, detergents)",
+        "why": "Both evolvingelements.com.au (Biocidal Leave-On Treatments, Mild Detergent) and waspindustries.com.au (What cleaning solutions are used) name the solution types; our page never says which chemicals it means",
+        "keywords": [
+          "roof cleaning chemicals",
+          "chemical roof cleaning"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "What to avoid on each tile type",
+        "why": "evolvingelements.com.au gives a separate 'Avoid' list for concrete and terracotta; our table only hints at the risks for each tile",
+        "keywords": [
+          "cleaning a tile roof",
+          "cleaning tiled roof"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Leave-on treatments versus spray and rinse",
+        "why": "evolvingelements.com.au and assuredroofing.com.au separate leave-on biocides from wash-off cleaning, which decides how long tanks stay disconnected",
+        "keywords": [
+          "washing roof tiles"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Glazed versus unglazed terracotta reaction",
+        "why": "Our table mentions unglazed terracotta only; glazed tiles behave differently and searchers compare the two",
+        "keywords": [
+          "cleaning terracotta roof tiles"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Moss, lichen and mould: which chemical kills which",
+        "why": "assuredroofing.com.au (Why moss and lichen actually matter, Killing moss properly) and evolvingelements.com.au (Diagnose What You're Trying to Remove) both cover this",
+        "keywords": [
+          "cleaning tile roof"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Chemical cleaning before painting or sealing",
+        "why": "This topic links our cleaning content to the core tile painting service; our table only says 'rinse well before painting'",
+        "keywords": [
+          "chemical roof cleaning"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Signs a chemical has damaged tiles",
+        "why": "No competitor covers it well, which makes it a chance to add information the ranking pages lack (etching, bleaching, chalky surface)",
+        "keywords": [
+          "is chemical roof cleaning safe"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Safety, runoff and stormwater",
+        "why": "evolvingelements.com.au has a full 'Safety, Runoff & Environment' section; ours covers gardens and tanks but not drains or neighbours",
+        "keywords": [
+          "roof cleaning chemicals"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "How chemicals compare with pressure washing (brief mention only)",
+        "why": "All 4 competitors contrast the two methods, but /which-roof-cleaning-method-is-safest-for-tiles owns the method comparison, so this page should only mention it and link",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "low"
+      },
+      {
+        "topic": "How often a tile roof needs chemical treatment",
+        "why": "waspindustries.com.au answers 'How often should I have my tile roof cleaned'",
+        "keywords": [
+          "cleaning a tile roof"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "is chemical roof cleaning safe",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1 and opening answer"
+      },
+      {
+        "keyword": "chemical roof cleaning",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "opening paragraph and the new section 'What Is in Roof Cleaning Chemicals?'"
+      },
+      {
+        "keyword": "roof cleaning chemicals",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H2 'How Roof Cleaning Chemicals Work' and FAQ"
+      },
+      {
+        "keyword": "cleaning a tile roof",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "intro sentence in the tile comparison section"
+      },
+      {
+        "keyword": "cleaning tiled roof",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section 'What to Avoid on Each Tile Type'"
+      },
+      {
+        "keyword": "washing roof tiles",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section 'Leave-On Treatments or Spray and Rinse?'"
+      },
+      {
+        "keyword": "cleaning terracotta roof tiles",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "terracotta row and the glazed versus unglazed note, with a brief link to /terracotta-roof-tile-cleaning"
+      }
+    ],
+    "recommended": {
+      "title": "Is Chemical Roof Cleaning Safe? | Sydney Tile Roof Painting",
+      "meta": "Is chemical roof cleaning safe on tiles? See how concrete, terracotta and slate react, what to avoid and how Sydney gardens and rainwater tanks are protected.",
+      "h1": "Is Chemical Roof Cleaning Safe for All Tile Types?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How Roof Cleaning Chemicals Work",
+        "what": "Rename it to 'How Do Roof Cleaning Chemicals Work?' and open with a 40 to 60 word answer. Then explain that leave-on biocides keep working as rain falls, while spray and rinse washes act within hours."
+      },
+      {
+        "action": "add",
+        "section": "What Is in Roof Cleaning Chemicals?",
+        "what": "Describe the main families (biocide treatments, chlorine-based washes, mild detergents) in general terms and say which ones suit tiles. Do not name brands or claim any product the business uses unless the client confirms it."
+      },
+      {
+        "action": "improve",
+        "section": "Concrete, Terracotta and Slate Compared",
+        "what": "Add a sentence using 'cleaning a tile roof' and a column for 'Avoid' to the table. Split terracotta into glazed and unglazed rows, and add a brief link to /terracotta-roof-tile-cleaning. For slate, mention it briefly and link to /whats-the-best-way-to-clean-a-slate-roof-without-damage."
+      },
+      {
+        "action": "add",
+        "section": "What to Avoid on Each Tile Type",
+        "what": "Write a short list per tile type of the products and strengths that cause etching, bleaching or a chalky surface, working in 'cleaning tiled roof' naturally."
+      },
+      {
+        "action": "add",
+        "section": "Leave-On Treatments or Spray and Rinse?",
+        "what": "Explain how the choice changes how long tanks stay disconnected and how the roof looks over the following weeks, using 'washing roof tiles' in context. For pressure versus soft washing, mention it briefly and link to /which-roof-cleaning-method-is-safest-for-tiles."
+      },
+      {
+        "action": "add",
+        "section": "How Can You Tell a Chemical Has Damaged Your Tiles?",
+        "what": "List the visible signs (etched slate, faded or patchy terracotta, powdery concrete surface) and what a roofer checks. This adds information the ranking pages leave out."
+      },
+      {
+        "action": "improve",
+        "section": "Protecting Gardens and Water Tanks",
+        "what": "Add a lead answer and a short note on keeping runoff out of stormwater drains and off neighbouring gardens. Keep the existing tank and pet guidance."
+      },
+      {
+        "action": "add",
+        "section": "Does Chemical Cleaning Affect Painting or Sealing Later?",
+        "what": "Explain why the roof must be fully rinsed and dry before coating, and link briefly to /is-it-important-to-prime-your-roof-before-painting and /our-services/concrete-tile-roof-painting."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "State the business's licence and 25 years of tile roof work as facts once the client confirms the licence number. Keep the existing 'book soft wash roof cleaning' link and mention /roof-cleaning-cost-sydney briefly for price questions."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Expand each FAQ answer to 40 to 60 words, add 2 to 3 more questions from the new sections, and mark the page up with Article, Person, BreadcrumbList and FAQPage schema that mirrors the visible Q&As word for word, with dateModified set."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is chemical roof cleaning safe?",
+        "a": "Yes, chemical roof cleaning is safe for most tiles when the right product is used at the right strength. The bigger risk is the runoff, because it can reach plants, pets and rainwater tanks. Managing that runoff, and matching the product to the tile, is what keeps the job safe."
+      },
+      {
+        "q": "Is chemical cleaning safe on concrete, terracotta and slate tiles?",
+        "a": "Concrete tiles tolerate most roof cleaning treatments but need a thorough rinse before painting. Unglazed terracotta absorbs more, so it needs the correct strength and a full rinse. Slate can be stained or etched by the wrong product, so only a slate-safe product should be used."
+      },
+      {
+        "q": "Will roof cleaning chemicals kill my plants?",
+        "a": "They can if the runoff is not managed. Water your garden beds before and after treatment so the plants absorb less of the runoff. Cover delicate plants and fish ponds while the roof is treated, and control where the runoff goes until the roof has been rinsed."
+      },
+      {
+        "q": "Do I need to disconnect my water tank?",
+        "a": "Yes. Disconnect your rainwater tank before the roof is treated, and keep it disconnected until the roof has been rinsed clean. This stops treated runoff from entering the water you store, which matters most if you use the tank for drinking, cooking or watering edible plants."
+      },
+      {
+        "q": "How do roof cleaning chemicals work?",
+        "a": "Roof cleaning treatments kill moss, lichen and mould rather than blasting them off. They are sprayed on and left to work so the growth dies back, then rinsed away at low pressure. Some treatments keep working for weeks afterwards, as rain gradually washes the dead growth off the tiles."
+      },
+      {
+        "q": "What causes most problems with chemical roof cleaning?",
+        "a": "Using the wrong strength or the wrong product causes most problems. An unsuitable product can stain or etch slate, and too strong a mix can harm unglazed terracotta. Poorly managed runoff can damage gardens. Getting the product, strength and runoff right takes experience, so match the method to your tiles."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "evolvingelements.com.au",
+        "note": "Gives each roof type its own 'Recommended Cleaners' and 'Avoid' lists, adds a quick comparison table and a safety, runoff and environment section, all with BlogPosting and Person schema across 1,220 words."
+      },
+      {
+        "domain": "assuredroofing.com.au",
+        "note": "Runs the deepest page at 1,804 words, with 6 FAQs, 2 tables, a named author, a sources and methodology section and Service schema."
+      },
+      {
+        "domain": "waspindustries.com.au",
+        "note": "Answers 4 direct questions near the top, including which cleaning solutions are used and how often a tile roof should be cleaned."
+      },
+      {
+        "domain": "optiklean.com.au",
+        "note": "Uses a single comparison table to set techniques side by side, which makes its answer easy to lift into a featured snippet."
+      }
+    ]
+  },
+  "aiUsd": 0.1967,
+  "reportAt": "2026-12-28T04:48:36.980Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
