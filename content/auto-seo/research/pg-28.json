@@ -1,0 +1,1932 @@
+{
+  "pageId": "pg-28",
+  "path": "/how-to-safely-dispose-of-leftover-roof-paint-and-materials",
+  "keyword": "how to dispose of leftover roof paint in sydney",
+  "createdAt": "2026-12-28T04:38:31.281Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594769",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.paintback.com.au/",
+      "domain": "paintback.com.au",
+      "title": "Paintback: Home",
+      "position": 1
+    },
+    {
+      "url": "https://www.cleanaway.com.au/hazardous-waste/paint",
+      "domain": "cleanaway.com.au",
+      "title": "Paint Waste Disposal & Recycling Services",
+      "position": 3
+    },
+    {
+      "url": "https://circlepaints.org.au/pages/our-story",
+      "domain": "circlepaints.org.au",
+      "title": "About us",
+      "position": 5
+    },
+    {
+      "url": "https://www.dulux.com.au/about-us/community-partnerships/paintback/",
+      "domain": "dulux.com.au",
+      "title": "Paintback - Find a Paint Disposal Near You",
+      "position": 7
+    },
+    {
+      "url": "http://recyclingnearyou.com.au/material/work/paint",
+      "domain": "recyclingnearyou.com.au",
+      "title": "Recycling Paint & Solvents",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "disposing of paint near me",
+      "volume": 1000,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint recycle near me",
+      "volume": 1000,
+      "difficulty": 33,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint recycling near me",
+      "volume": 1000,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "recycling paint near me",
+      "volume": 1000,
+      "difficulty": 13,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint disposal near me",
+      "volume": 1000,
+      "difficulty": 33,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint back",
+      "volume": 880,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paintback",
+      "volume": 880,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dispose of paint",
+      "volume": 590,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposing of paint",
+      "volume": 590,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposing paint",
+      "volume": 590,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint box",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint disposal",
+      "volume": 590,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paintbucket",
+      "volume": 590,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dispose of paint tins",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposing of paint cans",
+      "volume": 480,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "empty paint can",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "empty paint cans",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "empty paint container",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "empty paint tin",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "empty paint tins",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to dispose of paint",
+      "volume": 480,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint can",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint can disposal",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint cans",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint clearance centre",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint tin empty",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint tins empty",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aerosol spray can disposal",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bunnings empty paint tins",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where can you dispose of paint",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where dispose paint",
+      "volume": 390,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to dispose of paint",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to get rid of paint",
+      "volume": 390,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paintback near me",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how can i dispose of paint cans",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i dispose of paint cans",
+      "volume": 320,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to dispose of paint tins",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to get rid of paint cans",
+      "volume": 320,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to recycle paint cans",
+      "volume": 320,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint away",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint away sunshine",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paintaway",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint in tin",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bunnings paint disposal",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint disposal bunnings",
+      "volume": 260,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint sales",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paintback locations",
+      "volume": 260,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposal of old paint",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dispose of old paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how dispose of old paint",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to dispose of old paint",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to get rid of old paint",
+      "volume": 210,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to recycle old paint",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "minus paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "old paint disposal",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint recycle",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint recycling",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint waste disposal near me",
+      "volume": 210,
+      "difficulty": 10,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "recycle paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "recycled paint",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "recycled paints",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repainting",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaints",
+      "volume": 210,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where can i dispose of old paint",
+      "volume": 210,
+      "difficulty": 10,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where can i dispose of paint cans",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where can i dispose of paint tins",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where can i recycle paint",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to dispose of old paint",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to dispose of paint cans",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to dispose of paint tins",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to get rid of paint cans",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to take old paint",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bristol paint penrith",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "dandenong paint shop",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposal of paint melbourne",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposing of paint melbourne",
+      "volume": 170,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "disposing of paint sydney",
+      "volume": 170,
+      "difficulty": 16,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint disposal melbourne",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint disposal sydney",
+      "volume": 170,
+      "difficulty": 14,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint recycling sydney",
+      "volume": 170,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where can i dispose of paint near me",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to dispose of old paint near me",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to dispose of paint near me",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to get rid of old paint",
+      "volume": 50,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0644,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594769",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:42:26.597Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.paintback.com.au/",
+        "domain": "paintback.com.au",
+        "title": "Paintback: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.cityofsydney.nsw.gov.au/waste-recycling-services/dispose-household-chemicals",
+        "domain": "cityofsydney.nsw.gov.au",
+        "title": "Dispose of household chemicals - City of Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.cleanaway.com.au/hazardous-waste/paint",
+        "domain": "cleanaway.com.au",
+        "title": "Paint Waste Disposal & Recycling Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.facebook.com/cityofsydney/posts/diy-leftovers-cramping-your-space-drop-off-old-paint-thinners-and-more-at-our-fr/1525120732990213/",
+        "domain": "facebook.com",
+        "title": "DIY leftovers cramping your space? Drop off old paint ...",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://circlepaints.org.au/pages/our-story",
+        "domain": "circlepaints.org.au",
+        "title": "About us",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.facebook.com/cityofryde/videos/recycle-your-unwanted-paint-at-the-community-recycling-centre/391258795200639/",
+        "domain": "facebook.com",
+        "title": "Recycle your unwanted paint at the Community Recycling Centre",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.dulux.com.au/about-us/community-partnerships/paintback/",
+        "domain": "dulux.com.au",
+        "title": "Paintback - Find a Paint Disposal Near You",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "http://recyclingnearyou.com.au/material/work/paint",
+        "domain": "recyclingnearyou.com.au",
+        "title": "Recycling Paint & Solvents",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+        "domain": "epa.nsw.gov.au",
+        "title": "Find Community Recycling Centres and Household Chemical ...",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://kimbriki.com.au/news/kimbriki-now-accepts-paint/",
+        "domain": "kimbriki.com.au",
+        "title": "Kimbriki accepts Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.reddit.com/r/sydney/comments/1m14cip/sydney_water_telling_residents_to_throw_leftover/",
+        "domain": "reddit.com",
+        "title": "Sydney Water telling residents to throw leftover paint in a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.bunnings.com.au/diy-advice/diy-skills/painting/how-to-safely-dispose-of-old-and-unused-paint",
+        "domain": "bunnings.com.au",
+        "title": "How To Safely Dispose Of Old And Unused Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.wattyl.com.au/articles/paint-disposal-australia/",
+        "domain": "wattyl.com.au",
+        "title": "Paint Disposal Australia | Wash-Up, Storage, Reuse & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://otgrubbish.com.au/how-to-dispose-of-paint-sydney/",
+        "domain": "otgrubbish.com.au",
+        "title": "How to Dispose of Paint in Sydney | OTG",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://cleanwaste.com.au/blog/our-blog-1/how-to-dispose-household-chemicals-safely-legally-responsibly-in-sydney-10",
+        "domain": "cleanwaste.com.au",
+        "title": "How to Dispose Household Chemicals Safely, Legally ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://berrybrush.com.au/how-to-dispose-leftover-paint-nsw/",
+        "domain": "berrybrush.com.au",
+        "title": "How to Safely Dispose of Leftover Paint in NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=d8l9FFLyjJU",
+        "domain": "youtube.com",
+        "title": "How To Dispose of Paint the Right Way",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://tippingpointskips.com.au/blog?post=can-skips-take-paint",
+        "domain": "tippingpointskips.com.au",
+        "title": "Can Skips Take Paint? Sydney Disposal Rules",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://recyclemate.com.au/",
+        "domain": "recyclemate.com.au",
+        "title": "Recycle Mate",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://orangepainting.com.au/how-to-dispose-of-paint-sydney/",
+        "domain": "orangepainting.com.au",
+        "title": "How to Dispose of Leftover Paint in Sydney - Orange Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://wheredoesitgo.au/nsw/where-does-it-go/paint-chemicals/",
+        "domain": "wheredoesitgo.au",
+        "title": "Paint disposal in Sydney: drop-offs and handling",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.benedictrecycling.com.au/locations/smeaton-grange-recycling-facility/",
+        "domain": "benedictrecycling.com.au",
+        "title": "Smeaton Grange Waste Recycling Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.nationalrubbishremoval.com.au/blog/how-to-dispose-of-renovation-waste-sydney",
+        "domain": "nationalrubbishremoval.com.au",
+        "title": "How to Dispose of Renovation Waste in Sydney: A Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.littleaussie.com.au/post/how-to-dispose-of-leftover-paint",
+        "domain": "littleaussie.com.au",
+        "title": "Leftover house paint? Take it to Paintback®",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://greenpainters.org.au/Consumer-Information/Paint-Waste-Disposal.htm",
+        "domain": "greenpainters.org.au",
+        "title": "Paint Waste Disposal",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://resourcerecovery.org.au/services/waste-management/mobile-community-recycling/",
+        "domain": "resourcerecovery.org.au",
+        "title": "MCRS",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.rubbishtipnearme.com.au/guides/how-to-dispose-of-paint-australia/",
+        "domain": "rubbishtipnearme.com.au",
+        "title": "How to Dispose of Old Paint in Australia (2026 Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.nine.com.au/tv-shows/the-block/how-to-dispose-of-old-paint-responsibly-20190916-p5r1bf.html",
+        "domain": "nine.com.au",
+        "title": "Clear the shed, cut the clutter: How to dispose of old paint ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://problemwaste.com.au/",
+        "domain": "problemwaste.com.au",
+        "title": "Problem Waste – Mobile Community Recycling Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://kimbriki.com.au/recycling-reuse/recycling/paint/",
+        "domain": "kimbriki.com.au",
+        "title": "Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.gsrc.com.au/recycling",
+        "domain": "gsrc.com.au",
+        "title": "Gow Street Recycling Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.paintback.com.au/find-location",
+        "domain": "paintback.com.au",
+        "title": "FAQ - Collection Locations",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.bingoindustries.com.au/news/liquid-waste-solutions",
+        "domain": "bingoindustries.com.au",
+        "title": "Liquid Waste Solutions Sydney, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.facebook.com/snowymonaroregionalcouncil/posts/how-do-i-dispose-of-or-recycle-oil-and-water-based-paint-did-you-know-recycling/887562541622973/",
+        "domain": "facebook.com",
+        "title": "HOW DO I DISPOSE OF OR RECYCLE OIL AND WATER ...",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://www.thehills.nsw.gov.au/Residents/Waste-Recycling/Reuse-and-Repair/Recycling-Directory/Paint-Disposal-Information",
+        "domain": "thehills.nsw.gov.au",
+        "title": "Paint Disposal Information",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.mitre10.com.au/paintback",
+        "domain": "mitre10.com.au",
+        "title": "Paintback",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://wasteclear.com.au/paint-disposal-sydney/",
+        "domain": "wasteclear.com.au",
+        "title": "Paint Collection & Disposal Sydney - Waste Clear",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://dontreplacerethink.com.au/services/paintback-paint-recycling/",
+        "domain": "dontreplacerethink.com.au",
+        "title": "Paintback – Paint Recycling - Don't replace it. Rethink it.",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://recyclingrooftiles.com.au/roof-tile-recycling-removal-nsw/",
+        "domain": "recyclingrooftiles.com.au",
+        "title": "Sell or Recycle Roof Tiles NSW | Removal & Pickup Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://zerowasteservices.au/blog/our-blog-1/post/paint-waste-disposal-in-sydney-202",
+        "domain": "zerowasteservices.au",
+        "title": "Paint Waste Disposal in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.rubbishtaxi.com.au/how-to-dispose-of-paint-cans-safely-in-sydney/",
+        "domain": "rubbishtaxi.com.au",
+        "title": "How To Dispose Of Paint Cans Safely In Sydney - Rubbish Taxi",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://painterslink.com.au/recycle-paint/",
+        "domain": "painterslink.com.au",
+        "title": "How to Dispose of Paint Tins in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.facebook.com/WilloughbyCityCouncil/videos/got-tricky-household-waste-drop-it-off-at-our-community-recycling-centre-artarmo/1212463077428590/",
+        "domain": "facebook.com",
+        "title": "Got tricky household waste? Drop it off at our Community ...",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://recyclingnearyou.com.au/chemicals/ParramattaNSW",
+        "domain": "recyclingnearyou.com.au",
+        "title": "Household Hazardous Waste Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.mattsskipbins.com.au/can-i-dispose-of-paint-chemicals-in-a-council-bin-or-skip-bin/",
+        "domain": "mattsskipbins.com.au",
+        "title": "Dispose Paint & Chemicals in a Council or Skip Bin",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://sydneyrubbishservices.com.au/paint-disposal-with-sydney-rubbish-services/",
+        "domain": "sydneyrubbishservices.com.au",
+        "title": "Paint Disposal With Sydney Rubbish Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://rubbishremovalsydney.cc/guides/paint-disposal-sydney/",
+        "domain": "rubbishremovalsydney.cc",
+        "title": "Paint Disposal Sydney: Free Drop-Off for Paint and Chemicals",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://dupaint.com.au/paint-disposal-sydney/",
+        "domain": "dupaint.com.au",
+        "title": "Paint Disposal in Sydney: Locations, Drop-off Points & Rules",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.facebook.com/DuluxNZ/videos/leftover-paint-or-paint-pails-dont-store-it-sort-it-world-cleanup-day-is-here-bu/1377306357913157/",
+        "domain": "facebook.com",
+        "title": "Leftover paint or paint pails? Don't store it. Sort it. World ...",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://betterthanbin.com/guides/paint",
+        "domain": "betterthanbin.com",
+        "title": "Paint & Chemical Disposal in Australia | Better Than Bin",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://cleanwaste.com.au/paint-removal-disposal",
+        "domain": "cleanwaste.com.au",
+        "title": "Paint Removal & Disposal | Cleanwaste",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.facebook.com/groups/campbelltownmacarthurcommunitynoticeboardnsw/posts/2336882557103428/",
+        "domain": "facebook.com",
+        "title": "What to do with dried up paint or leftover tiles in ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=zyAY-uv3IWA",
+        "domain": "youtube.com",
+        "title": "How to Safely Dispose of Old Paint",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://wanless.com.au/waste/paint/",
+        "domain": "wanless.com.au",
+        "title": "Secure Paint Disposal - Waste Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.1300rubbish.com.au/articles/how-to-dispose-of-old-paint-tins/",
+        "domain": "1300rubbish.com.au",
+        "title": "How to Safely Dispose of Old and Empty Paint Tins",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.instagram.com/reel/DgymHp_CWxk/",
+        "domain": "instagram.com",
+        "title": "NSW Guide Old insulated panels and installation offcuts ...",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://www.bunnings.com.au/diy-advice/diy-skills/painting/how-to-safely-dispose-of-paint-products",
+        "domain": "bunnings.com.au",
+        "title": "How To Safely Dispose Of Paint Products",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.paulsrubbish.com.au/blog/household-chemical-cleanout-sydney",
+        "domain": "paulsrubbish.com.au",
+        "title": "Household Chemical CleanOut in Sydney: Free Hazardous ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://recyclingrooftiles.com.au/roof-paint/sydney/",
+        "domain": "recyclingrooftiles.com.au",
+        "title": "Roof Paint Sydney | Roof Tile Paint, Primers & Membranes",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://sydneycityrubbish.com.au/what-to-do-with-your-old-paint-and-paint-tins/",
+        "domain": "sydneycityrubbish.com.au",
+        "title": "What to Do with Your Old Paint and Paint Tins?",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://advancepainting.com.au/dispose-paint-responsibly-sydney-guide/",
+        "domain": "advancepainting.com.au",
+        "title": "How to Dispose of Paint Responsibly in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.paintback.com.au/households",
+        "domain": "paintback.com.au",
+        "title": "Households",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.youtube.com/watch?v=Og-zQ53K92E",
+        "domain": "youtube.com",
+        "title": "How to Properly dispose of Old Paint - Garage Cleaning Tip",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.recyclingnearyou.com.au/material/home/paint/WaggaWaggaNSW",
+        "domain": "recyclingnearyou.com.au",
+        "title": "Recycling Paint & Solvents | Recycling Near You",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.rubbishtips.com.au/guides/paint-chemical-disposal/sydney/",
+        "domain": "rubbishtips.com.au",
+        "title": "Paint and chemical drop-off in Sydney, by council | RubbishTips",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.facebook.com/SydneyWater/videos/yeah-nah-paint-down-the-sink-is-a-big-no-no-whether-oil-or-water-based-paint-con/1039220718414234/",
+        "domain": "facebook.com",
+        "title": "Yeah, nah Paint down the sink is a big no-no. Whether oil or ...",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://otgrubbish.com.au/paint-disposal-sydney/",
+        "domain": "otgrubbish.com.au",
+        "title": "Paint Disposal Sydney | Paint Tin Removal From $199",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.mattsskipbins.com.au/renovation-waste-disposal-checklist/",
+        "domain": "mattsskipbins.com.au",
+        "title": "DIY Renovation Waste Disposal Checklist for Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://sydneytileroofpainting.com.au/how-to-safely-dispose-of-leftover-roof-paint-and-materials/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "How to Safely Dispose of Leftover Roof Paint",
+        "kind": "own"
+      },
+      {
+        "position": 70,
+        "url": "https://circlepaints.org.au/",
+        "domain": "circlepaints.org.au",
+        "title": "Circle Paints - Paints that don't cost the Earth",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.willoughby.nsw.gov.au/Residents/Waste-and-recycling/FAQs-and-other-resources/A-Z-of-recycling/Paint-and-paint-tins-household",
+        "domain": "willoughby.nsw.gov.au",
+        "title": "Paint and paint tins (household)",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://zerowasteservices.au/blog/our-blog-1/post/paint-disposal-sydney-77",
+        "domain": "zerowasteservices.au",
+        "title": "Paint Disposal Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.bingoindustries.com.au/our-services/tip-your-waste/greenacre",
+        "domain": "bingoindustries.com.au",
+        "title": "Greenacre Recycling Centre",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.instagram.com/reel/DfgzHWMCLr6/",
+        "domain": "instagram.com",
+        "title": "Got household problem waste sitting in the garage, shed or ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.facebook.com/BlacktownCityCouncil/posts/our-mobile-community-recycling-service-is-an-easy-way-to-safely-dispose-of-house/1264643925690576/",
+        "domain": "facebook.com",
+        "title": "Our mobile community recycling service is an easy way to ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://kimbriki.com.au/news/paint-recycling/",
+        "domain": "kimbriki.com.au",
+        "title": "PAINT RECYCLING AT AREA #3 - HOUSEHOLD ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneyrubbishservices.com.au/removing-hazardous-household-waste/",
+        "domain": "sydneyrubbishservices.com.au",
+        "title": "Removing Hazardous Household Waste",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.facebook.com/HuntersHillCouncil/videos/dispose-of-your-household-problem-waste-safely-and-sustainably-at-our-local-comm/1037837855037944/",
+        "domain": "facebook.com",
+        "title": "Dispose of your household problem waste safely and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://ridlyrubbishremoval.com.au/blog/paint-tin-disposal-guide/",
+        "domain": "ridlyrubbishremoval.com.au",
+        "title": "How To Safely Dispose Of Paint Tins [Updated 2026]",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://scppainting.com.au/how-to-properly-dispose-of-old-paint-in-sydney/",
+        "domain": "scppainting.com.au",
+        "title": "Proper Old Paint Disposal Sydney - SCP Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://rubbishremovalguide.com/au/sydney/guides/paint-batteries-gas-bottle-disposal/",
+        "domain": "rubbishremovalguide.com",
+        "title": "Where to take old paint, batteries and gas bottles in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=K0sAj3bC1Cs",
+        "domain": "youtube.com",
+        "title": "Correct disposal of Chemicals, Oils and Paints",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://www.mynasre.com/materials/paint",
+        "domain": "mynasre.com",
+        "title": "How to recycle paint & household chemicals in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.paintback.com.au/trade",
+        "domain": "paintback.com.au",
+        "title": "Trade",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://budgetroofpainting.com.au/how-to-safely-dispose-of-leftover-roof-paint-materials/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "How To Safely Dispose Of Leftover Roof Paint Materials",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.facebook.com/innerwestcouncil/videos/community-recycling-centres/1144210741028814/",
+        "domain": "facebook.com",
+        "title": "Recycling paint, batteries and gas bottles is easy with our ...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://recyclingnearyou.com.au/chemicals/LaneCoveNSW",
+        "domain": "recyclingnearyou.com.au",
+        "title": "Household Hazardous Waste Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=Q9wJ4xhkRgo",
+        "domain": "youtube.com",
+        "title": "Concrete Roof Tiles Painting 2020",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.rubbishtips.com.au/guides/paint-chemical-disposal/",
+        "domain": "rubbishtips.com.au",
+        "title": "Where to drop off old paint and chemicals, by council",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://zerowasteservices.au/blog/our-blog-1/post/water-based-paint-disposal-in-sydney-102",
+        "domain": "zerowasteservices.au",
+        "title": "Water Based Paint Disposal in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.facebook.com/canadabay/posts/got-household-problem-waste-sitting-in-the-garage-shed-or-cupboard-community-rec/1457547023151397/",
+        "domain": "facebook.com",
+        "title": "Community Recycling Centres NSW: Drop Off Batteries, Paint ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.instagram.com/reel6/reel/DhMQaV2BzKn/",
+        "domain": "instagram.com",
+        "title": "To save water while cleaning these roofing sheets I built this ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/northerninlandregionalwaste/posts/-what-should-you-do-with-leftover-paintif-you-have-old-paint-tins-sitting-in-the/1452842680345163/",
+        "domain": "facebook.com",
+        "title": "Leftover paint disposal at NSW community recycling centres",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://cleanwaste.com.au/",
+        "domain": "cleanwaste.com.au",
+        "title": "Cleanwaste Recycling Solutions: Smart Waste Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.northsydney.nsw.gov.au/waste-recycling/community-recycling-centre-crc",
+        "domain": "northsydney.nsw.gov.au",
+        "title": "Community Recycling Centre (CRC)",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.facebook.com/NSWHouseholdProblemWaste/posts/theyre-providing-a-free-waste-drive-thru-service-for-all-nsw-residents-you-can-d/1314663760687569/",
+        "domain": "facebook.com",
+        "title": "They're providing a free waste drive-thru service for all NSW ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 69
+  },
+  "chosen": [
+    "https://www.paintback.com.au/",
+    "https://www.cleanaway.com.au/hazardous-waste/paint",
+    "https://circlepaints.org.au/pages/our-story",
+    "https://www.dulux.com.au/about-us/community-partnerships/paintback/",
+    "http://recyclingnearyou.com.au/material/work/paint"
+  ],
+  "chosenAt": "2026-12-28T04:42:27.135Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/how-to-safely-dispose-of-leftover-roof-paint-and-materials",
+    "ok": true,
+    "title": "How to Dispose of Leftover Roof Paint in Sydney",
+    "meta": "Where to take leftover roof paint and old materials in Sydney and what never to put in household bins or drains.",
+    "h1": "How to Safely Dispose of Leftover Roof Paint",
+    "headings": [
+      "H1: How to Safely Dispose of Leftover Roof Paint",
+      "H2: Paint Drop Off Options in NSW",
+      "H2: Disposing of Old Tiles and Materials",
+      "H2: What Not to Do",
+      "H2: How to Use Up or Store Leftover Paint",
+      "H2: Why Paint in Drains Causes Problems",
+      "H2: When to Call a Professional Roofer",
+      "H3: Where can I dispose of leftover roof paint in Sydney?",
+      "H3: Can I put old paint in the bin?",
+      "H3: How much paint can I drop off?"
+    ],
+    "words": 515,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.paintback.com.au/",
+      "ok": true,
+      "title": "Home | Paintback",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H2: Who We Are",
+        "H2: Turn unwanted paint into energy",
+        "H3: Step One",
+        "H3: Step Two",
+        "H3: Step Three",
+        "H3: Step Four",
+        "H2: News",
+        "H2: Brands",
+        "H2: Get In Touch"
+      ],
+      "words": 342,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.cleanaway.com.au/hazardous-waste/paint",
+      "ok": true,
+      "title": "Paint Waste Disposal & Recycling Services | Cleanaway",
+      "meta": "Cleanaway offers professional collection, disposal, and recycling services for old and unwanted paint from commercial and residential sources.",
+      "h1": "Paint waste disposal and recycling",
+      "headings": [
+        "H1: Paint waste disposal and recycling",
+        "H6: Cleanaway offers professional collection, disposal and recycling services for old and unwanted paint from commercial",
+        "H2: Paint collection and recycling services for households and businesses",
+        "H4: Liquid paints and related products",
+        "H4: Empty or residual paint containers",
+        "H2: Why safe paint handling and disposal is important",
+        "H3: Who can use our paint disposal services",
+        "H4: Households",
+        "H4: Commercial operators and painters",
+        "H4: Retailers and trade centres",
+        "H4: A closed-loop solution",
+        "H2: What we do with your paint waste",
+        "H2: Collection methods for commercial paint waste",
+        "H4: Mobile collection units",
+        "H4: Intermediate bulk containers (IBCs) and sealed drums",
+        "H4: Palletised cage collections",
+        "H2: What happens to your paint waste",
+        "H2: Why choose Cleanaway",
+        "H5: A one-stop solution",
+        "H5: Optimised waste management solutions",
+        "H5: Streamlined services",
+        "H5: Nationwide service you can count on"
+      ],
+      "words": 1041,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://circlepaints.org.au/pages/our-story",
+      "ok": true,
+      "title": "About us &ndash; Circle Paints",
+      "meta": "Circle Paints is Sydney’s cheapest paint shop, selling high-quality interior and exterior paints and wood care products. We collect surplus Dulux paint from trade painters and paint and wood care products from Community Recycling Centres that is otherwise destined for landfill or incineration and ma",
+      "h1": "About us",
+      "headings": [
+        "H2: Item added to your cart",
+        "H1: About us",
+        "H4: Circle Paints is Sydney’s cheapest paint shop, selling high-quality interior and exterior paints and wood care produ",
+        "H4: Our customers are people on tight budgets, and businesses, community groups, and individuals who want to play their ",
+        "H4: There is a common misconception that paint recycling is happening in NSW. Sadly that's not the case yet, so reuse th",
+        "H3: How does our business model work?",
+        "H4: We contact trade painters to let them know about our enterprise, or they approach Circle Paints if they hear about u",
+        "H4: We arrange a convenient time for collection of their surplus paint. Depending on distance from our depot in St Peter",
+        "H4: We also have collection points at two Community Recycling Centres in the Randwick City Council and Inner West Counci",
+        "H4: The paint and wood care products are brought back to our shop, quality checked (because sometimes painters drop thei",
+        "H4: We check that the colour inside matches the name on the tin, and if it does, we record the name on our label. If it'",
+        "H4: If we can't find a very close match we describe how the paint differs from the most similar colour in the Dulux Fand",
+        "H4: The tin or tub is then uploaded to our online catalogue, ready for purchase. If the listing description doesn't say ",
+        "H3: Why is there so much paint left over from professional paint jobs?",
+        "H4: Trade painters often have a substantial amount of surplus paint. This is for various reasons. Sometimes clients choo",
+        "H4: Although many trade painters are environmentally conscious, they generally find it hard to convince a new customer t",
+        "H3: Where has unwanted paint been going?",
+        "H4: Paintback is a scheme funded by a 15 cent levy on every litre of architectural and decorative paint sold. The Board ",
+        "H4: Paintback has contracted Cleanaway to treat and dispose of the paint dropped off at Paintback locations in NSW. Acry",
+        "H4: Encouragingly, in 2025, Paintback started small-scale reprocessing of water-based waste paint at their new PaCE HQ f",
+        "H4: Paintback has also started manufacturing recycled plastic pails using buckets from unwanted paint. These pails are a",
+        "H3: Why paint reuse?",
+        "H4: Many of us try to reduce our environmental footprint by reducing, reusing and recycling. But for many essential prod",
+        "H4: Enter Circle Paints, an affordable way to reduce the carbon footprint of your project. We estimate that around ten m",
+        "H4: Circle Paints was inspired by the story of Seagulls Reuse in Leeds UK, a paint reuse social enterprise that has gone"
+      ],
+      "words": 894,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.dulux.com.au/about-us/community-partnerships/paintback/",
+      "ok": true,
+      "title": "Paintback - Find a Paint Disposal Near You | Dulux",
+      "meta": "Contribute to a sustainable future with Dulux&#x27;s involvement in Paintback. Dispose of unwanted paint responsibly and support a circular economy. Learn more now!",
+      "h1": "Dispose of unwanted paint and packaging with Paintback",
+      "headings": [
+        "H1: Dispose of unwanted paint and packaging with Paintback",
+        "H2: How Paintback works",
+        "H2: Find a Paintback drop off point",
+        "H4: Paintback&#x27;s commitment to research",
+        "H2: Paintback FAQs",
+        "H5: Accepted paint products"
+      ],
+      "words": 563,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "http://recyclingnearyou.com.au/material/work/paint",
+      "ok": true,
+      "title": "Recycling Paint & Solvents &#x7c; Recycling Near You",
+      "meta": "",
+      "h1": "Stay in touch",
+      "headings": [
+        "H2: Recycling Paint & Solvents It is illegal to dispose of paints and solvents into open water, such as drains and gutte",
+        "H4: FIND A RECYCLER",
+        "H2: Learn more about safely disposing of paint and solvents",
+        "H2: How to recycle paint at work",
+        "H3: Recycling scheme for tradies",
+        "H2: Why recycle?",
+        "H2: What happens to it?",
+        "H2: Reusing paint",
+        "H2: Frequently Asked Questions",
+        "H1: Stay in touch",
+        "H2: Glad we could help you recycle right today! &#9851;"
+      ],
+      "words": 971,
+      "faqs": 3,
+      "schemaTypes": [],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page gives a correct, answer-first overview of where Sydney homeowners can take leftover roof paint, but at 515 words, 3 FAQs, no table and no schema it is thinner than the ranking set, which averages about 760 words and reaches 1,041 (Cleanaway). It also misses high-volume angles that competitors cover: how Paintback works, empty paint tins and cans, paint reuse, and the exact phrases \"how to dispose of paint\" (480) and \"paint disposal sydney\" (170).",
+    "scoreNow": 49,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 6 topics: drop off, old tiles, what not to do, storage, drains and the professional option. It misses how Paintback works (Paintback, Dulux), empty containers (Cleanaway, Recycling Near You), reuse (Circle Paints, Recycling Near You) and what happens to the paint (4 of 5 competitors)"
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "The page uses \"Paintback\" (880) and \"Community Recycling Centre\", but none of \"how to dispose of paint\" (480), \"dispose of paint tins\" (480), \"paint disposal sydney\" (170) or \"where to dispose of paint\" (390) appears as a phrase in the body."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 FAQs, matching Recycling Near You's 3 and beating the other 4 competitors at 0, but it is below the 6-question floor and skips tins, Paintback and rinse water questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "At 515 words the page is shorter than Cleanaway (1,041), Recycling Near You (971) and Circle Paints (894), and only longer than Paintback (342)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 6 H2s, a key takeaways block and a list, but 0 tables, and the drop off limits (20 L per visit vs 100 L at Paintback) are buried in prose instead of a comparison table."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types, while Dulux carries BreadcrumbList and Circle Paints carries Organization, and Article, BreadcrumbList and FAQPage are all missing."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a named author and a 13 December 2026 updated date, but no author credential and no mention of the business's licence or 25 years in business from the fact register."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Free drop off at Community Recycling Centres",
+        "evidence": "H2: Paint Drop Off Options in NSW, \"NSW Community Recycling Centres take household paint free of charge, both water based and oil based.\""
+      },
+      {
+        "topic": "Paintback collection points and volume limits",
+        "evidence": "\"Paintback points generally take up to 100 litres, in containers of 20 litres or less.\""
+      },
+      {
+        "topic": "Old tiles, ridge caps and metal offcuts",
+        "evidence": "H2: Disposing of Old Tiles and Materials"
+      },
+      {
+        "topic": "Asbestos warning",
+        "evidence": "\"If a roof or any material might contain asbestos, do not break it up; it needs a licensed removalist.\""
+      },
+      {
+        "topic": "What not to do with paint",
+        "evidence": "H2: What Not to Do (drains, bins, burning, open tins)"
+      },
+      {
+        "topic": "Storing touch up paint",
+        "evidence": "H2: How to Use Up or Store Leftover Paint"
+      },
+      {
+        "topic": "Stormwater harm in Sydney",
+        "evidence": "H2: Why Paint in Drains Causes Problems"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways block near the top"
+      },
+      {
+        "topic": "Professional removal of leftovers",
+        "evidence": "H2: When to Call a Professional Roofer, \"leftover materials are taken away as part of the job\""
+      },
+      {
+        "topic": "Author byline and updated date",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "How Paintback works, step by step",
+        "why": "\"paintback\" and \"paint back\" both get 880 searches. Paintback and Dulux both explain the scheme in steps.",
+        "keywords": [
+          "paintback",
+          "paint back",
+          "paintback locations"
+        ],
+        "volume": 880,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Disposing of empty or near-empty paint tins and cans",
+        "why": "There is a 480 volume cluster across 10+ tin and can variants. Cleanaway and Recycling Near You cover empty containers.",
+        "keywords": [
+          "dispose of paint tins",
+          "empty paint tins",
+          "how to dispose of paint tins",
+          "how to recycle paint cans",
+          "paint can disposal"
+        ],
+        "volume": 480,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Sydney-specific paint disposal and recycling",
+        "why": "\"disposing of paint sydney\", \"paint disposal sydney\" and \"paint recycling sydney\" get 170 each, and the page never states them as phrases.",
+        "keywords": [
+          "disposing of paint sydney",
+          "paint disposal sydney",
+          "paint recycling sydney"
+        ],
+        "volume": 170,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Drop off options compared in a table",
+        "why": "The limits for each facility type are only in prose. A table answers \"where to dispose of paint\" (390) in an extractable block, and no competitor has one.",
+        "keywords": [
+          "where to dispose of paint",
+          "where to take old paint",
+          "where can i dispose of old paint"
+        ],
+        "volume": 390,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Reusing or giving away leftover paint",
+        "why": "Circle Paints and Recycling Near You both promote reuse. \"recycle paint\" and \"paint recycling\" get 210 each.",
+        "keywords": [
+          "recycle paint",
+          "paint recycling",
+          "how to recycle old paint"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "What happens to paint after drop off",
+        "why": "Paintback, Cleanaway, Circle Paints and Recycling Near You all explain treatment or reprocessing.",
+        "keywords": [
+          "paint recycle",
+          "recycled paint"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Which paint products are accepted",
+        "why": "Dulux lists accepted products and Cleanaway separates liquid paint from containers. The page only says water based and oil based.",
+        "keywords": [
+          "how to dispose of paint",
+          "dispose of paint"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cleaning brushes and rollers without polluting drains",
+        "why": "Recycling Near You states that dumping paint and solvents into drains is illegal and covers solvents. The page mentions rinse water but gives no method.",
+        "keywords": [
+          "disposing of paint",
+          "how to get rid of old paint"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Aerosol spray cans",
+        "why": "\"aerosol spray can disposal\" gets 480 searches, and spray cans are common after roof touch ups.",
+        "keywords": [
+          "aerosol spray can disposal"
+        ],
+        "volume": 480,
+        "intent": "transactional",
+        "competitorsHaving": 0,
+        "priority": "low"
+      },
+      {
+        "topic": "Trade and larger volume paint waste",
+        "why": "Cleanaway covers commercial operators and painters. Use it to explain why hiring a roofer removes the disposal problem.",
+        "keywords": [
+          "paint waste disposal near me"
+        ],
+        "volume": 210,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "how to dispose of paint",
+        "volume": 480,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Intro sentence under H1"
+      },
+      {
+        "keyword": "dispose of paint",
+        "volume": 590,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2: Paint Drop Off Options in NSW"
+      },
+      {
+        "keyword": "paintback",
+        "volume": 880,
+        "intent": "informational",
+        "inPage": true,
+        "where": "New H2: How the Paintback Scheme Works"
+      },
+      {
+        "keyword": "paintback locations",
+        "volume": 260,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "New H2: How the Paintback Scheme Works"
+      },
+      {
+        "keyword": "dispose of paint tins",
+        "volume": 480,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "New H2: Empty Paint Tins and Cans"
+      },
+      {
+        "keyword": "empty paint tins",
+        "volume": 480,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "New H2: Empty Paint Tins and Cans"
+      },
+      {
+        "keyword": "how to recycle paint cans",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "where to dispose of paint",
+        "volume": 390,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Question heading above the drop off comparison table"
+      },
+      {
+        "keyword": "disposing of paint sydney",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Intro paragraph"
+      },
+      {
+        "keyword": "paint disposal sydney",
+        "volume": 170,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Title and Paint Drop Off section"
+      },
+      {
+        "keyword": "paint recycling sydney",
+        "volume": 170,
+        "intent": "informational",
+        "inPage": false,
+        "where": "New H2: Reusing Leftover Paint"
+      },
+      {
+        "keyword": "how to dispose of old paint",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "where to take old paint",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Quick Answer FAQ"
+      },
+      {
+        "keyword": "disposing of paint",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Why Paint in Drains Causes Problems"
+      },
+      {
+        "keyword": "paint disposal near me",
+        "volume": 1000,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Served by Sydney area coverage, never written as near me"
+      }
+    ],
+    "recommended": {
+      "title": "Leftover Paint Disposal Sydney | Sydney Tile Roof Painting",
+      "meta": "How to dispose of leftover roof paint in Sydney: free Community Recycling Centre and Paintback drop off, empty tins, old tiles and what never goes in drains.",
+      "h1": "How to Dispose of Leftover Roof Paint in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "How to Dispose of Leftover Roof Paint in Sydney",
+        "what": "Open with a one-sentence answer that uses \"how to dispose of paint\" and \"disposing of paint in Sydney\": take it to a NSW Community Recycling Centre or a Paintback collection point. Add the author's role at the business next to the byline."
+      },
+      {
+        "action": "add",
+        "section": "Where Can You Dispose of Paint in Sydney?",
+        "what": "Add a semantic table comparing Community Recycling Centres and Paintback points by paint types accepted, cost and volume limits, using only the figures already on the page. Add a note to check with each centre before going."
+      },
+      {
+        "action": "add",
+        "section": "How the Paintback Scheme Works",
+        "what": "Explain in plain steps that Paintback collection points take architectural and decorative paint in containers of 20 litres or less. Tell readers to check Paintback locations before going, without naming any store that is not verified."
+      },
+      {
+        "action": "add",
+        "section": "Empty Paint Tins and Cans",
+        "what": "Cover how to dispose of paint tins and empty paint cans, including when a tin counts as empty and when it still goes to a drop off point. Confirm each rule against council or Paintback sources before publishing."
+      },
+      {
+        "action": "add",
+        "section": "Reusing or Giving Away Leftover Paint",
+        "what": "Cover paint recycling in Sydney through reuse: keeping a labelled touch up tin, and passing sound, sealed paint to community reuse groups. Do not name any operator without verification."
+      },
+      {
+        "action": "improve",
+        "section": "Why Paint in Drains Causes Problems",
+        "what": "Add how to clean brushes and rollers so rinse water never reaches stormwater. State plainly that disposing of paint into drains is not allowed, citing the NSW source."
+      },
+      {
+        "action": "improve",
+        "section": "Disposing of Old Tiles and Materials",
+        "what": "Keep the asbestos warning to one sentence. Mention it briefly and link to /our-services/asbestos-roof-removal with the anchor \"asbestos roof removal\" instead of expanding it here."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "State that leftover paint and materials are taken away as part of the job. Link once to /our-services/roof-painting-sydney with the anchor \"roof painting in Sydney\", and add the licence and 25 years in business once the client confirms the wording."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Expand to 6 answer-first FAQs covering tins, Paintback, rinse water and touch up storage. Mirror them in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article schema with author Person, datePublished and dateModified, plus BreadcrumbList (Home, Roofing Blog, this page) and FAQPage matching the visible questions verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where can I dispose of leftover roof paint in Sydney?",
+        "a": "Take leftover roof paint to a NSW Community Recycling Centre or a Paintback collection point. Community Recycling Centres accept household paint free of charge, both water based and oil based, and many also act as Paintback points. Limits vary from centre to centre, so check your council's centre before you load the car."
+      },
+      {
+        "q": "Can I put old paint in the household bin?",
+        "a": "No, liquid paint should never go in your household bin. Take it to a Community Recycling Centre or a Paintback collection point instead. Never pour paint or rinse water into stormwater drains either, because Sydney stormwater flows untreated into creeks, rivers and the harbour, and it can be traced back to the property."
+      },
+      {
+        "q": "How much paint can I drop off at once?",
+        "a": "It depends on the centre. Some Community Recycling Centres take up to 20 litres per visit. Paintback collection points generally take up to 100 litres, in containers of 20 litres or less. Because limits vary, check with your local centre before you go, especially after a large roof painting project."
+      },
+      {
+        "q": "Why can't paint go down the drain?",
+        "a": "Stormwater drains in Sydney are not connected to treatment. They flow straight to creeks, rivers and the harbour. Paint and paint rinse water harm aquatic life, and the pollution can be traced back to the property that released it. Take leftover paint to a drop off point rather than washing it away."
+      },
+      {
+        "q": "Should I keep some leftover roof paint?",
+        "a": "Yes, keeping a small tin of your roof colour is useful for touch ups. Label it clearly with the colour and product, seal the lid tight and store it upside down to stop a skin forming. Keep it somewhere cool and dry, out of reach of children and pets."
+      },
+      {
+        "q": "What happens to leftover paint when a professional paints my roof?",
+        "a": "When Sydney Tile Roof Painting paints a roof, leftover materials are taken away as part of the job and the site is left clean. You do not have to arrange drop off of the paint or old materials yourself. Any material that might contain asbestos needs a licensed removalist."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "paintback.com.au",
+        "note": "Explains the scheme in four clear numbered steps and frames disposal as turning unwanted paint into energy."
+      },
+      {
+        "domain": "cleanaway.com.au",
+        "note": "At 1,041 words it is the deepest page, separating liquid paint from empty or residual containers and covering households, painters and trade separately."
+      },
+      {
+        "domain": "circlepaints.org.au",
+        "note": "Owns the reuse angle with a Sydney story about collecting surplus paint and explaining where unwanted paint goes, and adds Organization schema."
+      },
+      {
+        "domain": "dulux.com.au",
+        "note": "Combines a Paintback explainer with a drop off finder, an accepted products list and BreadcrumbList schema."
+      },
+      {
+        "domain": "recyclingnearyou.com.au",
+        "note": "States that dumping paint and solvents into drains is illegal, and covers reusing paint, the tradie scheme and an FAQ block."
+      }
+    ]
+  },
+  "aiUsd": 0.1922,
+  "reportAt": "2026-12-28T04:43:30.933Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
