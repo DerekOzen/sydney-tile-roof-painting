@@ -1,0 +1,1371 @@
+{
+  "pageId": "pg-56",
+  "path": "/suburbs/roofing-fairfield",
+  "keyword": "roofing fairfield",
+  "createdAt": "2026-12-28T05:32:56.201Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594859",
+  "serpDone": true,
+  "location": {
+    "code": 9192753,
+    "name": "Fairfield, VIC"
+  },
+  "competitors": [
+    {
+      "url": "https://fairfieldroofing.com.au/",
+      "domain": "fairfieldroofing.com.au",
+      "title": "Fairfield Roofing Pty. Ltd. - fairfieldroofing.com.au",
+      "position": 1
+    },
+    {
+      "url": "https://roofingwesternsydney.com.au/services/fairfield-nsw-2165/",
+      "domain": "roofingwesternsydney.com.au",
+      "title": "Fairfield Roof Restoration | Repair, Repointing, Gutters ...",
+      "position": 2
+    },
+    {
+      "url": "https://casconeroofing.com.au/locations/fairfield/",
+      "domain": "casconeroofing.com.au",
+      "title": "Roofing Fairfield",
+      "position": 3
+    },
+    {
+      "url": "https://roofcogroup.com.au/p/roof-repair-fairfield/",
+      "domain": "roofcogroup.com.au",
+      "title": "Roof Leak Repairs Fairfield",
+      "position": 4
+    },
+    {
+      "url": "https://www.abcseamless.com.au/fairfield",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in Fairfield",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof tiles near me",
+      "volume": 1600,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile supplier near me",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile suppliers near me",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles suppliers near me",
+      "volume": 390,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles supply near me",
+      "volume": 390,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tile suppliers near me",
+      "volume": 390,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tiles suppliers near me",
+      "volume": 390,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "felt for roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "felt roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof supplier",
+      "volume": 210,
+      "difficulty": 18,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gilbert roofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile shop",
+      "volume": 170,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles shop",
+      "volume": 170,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "melbourne roof tile trading",
+      "volume": 110,
+      "difficulty": 21,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gilbert roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "gilbert roofing tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile australia",
+      "volume": 90,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "replacement roof tiles near me",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles for sale near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tiles near me",
+      "volume": 70,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "faulkner roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing fairfield",
+      "volume": 10,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0506,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594859",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:36:35.255Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://fairfieldroofing.com.au/",
+        "domain": "fairfieldroofing.com.au",
+        "title": "Fairfield Roofing Pty. Ltd. - fairfieldroofing.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://roofingwesternsydney.com.au/services/fairfield-nsw-2165/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Fairfield Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://casconeroofing.com.au/locations/fairfield/",
+        "domain": "casconeroofing.com.au",
+        "title": "Roofing Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://roofcogroup.com.au/p/roof-repair-fairfield/",
+        "domain": "roofcogroup.com.au",
+        "title": "Roof Leak Repairs Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/fairfield",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Fairfield NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.airtasker.com/au/services/roofing/fairfield-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Fairfield NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.yellowpages.com.au/fairfield-nsw-2165/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Fairfield, NSW 2165",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://www.abcseamless.com.au/fairfield",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Fairfield+New+South+Wales+2165",
+        "domain": "yelp.com",
+        "title": "THE BEST 10 ROOFING NEAR FAIRFIELD NEW SOUTH ...",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://dbzcontracting.com.au/service-areas/fairfield",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Fairfield | Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://southwestroofing.com.au/about-us/areas-we-serve/Fairfield.htm",
+        "domain": "southwestroofing.com.au",
+        "title": "Fairfield - Southwest Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/fairfield-east-nsw-2165",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Fairfield East NSW 2165",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://stevensroofingandbuilding.com.au/areas/fairfield/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Fairfield | Roof Repairs & Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.serviceseeking.com.au/roof-restorations/nsw/fairfield-west?page=1",
+        "domain": "serviceseeking.com.au",
+        "title": "Best Roof Restorations Services in Fairfield West, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://liverpoolroofing.com.au/service-areas/fairfield/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Fairfield NSW | Repairs and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.facebook.com/fairdinkumroofingspecialists/",
+        "domain": "facebook.com",
+        "title": "Fairdinkum Roofing Specialists",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/fairfield/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roofing Contractor Fairfield | Experienced Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://exclusiveroofinggroup.com.au/fairfield/",
+        "domain": "exclusiveroofinggroup.com.au",
+        "title": "Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://sevenroofing.com.au/areas-we-serve/fairfield/",
+        "domain": "sevenroofing.com.au",
+        "title": "Roof Repairs & Restoration Fairfield | Roof Leak & Gutter ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://roofrepairsparramatta.net.au/services/roof-repairs-fairfield/",
+        "domain": "roofrepairsparramatta.net.au",
+        "title": "Roof Repairs Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.fisherroofing.com.au/",
+        "domain": "fisherroofing.com.au",
+        "title": "Fisher Roofing - Colorbond Metal Roofs And Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.truelocal.com.au/fairfield-heights-nsw-2165/roofing-materials",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Materials in Fairfield Heights, NSW 2165",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://rcgroofing.com.au/roof-restoration-fairfield/",
+        "domain": "rcgroofing.com.au",
+        "title": "Roof Restoration Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-fairfield/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.abcseamless.com.au/fairfield/fairfield-heights",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Fairfield Heights",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://kismetcafe.com.au/",
+        "domain": "kismetcafe.com.au",
+        "title": "Coming Soon",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://fivestarroofing.com.au/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Roofing Restoration, Repair, & Replacement Company in ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://affinityroofing.com.au/",
+        "domain": "affinityroofing.com.au",
+        "title": "Affinity Roofing | Metal Roofing Newcastle & Colorbond®",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.friasroofing.com/",
+        "domain": "friasroofing.com",
+        "title": "Frias Roofing | Roofers in the Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://hipages.com.au/find/roofing/nsw/fairfield_heights",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Fairfield Heights NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.advancedroofrestoration.com.au/service-areas/roof-repairing-services-fairfield-west/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Repairing Services Fairfield West",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.wordofmouth.com.au/nsw/fairfield-heights/roofing-and-guttering",
+        "domain": "wordofmouth.com.au",
+        "title": "Find the best roofing experts in Fairfield Heights, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://fairfieldroofing.com.au/contact",
+        "domain": "fairfieldroofing.com.au",
+        "title": "Contact - Fairfield Roofing Pty. Ltd.",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://frontierroofingprojects.com.au/",
+        "domain": "frontierroofingprojects.com.au",
+        "title": "Frontier Roofing Projects: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.yellowpages.com.au/fairfield-east-nsw-2165-nsw-2165/roofing-contractors?page=5",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in Fairfield East Nsw 2165, NSW 2165",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://liverpoolroofing.com.au/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Liverpool and Fairfield NSW | Free Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://tomkatroofing.com.au/roof-repair-fairfield/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repair Fairfield | Licensed Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://fielders.com.au/",
+        "domain": "fielders.com.au",
+        "title": "You can do it with Fielders",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.semantictrade.com/listing/fairfield-roofing-pty-ltd/",
+        "domain": "semantictrade.com",
+        "title": "Fairfield Roofing Pty Ltd",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://roofingguyssydney.com.au/sydney/roof-repairs-fairfield-west-2165/",
+        "domain": "roofingguyssydney.com.au",
+        "title": "Roofer Fairfield West - Roof Repairs & Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.mrroofer.com.au/fairfield-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Fairfield Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.nine.com.au/australia-news/videos/a-roof-engulfed-by-a-fire-at-a-fairfield-heights-home/cjj163gsf000o0hl5001xsr5i",
+        "domain": "nine.com.au",
+        "title": "A roof engulfed by a fire at a Fairfield Heights home",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.truelocal.com.au/fairfield-nsw-1860/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Fairfield, NSW 1860",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/on-time-on-budget-and-another-happy-roofing-crew-for-roof-rangers-re-roof-in-hun/2189546575289254/",
+        "domain": "facebook.com",
+        "title": "On time, on budget and another happy roofing crew. For ...",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://ultrafinishroofing.com.au/roof-restoration-repairs-fairfield/",
+        "domain": "ultrafinishroofing.com.au",
+        "title": "Roof Restoration & Repairs Fairfield | Call Now - Ultra Finish",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://mjroofpainting.com.au/roof-painting-fairfield.php",
+        "domain": "mjroofpainting.com.au",
+        "title": "Roof Painting Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.yellowpages.com.au/sydney-fairfield-nsw-1851/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing in Sydney Fairfield, NSW 1851",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://kiteleys.com.au/news/video/",
+        "domain": "kiteleys.com.au",
+        "title": "Video",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.facebook.com/fairchildroofing/",
+        "domain": "facebook.com",
+        "title": "Fairchild Roofing | Lara VIC",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://www.abcseamless.com.au/fairfield/lansvale",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Lansvale",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://fairdinkumroofing.com.au/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Fair Dinkum Roofing - Sydney Roof Repair Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://liverpoolroofing.com.au/metal-colorbond-roofing-liverpool/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Metal and Colorbond Roofing across Liverpool and Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://fairfieldroofing.com.au/services",
+        "domain": "fairfieldroofing.com.au",
+        "title": "Services - Fairfield Roofing Pty. Ltd.",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://www.advancedroofrestoration.com.au/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Cleaning and Roof Restoration near Castle Hill ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://northernbeachesroofers.com.au/roofers-fairlight/",
+        "domain": "northernbeachesroofers.com.au",
+        "title": "Trusted Roofing Services in Fairlight #1 Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.yellowpages.com.au/fairfield-nsw-2165/roofing-materials",
+        "domain": "yellowpages.com.au",
+        "title": "30 Best Local Roofing Materials in Fairfield, NSW 2165",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://www.mrroofer.com.au/fairfield-east-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Fairfield East Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.facebook.com/colorbond/videos/a-roof-replacement-has-given-this-lake-macquarie-residence-a-fresh-contemporary/2065129190732970/",
+        "domain": "facebook.com",
+        "title": "A roof replacement has given this Lake Macquarie residence ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://liverpoolroofing.com.au/service-areas/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roofing Service Areas | Liverpool and Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 73,
+        "url": "https://www.aalcanguttering.com.au/fairfield/",
+        "domain": "aalcanguttering.com.au",
+        "title": "Guttering, Gutter Replacement and Repair Service in Fairfield",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.roofingcoffsharbour.au/",
+        "domain": "roofingcoffsharbour.au",
+        "title": "https://www.roofingcoffsharbour.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.yellowpages.com.au/fairfield-nsw-2120/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Fairfield, NSW 2120",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.instagram.com/reel/DetGNhMy5tJ/",
+        "domain": "instagram.com",
+        "title": "Beautifully renovated residential property in the Newcastle area.",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://newroofing.com.au/",
+        "domain": "newroofing.com.au",
+        "title": "https://newroofing.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://bigappleroofing.com.au/roof-restoration-fairfield/",
+        "domain": "bigappleroofing.com.au",
+        "title": "Roof Restoration Fairfield | Gutter Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-liverpool/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Liverpool",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneyroofmend.com.au/areas/fairfield/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Fairfield NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://roofrestorationeastmelbourne.com.au/locations/fairfield/",
+        "domain": "roofrestorationeastmelbourne.com.au",
+        "title": "Roofing Services in Fairfield - Roof Restoration East Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://budgetroofpainting.com.au/roofing-fairfield/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Roofing Fairfield | Roof Painting, Repairs & Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://so1roofing.com.au/roofing-services-fairlight/",
+        "domain": "so1roofing.com.au",
+        "title": "Roofing Services Fairlight",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.sydneyroofconstruction.com.au/home/",
+        "domain": "sydneyroofconstruction.com.au",
+        "title": "https://www.sydneyroofconstruction.com.au/home/",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://maitlandroofing.com.au/areas/farley/",
+        "domain": "maitlandroofing.com.au",
+        "title": "Roofing Farley NSW | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://liverpoolroofing.com.au/roof-replacement-liverpool/",
+        "domain": "liverpoolroofing.com.au",
+        "title": "Roof Replacement Liverpool | Tile or Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://roofchoice.com.au/guttering",
+        "domain": "roofchoice.com.au",
+        "title": "GUTTERING",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://northernbeachesroofing.com.au/service-areas/fairlight/",
+        "domain": "northernbeachesroofing.com.au",
+        "title": "Fairlight Roof Repairs | Harbourside Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.instagram.com/reel/C_DbaYrviyI/?hl=en",
+        "domain": "instagram.com",
+        "title": "When it comes to delivering top-notch projects, the right roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=sgo5Uz2SRek",
+        "domain": "youtube.com",
+        "title": "Replacing a 115-Year-Old Roof | Steeline COLORBOND ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-merrylands/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Merrylands",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=5wYakoVCqDs",
+        "domain": "youtube.com",
+        "title": "Sydney roofing stories prologue",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=cHTkfVpbUEY",
+        "domain": "youtube.com",
+        "title": "Long or short game - a masterclass in roofing by The Roofing ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://fairfieldroofing.com.au/",
+    "https://roofingwesternsydney.com.au/services/fairfield-nsw-2165/",
+    "https://casconeroofing.com.au/locations/fairfield/",
+    "https://roofcogroup.com.au/p/roof-repair-fairfield/",
+    "https://www.abcseamless.com.au/fairfield"
+  ],
+  "chosenAt": "2026-12-28T05:36:35.709Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-fairfield",
+    "ok": true,
+    "title": "Roofing Fairfield | Cabramatta and Wetherill Park Roofers",
+    "meta": "Fairfield and Cabramatta roofers for older brick and fibro homes. Asbestos tested first where needed, then repairs or a new roof.",
+    "h1": "Roofing in Fairfield",
+    "headings": [
+      "H1: Roofing in Fairfield",
+      "H2: Roofing for Fairfield, Cabramatta and Wetherill Park",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Older Brick and Fibro Homes",
+      "H2: Industrial and Commercial Roofs Nearby",
+      "H2: Recent Jobs in Fairfield",
+      "H2: Suburbs We Cover in Fairfield",
+      "H2: Reviews From Local Customers",
+      "H3: Can you clean an old fibro or asbestos roof?",
+      "H3: How soon can you inspect a roof in Fairfield?",
+      "H3: What does roof work typically cost in Fairfield?",
+      "H3: What warranty comes with roof work in Fairfield?",
+      "H3: What happens on the day of a roof job in Fairfield?",
+      "H3: What maintenance keeps a roof in Fairfield in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 752,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://fairfieldroofing.com.au/",
+      "ok": true,
+      "title": "Fairfield Roofing Pty. Ltd. - fairfieldroofing.com.au",
+      "meta": "fairfieldroofing.com.au",
+      "h1": "",
+      "headings": [
+        "H2: About Us",
+        "H2: What We Do",
+        "H3: Tiles for sale",
+        "H3: Insurance Reports",
+        "H3: Other services"
+      ],
+      "words": 149,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofingwesternsydney.com.au/services/fairfield-nsw-2165/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://casconeroofing.com.au/locations/fairfield/",
+      "ok": true,
+      "title": "Roofing Fairfield – Cascone Roofing",
+      "meta": "Roofing in Fairfield VIC 3078. Cascone Roofing waterproofs extension junctions, re-roofs period homes with Colorbond, and re-sheets corrugated iron on Fairfield",
+      "h1": "Roofing Services in Fairfield",
+      "headings": [
+        "H1: Roofing Services in Fairfield",
+        "H2: Roofing Services We Offer in Fairfield",
+        "H2: Your Local Roofing Specialists in Fairfield",
+        "H2: Why Fairfield Homeowners Choose Cascone Roofing",
+        "H2: Request a Quote in Fairfield",
+        "H2: Thanks — we've got your message",
+        "H3: Request a Quote",
+        "H3: Area Details",
+        "H3: Nearby Service Areas",
+        "H2: Trusted by Melbourne Homeowners"
+      ],
+      "words": 922,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "City",
+        "AdministrativeArea",
+        "State",
+        "Country",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "OfferCatalog",
+        "Offer",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofcogroup.com.au/p/roof-repair-fairfield/",
+      "ok": true,
+      "title": "Roof Repair Fairfield | Roof Leak Fairfield | RoofCoGroup",
+      "meta": "Roof Co Group provides comprehensive roof inspections, Roof repair Fairfield, servicing and Roof Maintenance in Fairfield. Call Us Today.",
+      "h1": "Roof Leak Repairs Fairfield",
+      "headings": [
+        "H1: Roof Leak Repairs Fairfield",
+        "H2: Your Specialists For Roof Leak Repairs",
+        "H2: Trained & Qualified to Work At Heights",
+        "H2: A Safety-First Approach",
+        "H2: Specialised Tools & Equipment",
+        "H2: Transparency With Cost",
+        "H2: Licensed & Insured",
+        "H2: Clear Communication",
+        "H2: Roof Leak Detection & Repairs",
+        "H2: Why Choose Roof Co Group For Roof Leak Repairs in Logan?",
+        "H4: Top Workmanship",
+        "H4: Excellent Service",
+        "H4: Committed to You",
+        "H4: Roof Experts",
+        "H2: Healthy Homes Start At The Top. Book Your Free Roof Health Check Today.",
+        "H2: We Provide A Range Of Roof Repair & Maintenance Services",
+        "H4: RoofCo Roof Repairs & Maintenance",
+        "H4: RoofCo Roof Restoration",
+        "H4: Roof Co Roof Ventilation",
+        "H4: Roof Co Solar Panel Cleaning",
+        "H4: Other Services",
+        "H2: We’re Roof Co, The Specialists in Roof Leak Repairs Across Fairfield",
+        "H5: What’s the difference between a roof replacement and a roof services?",
+        "H5: How much does a full roof services cost?",
+        "H5: My roof is leaking, what should I do?",
+        "H2: Healthy Homes Start At The Top. Book Your Free Roof Health Check Today."
+      ],
+      "words": 872,
+      "faqs": 1,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.abcseamless.com.au/fairfield",
+      "ok": true,
+      "title": "Roofing and Guttering in Fairfield | ABC Seamless",
+      "meta": "Guttering and gutters in Fairfield, plus roof restoration, metal roofing and leaf protection. Over 50 years of service. Free quote.",
+      "h1": "Roofing and guttering in Fairfield",
+      "headings": [
+        "H1: Roofing and guttering in Fairfield",
+        "H2: Our specialties in Fairfield",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - Fairfield"
+      ],
+      "words": 828,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page already covers more local roofing topics than most ranking pages, with 6 FAQs (the best competitor shows 3 FAQ headings), named Fairfield council suburbs and a fibro and asbestos warning. It falls behind on schema (0 types against 4 to 10 on every competitor), has no table, no visible licence or insurance section and only placeholder job write-ups, and the head term \"roofing fairfield\" is a 10 search navigational query that partly reflects the Fairfield Roofing Pty Ltd brand.",
+    "scoreNow": 61,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 19,
+        "max": 25,
+        "reason": "The page covers painting, repairs and leaks, restoration, cleaning and gutters, older fibro homes and commercial roofs, but it has no dedicated leak detection or roof inspection report section, which 2 of 4 competitors cover as insurance reports or a free roof health check."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "\"Roofing Fairfield\" leads the title and the H1 \"Roofing in Fairfield\" is a close variant, but the exact phrase never appears in a body sentence, and only 1 of the 22 supplied keywords suits this page."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 0, 0, 0 and 3 question headings on competitors, but most answers run 15 to 30 words rather than 40 to 60 answer-first words, and the leak emergency question RoofCo answers is missing."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "752 words against 922, 872 and 828 on the three full competitor pages, and the 4 Recent Jobs cards are still placeholders saying \"Job details to add\"."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 10,
+        "max": 15,
+        "reason": "The heading tree is clean, with 1 H1, 8 H2s and 10 H3s, but there are 0 tables against the Nifty requirement of at least one comparison table on every money page, and no competitor has a table either."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types against 4 to 10 on every competitor, including LocalBusiness, RoofingContractor, Service, FAQPage and BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and the before work photos promise, but no licence, insurance or experience statement, while RoofCo has dedicated Licensed and Insured and Work at Heights sections."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local roofing services overview",
+        "evidence": "H2: Roofing for Fairfield, Cabramatta and Wetherill Park"
+      },
+      {
+        "topic": "Roof painting",
+        "evidence": "H3: Roof Painting, \"Tile and metal roofs recoated after repairs\" and \"Roof painting from $999*\""
+      },
+      {
+        "topic": "Roof repairs and leaks",
+        "evidence": "H3: Roof Repairs and Leaks, \"Leaks, cracked tiles and rusted metal repaired\""
+      },
+      {
+        "topic": "Leak detection pricing",
+        "evidence": "\"Leak detection from $98, Water showing on a ceiling? We find the source before anything is fixed.\""
+      },
+      {
+        "topic": "Roof restoration",
+        "evidence": "H3: Roof Restoration, \"Older tile roofs restored in one job\""
+      },
+      {
+        "topic": "Local housing stock and asbestos caution",
+        "evidence": "H2: Older Brick and Fibro Homes, \"built before 1990 may contain asbestos, which must never be pressure cleaned or cut\""
+      },
+      {
+        "topic": "Commercial and industrial roofs",
+        "evidence": "H2: Industrial and Commercial Roofs Nearby, Smithfield and Wetherill Park metal deck roofs and box gutters"
+      },
+      {
+        "topic": "Suburb coverage",
+        "evidence": "H2: Suburbs We Cover in Fairfield, 8 suburbs from Abbotsbury to Wetherill Park"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "H2: Reviews From Local Customers, \"Rated 5.0 from 17 Google reviews\""
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "6 H3 questions on inspection timing, cost, warranty, the day of the job, maintenance and asbestos roofs"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Page schema (RoofingContractor or LocalBusiness with areaServed, Service, FAQPage, BreadcrumbList)",
+        "why": "All 4 competitors carry schema and this page has none. FAQPage must match the 6 visible FAQs word for word. Use areaServed only, never a street address.",
+        "keywords": [
+          "roofing fairfield"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Leak detection and roof leak repairs section",
+        "why": "RoofCo builds its whole Fairfield page around leak detection and repairs. Leak detection is one of the client's 3 main services but only appears here as a price badge.",
+        "keywords": [
+          "roofing fairfield"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Licensed, insured and experienced (trust section)",
+        "why": "RoofCo has Licensed and Insured, Trained to Work at Heights and Safety First sections, and Cascone has Why Fairfield Homeowners Choose us. The client's licence number and years in business must be supplied and verified before publishing.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair vs restore vs replace comparison table",
+        "why": "RoofCo answers \"What's the difference between a roof replacement and a roof services?\" No competitor uses a table, so a real table here is information gain.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Cost factors for roof work in Fairfield",
+        "why": "RoofCo has a Transparency With Cost section and a cost FAQ. The page only gives 2 from prices and no explanation of what changes the price.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof inspection and written roof reports",
+        "why": "Fairfield Roofing offers Insurance Reports and RoofCo offers a free roof health check. The client's audience includes detailed structural roof reporting, and the booking form lists a roof inspection report.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Real local job write-ups",
+        "why": "The 4 Recent Jobs cards are placeholders, and local proof is the main thing that separates this page from a doorway page. Use real client jobs only.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Cracked and broken tile replacement on tile roofs",
+        "why": "The client specialises in tile roofs. Replacement tile searches show local demand for tile repairs, but the business repairs tiles and does not sell them.",
+        "keywords": [
+          "replacement roof tiles near me"
+        ],
+        "volume": 70,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "What to do when your roof is leaking",
+        "why": "RoofCo answers \"My roof is leaking, what should I do?\" This is commercial decision support for urgent callers.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing fairfield",
+        "volume": 10,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "Title (already), plus the exact phrase in the opening sentence under the H1"
+      },
+      {
+        "keyword": "replacement roof tiles near me",
+        "volume": 70,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Served by area coverage. Write \"replacing cracked and broken roof tiles\" in the Roof Repairs and Leaks section, and never write \"near me\""
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Fairfield and Cabramatta | Sydney Tile Roof Painting",
+      "meta": "Roofing in Fairfield, Cabramatta and Wetherill Park: tile roof painting, leak detection and roof repairs. Photos and a written quote before work. Book today.",
+      "h1": "Roofing in Fairfield: Tile Roof Painting, Leaks and Repairs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing in Fairfield",
+        "what": "Open with an answer-first sentence that uses the exact phrase roofing Fairfield and names the core offer: tile roof painting, leak detection and repairs across the Fairfield council area. Make clear this is Fairfield in Sydney's west, so readers do not confuse it with the Melbourne suburb."
+      },
+      {
+        "action": "add",
+        "section": "Finding Roof Leaks Before Anything Is Fixed",
+        "what": "Explain the leak detection visit (from $98), what is checked and the photos the owner receives, then how the leak is repaired. Use only facts the client confirms."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Repairs and Leaks",
+        "what": "Add a short paragraph on replacing cracked and broken roof tiles on older terracotta and concrete tile roofs. State that the business repairs tile roofs and does not sell tiles."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Fairfield Roof?",
+        "what": "Build a real table comparing repair, restoration and replacement: when each applies, what is involved and what you receive. Mention replacement briefly and link to /our-services/roof-replacement rather than covering it here."
+      },
+      {
+        "action": "add",
+        "section": "What Changes the Cost of Roof Work in Fairfield",
+        "what": "Build a cost factors table covering roof type, tile condition, pitch and access, and asbestos testing. Use only the $98 and $999* from prices with the terms note, plus a visible guide only, not a quote note."
+      },
+      {
+        "action": "add",
+        "section": "Licensed, Insured and Working Safely at Height",
+        "what": "Show the client's licence number, insurance and years of experience once they are supplied and verified. Never fill these with placeholder or invented figures."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Fairfield",
+        "what": "Replace the 4 placeholders with real Fairfield council jobs, each with the suburb, problem, fix and a unique photo. If real jobs are not yet available, hide the section rather than publish placeholders."
+      },
+      {
+        "action": "add",
+        "section": "Written Roof Inspection Reports",
+        "what": "Describe the inspection report option from the booking form: what is photographed and what the written report covers. Confirm the scope with the client first."
+      },
+      {
+        "action": "improve",
+        "section": "Fairfield Roofing Questions",
+        "what": "Expand each answer to 40 to 60 words with the answer first, and add a question on what to do when the roof is leaking. Mirror all questions word for word in FAQPage schema."
+      },
+      {
+        "action": "improve",
+        "section": "Suburbs We Cover in Fairfield",
+        "what": "Keep the 8 Fairfield council suburbs and the in-sentence link up to /suburbs. Do not name or target other council areas here."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can you clean an old fibro or asbestos roof?",
+        "a": "No. An asbestos roof must never be pressure cleaned or cut. Fibro and some older roof sheeting built before 1990 around Fairfield and Cabramatta may contain asbestos. If your roof might, it needs testing first, and if asbestos is confirmed, licensed removal before any other roof work is planned."
+      },
+      {
+        "q": "How much does leak detection cost in Fairfield?",
+        "a": "Leak detection starts from $98, and terms and conditions apply. If water is showing on a ceiling, we find the source before anything is fixed. You get photos of what we find and a written quote before any repair work starts, so you know the cost before you agree to anything."
+      },
+      {
+        "q": "What does roof work typically cost in Fairfield?",
+        "a": "It depends on the roof and the work needed. Leak detection starts from $98 and roof painting from $999, which covers clean, prime and top coats on a faded tile roof. Terms and conditions apply. For any other job you get photos and a written quote before work starts."
+      },
+      {
+        "q": "How soon can you inspect a roof in Fairfield?",
+        "a": "We book Fairfield inspections at the earliest time we have available. Urgent leaks get priority, so mention the leak when you call 0492 000 020. At the inspection we photograph what we find, then send you a written quote so you can decide what to do next."
+      },
+      {
+        "q": "What happens on the day of a roof job in Fairfield?",
+        "a": "Access and safety gear go up first, and plants and paths are protected. Then the work is done and the site is cleaned before we leave. You receive photos of the finished result, so you can see the work on the roof without having to climb up yourself."
+      },
+      {
+        "q": "Do you work on commercial roofs in Wetherill Park and Smithfield?",
+        "a": "Yes. Smithfield and Wetherill Park have large industrial and commercial areas with metal deck roofs, box gutters and skylights. We repair and recoat commercial roofs there, and plan the work around your operations so the business can keep running while the roof is being done."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "fairfieldroofing.com.au",
+        "note": "Its brand name matches the navigational term, and it adds LocalBusiness schema with opening hours plus an Insurance Reports service, despite only 149 words."
+      },
+      {
+        "domain": "casconeroofing.com.au",
+        "note": "It is the longest page at 922 words, with rich RoofingContractor, Service and OfferCatalog schema, a Why Choose Us section and nearby service areas, though it targets Fairfield in Melbourne."
+      },
+      {
+        "domain": "roofcogroup.com.au",
+        "note": "It builds trust with Licensed and Insured, Work at Heights, Safety First and Transparency With Cost sections, plus FAQPage schema."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "It gives each service its own H3 and carries Service, LocalBusiness and BreadcrumbList schema, although much of its range, such as water tanks and whirlybirds, is outside this client's services."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Terracotta vs concrete tile roof care",
+        "path": "/terracotta-vs-concrete-tile-painting-key-differences-you-should-know-before-recoating",
+        "owner": "terracotta vs concrete"
+      }
+    ]
+  },
+  "aiUsd": 0.1884,
+  "reportAt": "2026-12-28T05:37:47.962Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
