@@ -1,0 +1,1572 @@
+{
+  "pageId": "pg-21",
+  "path": "/colourbond-roof-cleaning",
+  "keyword": "colorbond roof cleaning sydney",
+  "createdAt": "2026-12-28T04:23:16.411Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594748",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://actionroofing.com.au/roof-cleaning/",
+      "domain": "actionroofing.com.au",
+      "title": "Roof Cleaning Services Sydney | Tile & Colorbond Roofs",
+      "position": 1
+    },
+    {
+      "url": "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+      "domain": "pressurecleaningsutherlandshire.com.au",
+      "title": "Colorbond, Terracotta & Tile Roof Washing",
+      "position": 2
+    },
+    {
+      "url": "https://www.sydneyroofcleaningpros.com.au/",
+      "domain": "sydneyroofcleaningpros.com.au",
+      "title": "Roof Cleaning Sydney | Professional Soft Washing Services",
+      "position": 4
+    },
+    {
+      "url": "https://leafladder.com.au/colorbond-roof-cleaning-sydney/",
+      "domain": "leafladder.com.au",
+      "title": "Colorbond Roof Cleaning Sydney | Leaf & Ladder",
+      "position": 5
+    },
+    {
+      "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "cleaning roof",
+      "volume": 1600,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning",
+      "volume": 1600,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaners",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaning",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean service",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning service",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning services",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing service",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof cleaner",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof cleaning",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure clean roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure clean",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "soft wash roof cleaning",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "chemical cleaning roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing chemicals",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof wash chemicals",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power wash roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing tile roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure clean roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure cleaning tile roofs",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash tile roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing roof tiles",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning products",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washer",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home roof cleaning",
+      "volume": 50,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof cleaner",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof cleaning",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning australia",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning near me",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof cleaning sydney",
+      "volume": 20,
+      "difficulty": 35,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0536,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594748",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:28:23.659Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://actionroofing.com.au/roof-cleaning/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Cleaning Services Sydney | Tile & Colorbond Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+        "domain": "pressurecleaningsutherlandshire.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.facebook.com/Commercialrooferscladders/posts/colorbond-roof-cleaning-sydney-keep-your-roof-looking-its-best-dirt-dust-mould-a/122192218982818413/",
+        "domain": "facebook.com",
+        "title": "Colorbond roof cleaning Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.sydneyroofcleaningpros.com.au/",
+        "domain": "sydneyroofcleaningpros.com.au",
+        "title": "Roof Cleaning Sydney | Professional Soft Washing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://leafladder.com.au/colorbond-roof-cleaning-sydney/",
+        "domain": "leafladder.com.au",
+        "title": "Colorbond Roof Cleaning Sydney | Leaf & Ladder",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.sydneyroofers.net.au/service/roof-cleaning-sydney-",
+        "domain": "sydneyroofers.net.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://awpressurewashing.com.au/services/roof-cleaning/",
+        "domain": "awpressurewashing.com.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.ultimateexteriorclean.com.au/services/metal-roof-cleaning",
+        "domain": "ultimateexteriorclean.com.au",
+        "title": "Metal & Colorbond Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://pressureandsteam.com.au/cleaning-services/roof-cleaning/",
+        "domain": "pressureandsteam.com.au",
+        "title": "Roof and Gutter Cleaning Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://monolithroofing.com.au/services/roof-cleaning/",
+        "domain": "monolithroofing.com.au",
+        "title": "Roof Cleaning Sydney | Tile, Terracotta & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://leafladder.com.au/bluescope-tb27-colorbond-roof-cleaning-sydney/",
+        "domain": "leafladder.com.au",
+        "title": "BlueScope TB-27 Colorbond Roof Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://bigdealexteriorcleaning.com.au/guides/colorbond-roof-cleaning-sydney",
+        "domain": "bigdealexteriorcleaning.com.au",
+        "title": "Colorbond Roof Cleaning Sydney | Metal Roof Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://norwestenviroclean.com.au/",
+        "domain": "norwestenviroclean.com.au",
+        "title": "Roof Cleaning & House Washing Sydney | EnviroClean",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://skippyspressure.com.au/pages/roof-cleaning",
+        "domain": "skippyspressure.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash Tile & Colorbond | Skippy's",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-cleaning/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Cleaning Sydney | Roof Washing & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://unitedroofrestorations.com.au/roof-cleaning/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Colorbond Roof Cleaning | Roof Tile Spraying",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://thegutterguys.com.au/services/colourbond-roof-cleaning/",
+        "domain": "thegutterguys.com.au",
+        "title": "Colourbond Roof Cleaning - The Gutter Guys Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://northshorepressurecleaningpros.com.au/roof-cleaning/",
+        "domain": "northshorepressurecleaningpros.com.au",
+        "title": "Roof Cleaning North Shore | Colorbond, Terracotta & Tile ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://commercialroofers.net.au/colorbond-roof-cleaning-sydney/",
+        "domain": "commercialroofers.net.au",
+        "title": "Colorbond Roof Cleaning Sydney - Commercial Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.rapidroofservices.com.au/roof-cleaning-sydney",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Cleaning Sydney | Roof Cleaners In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://pressurecleaningsydneyeasternsuburbs.com.au/roof-cleaning/",
+        "domain": "pressurecleaningsydneyeasternsuburbs.com.au",
+        "title": "Roof Cleaning Sydney Eastern Suburbs | Colorbond ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://adko.com.au/pressure-cleaning-services/roof-cleaning-sydney/",
+        "domain": "adko.com.au",
+        "title": "Roof Cleaning Sydney | Pressure Washing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.ozroof.com.au/index.php/roof-cleaning-sydney.html",
+        "domain": "ozroof.com.au",
+        "title": "Roof Tile Cleaning | OZROOF Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://pressurecleaninghillsdistrict.com.au/roof-cleaning/",
+        "domain": "pressurecleaninghillsdistrict.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://masterpressurewashing.com.au/roof-cleaning",
+        "domain": "masterpressurewashing.com.au",
+        "title": "Roof Cleaning Sydney | Master Pressure Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://roofcleaningnorthshore.com.au/services/metal/",
+        "domain": "roofcleaningnorthshore.com.au",
+        "title": "Professional Metal Roof Cleaning in Sydney North Shore, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://parramattapressurecleaning.com.au/roof-cleaning/",
+        "domain": "parramattapressurecleaning.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://empireroofing.com.au/services/roof-cleaning-sydney",
+        "domain": "empireroofing.com.au",
+        "title": "Roof Cleaning Sydney | Moss, Algae and Dirt Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://pristinesydney.com/roof-cleaning-sydney",
+        "domain": "pristinesydney.com",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Removal | Pristine",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://pressurecleaningpenrith.com.au/roof-cleaning/",
+        "domain": "pressurecleaningpenrith.com.au",
+        "title": "Expert Roof Cleaning | Penrith Pressure Cleaning Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://pressurecleaningbondi.com.au/roof-cleaning/",
+        "domain": "pressurecleaningbondi.com.au",
+        "title": "Roof Cleaning Bondi | Colorbond, Terracotta & Tile Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://leafscreenerinstallations.com.au/products-services/roof-cleaning.html",
+        "domain": "leafscreenerinstallations.com.au",
+        "title": "Roof Pressure Cleaning Sydney - Leafscreener Installations",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://thejetco.com.au/roof-cleaning-sydney/",
+        "domain": "thejetco.com.au",
+        "title": "Biocide Roof Cleaning Sydney | 200+ 5 Star Reviews",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://duravex.com.au/roof-cleaning-sydney-a-step-by-step-guide-for-professional-roof-pressure-cleaning-process/",
+        "domain": "duravex.com.au",
+        "title": "Roof Cleaning near me: The Key to Maintaining a Beautiful ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://pressurewashingnearme.au/services/roof-cleaning-sydney/",
+        "domain": "pressurewashingnearme.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Roof Soft Wash",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://easternsuburbsroofcleaning.com.au/",
+        "domain": "easternsuburbsroofcleaning.com.au",
+        "title": "Eastern Suburbs Roof & Pressure Cleaning | Cleaning Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.spotlesspressurekleen.com.au/roof-cleaning-sydney",
+        "domain": "spotlesspressurekleen.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://pressurecleaningwesternsydney.com.au/roof-cleaning/",
+        "domain": "pressurecleaningwesternsydney.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://sydneywesthire.com.au/pressure-washing-services/roof-cleaning-services/",
+        "domain": "sydneywesthire.com.au",
+        "title": "Roof Cleaning Sydney | Roof Pressure Washing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.sydneyroofcleaningpros.com.au/locations/strathfield-south-nsw-2136/",
+        "domain": "sydneyroofcleaningpros.com.au",
+        "title": "Roof Cleaning Strathfield South NSW | Expert Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://bigdealexteriorcleaning.com.au/services/roof-cleaning",
+        "domain": "bigdealexteriorcleaning.com.au",
+        "title": "Tile & Colorbond Roof Wash | Big Deal",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roofing-services/roof-cleaning/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://thegutterguys.com.au/services/roof-washing/",
+        "domain": "thegutterguys.com.au",
+        "title": "Roof Washing - The Gutter Guys Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/colorbond-roof-painting-and-resealing/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Colorbond Roof Painting & Resealing Sydney | Blox",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.elevate-exteriors.com.au/roof-cleaning-sydney",
+        "domain": "elevate-exteriors.com.au",
+        "title": "Roof Cleaning Sydney | Tile & Colorbond Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://theprestigestandard.com.au/services/house-washing/roof-cleaning/",
+        "domain": "theprestigestandard.com.au",
+        "title": "Roof Cleaning Sydney | Soft Washed, No High Pressure",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.sydneycommercialpressurewashing.com.au/services/roof-pressure-cleaning",
+        "domain": "sydneycommercialpressurewashing.com.au",
+        "title": "Roof Pressure Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.chelinpressurecleaning.com.au/services/roof-cleaning",
+        "domain": "chelinpressurecleaning.com.au",
+        "title": "Roof cleaning | Chelin Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.facebook.com/fb-answers/colourbond-roofing-services-sydney/",
+        "domain": "facebook.com",
+        "title": "Colourbond Roofing Services Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.construxsolutions.com.au/roof-restorations-cleaning-sydney",
+        "domain": "construxsolutions.com.au",
+        "title": "Roof Restorations & Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.clearwash.com.au/residential-roof-and-gutter-cleaning-sydney/",
+        "domain": "clearwash.com.au",
+        "title": "Residential Roof and Gutter Cleaning Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://norwestenviroclean.com.au/roof-cleaning/",
+        "domain": "norwestenviroclean.com.au",
+        "title": "Soft Washing - Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://amsroofing.com.au/services/roof-maintenance",
+        "domain": "amsroofing.com.au",
+        "title": "Roof Maintenance in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://whitewash.com.au/",
+        "domain": "whitewash.com.au",
+        "title": "White wash | A+++ Sydney Trusted Pressure Cleaning Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.sydneyroofers.net.au/service/wet-%26-forget-roof-treatment-",
+        "domain": "sydneyroofers.net.au",
+        "title": "Wet & Forget Roof Treatment",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://westlinkservices.com.au/services/pressure-cleaning/roof/",
+        "domain": "westlinkservices.com.au",
+        "title": "Roof Cleaning Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://colourelegance.com.au/roof-restoration-sydney/",
+        "domain": "colourelegance.com.au",
+        "title": "Sydney Roof Restoration Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://vertecroofing.com.au/cleaning-colorbond-roof/",
+        "domain": "vertecroofing.com.au",
+        "title": "Cleaning Your Colorbond Roof – Everything You Should Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://empireroofing.com.au/locations/marsfield-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Marsfield | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://northsydneypressurecleaning.com.au/",
+        "domain": "northsydneypressurecleaning.com.au",
+        "title": "North Sydney Roof & Pressure Cleaning Group | Cleaning ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.rooflines.com.au/service/colorbond-roof-cleaning-sydney",
+        "domain": "rooflines.com.au",
+        "title": "Colorbond Roof Cleaning Sydney | Roofline Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://sydneysouthwest.pressurecleaning.com.au/roof-cleaning/0/335",
+        "domain": "sydneysouthwest.pressurecleaning.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://affordablewesternsydneyroofing.com.au/roof-pressure-cleaning/",
+        "domain": "affordablewesternsydneyroofing.com.au",
+        "title": "Roof Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://unitedroofrestorations.com.au/metal-iron-steel-roof-restoration-services/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "Metal Roof Restoration Sydney | Colorbond Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.thehighpressuremansydney.com.au/roofcleaning.php",
+        "domain": "thehighpressuremansydney.com.au",
+        "title": "Roof Cleaning North of Sydney, High Pressure Tile Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://sydneypressurecleaningexperts.com.au/roof-cleaning/",
+        "domain": "sydneypressurecleaningexperts.com.au",
+        "title": "Colorbond, Terracotta & Tile Roof Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.sydneyroofcleaningpros.com.au/locations/dural-nsw-2158/",
+        "domain": "sydneyroofcleaningpros.com.au",
+        "title": "Roof Cleaning Dural NSW | Expert Service",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://duravex.com.au/roof-cleaning-sydney-a-step-by-step-guide-for-roof-cleaning/",
+        "domain": "duravex.com.au",
+        "title": "Roof Cleaning Sydney - A Step-by-Step Guide For Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://aabacusroofing.com.au/roof-cleaning-sydney/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/",
+        "domain": "leafladder.com.au",
+        "title": "Roof Pressure Cleaning Sydney | Terracotta, Colorbond & Shale",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://aquaflowexteriorcleaning.com.au/roof-restoration/",
+        "domain": "aquaflowexteriorcleaning.com.au",
+        "title": "Roof restoration Central Coast and Sydney | Aqua Flow",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-cleaning/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Tile and Metal Roofs Cleaned Safely",
+        "kind": "own"
+      },
+      {
+        "position": 77,
+        "url": "https://tileandmetalroofing.com.au/roof-cleaning-pressure-washing/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Cleaning & Pressure Washing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.sydneyroofers.net.au/services/roof-cleaning",
+        "domain": "sydneyroofers.net.au",
+        "title": "roof-cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://roofrestorationeasternsuburbs.com.au/services/roof-cleaning/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Roof Cleaning - Roof Restoration Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.supercleaningservice.com.au/services/roof-painting/",
+        "domain": "supercleaningservice.com.au",
+        "title": "Roof Painting Sydney | Tile & Colorbond Roof Repainting",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.sydneyroofcleaningpros.com.au/services/metal-roof-cleaning/",
+        "domain": "sydneyroofcleaningpros.com.au",
+        "title": "Metal & Colorbond Roof Cleaning Sydney | Safe Professional ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://dxgutterguard.com.au/roof-cleaning/",
+        "domain": "dxgutterguard.com.au",
+        "title": "Affordable Roof Cleaning in Sydney You Can Trust",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://campbelltown.pressurecleaning.com.au/roof-cleaning/0/79",
+        "domain": "campbelltown.pressurecleaning.com.au",
+        "title": "Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://leafladder.com.au/pressure-washing-services-sydney/roof-cleaning-sydney/colorbond-roof-cleaning-sydney/",
+        "domain": "leafladder.com.au",
+        "title": "Colorbond Roof Cleaning Sydney | Leaf & Ladder",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://certifiedpressurecleaning.com.au/services/roof-cleaning-sydney/",
+        "domain": "certifiedpressurecleaning.com.au",
+        "title": "Roof Cleaning Sydney | Certified Pressure Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://exteriorcare.com.au/services/roof-cleaning",
+        "domain": "exteriorcare.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash for Tiles & Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://duravex.com.au/roof-cleaning-services-in-hills-district/",
+        "domain": "duravex.com.au",
+        "title": "Best Roof Cleaning Services In Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sshousewashing.com.au/roof-cleaning-sydney/",
+        "domain": "sshousewashing.com.au",
+        "title": "Roof Cleaning Sydney | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://empireroofing.com.au/locations/dee-why-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in Dee Why | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://mcspressurewashing.com.au/services/roof-cleaning",
+        "domain": "mcspressurewashing.com.au",
+        "title": "Roof Cleaning Sydney | MCS Pressure Washing",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://sydneytileroofpainting.com.au/colourbond-roof-cleaning/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Colorbond Roof Cleaning Sydney | Metal Roof Washing",
+        "kind": "own"
+      },
+      {
+        "position": 92,
+        "url": "https://roofingguyssydney.com.au/residential/roof-cleaning-sydney/",
+        "domain": "roofingguyssydney.com.au",
+        "title": "Roof Cleaning Western Sydney | Tile and Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://bosscleaning.services/",
+        "domain": "bosscleaning.services",
+        "title": "Boss Cleaning: Roof Cleaning South-West Sydney | Soft ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://sydneyhousewashing.com.au/roof-cleaning",
+        "domain": "sydneyhousewashing.com.au",
+        "title": "Roof Cleaning Sydney | Soft Wash Moss & Mould Removal",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://finaltouchexteriors.com.au/roof-soft-washing-sydney/",
+        "domain": "finaltouchexteriors.com.au",
+        "title": "Roof Soft Washing Sydney | Final Touch Exteriors",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://localpressurecleaningsydney.com.au/services/roof-cleaning",
+        "domain": "localpressurecleaningsydney.com.au",
+        "title": "Roof Cleaning Sydney | Moss & Lichen Treatment, Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.rooflines.com.au/service/roof-cleaning-sydney",
+        "domain": "rooflines.com.au",
+        "title": "Roof Cleaning Sydney | Spotless Roof & Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://urbanwashsydney.com/services/roof-cleaning-sydney/",
+        "domain": "urbanwashsydney.com",
+        "title": "Tile & Metal Roof Cleaning - Urban Wash Sydney",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": 76
+  },
+  "chosen": [
+    "https://actionroofing.com.au/roof-cleaning/",
+    "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+    "https://www.sydneyroofcleaningpros.com.au/",
+    "https://leafladder.com.au/colorbond-roof-cleaning-sydney/",
+    "https://roofingcorp.net.au/services/roof-cleaning-sydney"
+  ],
+  "chosenAt": "2026-12-28T04:30:58.246Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/colourbond-roof-cleaning",
+    "ok": true,
+    "title": "Colorbond Roof Cleaning Sydney | Metal Roof Washing",
+    "meta": "Colorbond and metal roof cleaning in Sydney using methods that protect the factory finish, with salt removal for coastal homes. Book a free quote.",
+    "h1": "Colorbond Roof Cleaning in Sydney",
+    "headings": [
+      "H1: Colorbond Roof Cleaning in Sydney",
+      "H2: Why Colorbond Roofs Need Cleaning",
+      "H2: Cleaning Methods That Protect the Finish",
+      "H2: Coastal Salt and Colorbond",
+      "H2: Colorbond Roof Cleaning FAQs",
+      "H3: How much does Colorbond roof cleaning cost in Sydney?",
+      "H3: How long does Colorbond roof cleaning take, and how soon can you start?",
+      "H3: What happens on the day of a Colorbond roof cleaning job?",
+      "H3: Which parts of Sydney do you cover for Colorbond roof cleaning?",
+      "H3: Will cleaning damage the Colorbond paint?",
+      "H3: How often should a Colorbond roof be cleaned?"
+    ],
+    "words": 618,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://actionroofing.com.au/roof-cleaning/",
+      "ok": true,
+      "title": "Roof Cleaning Services Sydney | Tile & Colorbond Roofs",
+      "meta": "Professional roof cleaning in Sydney by licensed roofers. Soft wash &amp; pressure cleaning, moss, lichen &amp; algae removal that lasts. Free quote - call 02 8883 1488.",
+      "h1": "Roof Cleaning Services for Sydney Tile and Colorbond Roofs",
+      "headings": [
+        "H1: Roof Cleaning Services for Sydney Tile and Colorbond Roofs",
+        "H2: Roof cleaning that protects your tiles, not just the look.",
+        "H2: Tile, Terracotta & Colorbond Roof Cleaning every Sydney roof type",
+        "H3: Tile Roof Cleaning",
+        "H3: Terracotta Tile Cleaning",
+        "H3: Metal & Colorbond Roof Cleaning",
+        "H3: Concrete Tile Cleaning",
+        "H3: Roof & Gutter Cleaning",
+        "H3: Soft Roof Wash",
+        "H2: The warning signs your roof needs cleaning",
+        "H3: Green moss & crusty lichen",
+        "H4: Seeing this on your roof?",
+        "H2: Roof Cleaning Backed by Real Roofing Expertise",
+        "H3: Licensed roofers, not subcontractors",
+        "H3: Genuine moss & lichen specialists",
+        "H3: drone and thermal inspections",
+        "H3: Honest, fixed-price quotes",
+        "H2: Professional Roof Cleaning From Inspection to Completion",
+        "H3: Drone inspection & quote",
+        "H3: Protect & prepare",
+        "H3: Clean & treat",
+        "H3: Gutters, check & clean-up",
+        "H2: Success Stories: What Our Clients Say",
+        "H2: Frequently Asked Questions About Roof Cleaning",
+        "H3: How much does roof cleaning cost in Sydney?",
+        "H3: What's the difference between soft wash and pressure cleaning?",
+        "H3: Will pressure cleaning damage my roof tiles?",
+        "H3: Can you remove moss, lichen and algae for good?",
+        "H3: How often should I clean my roof in Sydney?",
+        "H3: Do you clean tile, terracotta, metal and Colorbond roofs?",
+        "H3: Do you clean gutters as part of roof cleaning?",
+        "H3: Does my roof need cleaning, or restoration?"
+      ],
+      "words": 2892,
+      "faqs": 1,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "Organization",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "Article"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://pressurecleaningsutherlandshire.com.au/roof-cleaning/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.sydneyroofcleaningpros.com.au/",
+      "ok": true,
+      "title": "Roof Cleaning Sydney | Professional Soft Washing Services",
+      "meta": "Expert roof cleaning in Sydney. Professional tile, metal &amp; Colorbond roof washing, moss removal, gutter cleaning &amp; solar panel cleaning. Free quotes ☎ (02) 5564 2922",
+      "h1": "Professional Roof Cleaning Services in Sydney",
+      "headings": [
+        "H1: Professional Roof Cleaning Services in Sydney",
+        "H2: Get a FREE Quote",
+        "H2: Sydney's Trusted Roof Cleaning Experts",
+        "H2: Our Roof Cleaning Services",
+        "H3: Tile Roof Cleaning",
+        "H3: Metal & Colorbond Roof Cleaning",
+        "H3: Solar Panel Cleaning",
+        "H3: Gutter Cleaning & Maintenance",
+        "H2: Our Roof Cleaning Process",
+        "H3: Assessment & Quote",
+        "H3: Schedule Your Service",
+        "H3: Professional Cleaning",
+        "H3: Final Cleanup",
+        "H2: Why Sydney Roofs Need Regular Cleaning",
+        "H2: Trusted by Sydney Homeowners",
+        "H3: 5-Star Service",
+        "H3: 500+ Roofs Cleaned",
+        "H3: 95% Repeat Customers",
+        "H3: 100% Satisfaction",
+        "H2: Why Choose Sydney Roof Cleaning Pros?",
+        "H3: Fully Insured",
+        "H3: Quality Guarantee",
+        "H3: Local Expert Team",
+        "H3: Fast Response",
+        "H2: Servicing Sydney & Surrounding Suburbs",
+        "H2: Ready to Restore Your Roof's Appearance?"
+      ],
+      "words": 801,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "GeoCircle",
+        "GeoCoordinates",
+        "City",
+        "LocationFeatureSpecification",
+        "ReserveAction",
+        "EntryPoint",
+        "Reservation"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://leafladder.com.au/colorbond-roof-cleaning-sydney/",
+      "ok": true,
+      "title": "Colorbond Roof Cleaning Sydney | Leaf & Ladder",
+      "meta": "BlueScope TB-4 lists high-pressure washing as a warranty-voiding action. Here&#039;s what the bulletins say and the compliant method that protects your warranty.",
+      "h1": "Colorbond Roof Cleaning Sydney",
+      "headings": [
+        "H1: Colorbond Roof Cleaning Sydney",
+        "H2: BlueScope&#8217;s Rules, the Warranty Trap, and How to Stay Compliant",
+        "H2: What Colorbond actually is — and why the paint coat matters",
+        "H2: BlueScope TB-4: what the bulletin actually says",
+        "H2: TB-27: the biological growth bulletin most cleaners haven&#8217;t read",
+        "H2: What high pressure does to a Colorbond roof",
+        "H3: 1. Scores the Thermatech topcoat",
+        "H3: 2. Forces water under laps and flashings",
+        "H3: 3. Dislodges fasteners and sealant",
+        "H2: The correct soft-wash process for Colorbond",
+        "H2: Coastal Sydney : why salt air changes everything",
+        "H2: New builds and developer warranties — a special risk",
+        "H2: Five questions to ask before you book anyone",
+        "H3: Got a Colorbond roof that needs attention?",
+        "H2: The six questions to ask before you book anyone",
+        "H3: One final check: the Google Business Profile",
+        "H2: Frequently asked questions",
+        "H3: Fixed quote in 60 minutes",
+        "H2: Ready to book a soft-wash specialist?",
+        "H3: How Can Our Professional Team Help You Today?"
+      ],
+      "words": 3469,
+      "faqs": 1,
+      "schemaTypes": [
+        "BlogPosting",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "Person",
+        "WebPage",
+        "WebSite",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://roofingcorp.net.au/services/roof-cleaning-sydney",
+      "ok": true,
+      "title": "Roof Cleaning Sydney | Pressure Cleaning & Moss Removal | RoofingCorp",
+      "meta": "Roof cleaning in Sydney, usually $400 to $1,500. Controlled pressure cleaning or Spray &amp; Wait for moss, lichen and algae, gutters cleared. Written quote first.",
+      "h1": "Roof Cleaning Sydney",
+      "headings": [
+        "H1: Roof Cleaning Sydney",
+        "H3: Usually $400 to $1,500 a roof.",
+        "H2: What’s that on your roof?",
+        "H3: Green moss",
+        "H3: Grey or orange crusty spots",
+        "H3: Black streaks",
+        "H3: Faded colour",
+        "H2: What a clean does, and what it can’t",
+        "H3: Cleaned only",
+        "H3: Cleaned, then painted",
+        "H2: Choose the right cleaning method for the roof",
+        "H3: Usually a controlled pressure clean.",
+        "H3: A pressure clean, or Spray & Wait for older terracotta.",
+        "H3: A controlled pressure clean for sound metal.",
+        "H3: Never pressure cleaned.",
+        "H2: Spray & Wait, our own roof treatment",
+        "H2: What roof cleaning costs in Sydney",
+        "H3: With every roof clean",
+        "H2: What customers say about RoofingCorp",
+        "H2: Roof cleaning questions",
+        "H3: Worth a read first",
+        "H2: Roof cleaning across five parts of Sydney",
+        "H3: Based in Ermington",
+        "H2: Get a roof cleaning quote",
+        "H3: Get a free quote"
+      ],
+      "words": 1968,
+      "faqs": 13,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets Colorbond roof cleaning in Sydney with the right title, H1 and six commercial FAQs, but at 618 words it is far thinner than the ranking pages (801 to 3,469 words). It also has no schema, no table, no step-by-step process and no BlueScope care guidance, and it misses the warning signs and trust detail that competitors use to win.",
+    "scoreNow": 48,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 13,
+        "max": 25,
+        "reason": "The page covers 3 topic sections (why clean, methods, coastal salt). Leafladder covers 10 H2 topics, including BlueScope bulletins, warranty risk, high-pressure damage and new builds, and RoofingCorp covers warning signs, clean versus paint, and cost."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "'colorbond roof cleaning' and 'sydney' appear in the title, H1 and FAQs. 'colorbond roof cleaner' (320) is absent, and 'soft wash' appears only once in an FAQ answer, not in a heading."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "The page has 6 commercial FAQs. RoofingCorp answers 13 and Action Roofing has 8 FAQ headings, including soft wash versus pressure and clean versus restore."
+      },
+      {
+        "area": "Depth and length",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 618 words. The four ranking pages average about 2,280 words, and Leafladder alone has 3,469."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 4 H2s, 6 H3s and a 'What we do VS What we avoid' list, but 0 tables. Leafladder has 1 table, and Action Roofing has 8 H2s with process-step H3s."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema. All 4 competitors carry schema, including Service, RoofingContractor, LocalBusiness, BreadcrumbList and FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and before-and-after photos, but no licence number or years of experience. Action Roofing has a 'Licensed roofers, not subcontractors' section, and RoofingCorp carries credential schema."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Why Colorbond needs cleaning",
+        "evidence": "H2: Why Colorbond Roofs Need Cleaning, 'Colorbond is low maintenance, not no maintenance.'"
+      },
+      {
+        "topic": "Finish-safe cleaning method",
+        "evidence": "H2: Cleaning Methods That Protect the Finish, 'low pressure washing and cleaning solutions suited to Colorbond, work down the slope with the laps'"
+      },
+      {
+        "topic": "What we avoid",
+        "evidence": "'High pressure on the paint, Abrasive scrubbing, Harsh acids or solvents, Walking where sheets are fragile'"
+      },
+      {
+        "topic": "Coastal salt removal",
+        "evidence": "H2: Coastal Salt and Colorbond"
+      },
+      {
+        "topic": "Cost factors",
+        "evidence": "H3: How much does Colorbond roof cleaning cost in Sydney? 'roof size, height, pitch and how dirty it is'"
+      },
+      {
+        "topic": "What happens on the day",
+        "evidence": "H3: What happens on the day of a Colorbond roof cleaning job?"
+      },
+      {
+        "topic": "Sydney coverage",
+        "evidence": "H3: Which parts of Sydney do you cover for Colorbond roof cleaning?"
+      },
+      {
+        "topic": "Cleaning frequency",
+        "evidence": "H3: How often should a Colorbond roof be cleaned?"
+      },
+      {
+        "topic": "Reviews and photo proof",
+        "evidence": "'5.0 See our 17 Google reviews', 'Photos before and after'"
+      },
+      {
+        "topic": "Gutters cleared with the wash",
+        "evidence": "'then clear the gutters so the roof drains the way it should'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "BlueScope care guidance and keeping the warranty",
+        "why": "Leafladder builds its page around BlueScope technical bulletins and the 'warranty trap'. This is a strong decision factor for buyers of a Colorbond service.",
+        "keywords": [
+          "colorbond roof cleaning",
+          "colorbond roof cleaner"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Why high pressure damages Colorbond",
+        "why": "Leafladder gives this its own H2 with 3 H3s, and Action Roofing has an FAQ on soft wash versus pressure. This answers the main buyer fear.",
+        "keywords": [
+          "soft wash roof cleaning"
+        ],
+        "volume": 210,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Step-by-step cleaning process",
+        "why": "Three of 4 competitors show the process as H3 steps (inspect, protect, clean, gutters and clean-up).",
+        "keywords": [
+          "colorbond roof cleaner"
+        ],
+        "volume": 320,
+        "intent": "transactional",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Clean only or clean then paint (decision table)",
+        "why": "RoofingCorp has 'Cleaned only' versus 'Cleaned, then painted', and Action Roofing asks 'Does my roof need cleaning, or restoration?'. Our page has no table.",
+        "keywords": [
+          "colorbond roof cleaning"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "New builds and developer warranties",
+        "why": "Leafladder covers new-build Colorbond roofs as a special risk.",
+        "keywords": [
+          "colorbond roof cleaning"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Questions to ask before booking a Colorbond cleaner",
+        "why": "Leafladder has two H2s on questions to ask before booking, which positions it as the safe choice.",
+        "keywords": [
+          "colorbond roof cleaner"
+        ],
+        "volume": 320,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Mould and lichen on metal (brief mention and link)",
+        "why": "Competitors cover moss and lichen, but /our-services/roof-moss-treatment owns that topic, so it gets one line and a link here.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "colorbond roof cleaning",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": true,
+        "where": "H1, opening paragraph, H2 on methods"
+      },
+      {
+        "keyword": "colorbond roof cleaner",
+        "volume": 320,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Why choose us section and the questions-to-ask section"
+      },
+      {
+        "keyword": "soft wash roof cleaning",
+        "volume": 210,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 on why high pressure damages Colorbond, and the soft wash FAQ"
+      },
+      {
+        "keyword": "metal roof cleaning",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Opening paragraph and methods section"
+      }
+    ],
+    "recommended": {
+      "title": "Colorbond Roof Cleaning Sydney | Sydney Tile Roof Painting",
+      "meta": "Colorbond roof cleaning in Sydney with low pressure soft washing that protects the factory finish, salt removal for coastal homes and gutters cleared.",
+      "h1": "Colorbond Roof Cleaning in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Colorbond Roof Cleaning in Sydney (intro)",
+        "what": "Open with a one-sentence answer-first definition of Colorbond roof cleaning and our low pressure soft wash method. Add one trust line stating the years in business and the licence number, once the client confirms them."
+      },
+      {
+        "action": "add",
+        "section": "Is Your Colorbond Roof Telling You It Needs a Wash?",
+        "what": "Add at least 4 scenarios in customers' words, such as black streaks under eaves, a chalky faded finish, salt crust on a coastal roof, and debris at laps and around solar panels. Give each a 2 to 3 sentence answer and a quote CTA. For moss or lichen, mention briefly and link to /our-services/roof-moss-treatment."
+      },
+      {
+        "action": "add",
+        "section": "Why High Pressure Damages a Colorbond Finish",
+        "what": "Explain in 3 H3s how high pressure scores the paint, drives water under laps and flashings, and loosens fasteners. Use 'soft wash roof cleaning' naturally, with no figures the client has not confirmed."
+      },
+      {
+        "action": "add",
+        "section": "Cleaning Colorbond Within BlueScope's Care Guidance",
+        "what": "Summarise BlueScope's published care guidance for Colorbond and how our method follows it, after verifying the source. Note that new-build owners should check their builder or manufacturer warranty terms."
+      },
+      {
+        "action": "improve",
+        "section": "Cleaning Methods That Protect the Finish",
+        "what": "Turn the 'What we do VS What we avoid' list into a real table under the question heading 'Soft wash or pressure clean for Colorbond?'."
+      },
+      {
+        "action": "add",
+        "section": "How a Colorbond Roof Clean Runs, Step by Step",
+        "what": "Set out the steps as ordered list items: inspection and written quote, safe access and protecting gardens, section-by-section wash, rinse and gutter clear, then before-and-after photos. Mention briefly and link to /our-services/gutter-cleaning."
+      },
+      {
+        "action": "add",
+        "section": "Clean Only or Clean Then Repaint?",
+        "what": "Add a decision table comparing a sound finish (clean only) with a faded or rusting finish (clean, then paint). Mention briefly and link to /metal-roof-painting and /colorbond-roof-repair."
+      },
+      {
+        "action": "improve",
+        "section": "Colorbond Roof Cleaning FAQs",
+        "what": "Add questions on soft wash versus pressure, solar panel areas and new-build roofs. In the cost answer, mention briefly and link to /roof-cleaning-cost-sydney rather than adding price ranges here."
+      },
+      {
+        "action": "add",
+        "section": "Choosing a Colorbond Roof Cleaner You Can Trust",
+        "what": "List what to check before booking (licence, insurance, method, photos, reviews), showing our 17 Google reviews and any confirmed licence and insurance details. For general cleaning of all roof types, mention briefly and link to /our-services/roof-cleaning."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Service schema (areaServed Sydney, no street address unless confirmed), BreadcrumbList, and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does Colorbond roof cleaning cost in Sydney?",
+        "a": "The price depends on the roof's size, height, pitch and how dirty it is. We look at the roof first and then quote in writing, so you know the cost before work starts. You can also add gutter or skylight cleaning on the same visit, which saves arranging a second trip."
+      },
+      {
+        "q": "Will cleaning damage the Colorbond paint?",
+        "a": "Not when it is done properly. We use low pressure and soft wash methods suited to a painted steel finish, not the high pressure used on concrete tiles. We avoid abrasive scrubbing and harsh acids or solvents, and we work down the slope with the laps so water is not driven under them."
+      },
+      {
+        "q": "How long does Colorbond roof cleaning take, and how soon can you start?",
+        "a": "Most homes take a day or less. We book the earliest time we have available. We need a dry, still day to work safely on a metal roof, so the start date can move with the weather. We confirm the date with you before the job."
+      },
+      {
+        "q": "What happens on the day of a Colorbond roof cleaning job?",
+        "a": "We set up safe access and protect the gardens and paths below. We then wash the roof section by section at a pressure that is safe for the finish, rinse it thoroughly and clear the gutters. When we finish, we send you photos so you can see the result without climbing up yourself."
+      },
+      {
+        "q": "How often should a Colorbond roof be cleaned?",
+        "a": "Most homes need a clean every few years. Coastal homes and roofs under trees benefit from more frequent washing, because salt spray and leaf litter shorten the life of the finish. Areas the rain does not reach, such as under eaves and around solar panels, build up dirt fastest and need the most attention."
+      },
+      {
+        "q": "Which parts of Sydney do you cover for Colorbond roof cleaning?",
+        "a": "We cover Colorbond roof cleaning right across Sydney, from the Hills and the west to the Inner West, the north and the south. Tell us your suburb and what you are seeing on the roof. We inspect, photograph what we find and quote in writing."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "leafladder.com.au",
+        "note": "It owns the exact keyword with a 3,469-word page built on BlueScope bulletins, high-pressure damage, coastal salt and new-build warranty risk, plus a table and FAQPage schema."
+      },
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "It answers 13 FAQs, shows symptom-by-symptom warning signs, compares clean only with clean then paint, and carries RoofingContractor and Service schema with credentials."
+      },
+      {
+        "domain": "actionroofing.com.au",
+        "note": "It covers a Metal and Colorbond section, a 4-step process with drone inspections, and a licensed-roofers trust section across 2,892 words."
+      },
+      {
+        "domain": "sydneyroofcleaningpros.com.au",
+        "note": "It uses LocalBusiness schema with a GeoCircle service area, a 4-step process, and trust headings for insurance, guarantee and fast response."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "colorbond roof cleaning sydney",
+        "path": "/our-services/roof-cleaning",
+        "owner": "roof cleaning sydney"
+      },
+      {
+        "keyword": "Signs your Colorbond roof needs cleaning (scenario set)",
+        "path": "/our-services/roof-cleaning",
+        "owner": "roof cleaning sydney"
+      },
+      {
+        "keyword": "Why choose us: licensed, experienced roofers",
+        "path": "/our-services/roof-cleaning",
+        "owner": "roof cleaning sydney"
+      },
+      {
+        "keyword": "Areas we cover detail",
+        "path": "/our-services/roof-cleaning",
+        "owner": "roof cleaning sydney"
+      },
+      {
+        "keyword": "recommended title: Colorbond Roof Cleaning Sydney | Sydney Tile Roof Painting",
+        "path": "/our-services/roof-cleaning",
+        "owner": "roof cleaning sydney"
+      },
+      {
+        "keyword": "recommended H1: Colorbond Roof Cleaning in Sydney",
+        "path": "/our-services/roof-cleaning",
+        "owner": "roof cleaning sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.3188,
+  "reportAt": "2026-12-28T04:32:10.991Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
