@@ -1,0 +1,1695 @@
+{
+  "pageId": "pg-59",
+  "path": "/suburbs/roofing-ku-ring-gai",
+  "keyword": "roofing ku-ring-gai",
+  "createdAt": "2026-12-28T05:37:58.235Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594868",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.allmetalroofing.com.au/mt-kuring-gai/",
+      "domain": "allmetalroofing.com.au",
+      "title": "Metal Roofing Supplier Mt Kuring-Gai",
+      "position": 1
+    },
+    {
+      "url": "https://www.srbs.com.au/",
+      "domain": "srbs.com.au",
+      "title": "Sydney Roof & Building Supplies | One-Stop-Shop For ...",
+      "position": 4
+    },
+    {
+      "url": "https://www.abcseamless.com.au/north-shore/mount-kuring-gai",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in Mount Kuring-gai",
+      "position": 5
+    },
+    {
+      "url": "https://daradar.com.au/opportunities/roofers/ku-ring-gai",
+      "domain": "daradar.com.au",
+      "title": "Roofer opportunities in Ku-ring-gai - DA Radar",
+      "position": 7
+    },
+    {
+      "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/mount-kuring-gai",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Leak Detection & Repairs Mount Kuring-Gai",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofing supply group",
+      "volume": 2900,
+      "difficulty": 16,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "r&bs",
+      "volume": 2400,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kfc roofing",
+      "volume": 1900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof store near me",
+      "volume": 1900,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof supplies near me",
+      "volume": 1900,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing suppliers near me",
+      "volume": 1900,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile near me",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof material",
+      "volume": 1300,
+      "difficulty": 15,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof materials",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof supermarket",
+      "volume": 1300,
+      "difficulty": 9,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing materials",
+      "volume": 1300,
+      "difficulty": 24,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supermarket",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof suppliers",
+      "volume": 1000,
+      "difficulty": 29,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing suppliers",
+      "volume": 1000,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies",
+      "volume": 1000,
+      "difficulty": 24,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supply",
+      "volume": 1000,
+      "difficulty": 22,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "srsc roofing",
+      "volume": 1000,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sunshine roofing tiles bricks & pavers",
+      "volume": 1000,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane roof tiling supplies",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kingstone building material supplies",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "singh roofing supplies",
+      "volume": 880,
+      "difficulty": 18,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rogers revesby",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof plumber warehouse",
+      "volume": 590,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to buy roof tiles",
+      "volume": 590,
+      "difficulty": 2,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "where to.buy roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ah building supplies",
+      "volume": 480,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brunswick roofing supplies",
+      "volume": 480,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "crystal building supplies",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing and building supplies",
+      "volume": 480,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "brisbane roofing supplies",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof bros",
+      "volume": 390,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof supplies brisbane",
+      "volume": 390,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile supplier near me",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile suppliers near me",
+      "volume": 390,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles suppliers near me",
+      "volume": 390,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles supply near me",
+      "volume": 390,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofbros",
+      "volume": 390,
+      "difficulty": 1,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing parts",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies sydney",
+      "volume": 390,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tile suppliers near me",
+      "volume": 390,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing tiles suppliers near me",
+      "volume": 390,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "singh roofing",
+      "volume": 390,
+      "difficulty": 16,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing supplies",
+      "volume": 390,
+      "difficulty": 22,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "western sydney building supplies",
+      "volume": 390,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "bighands building supplies sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "hmr supplies",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "vinsun building supplies",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "building supplies sydney",
+      "volume": 260,
+      "difficulty": 13,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "one stop roofing shop pty ltd",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof supply store near me",
+      "volume": 260,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles store near me",
+      "volume": 260,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supply store near me",
+      "volume": 260,
+      "difficulty": 3,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "wholesale roofing supplies",
+      "volume": 260,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "wholesale roofing supply",
+      "volume": 260,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof materials near me",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile suppliers",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile supply",
+      "volume": 210,
+      "difficulty": 15,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles supply",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiling supplies",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing materials near me",
+      "volume": 210,
+      "difficulty": 19,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0552,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594868",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:41:53.025Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.allmetalroofing.com.au/mt-kuring-gai/",
+        "domain": "allmetalroofing.com.au",
+        "title": "Metal Roofing Supplier Mt Kuring-Gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.facebook.com/SydneyRoofAndBuildingSupplies/",
+        "domain": "facebook.com",
+        "title": "Sydney Roof & Building Supplies | Mount Kuring-Gai NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://hipages.com.au/find/roofing/nsw/mount_kuring-gai",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Mount Kuring-Gai NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.srbs.com.au/",
+        "domain": "srbs.com.au",
+        "title": "Sydney Roof & Building Supplies | One-Stop-Shop For ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.abcseamless.com.au/north-shore/mount-kuring-gai",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Mount Kuring-gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/mount-kuring-gai-nsw-2080",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Mount Kuring-Gai NSW 2080",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://daradar.com.au/opportunities/roofers/ku-ring-gai",
+        "domain": "daradar.com.au",
+        "title": "Roofer opportunities in Ku-ring-gai - DA Radar",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/mount-kuring-gai",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Mount Kuring-Gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.yellowpages.com.au/ku-ring-gai-chase-nsw-2080-nsw-2080/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Ku Ring Gai Chase Nsw ...",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.krg.nsw.gov.au/Planning-and-development/Building-and-renovations",
+        "domain": "krg.nsw.gov.au",
+        "title": "Building and renovations - Ku-ring-gai Council",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.whereis.com/mount-kuring-gai-nsw-2080/roof-tiles",
+        "domain": "whereis.com",
+        "title": "30 Best Local Roof Tiles in Mount Kuring Gai, NSW 2080",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-mount-kuring-gai/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Mount Kuring-Gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.truelocal.com.au/ku-ring-gai-chase-nsw-2080/roofing-construction-services?page=4",
+        "domain": "truelocal.com.au",
+        "title": "Roofing in Ku Ring Gai Chase, NSW 2080",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://localroofingcompany.com.au/areas/ku-ring-gai/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Ku-ring-gai – Local Roofings",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://promptroofingsydney.com.au/roofer-mount-kuring-gai/",
+        "domain": "promptroofingsydney.com.au",
+        "title": "Expert Roofer Mount Kuring-gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://tradecatcher.com.au/projects/nsw/ku-ring-gai/roofer",
+        "domain": "tradecatcher.com.au",
+        "title": "Roofing projects in Ku-ring-gai Council (NSW) - TradeCatcher",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.mapquest.com/au/new-south-wales/all-metal-roofing-mt-kuring-gai-794177066",
+        "domain": "mapquest.com",
+        "title": "All Metal Roofing Mt Kuring-Gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://hornsbyroofers.com.au/service-areas/mount-kuring-gai/",
+        "domain": "hornsbyroofers.com.au",
+        "title": "Mount Kuring-gai Roofing and Ember Guard",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://tradecity.com.au/directory/city/nsw/ku-ring-gai/roofers",
+        "domain": "tradecity.com.au",
+        "title": "Roofers in Ku-ring-gai, NSW | Trade City Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://360exteriorwash.com.au/exterior-cleaning-ku-ring-gai",
+        "domain": "360exteriorwash.com.au",
+        "title": "Exterior Cleaning Ku-ring-gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/mount-kuring-gai/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof restoration - in Mount Kuring‑gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.yellowpages.com.au/mt-kuring-gai-nsw-2080-nsw-2080/roofing-construction-services?page=5",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Mt Kuring Gai Nsw 2080, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.finnmeg.com.au/roofer/council/ku-ring-gai",
+        "domain": "finnmeg.com.au",
+        "title": "Roofers in Ku-ring-gai, NSW — Compare & Book | Finnmeg",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://rmroofingservice.com.au/",
+        "domain": "rmroofingservice.com.au",
+        "title": "RM Roofing: Sydney's NW Roof Repair & Installation Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://hipages.com.au/connect/kuringaicivil",
+        "domain": "hipages.com.au",
+        "title": "KURINGAI CIVIL PTY LTD - Pymble NSW 2073",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.mrroofer.com.au/ku-ring-gai-chase-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Ku-ring-gai Chase Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://braybuilding.com.au/areas/mount-kuringgai/",
+        "domain": "braybuilding.com.au",
+        "title": "Custom Home Builder Mount Ku-ring-gai",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.roofingdynamix.com.au/roofers-ku-ring-gai/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers Ku-ring-gai Stop Costly Leaks | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.kfcrs.com.au/",
+        "domain": "kfcrs.com.au",
+        "title": "KFC Roofing Supplies: Roofing Supplies – NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://hornsbyroofing.com.au/locations/mount-kuring-gai-professional-roofing-services/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "Mount Kuring-Gai Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.facebook.com/colorbond/videos/a-roof-replacement-has-given-this-lake-macquarie-residence-a-fresh-contemporary/2065129190732970/",
+        "domain": "facebook.com",
+        "title": "A roof replacement has given this Lake Macquarie residence ...",
+        "kind": "directory"
+      },
+      {
+        "position": 37,
+        "url": "https://www.kuringaicivil.com.au/",
+        "domain": "kuringaicivil.com.au",
+        "title": "KURINGAI CIVIL",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.whitepages.com.au/ku-ring-gai-tiling-10313267/mt-colah-nsw-10313269B",
+        "domain": "whitepages.com.au",
+        "title": "Ku-Ring-Gai Tiling | Hume Place, Mt Colah, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://kmroofing.com.au/",
+        "domain": "kmroofing.com.au",
+        "title": "KM Roofing: K&M Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.glenroofing.com.au/locations-we-service/wingham",
+        "domain": "glenroofing.com.au",
+        "title": "Roofing Wingham - Glenroofing Pty ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.ckroofing.com.au/",
+        "domain": "ckroofing.com.au",
+        "title": "Chris Kugler Roofing: Roofing Specialist in ACT",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://ckroofingsolutions.com.au/",
+        "domain": "ckroofingsolutions.com.au",
+        "title": "CK Roofing Solutions | Expert Roofers in Sydney, Penrith ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.truelocal.com.au/mt-kuring-gai-nsw/roof-restoration-repairs/open-24-hours",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Mt Kuring Gai, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://roofranger.com.au/locations/roof-restoration-hawkesbury/kurrajong/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Restoration & Repairs Kurrajong",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.elevatedroofingsystems.com.au/locations",
+        "domain": "elevatedroofingsystems.com.au",
+        "title": "Roofers Near Me in NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.merimbulametalroofing.com.au/",
+        "domain": "merimbulametalroofing.com.au",
+        "title": "Merimbula Metal Roofing | Sapphire Coast, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://www.colgan.com.au/service/roofing/",
+        "domain": "colgan.com.au",
+        "title": "Roofing - Colgan Industries",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://kurriroofing.com.au/",
+        "domain": "kurriroofing.com.au",
+        "title": "Kurri Roofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.pakuroofservices.com.au/",
+        "domain": "pakuroofservices.com.au",
+        "title": "Metal Roofing, Reroofing & Leafguard | Shoalhaven & Illawarra",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://krglandscapes.com.au/",
+        "domain": "krglandscapes.com.au",
+        "title": "Landscaping Turramurra | Landscape Renovation Turramurra",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.killibyandcoroofing.com.au/locations/roofing-coolangatta",
+        "domain": "killibyandcoroofing.com.au",
+        "title": "Roofing in Coolangatta",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.yellowpages.com.au/mount-kuring-gai-nsw--2080/roof-restoration-repairs?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Mount Kuring Gai, NSW 2080",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://kiteleys.com.au/news/video/",
+        "domain": "kiteleys.com.au",
+        "title": "Video",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.sapphirecoastroofing.com.au/",
+        "domain": "sapphirecoastroofing.com.au",
+        "title": "Sapphire Coast Roofing: Roofing Merimbula & Bega Valley",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://samsroofing.com.au/locations/sutherland-shire/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Sutherland Shire | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://shireroofing.com.au/",
+        "domain": "shireroofing.com.au",
+        "title": "Shire Roofing: Roofing Sutherland Shire",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://kingg.com.au/",
+        "domain": "kingg.com.au",
+        "title": "Roof Restoration Sydney - King Group: Professional Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://kangaroof.com.au/locations/",
+        "domain": "kangaroof.com.au",
+        "title": "Roofing Service Areas Sydney | Suburbs We Serve - Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/dan-from-roof-ranger-breaks-down-why-the-evercool-solar-vent-was-the-ultimate-ga/1070702799014449/",
+        "domain": "facebook.com",
+        "title": "Dan from Roof Ranger breaks down why the Evercool solar ...",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://qcroofing.com.au/",
+        "domain": "qcroofing.com.au",
+        "title": "Quality Cover Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://ringgroup.com.au/asquith-nsw/",
+        "domain": "ringgroup.com.au",
+        "title": "Asquith, NSW - Replacing & Repairing Garage Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://uaroofing.com.au/",
+        "domain": "uaroofing.com.au",
+        "title": "UaRoofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://roofrepairsgc.com.au/roof-repairs-mudgeeraba/",
+        "domain": "roofrepairsgc.com.au",
+        "title": "Roof Repairs Mudgeeraba | Hinterland Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://proguardroof.com.au/roof-restoration-ormond/",
+        "domain": "proguardroof.com.au",
+        "title": "Roof Repair & Restoration in Ormond - ProGuard Roofworks",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.rmroofing.com.au/",
+        "domain": "rmroofing.com.au",
+        "title": "Roofing Services; Restorations & Repairs | RM ROOFING QLD",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.actroofing.com.au/locations/roofing-services-googong",
+        "domain": "actroofing.com.au",
+        "title": "Roofing Services in Googong | Act Roofer & Painter",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.mrroofer.com.au/ku-ring-gai-chase-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Ku-ring-gai Chase Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://roofingdownunder.com/",
+        "domain": "roofingdownunder.com",
+        "title": "Roofing Down Under — Australia's Trusted Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.sydneyroofpainting.com/mountku-ring-gai",
+        "domain": "sydneyroofpainting.com",
+        "title": "Mount Ku-ring-gai - Sydney Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.theleader.com.au/local-business/roofing-services",
+        "domain": "theleader.com.au",
+        "title": "Roofing Services - Business Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youngsroofcare.com.au/",
+        "domain": "youngsroofcare.com.au",
+        "title": "Young's Roof Care: Roof Repairs & Leak Detection Corowa",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.facebook.com/p/KG-Roofing-Services-100063910515015/",
+        "domain": "facebook.com",
+        "title": "KG Roofing Services | Wagga Wagga NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://hipages.com.au/connect/rgroofing",
+        "domain": "hipages.com.au",
+        "title": "GREEN, RICHARD ANTHONY - Cringila NSW 2502",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://roofinggoats.com.au/",
+        "domain": "roofinggoats.com.au",
+        "title": "Roofing Goats | Roof Replacement & Re-Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.roofingdynamix.com.au/roofers-mount-kuring-gai/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Top Roofers Mount Kuring-Gai Stop Costly Leaks | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://tintek.com.au/locations/mudgeeraba/",
+        "domain": "tintek.com.au",
+        "title": "We Maintain and Repair Roofs in Mudgeeraba",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://jgrm.net.au/",
+        "domain": "jgrm.net.au",
+        "title": "JG Roof Maintenance: Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://sutherlandroofing.com.au/sutherland/",
+        "domain": "sutherlandroofing.com.au",
+        "title": "Local Roof Repairs & Roofing Services - Sutherland Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.kuringaicivil.com.au/what-we-do",
+        "domain": "kuringaicivil.com.au",
+        "title": "What We Do — KURINGAI CIVIL",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.shepsroofing.com/locations/roof-gerrigong",
+        "domain": "shepsroofing.com",
+        "title": "Roof in Gerrigong",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://imgservices.com.au/partners/",
+        "domain": "imgservices.com.au",
+        "title": "Property Managers, Strata & Commercial | IMG",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://budgetroofpainting.com.au/roofing-ku-ring-gai/",
+        "domain": "budgetroofpainting.com.au",
+        "title": "Ku-ring-gai Roof Painting, Restoration & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.truelocal.com.au/ku-ring-gai-chase-nsw-2080/gutters-downspouts",
+        "domain": "truelocal.com.au",
+        "title": "Gutters Downspouts in Ku Ring Gai Chase, NSW 2080",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://tileandmetalroofing.com.au/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Tile & Metal Roofing Experts | Premier Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=2bjNe7RQIgY",
+        "domain": "youtube.com",
+        "title": "Rethink Building | GAF Roofing - Built for Australian Conditions",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://awesim.au/roofing-repairs/",
+        "domain": "awesim.au",
+        "title": "Roofing Repairs Across Rural NSW - Awesim",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.instagram.com/reel/DhE_Lp9S4Z4/",
+        "domain": "instagram.com",
+        "title": "Pokolbin roof installation. @colorbondsteel @no1roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.yellowpages.com.au/mt-kuring-gai-nsw-2080/roof-restoration-repairs",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Mt Kuring Gai, NSW 2080",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://roofranger.com.au/locations/hills-district/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Repairs & Restoration Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.facebook.com/groups/1394606627669359/posts/2517364178726926/",
+        "domain": "facebook.com",
+        "title": "Hey Everyone! Flash Point Roofing is a Sutherland Shire ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.pakuroofservices.com.au/services/",
+        "domain": "pakuroofservices.com.au",
+        "title": "Paku Roof Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://perfectionroofing.com.au/services/",
+        "domain": "perfectionroofing.com.au",
+        "title": "Roofing Services Glenmore Park & Mulgoa",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://kiamaroofing.com.au/areas/gerringong/",
+        "domain": "kiamaroofing.com.au",
+        "title": "Roofing Services North Gerringong | Coastal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://www.localsearch.com.au/profile/rg-roofing/cringila-nsw/1v8z",
+        "domain": "localsearch.com.au",
+        "title": "RG ROOFING in 60 Lake Ave Cringila 2502 NSW | Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.merimbulametalroofing.com.au/roofing-bega",
+        "domain": "merimbulametalroofing.com.au",
+        "title": "Roof Repairs | Merimbula Metal Roofing | Sapphire Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://www.instagram.com/reel/DYUE1wrvMht/",
+        "domain": "instagram.com",
+        "title": "Roofing with Ian 101 complete! What trade lesson should he ...",
+        "kind": "directory"
+      },
+      {
+        "position": 100,
+        "url": "https://kirumba.com.au/",
+        "domain": "kirumba.com.au",
+        "title": "Kirumba Roof Tiling: Roof Tiling Newcastle & Hunter Valley",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.allmetalroofing.com.au/mt-kuring-gai/",
+    "https://www.srbs.com.au/",
+    "https://www.abcseamless.com.au/north-shore/mount-kuring-gai",
+    "https://daradar.com.au/opportunities/roofers/ku-ring-gai",
+    "https://roofingcorp.net.au/roof-leak-detection-and-repairs/mount-kuring-gai"
+  ],
+  "chosenAt": "2026-12-28T05:41:53.518Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-ku-ring-gai",
+    "ok": true,
+    "title": "Roofing Ku-ring-gai | St Ives, Wahroonga and Lindfield",
+    "meta": "Roofing for Ku-ring-gai homes in St Ives, Wahroonga and Lindfield, with care for heritage conservation areas, large roofs and tall trees.",
+    "h1": "Roofing in Ku-ring-gai",
+    "headings": [
+      "H1: Roofing in Ku-ring-gai",
+      "H2: Roofing for Ku-ring-gai Homes",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Heritage Conservation Areas and Roof Changes",
+      "H2: Large Roofs, Tall Trees and Gutters",
+      "H2: Recent Jobs in Ku-ring-gai",
+      "H2: Suburbs We Cover in Ku-ring-gai",
+      "H2: Reviews From Local Customers",
+      "H3: Do I need council approval to change my roof colour in a heritage area?",
+      "H3: How soon can you inspect a roof in Ku-ring-gai?",
+      "H3: What does roof work typically cost in Ku-ring-gai?",
+      "H3: What warranty comes with roof work in Ku-ring-gai?",
+      "H3: What happens on the day of a roof job in Ku-ring-gai?",
+      "H3: What maintenance keeps a roof in Ku-ring-gai in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 790,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.allmetalroofing.com.au/mt-kuring-gai/",
+      "ok": true,
+      "title": "Metal Roofing Supplier Mt Kuring-Gai - All Metal Roof",
+      "meta": "",
+      "h1": "All Metal Roofing Mt Kuring-Gai: (Sydney Roof and Building Supplies)",
+      "headings": [
+        "H1: All Metal Roofing Mt Kuring-Gai: (Sydney Roof and Building Supplies)",
+        "H2: Branch details",
+        "H2: Opening times",
+        "H2: How to find us",
+        "H3: Click to View All Products",
+        "H2: Contact us today"
+      ],
+      "words": 180,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.srbs.com.au/",
+      "ok": true,
+      "title": "Sydney Roof & Building Supplies | One-Stop-Shop For Buidling & Roofing Supplies",
+      "meta": "Sydney Roof &amp; Building Supplies exists to empower homeowners, roofers and other contractors to make the right decisions for all things roofing. We pride ourselves on delivering honest and reliable service and will always go the extra mile to ensure our customers",
+      "h1": "Your one stop shop for roof & building supplies",
+      "headings": [
+        "H1: Your one stop shop for roof & building supplies",
+        "H1: Explore our huge range",
+        "H2: Roof Paint",
+        "H2: Flexible Pointing",
+        "H2: Second Hand Roof Tiles",
+        "H1: About us",
+        "H1: We tick all the boxes",
+        "H2: Expert Service",
+        "H2: Competitive Prices",
+        "H1: Sydney&#39;s best prices on roofing & building products.",
+        "H1: Take their word for it",
+        "H5: David Eland",
+        "H1: We proudly supply",
+        "H1: Get in touch!"
+      ],
+      "words": 245,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "LocalBusiness",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.abcseamless.com.au/north-shore/mount-kuring-gai",
+      "ok": true,
+      "title": "Roofing and Guttering in Mount Kuring-gai | ABC Seamless",
+      "meta": "Guttering and gutters in Mount Kuring-gai, plus roof restoration and metal roofing. Built for coastal salt and storms. Free quote.",
+      "h1": "Roofing and guttering in Mount Kuring-gai",
+      "headings": [
+        "H1: Roofing and guttering in Mount Kuring-gai",
+        "H2: Our specialties in Mount Kuring-gai",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - North Shore"
+      ],
+      "words": 731,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://daradar.com.au/opportunities/roofers/ku-ring-gai",
+      "ok": false,
+      "error": "The site answered 402"
+    },
+    {
+      "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/mount-kuring-gai",
+      "ok": true,
+      "title": "Roof Leak Detection & Repairs Mount Kuring-gai | RoofingCorp",
+      "meta": "Roof leak detection and repairs in Mount Kuring-gai, Sydney&#x27;s North Shore. Fixed $99 leak check: we find the source or you don&#x27;t pay. Call 0414 424 878.",
+      "h1": "Roof Leak Detection & Repairs Mount Kuring-gai",
+      "headings": [
+        "H1: Roof Leak Detection & Repairs Mount Kuring-gai",
+        "H3: We find the source, or you don’t pay.",
+        "H2: Find the cause before the repair",
+        "H3: Can’t see where the water gets in? We find it first.",
+        "H2: Roof repair in Mount Kuring-gai",
+        "H3: Broken or slipped tiles",
+        "H3: Ridge capping and repointing",
+        "H3: Valleys",
+        "H3: Flashings",
+        "H3: Metal roofs",
+        "H3: Storm damage",
+        "H2: How the visit works",
+        "H3: We trace it and show you",
+        "H3: A written quote, then the repair",
+        "H3: Photos of the finished repair",
+        "H2: Questions about roof leaks in Mount Kuring-gai",
+        "H2: What customers say about RoofingCorp",
+        "H2: Nearby areas we service",
+        "H2: Other roofing services in Mount Kuring-gai",
+        "H2: Roof leaking in Mount Kuring-gai? Ask us about a leak check.",
+        "H3: Get a free quote"
+      ],
+      "words": 1415,
+      "faqs": 6,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Ku-ring-gai page is a solid local hub with heritage, tall-tree and suburb content, six FAQs and Google review proof. It trails the strongest ranking service page (roofingcorp.net.au, 1,415 words) on repair-type depth, leak detection, a visit process and schema, and has no schema at all against competitors that carry Service, LocalBusiness or RoofingContractor markup.",
+    "scoreNow": 57,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 18,
+        "max": 25,
+        "reason": "The page covers 4 service groups plus heritage and tree issues, but RoofingCorp breaks repairs into 6 named types (tiles, ridge capping, valleys, flashings, metal, storm damage) and leads with leak detection, which our page only mentions as a price."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "The primary term appears in the title and H1 (Roofing in Ku-ring-gai), but service plus place terms such as roof painting or leak detection with Ku-ring-gai are not used as phrases, and the supplied list of 60 keywords is almost entirely roofing supply or store terms that do not fit a service page."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "6 FAQs match RoofingCorp's 6 and beat the other 3 competitors with 0, though answers are short and none covers leak detection or repair versus restoration."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "790 words is above the supplier pages (180 and 245) and ABC Seamless (731) but about 56% of RoofingCorp's 1,415 words."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "Clear H1, 7 H2s and 10 H3s, but 0 tables and no step-by-step visit section, where RoofingCorp uses 3 process H3s."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types detected, while ABC Seamless uses Service, LocalBusiness and BreadcrumbList and RoofingCorp uses RoofingContractor, Service and OpeningHoursSpecification."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews and photo reporting, but the 4 Recent Jobs cards are empty placeholders and no licence detail or years of experience appear on the page."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local service overview",
+        "evidence": "H2: Roofing for Ku-ring-gai Homes, with H3s for Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Heritage conservation areas",
+        "evidence": "H2: Heritage Conservation Areas and Roof Changes"
+      },
+      {
+        "topic": "Tall trees, large roofs and valleys",
+        "evidence": "H2: Large Roofs, Tall Trees and Gutters"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "H2: Suburbs We Cover in Ku-ring-gai (Gordon, Killara, Lindfield, Pymble, Roseville, Turramurra, Warrawee)"
+      },
+      {
+        "topic": "Google review proof",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Indicative starting prices",
+        "evidence": "Leak detection from $98, Roof painting from $999* with terms note"
+      },
+      {
+        "topic": "Commercial FAQs",
+        "evidence": "6 H3 FAQs on approval, timing, cost, warranty, the job day and maintenance"
+      },
+      {
+        "topic": "Links to child suburb pages",
+        "evidence": "See roof repairs in St Ives and roof repairs in Wahroonga"
+      },
+      {
+        "topic": "Booking form and call to action",
+        "evidence": "H2: Book a Roof Inspection with roof type and service fields"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Leak detection section for Ku-ring-gai",
+        "why": "RoofingCorp builds its page around finding the leak source first; our page only lists a price. Leak detection is a main service of the business.",
+        "keywords": [
+          "roof leak detection ku-ring-gai",
+          "roof leak ku-ring-gai"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Named tile repair types (ridge capping, repointing, broken tiles, valleys, flashings, storm damage)",
+        "why": "RoofingCorp covers 6 repair types as H3s; our page covers them in one line.",
+        "keywords": [
+          "roof repairs ku-ring-gai",
+          "ridge capping repointing ku-ring-gai"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema markup",
+        "why": "2 of 4 competitors carry Service or LocalBusiness schema, 1 carries RoofingContractor; our page has none.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent jobs in Ku-ring-gai",
+        "why": "The 4 job cards are placeholders; Nifty rules require real local proof on a hub (LOCAL_PROOF_MISSING).",
+        "keywords": [
+          "tile roof restoration ku-ring-gai"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, paint or restore decision table",
+        "why": "No competitor has a table; a semantic table is a Nifty requirement on every money and location page and an information gain opportunity.",
+        "keywords": [
+          "roof painting ku-ring-gai",
+          "roof restoration ku-ring-gai"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "How the visit works",
+        "why": "RoofingCorp has an H2 with 3 steps (trace and show, written quote, finished photos); our process sits only in one FAQ.",
+        "keywords": [
+          "roof inspection ku-ring-gai"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Licence and experience",
+        "why": "RoofingCorp marks up an EducationalOccupationalCredential; the client has a licence and 25 years in business but neither is shown.",
+        "keywords": [
+          "licensed roofer ku-ring-gai"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Local review quotes",
+        "why": "RoofingCorp shows customer quotes on page; ours links out to Google only.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing ku-ring-gai",
+        "volume": null,
+        "intent": "local",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "roof painting ku-ring-gai",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Painting section"
+      },
+      {
+        "keyword": "roof repairs ku-ring-gai",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Repairs and Leaks section"
+      },
+      {
+        "keyword": "roof leak detection ku-ring-gai",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new H2 leak detection section"
+      },
+      {
+        "keyword": "tile roof restoration ku-ring-gai",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Restoration and the decision table"
+      },
+      {
+        "keyword": "heritage roof repairs ku-ring-gai",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "H2 Heritage Conservation Areas section"
+      },
+      {
+        "keyword": "roof inspection ku-ring-gai",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new visit process section and booking H2"
+      },
+      {
+        "keyword": "roofers lindfield",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Suburbs We Cover section"
+      },
+      {
+        "keyword": "roof painting pymble",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Recent Jobs section, once a real Pymble job exists"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Ku-ring-gai, Lindfield | Sydney Tile Roof Painting",
+      "meta": "Roofing in Ku-ring-gai: tile roof painting, leak detection and repairs from Roseville to Turramurra, with care for heritage areas and tree-lined blocks. Book today.",
+      "h1": "Roofing in Ku-ring-gai"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing in Ku-ring-gai (opening)",
+        "what": "Lead with one answer-first sentence on roofing in Ku-ring-gai: tile roof painting, leak detection and repairs across the council area, then the heritage and tree angle. Change the title so it no longer names St Ives and Wahroonga, which other pages own."
+      },
+      {
+        "action": "add",
+        "section": "Finding the Leak Before the Repair",
+        "what": "Explain how leak detection works on large Ku-ring-gai roofs, the from $98 starting price and photos before any work. Keep it as decision support, not DIY."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Repairs and Leaks",
+        "what": "Expand into short H3s for broken or slipped tiles, ridge capping and repointing, valleys and flashings, and storm damage from falling branches, each tied to local trees and steep roofs."
+      },
+      {
+        "action": "add",
+        "section": "Paint, Repair or Restore Your Tile Roof?",
+        "what": "Add a real table comparing repair, roof painting and full restoration by when each applies and what is included, with prices only from the page and a guide only, not a quote note."
+      },
+      {
+        "action": "add",
+        "section": "How a Ku-ring-gai Roof Visit Works",
+        "what": "Three steps from the page facts: inspect and photograph, written quote before work, photos of the finished job."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Ku-ring-gai",
+        "what": "Replace the 4 placeholder cards with real jobs from the client (suburb, problem, fix, photo); remove empty cards until real ones exist."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Add the licence number and years in business once the client confirms them, and quote real Google reviews from Ku-ring-gai customers."
+      },
+      {
+        "action": "improve",
+        "section": "Large Roofs, Tall Trees and Gutters",
+        "what": "Keep the St Ives and Wahroonga links as down-links to their child pages; mention briefly and link to /suburbs/roofing-hornsby for Mount Kuring-gai, which sits in Hornsby Shire, rather than targeting it here."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Cleaning and Gutters",
+        "what": "Confirm with the client that gutter work is offered, since notes say only tile roof painting and roof repair; if not, reframe as cleaning before painting and remove gutters from the form."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor or LocalBusiness with areaServed Ku-ring-gai suburbs and no street address, Service, BreadcrumbList and FAQPage mirroring the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does roof work cost in Ku-ring-gai?",
+        "a": "It depends on the roof's size, pitch and condition. Leak detection starts from $98 and roof painting from $999*, with terms and conditions applying. For anything else we inspect, photograph what we find and send a written quote before any work starts, so you know the cost first."
+      },
+      {
+        "q": "Do I need council approval to change my roof colour in a heritage area?",
+        "a": "It can be needed. Ku-ring-gai has many heritage conservation areas, and changing roof material or colour there can require council approval, while repairs that match the existing roof usually do not. Check with council before a colour change. We match original tiles and keep the roof's character."
+      },
+      {
+        "q": "How do you find a roof leak?",
+        "a": "We find the source before anything is fixed. If water is showing on a ceiling, we inspect the roof, photograph what we find and send a written quote for the repair. Leak detection starts from $98, and on large Ku-ring-gai roofs valleys are a common starting point because leaves gather there."
+      },
+      {
+        "q": "How soon can you inspect a roof in Ku-ring-gai?",
+        "a": "We book Ku-ring-gai inspections at the earliest time we have, and urgent leaks get priority, so mention it when you call. Tell us your suburb and what you are seeing, and we will book a time, inspect the roof, photograph the findings and send a written quote."
+      },
+      {
+        "q": "What happens on the day of a roof job?",
+        "a": "Access and safety gear go up first, then plants and paths are protected. The work is done, the site is cleaned and you receive photos of the result. Warranty terms for each job are set out in writing on the quote before we start, so nothing is left unclear."
+      },
+      {
+        "q": "Which Ku-ring-gai suburbs do you cover?",
+        "a": "We work across the Ku-ring-gai council area, including Gordon, Killara, Lindfield, Pymble, Roseville, Turramurra and Warrawee, as well as St Ives and Wahroonga, which have their own roof repair pages. Large homes, tall trees and heritage streets in these suburbs all get the same careful approach."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "Leads with a find-the-source leak promise, breaks repairs into 6 named H3s, shows a 3-step visit process and carries RoofingContractor and credential schema across 1,415 words."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "Lists 8 specialty H3s and uses Service, LocalBusiness and BreadcrumbList schema with AdministrativeArea, though it targets Mount Kuring-gai and guttering rather than tile roofs."
+      },
+      {
+        "domain": "allmetalroofing.com.au",
+        "note": "A supplier branch page for Mount Kuring-gai that ranks on the place-name match, not on service content, which shows the SERP mixes supply and service intent."
+      },
+      {
+        "domain": "srbs.com.au",
+        "note": "A roofing supplies home page with LocalBusiness schema and a testimonial, relevant only because the keyword data skews to supply searches this service page should not chase."
+      }
+    ]
+  },
+  "aiUsd": 0.169,
+  "reportAt": "2026-12-28T05:42:54.316Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
