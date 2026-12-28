@@ -1,0 +1,1357 @@
+{
+  "pageId": "pg-86",
+  "path": "/suburbs/roof-repairs-st-ives",
+  "keyword": "roof repairs st ives",
+  "createdAt": "2026-12-28T06:33:05.931Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594958",
+  "serpDone": true,
+  "location": {
+    "code": 9195157,
+    "name": "St Ives, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.abcseamless.com.au/north-shore/st-ives",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in St Ives",
+      "position": 1
+    },
+    {
+      "url": "https://empireroofing.com.au/locations/st-ives-roofing-services",
+      "domain": "empireroofing.com.au",
+      "title": "Roofing Services in St Ives | Empire Roofing",
+      "position": 2
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-st-ives/",
+      "domain": "ivyroofing.com.au",
+      "title": "Roof Repairs St Ives | Tiles, Algae & Bushfire",
+      "position": 4
+    },
+    {
+      "url": "https://www.aroofingservices.com.au/project/the-residential-roof-repair-st-ives/",
+      "domain": "aroofingservices.com.au",
+      "title": "The residential roof repair - St Ives",
+      "position": 6
+    },
+    {
+      "url": "https://northshoreroofrepairs.com.au/service-areas/st-ives/",
+      "domain": "northshoreroofrepairs.com.au",
+      "title": "Roof Repairs St Ives | Tile & Metal Roofs",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs st ives",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0481,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594958",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:37:58.613Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.abcseamless.com.au/north-shore/st-ives",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://empireroofing.com.au/locations/st-ives-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing Services in St Ives | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/st-ives-chase-nsw-2075",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in St Ives Chase NSW 2075",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-st-ives/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs St Ives | Tiles, Algae & Bushfire",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.service.com.au/find/roof-repairs-cleaning/st-ives-nsw",
+        "domain": "service.com.au",
+        "title": "Roof Repairs in St Ives, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.aroofingservices.com.au/project/the-residential-roof-repair-st-ives/",
+        "domain": "aroofingservices.com.au",
+        "title": "The residential roof repair - St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/st-ives/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs St Ives | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.whereis.com/st-ives-nsw-2075/roof-restoration-repairs",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in St Ives, NSW 2075",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://hipages.com.au/find/roofing/nsw/st_ives",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in St Ives NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.arrowroofing.com.au/locations/colorbond-roof-replacement-st-ives/",
+        "domain": "arrowroofing.com.au",
+        "title": "Metal Roof Replacement St Ives NSW - Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.truelocal.com.au/st-ives-sa-5252/roofing-construction-services?page=2",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in St Ives, SA 5252",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/st-ives",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://planq.com.au/categories/roofing/new-south-wales/st-ives",
+        "domain": "planq.com.au",
+        "title": "Roofing in St Ives, New South Wales | Planq",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.northshoreroofs.com.au/st-ives",
+        "domain": "northshoreroofs.com.au",
+        "title": "St Ives Roofing Repairs & Roof Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.northsideroofingrepairs.com.au/service-areas/st-ives/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "St Ives Roof Restoration - Skilled Roofing Service | Northside",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/st-ives/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof restoration - in St Ives, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://proximityplumbing.com.au/roofing/st-ives-chase/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Roof & Gutter Repairs St Ives Chase",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://roofrepairsstives.com.au/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Roof Repairs St Ives | Local Roofing & Leak Repair Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.airtasker.com/au/services/roofing/st-ives-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in St Ives NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/st-ives/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roofing Contractor St Ives | Expert Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repair Services Across Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.newtechroofing.com.au/st-ives/",
+        "domain": "newtechroofing.com.au",
+        "title": "Roofing Contractor in St Ives - New Tech Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.mapquest.com/au/new-south-wales/roof-repairs-st-ives-795547678",
+        "domain": "mapquest.com",
+        "title": "Roof Repairs St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.serviceseeking.com.au/roofers/nsw/st-ives",
+        "domain": "serviceseeking.com.au",
+        "title": "$50-$100/Hr: Roofing Companies in ST IVES, NSW 2075",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.ableroofingsydney.com.au/roof-repair-st-ives/",
+        "domain": "ableroofingsydney.com.au",
+        "title": "Roof Repair St. Ives - Able Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.yellowpages.com.au/st-ives-nsw-2075/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in St Ives, NSW 2075",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://apbs.com.au/704-17-19-memorial-avenue-st-ives/",
+        "domain": "apbs.com.au",
+        "title": "Roof Repair Project - 704/17-19 Memorial Avenue, St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 33,
+        "url": "https://roofservices.com.au/",
+        "domain": "roofservices.com.au",
+        "title": "Roof restoration, roof painting and roof repair services",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://plumbersstives.com.au/roof-gutter-repair/",
+        "domain": "plumbersstives.com.au",
+        "title": "Roof & Gutter Repairs St Ives | Roof Plumbing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://jimsroofing.com.au/",
+        "domain": "jimsroofing.com.au",
+        "title": "Jim's Roofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.roofrenewals.com.au/",
+        "domain": "roofrenewals.com.au",
+        "title": "Home | Roof Restoration Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://davlanrooftiling.com.au/roof-repairs-st-ives/",
+        "domain": "davlanrooftiling.com.au",
+        "title": "Best Roof Repairs St Ives | 35+ Years Experience",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://www.gutterlines.com.au/sydney/st-ives/",
+        "domain": "gutterlines.com.au",
+        "title": "St Ives Gutter Repairs, Replacement & Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-st-ives/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers St Ives | Professional Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://ivyroofing.com.au/",
+        "domain": "ivyroofing.com.au",
+        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.friasroofing.com/",
+        "domain": "friasroofing.com",
+        "title": "Frias Roofing | Roofers in the Blue Mountains",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.sydney-roof-repairs.com.au/st-ives-roofing-work/",
+        "domain": "sydney-roof-repairs.com.au",
+        "title": "St Ives Roofer - Southern Cross Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://stevensroofingandbuilding.com.au/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Sydney Roofers | Roof Repairs, Colorbond & Gutters | Stevens ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://hornsbyroofing.com.au/locations/st-ives-roofing-experts/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "St Ives Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.ivoconstructions.com.au/roof-repairs",
+        "domain": "ivoconstructions.com.au",
+        "title": "Roof Repairs on The Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://roofrepairsbne.com.au/",
+        "domain": "roofrepairsbne.com.au",
+        "title": "Triston's Roof Repairs - Roofing Specialists in Moreton Bay",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.rapidroofservices.com.au/",
+        "domain": "rapidroofservices.com.au",
+        "title": "Roof Restorations Sydney | Restoring Sydney Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.amsroofcare.com.au/roofing-st-ives/",
+        "domain": "amsroofcare.com.au",
+        "title": "Roofing St Ives - Roof Restoration | Leaking Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.service.com.au/find/roof-cleaning/st-ives-chase-nsw",
+        "domain": "service.com.au",
+        "title": "Roof Cleaning in St Ives Chase, NSW | Get Free Quotes",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://adkoroofing.com.au/locations/north-shore/roof-repairs-st-ives-chase/",
+        "domain": "adkoroofing.com.au",
+        "title": "Roof Repairs St Ives Chase",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=9n37suPko8Q",
+        "domain": "youtube.com",
+        "title": "The most important lesson I learnt in 2026 on doing roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://commercialandstrataroofinggroup.com.au/roofers-in-st-ives/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Roofers St Ives | Commercial & Strata Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.rooflines.com.au/areas-we-serve/st-ives",
+        "domain": "rooflines.com.au",
+        "title": "Roof Repair & Restoration in St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/roof-repair/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Tile Roof Repairs North Shore Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.roofingdynamix.com.au/roofers-st-ives-chase/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers St Ives Chase Stop Costly Damage",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.ableroofingsydney.com.au/roof-restoration-st-ives/",
+        "domain": "ableroofingsydney.com.au",
+        "title": "Roof Restoration St. Ives - Able Roofing Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.trevsroofrestoration.com/",
+        "domain": "trevsroofrestoration.com",
+        "title": "Trevs Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.josroofing.com.au/",
+        "domain": "josroofing.com.au",
+        "title": "Joes Roofing Services - Roof Repairs and Leaks, Re-bedding ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.joesroofing.com.au/",
+        "domain": "joesroofing.com.au",
+        "title": "Joe's Roofing and Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roof-repairs-st-ives/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repairs St Ives | Large Roofs on Leafy Blocks",
+        "kind": "own"
+      },
+      {
+        "position": 64,
+        "url": "https://ivyroofing.com.au/services/residential-roofing/roof-maintenance-repairs",
+        "domain": "ivyroofing.com.au",
+        "title": "Residential Roof Repairs & Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://stevensroofingandbuilding.com.au/areas/chatswood/",
+        "domain": "stevensroofingandbuilding.com.au",
+        "title": "Roofers Chatswood | Roof Repairs & Colorbond Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://www.avidroofing.com.au/",
+        "domain": "avidroofing.com.au",
+        "title": "https://www.avidroofing.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://roofrepairsstives.com.au/about-us/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "About Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://roofrepairservices.com.au/",
+        "domain": "roofrepairservices.com.au",
+        "title": "Roof Repair Services: Emergency Roofing | Leak Detection",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.roofingdynamix.com.au/roofers-st-ives/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Trusted Roofers St Ives Stop Costly Damage | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.constructionplacements.com/expert-roof-repair-turramurra-st-ives/",
+        "domain": "constructionplacements.com",
+        "title": "Expert Roof Repairs in Turramurra and St Ives",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.instagram.com/reel/DFcVTO_Stem/",
+        "domain": "instagram.com",
+        "title": "Adam carrying out a full roof inspection on one of the many ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://roofrepairsstives.com.au/contact-us/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Contact Roof Repairs St Ives | Free Roofing Quotes",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=udGfn5lXyek",
+        "domain": "youtube.com",
+        "title": "Are there any good roof roofers in the roof restoration industry",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/western-sydney/roofer-northmead",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Northmead - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://getfixed.com.au/roofers/st-ives/",
+        "domain": "getfixed.com.au",
+        "title": "Best roofers in St Ives, NSW: top 3 checked (December 2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.localbusinessguide.com.au/access/report/1732359",
+        "domain": "localbusinessguide.com.au",
+        "title": "Update or Report a Local Business Guide Listing",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=lz3GRwz36JE",
+        "domain": "youtube.com",
+        "title": "Sydney Roof repair mastery use it or lose it",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=fDjDhUfNYwo",
+        "domain": "youtube.com",
+        "title": "Reliable Roofing Solutions for Lasting Protection by ProFacade",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://roofreviver.com.au/",
+        "domain": "roofreviver.com.au",
+        "title": "https://roofreviver.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrepairsstives.com.au/services/emergency-roof-repairs/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Emergency Roof Repairs St Ives | 24/7 Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=izvs4MWLYnA",
+        "domain": "youtube.com",
+        "title": "An Australian roof leak case study: underestimating foam wall ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/hills-district/roofer-castle-hill",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Castle Hill - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=1XpDY90X-hY",
+        "domain": "youtube.com",
+        "title": "Roof Repairs North Williamstown Roof Service Co Pty Ltd VIC",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://roofrepairsstives.com.au/services/slate-roof-repairs/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Slate Roof Repairs St Ives | Heritage Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=TkPzK49c_BE",
+        "domain": "youtube.com",
+        "title": "Roofing story 2 when you think you know everything",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-mcmahons-point",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs McMahons Point | Terrace & Strata",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://roofrepairsstives.com.au/services/roof-and-gutter/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Roof & Gutter Services St Ives | Maintenance Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=qG1BV2mxUwo",
+        "domain": "youtube.com",
+        "title": "Best Roofing Contractors in Melbourne | Top 3 Roofers Ranked ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://roofrepairsstives.com.au/services/roof-tilers/",
+        "domain": "roofrepairsstives.com.au",
+        "title": "Roof Tilers St Ives | Tile Roof Repair Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=5wYakoVCqDs",
+        "domain": "youtube.com",
+        "title": "Sydney roofing stories prologue",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-hornsby",
+        "domain": "ivyroofing.com.au",
+        "title": "Roofer in Hornsby - Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=JaNSU1NeEbM",
+        "domain": "youtube.com",
+        "title": "Roof Valley Repair in the Illawarra, Why Valleys Rust, Block ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 63
+  },
+  "chosen": [
+    "https://www.abcseamless.com.au/north-shore/st-ives",
+    "https://empireroofing.com.au/locations/st-ives-roofing-services",
+    "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-st-ives/",
+    "https://www.aroofingservices.com.au/project/the-residential-roof-repair-st-ives/",
+    "https://northshoreroofrepairs.com.au/service-areas/st-ives/"
+  ],
+  "chosenAt": "2026-12-28T06:37:58.734Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-st-ives",
+    "ok": true,
+    "title": "Roof Repairs St Ives | Large Roofs on Leafy Blocks",
+    "meta": "St Ives roof repairs for large tile and slate roofs on leafy Ku-ring-gai blocks, including heritage aware repairs and gutter care.",
+    "h1": "Roof Repairs in St Ives",
+    "headings": [
+      "H1: Roof Repairs in St Ives",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Large Roofs and Complex Rooflines",
+      "H2: Heritage Conservation Areas",
+      "H2: Recent Jobs in St Ives",
+      "H3: Are your roofers licensed and insured for work in St Ives?",
+      "H3: Do you work on slate roofs in St Ives?",
+      "H3: How soon can you inspect a roof in St Ives?",
+      "H3: What does roof work typically cost in St Ives?",
+      "H3: What warranty comes with roof work in St Ives?",
+      "H3: What happens on the day of a roof job in St Ives?",
+      "H3: What maintenance keeps a roof in St Ives in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 789,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.abcseamless.com.au/north-shore/st-ives",
+      "ok": true,
+      "title": "Roofing and Guttering in St Ives | ABC Seamless",
+      "meta": "Guttering and gutters in St Ives, plus roof restoration and leaf protection. Built for coastal weather. Free quote.",
+      "h1": "Roofing and guttering in St Ives",
+      "headings": [
+        "H1: Roofing and guttering in St Ives",
+        "H4: Why choose ABC Seamless guttering for St Ives:",
+        "H2: Our specialties in St Ives",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - North Shore"
+      ],
+      "words": 804,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://empireroofing.com.au/locations/st-ives-roofing-services",
+      "ok": true,
+      "title": "Roofing & Roof Repairs St Ives | Empire Roofing",
+      "meta": "Roof repairs, restorations, painting, cleaning and Colorbond re-roofing in St Ives from a family-run roofer with 30+ years&#x27; experience. Call 0414 854 307.",
+      "h1": "Roofing services in St Ives",
+      "headings": [
+        "H1: Roofing services in St Ives",
+        "H2: Get a free quote",
+        "H3: Roof repairs",
+        "H3: Roof restoration",
+        "H3: Roof painting",
+        "H3: Roof cleaning",
+        "H3: Colorbond roofing",
+        "H3: Ridge repointing and rebedding",
+        "H3: Gutters, fascias and downpipes",
+        "H2: Roof repairs in St Ives",
+        "H2: Roof restoration in St Ives",
+        "H2: Roof cleaning in St Ives",
+        "H2: Roof painting in St Ives",
+        "H2: Colorbond roofing in St Ives",
+        "H3: Heritage homes",
+        "H3: Bush fire areas in St Ives",
+        "H3: Leak repair",
+        "H3: Tile replacement",
+        "H3: Ridge repointing",
+        "H3: Roof cleaning",
+        "H3: Tile roof restoration",
+        "H3: Roof painting",
+        "H3: Roof repair cost in Sydney",
+        "H3: Roof restoration cost in Sydney",
+        "H2: Nearby suburbs we cover",
+        "H2: Need a roofer in St Ives?"
+      ],
+      "words": 1244,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/north-shore/roofer-st-ives/",
+      "ok": true,
+      "title": "Roof Repairs St Ives | Tiles, Algae & Bushfire | Ivy Roofing",
+      "meta": "Roof repairs in St Ives 2075: tile repairs, algae cleaning, ember-gap sealing and restorations for homes beside the national parks. Call 02 9674 4556.",
+      "h1": "Expert Roofer in St Ives",
+      "headings": [
+        "H1: Expert Roofer in St Ives",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing in St Ives: What Local Homeowners Need to Know",
+        "H3: St Ives at a Glance",
+        "H2: Roofing Services in St Ives",
+        "H3: Roof Leak Investigation",
+        "H3: Tile Roof Repairs",
+        "H3: Roof Cleaning and Algae Treatment",
+        "H3: Ember Protection Upgrades",
+        "H3: Gutters and Stormwater Connections",
+        "H3: Roof Restoration",
+        "H3: Tree Work Roof Protection",
+        "H3: Emergency Repairs",
+        "H2: Need a Roofing Service?",
+        "H2: What Homeowners Say",
+        "H3: Roger Yexley",
+        "H3: Anthony Vella",
+        "H2: Why St Ives Homeowners Choose Ivy Roofing Over the Rest",
+        "H2: Frequently Asked Questions About Roofing in St Ives",
+        "H3: Why are tiles on my St Ives roof cracking in a straight line?",
+        "H3: How should my St Ives roof be protected when a large tree next to the house is removed?",
+        "H3: Which roof upgrades make a St Ives home more resilient to embers without a full re-roof?",
+        "H3: Where should rainwater from a large St Ives roof end up?",
+        "H3: What causes the black streaks on many St Ives tile roofs, and is cleaning worthwhile?",
+        "H3: Will a lighter roof colour keep my St Ives home cooler?",
+        "H2: Talk to Us About Your St Ives Roof",
+        "H2: We’re Local to St Ives",
+        "H3: Nearby Areas We Look After",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 2838,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "RoofingContractor",
+        "Place",
+        "OpeningHoursSpecification",
+        "EducationalOccupationalCredential",
+        "ProgramMembership",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.aroofingservices.com.au/project/the-residential-roof-repair-st-ives/",
+      "ok": true,
+      "title": "The residential roof repair - St Ives - Architectural Roofing Services",
+      "meta": "",
+      "h1": "The residential roof repair &#8211; St Ives",
+      "headings": [
+        "H3: free online quote - please fill in your details below",
+        "H5: We will be in touch with you as soon as possible",
+        "H1: The residential roof repair &#8211; St Ives"
+      ],
+      "words": 662,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://northshoreroofrepairs.com.au/service-areas/st-ives/",
+      "ok": true,
+      "title": "Roof Repairs St Ives | Tile & Metal Roofs",
+      "meta": "Roof repairs in St Ives. Explore tile, metal and leak repair options, find related service guides and request a free quote from Steve.",
+      "h1": "Roof Repairs in St Ives",
+      "headings": [
+        "H3: 32 Years of Experience",
+        "H1: Roof Repairs in St Ives",
+        "H2: Roof Repair Services in St Ives",
+        "H2: How much does roof repair cost in St Ives?",
+        "H3: Tile and metal roof repairs",
+        "H3: Cost of rebedding and pointing",
+        "H3: What does roof valley replacement cost?",
+        "H2: Licensed Contractor in St Ives",
+        "H2: Flexible Scheduling",
+        "H2: Why Choose North Shore Roof Repairs?",
+        "H2: Roof repair guides for St Ives",
+        "H2: St Ives Roofing Services",
+        "H2: Common Roof Repair Problems in St Ives",
+        "H3: Cracked or broken tiles can lead to leaks and moisture penetration, requiring tile replacement or roof repairs.",
+        "H3: Rust and corrosion due to salty sea air. This is particularly relevant for metal flashings, valleys, or gutters.",
+        "H3: Leaves, twigs, and debris can accumulate in gutters and downpipes causing blockages.",
+        "H2: Quality and Reliable Roof Repairs in St Ives",
+        "H2: Local Insight: St Ives",
+        "H2: Contact Us",
+        "H3: Hours",
+        "H2: Frequently Asked Questions",
+        "H2: Roof Repair Across Sydney's North Shore",
+        "H2: Over 32 years of experience"
+      ],
+      "words": 1277,
+      "faqs": 1,
+      "schemaTypes": [
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ReadAction",
+        "Service",
+        "Place",
+        "PostalAddress"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page targets roof repairs st ives (20 searches a month, navigational) in its title, H1 and opening line, and it has 7 FAQs, which is more than any competitor shown. It is thinner than the ranking set (789 words against an average of about 1,365). It has no schema, no table and no cost or ridge and tile repair sections, and its Recent Jobs block holds only placeholders, while Empire Roofing, Ivy Roofing and North Shore Roof Repairs cover more repair types and local problems in more depth.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 14,
+        "max": 25,
+        "reason": "The page covers 4 services plus complex rooflines and heritage areas. Competitors add ridge repointing and rebedding (2 of 5), tile replacement (3 of 5), common local problems (2 of 5), tree and storm damage (1 of 5) and bushfire areas (2 of 5)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The only listed keyword, roof repairs st ives (20), is in the title, H1 and opening sentence. Repair-type variants such as tile, slate and ridge repairs in St Ives appear in no heading, while 3 competitors name repair types in their headings."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 FAQs, more than Ivy Roofing (6 questions) and the other 4 competitors (0 or 1). The answers are 1 to 2 sentences rather than 40 to 60 word answer-first replies, and one question is maintenance education rather than decision support."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 789 words, compared with 1,244 (Empire), 1,277 (North Shore) and 2,838 (Ivy). Its service blocks are only one line each."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 4 H2s and 0 tables, and its service and FAQ headings are H3s with no H2 parent for the services. Ivy has 1 table, and Empire and North Shore use repair-type and cost H2 or H3 sections."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema types, while 5 of 5 competitors have BreadcrumbList. Ivy adds RoofingContractor and FAQPage, and ABC and North Shore add Service."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and licence and insurance details in writing. It shows no licence number and no years in business, and all 4 Recent Jobs slots are placeholders, while Ivy shows named reviews and North Shore states 32 years."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary keyword in title, H1 and opening",
+        "evidence": "H1: Roof Repairs in St Ives; Roof repairs in St Ives for large tile and slate roofs on leafy blocks"
+      },
+      {
+        "topic": "Leak sources on large complex roofs",
+        "evidence": "H2: Large Roofs and Complex Rooflines; Most leaks we find start at a valley or a cracked ridge."
+      },
+      {
+        "topic": "Heritage conservation areas and like-for-like repairs",
+        "evidence": "H2: Heritage Conservation Areas; Like for like repairs usually do not."
+      },
+      {
+        "topic": "Slate roof repairs",
+        "evidence": "H3: Do you work on slate roofs in St Ives?"
+      },
+      {
+        "topic": "Slipped tiles, slates and valley leaks",
+        "evidence": "H3: Roof Repairs and Leaks; Slipped tiles, slates and valley leaks repaired."
+      },
+      {
+        "topic": "Leak detection starting price",
+        "evidence": "Leak detection from $98"
+      },
+      {
+        "topic": "Licence and insurance in writing",
+        "evidence": "H3: Are your roofers licensed and insured for work in St Ives?"
+      },
+      {
+        "topic": "Google review rating",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Process on the day and photos",
+        "evidence": "H3: What happens on the day of a roof job in St Ives?"
+      },
+      {
+        "topic": "Link up to the Ku-ring-gai hub",
+        "evidence": "St Ives is part of our roofing in Ku-ring-gai coverage"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Ridge capping repointing and rebedding in St Ives",
+        "why": "Covered by 2 of 5 competitors (Empire, North Shore) as their own sections. Cracked ridges are named on our page as a main leak source but are never explained.",
+        "keywords": [
+          "ridge capping repairs st ives",
+          "repointing st ives"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Cracked and broken tile replacement",
+        "why": "Covered by 3 of 5 competitors (Empire tile replacement, Ivy tile roof repairs, North Shore cracked tiles). It is core repair demand on tile roofs.",
+        "keywords": [
+          "tile roof repairs st ives",
+          "broken roof tile replacement st ives"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local job write-ups",
+        "why": "All 4 Recent Jobs slots are placeholders. Architectural Roofing ranks with a single St Ives project page, and Ivy shows named reviews.",
+        "keywords": [
+          "roof repairs st ives"
+        ],
+        "volume": 20,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "Ivy has 1 table and the Nifty rule requires one on every money page. Our page has 0 tables.",
+        "keywords": [
+          "roof repairs st ives"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Common roof repair problems on St Ives homes",
+        "why": "North Shore and Ivy each have a local problems section (cracking tiles, debris in gutters, black streaks). Our page has no scenario set.",
+        "keywords": [
+          "roofer st ives"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Schema (RoofingContractor or LocalBusiness, Service, BreadcrumbList, FAQPage)",
+        "why": "5 of 5 competitors carry BreadcrumbList and Ivy carries FAQPage. Our page carries none.",
+        "keywords": [
+          "roof repairs st ives"
+        ],
+        "volume": 20,
+        "intent": "local",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "What drives the cost of a roof repair in St Ives",
+        "why": "Empire and North Shore each have cost sections. Mention it briefly here and link to the cost guide, which owns repair costs.",
+        "keywords": [
+          "roof repairs st ives"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Bushfire prone areas and repair materials",
+        "why": "Empire and Ivy cover bushfire areas in St Ives. Only add repair-related facts the client confirms, because ember upgrades may be outside the services offered.",
+        "keywords": [
+          "roof repairs st ives"
+        ],
+        "volume": 20,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Licence number and years of experience",
+        "why": "North Shore shows 32 years and Ivy shows credentials schema. The team notes give 25 years in business, but no licence number has been supplied.",
+        "keywords": [
+          "roofer st ives"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs st ives",
+        "volume": 20,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1, opening paragraph"
+      },
+      {
+        "keyword": "roofer st ives",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "opening paragraph and trust section"
+      },
+      {
+        "keyword": "tile roof repairs st ives",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 on cracked and broken tiles"
+      },
+      {
+        "keyword": "slate roof repairs st ives",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Heritage Conservation Areas section and slate FAQ"
+      },
+      {
+        "keyword": "ridge capping repairs st ives",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 on ridge repointing and rebedding"
+      },
+      {
+        "keyword": "roof leak repairs st ives",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Large Roofs and Complex Rooflines section"
+      },
+      {
+        "keyword": "broken roof tile replacement st ives",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "tile repairs section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs St Ives NSW | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in St Ives for large tile and slate roofs: cracked tiles, ridge caps and valley leaks found and fixed, with photos and a written quote first.",
+      "h1": "Roof Repairs in St Ives"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in St Ives",
+        "what": "Add a one-sentence answer-first opening that defines what the business repairs in St Ives (slipped and cracked tiles, slate, ridges, valley leaks). Use roofer st ives naturally and state the 25 years in business once the client confirms the wording."
+      },
+      {
+        "action": "add",
+        "section": "Ridge Capping Repointing and Rebedding",
+        "what": "Explain how cracked ridges let water in on large hipped St Ives roofs and how ridge capping repairs st ives are carried out, with photos before and after. Only state methods and materials the client confirms."
+      },
+      {
+        "action": "add",
+        "section": "Cracked, Broken and Slipped Tiles",
+        "what": "Cover tile roof repairs st ives and broken roof tile replacement st ives, including matching replacement tiles on older roofs. Link to the How to repair broken roof tiles guide at /how-to-repair-broken-roof-tiles for the informational detail."
+      },
+      {
+        "action": "add",
+        "section": "Is This What Is Happening on Your St Ives Roof?",
+        "what": "Write at least 4 problem scenarios in customers' words: a stain on the ceiling after rain, slipped slates on a heritage home, a cracked ridge, and branches on the roof. Give each a 2 to 4 sentence answer and a next step. For valley flashing, mention it briefly and link to /roof-flashing-repairs. For urgent storm leaks, mention it briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Repaint Your St Ives Roof?",
+        "what": "Add a semantic table comparing a targeted repair, a full restoration and roof painting by when each suits the roof and what is included. Use only the confirmed prices ($98 leak detection, $999* painting), with a guide-only note, and link to /roof-repairs-cost-sydney for cost detail."
+      },
+      {
+        "action": "improve",
+        "section": "Large Roofs and Complex Rooflines",
+        "what": "Expand on long valleys, many hips and tree debris, and use roof leak repairs st ives in a sentence. Mention leak detection briefly and link to /our-services/roof-leak-detection instead of repeating that service."
+      },
+      {
+        "action": "improve",
+        "section": "Heritage Conservation Areas",
+        "what": "Add slate roof repairs st ives and explain that like-for-like materials usually avoid council approval, while changing roof material or colour can need it. Add a real heritage job once the client supplies one."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in St Ives",
+        "what": "Replace the 4 placeholders with real St Ives jobs from the client, each with its suburb, the fault found, the fix and a photo. If none exist yet, remove the block rather than ship placeholders."
+      },
+      {
+        "action": "improve",
+        "section": "St Ives Roof Repair Questions",
+        "what": "Rewrite every answer answer-first in 40 to 60 words. Replace the maintenance question with a commercial question, such as where most leaks on large St Ives roofs start, and promote the block to an H2 so the FAQ H3s sit under it."
+      },
+      {
+        "action": "add",
+        "section": "Schema and breadcrumbs",
+        "what": "Add RoofingContractor (areaServed St Ives, no street address unless the Business Profile shows one), Service, BreadcrumbList (Home, Areas, Ku-ring-gai, St Ives) and FAQPage mirroring the visible FAQs verbatim. Keep the in-body link up to /suburbs/roofing-ku-ring-gai."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in St Ives?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any roof repair starts in St Ives. Homeowners across Sydney rate us 5.0 out of 5 from 17 Google reviews, and you can read every review on our Google Business Profile before you book."
+      },
+      {
+        "q": "Do you repair slate roofs in St Ives?",
+        "a": "Yes. We refix slipped slates and replace broken ones with matching slate where we can source it. In St Ives heritage conservation areas, like for like repairs with matching materials usually do not need council approval, while changing roof material or colour can. You get photos and a written quote before work starts."
+      },
+      {
+        "q": "How much does a roof repair cost in St Ives?",
+        "a": "It depends on the roof and the fault. Leak detection starts from $98 and roof painting from $999*, with terms and conditions applying. For any other repair we inspect the roof, photograph what we find and send a written quote, so you know the cost before anything is fixed."
+      },
+      {
+        "q": "Where do most leaks on large St Ives roofs start?",
+        "a": "Most leaks we find start at a valley or a cracked ridge. Large St Ives homes have many hips, valleys and ridges, and every join is a place water can get in. We check every join, not just the spot above the stain, and find the source before anything is fixed."
+      },
+      {
+        "q": "How soon can you inspect a roof in St Ives?",
+        "a": "We book St Ives inspections at the earliest time we have, and urgent leaks get priority, so mention it when you call 0492 000 020. We inspect the roof, photograph what we find and send a written quote, so you can see the problem before deciding on a repair."
+      },
+      {
+        "q": "What happens on the day of a roof repair in St Ives?",
+        "a": "Access and safety gear go up first, then plants and paths are protected. The repair is carried out, the site is cleaned and you get photos of the result. Each job carries its own warranty terms, and they are set out in writing on the quote before we start."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "At 2,838 words it covers the most local problems (cracking tiles, tree removal protection, black streaks, stormwater), shows named reviews and a table, and carries RoofingContractor, credential and FAQPage schema."
+      },
+      {
+        "domain": "northshoreroofrepairs.com.au",
+        "note": "It answers cost directly with H2 and H3 sections on tile repairs, rebedding and pointing, and valley replacement, and it shows 32 years of experience and Service schema."
+      },
+      {
+        "domain": "empireroofing.com.au",
+        "note": "It gives each repair type its own St Ives section, including ridge repointing, tile replacement, heritage homes and bushfire areas, across 1,244 words."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "It carries the fullest local schema set (LocalBusiness, Service, City, AdministrativeArea, BreadcrumbList) on an 804-word page."
+      },
+      {
+        "domain": "aroofingservices.com.au",
+        "note": "It ranks with a single real St Ives residential repair project page, which shows the value of genuine local job write-ups."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "storm damage roof repairs st ives",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      },
+      {
+        "keyword": "Tree damage and storm repairs under tall canopy",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      }
+    ]
+  },
+  "aiUsd": 0.2196,
+  "reportAt": "2026-12-28T06:42:03.147Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
