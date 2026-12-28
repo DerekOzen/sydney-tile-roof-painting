@@ -1,0 +1,1379 @@
+{
+  "pageId": "pg-87",
+  "path": "/suburbs/roof-repairs-wahroonga",
+  "keyword": "roof repairs wahroonga",
+  "createdAt": "2026-12-28T06:37:32.285Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594961",
+  "serpDone": true,
+  "location": {
+    "code": 9191325,
+    "name": "Wahroonga, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://empireroofing.com.au/locations/wahroonga-roofing-services",
+      "domain": "empireroofing.com.au",
+      "title": "Roofing & Roof Repairs Wahroonga | Empire Roofing",
+      "position": 1
+    },
+    {
+      "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/wahroonga",
+      "domain": "roofingcorp.net.au",
+      "title": "Roof Leak Detection & Repairs Wahroonga",
+      "position": 2
+    },
+    {
+      "url": "https://www.aimlocal.com.au/locations/roofing/wahroonga/",
+      "domain": "aimlocal.com.au",
+      "title": "Roofers in Wahroonga NSW 2076 | Trusted Roofing",
+      "position": 5
+    },
+    {
+      "url": "https://www.northsideroofingrepairs.com.au/service-areas/wahroonga/",
+      "domain": "northsideroofingrepairs.com.au",
+      "title": "Top Rated Roof Restoration Wahroonga Solution",
+      "position": 7
+    },
+    {
+      "url": "https://www.allroofingservices.com.au/wahroonga/",
+      "domain": "allroofingservices.com.au",
+      "title": "Looking for a Trusted Roofing Specialist in Wahroonga ?",
+      "position": 12
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs wahroonga",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0481,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594961",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:41:27.128Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://empireroofing.com.au/locations/wahroonga-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing & Roof Repairs Wahroonga | Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/wahroonga",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.truelocal.com.au/north-wahroonga-nsw/roof-restoration-repairs?page=3",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in North Wahroonga, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/wahroonga",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Wahroonga NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://www.aimlocal.com.au/locations/roofing/wahroonga/",
+        "domain": "aimlocal.com.au",
+        "title": "Roofers in Wahroonga NSW 2076 | Trusted Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.localsearch.com.au/find/roof-restorations-repairs/wahroonga-nsw-2076",
+        "domain": "localsearch.com.au",
+        "title": "The BEST Roof Restorations & Repairs in Wahroonga NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.northsideroofingrepairs.com.au/service-areas/wahroonga/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "Top Rated Roof Restoration Wahroonga Solution",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.airtasker.com/au/services/roofing/wahroonga-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Wahroonga",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.allroofingservices.com.au/wahroonga/",
+        "domain": "allroofingservices.com.au",
+        "title": "Looking for a Trusted Roofing Specialist in Wahroonga ?",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://roofingnorthshore.com.au/services/north-wahroonga-nsw-2076/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "North Wahroonga Roof Restoration | Repair, Repointing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://rmroofingservice.com.au/",
+        "domain": "rmroofingservice.com.au",
+        "title": "RM Roofing: Sydney's NW Roof Repair & Installation Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://kangaroof.com.au/locations/pymble-turramurra-wahroonga/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Pymble, Turramurra & Wahroonga - Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://tomkatroofing.com.au/roof-repairs/wahroonga/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Repairs Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/wahroonga/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof restoration - in Wahroonga, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.serviceseeking.com.au/roofers/nsw/wahroonga",
+        "domain": "serviceseeking.com.au",
+        "title": "Roofing Companies in WAHROONGA, NSW 2076",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://roofrepairshornsby.com.au/wahroonga/",
+        "domain": "roofrepairshornsby.com.au",
+        "title": "Roofing Wahroonga NSW | Trusted Local Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.truelocal.com.au/wahroonga-nsw-2076-nsw-2076-nsw-2076-nsw-2076/roof-restoration-repairs",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in Wahroonga Nsw 2076 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://hornsbyroofers.com.au/service-areas/wahroonga/",
+        "domain": "hornsbyroofers.com.au",
+        "title": "Wahroonga Roof Restoration and Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://skydogguttercare.com.au/gutter-cleaning-wahroonga/",
+        "domain": "skydogguttercare.com.au",
+        "title": "Gutter Cleaning Wahroonga | Leafy Blocks Sorted",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://northshoreroofrepairs.com.au/service-areas/wahroonga/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Roof Repairs Wahroonga | Tile & Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://taniosroofinggroup.com.au/wahroonga",
+        "domain": "taniosroofinggroup.com.au",
+        "title": "Tile Roof Replacement Wahroonga | Tile to Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofranger.com.au/general-roof-repairs/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Repairs & Maintenance Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.roofinghornsby.com.au/roof-repairs.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Roof Repairs Hornsby & North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-wahroonga/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers Wahroonga | Local Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://roofingnorthshore.com.au/services/wahroonga-nsw-2076/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "Wahroonga Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://www.mrroofer.com.au/wahroonga-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Wahroonga Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.propertyrepair.com.au/roof-repairs/",
+        "domain": "propertyrepair.com.au",
+        "title": "Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://rmroofingservice.com.au/wahroonga-roof-replacement/",
+        "domain": "rmroofingservice.com.au",
+        "title": "Wahroonga Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.gutterlines.com.au/sydney/wahroonga/",
+        "domain": "gutterlines.com.au",
+        "title": "Guttering Repairs & Replacement Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.donnellyroofrepairs.com.au/",
+        "domain": "donnellyroofrepairs.com.au",
+        "title": "Professional Roof Repairs | Hornsby Heights, NSW | Donnelly",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/wahroonga-nsw-2076",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Wahroonga NSW 2076",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.sydneyroofrepairsandrestorations.com.au/werrington",
+        "domain": "sydneyroofrepairsandrestorations.com.au",
+        "title": "Roof Repairs, Painting & Restore Werrington",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://tomkatroofing.com.au/roof-installation/wahroonga/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Installation Wahroonga | Quality Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://northshoreroofinggutters.com.au/roofer-waverton",
+        "domain": "northshoreroofinggutters.com.au",
+        "title": "Roofer Waverton | Roof Repairs & Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://dbzcontracting.com.au/service-areas/hornsby",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Hornsby | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://kangarooroofrepairs.com.au/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Roof Repair and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://hornsbyroofing.com.au/locations/wahroonga-roofing-services/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "Wahroonga Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://kingg.com.au/",
+        "domain": "kingg.com.au",
+        "title": "Roof Restoration Sydney - King Group: Professional Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://uptoproofrestorations.au/",
+        "domain": "uptoproofrestorations.au",
+        "title": "Up Top Roof Restorations: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://commercialandstrataroofinggroup.com.au/roofers-in-wahroonga/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Roofers Wahroonga | Commercial Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://novacoatpainting.com.au/roof-painting-wahroonga",
+        "domain": "novacoatpainting.com.au",
+        "title": "Painters & Roof Painting Wahroonga | Nova Coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://roofrestorations.com.au/",
+        "domain": "roofrestorations.com.au",
+        "title": "Restoraroof | Roof Repairs- Restoration & Inspections In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://roofingwesternsydney.com.au/services/wetherill-park-nsw-2164/",
+        "domain": "roofingwesternsydney.com.au",
+        "title": "Wetherill Park Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://roofingrepairscentralcoast.com.au/service-area/north-wahroonga/",
+        "domain": "roofingrepairscentralcoast.com.au",
+        "title": "Roof restoration - in North Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.wsggroup.com.au/roofing/wahroonga/",
+        "domain": "wsggroup.com.au",
+        "title": "Roofing Services, Repairs & Replacement in Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://aproofrestoration.com.au/locations/wahroonga/",
+        "domain": "aproofrestoration.com.au",
+        "title": "Roof Restoration Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.wyongroofrepairsandrestorations.com.au/contact",
+        "domain": "wyongroofrepairsandrestorations.com.au",
+        "title": "Contact",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://hqroofworx.com.au/",
+        "domain": "hqroofworx.com.au",
+        "title": "Roof Restorations & Repairs Penrith | Western Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://stgeorgereno.com.au/roof-restoration-wattle-grove/",
+        "domain": "stgeorgereno.com.au",
+        "title": "Local Roof Restoration Services in Wattle Grove, NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.whitbuild.com.au/roofing-solutions-grenfell-nsw",
+        "domain": "whitbuild.com.au",
+        "title": "Roofing Solutions Grenfell & Central West NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.roofingdynamix.com.au/roofers-wahroonga/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Proven Roofers Wahroonga Stop Costly Damage | 5 ⭐ Rated",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.truelocal.com.au/east-wahroonga-nsw-2076/roof-restoration-repairs?page=4",
+        "domain": "truelocal.com.au",
+        "title": "Roof Restoration Repairs in East Wahroonga, NSW 2076",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://www.yellowpages.com.au/wahroonga-nsw-2076-nsw-2076-nsw-2076/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Wahroonga Nsw 2076 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://roofranger.com.au/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Ranger: Roof Restoration, Repairs & Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.roofinghornsby.com.au/tile-roofing.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Tile Roofing Hornsby & North Shore | Installation, Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.nswroofmanagement.com/locations/roofers-wamberal-roof-tiling-roof-restorations/",
+        "domain": "nswroofmanagement.com",
+        "title": "Expert Local Roofers Wamberal | **Affordable and Reliable ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.rooftopservices.com.au/",
+        "domain": "rooftopservices.com.au",
+        "title": "Roofing | Rooftop Services | New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://robertpridmoreroofing.com.au/",
+        "domain": "robertpridmoreroofing.com.au",
+        "title": "Robert Pridmore Roofing: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://easternsuburbsroofing.com.au/services/waverley-nsw-2024/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "Waverley Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://sydneylocalroofers.com.au/roof-repair/roofers-wahroonga/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Roofers Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://ontimetradie.com.au/locations/roofing/warnervale/",
+        "domain": "ontimetradie.com.au",
+        "title": "Roof Repairs Warnervale | Local Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://hornsbyroofing.com.au/locations/north-wahroonga-roofing/",
+        "domain": "hornsbyroofing.com.au",
+        "title": "North Wahroonga Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://kangaroof.com.au/",
+        "domain": "kangaroof.com.au",
+        "title": "Kangaroof: Roof Repairs & Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.truelocal.com.au/wahroonga-nsw-2076-nsw-2076-nsw-2076-nsw-2076/roofing-construction-services",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in Wahroonga Nsw 2076 ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://www.yellowpages.com.au/wahroonga-nsw-2076-nsw-2076/roofing-contractors?page=2",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Contractors in Wahroonga Nsw 2076, NSW 2076",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-warrawee/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers Warrawee | Tile & Metal Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://northshoreroofrepairs.com.au/roofing-services/bedding-and-repointing/wahroonga/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "Rebedding and Pointing in Wahroonga | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://www.roofinghornsby.com.au/roof-restoration.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Roof Restoration Hornsby & North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://kangarooroofrepairs.com.au/services/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Services - Kangaroo Roof Repairs and Construction Pty Ltd",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://roofingnorthshore.com.au/services/turramurra-nsw-2074/",
+        "domain": "roofingnorthshore.com.au",
+        "title": "Turramurra Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/on-time-on-budget-and-another-happy-roofing-crew-for-roof-rangers-re-roof-in-hun/2189546575289254/",
+        "domain": "facebook.com",
+        "title": "On time, on budget and another happy roofing crew. For ...",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://www.tlhroofing.com.au/",
+        "domain": "tlhroofing.com.au",
+        "title": "TLH Roofing Pty Ltd specialists | Roofers in Hornsby",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://philwhicker.com/repairs/",
+        "domain": "philwhicker.com",
+        "title": "Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofranger.com.au/locations/hills-district/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Repairs & Restoration Hills District",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=57idxrGalQQ",
+        "domain": "youtube.com",
+        "title": "Roof replacements in Sydney with a new colorbond roof",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://commercialandstrataroofinggroup.com.au/commercial-roof-repairs/",
+        "domain": "commercialandstrataroofinggroup.com.au",
+        "title": "Commercial Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://aproofrestoration.com.au/locations/north-wahroonga/",
+        "domain": "aproofrestoration.com.au",
+        "title": "Roof Restoration North Wahroonga",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://tradeteksolutions.com.au/locations/wahroonga",
+        "domain": "tradeteksolutions.com.au",
+        "title": "Wahroonga Plumbing, Electrical & Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://tradiesnearyou.com.au/locations/new-south-wales/north-wahroonga/roofers/",
+        "domain": "tradiesnearyou.com.au",
+        "title": "Skilled Roofers in North Wahroonga, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://getfixed.com.au/roofers/north-wahroonga/",
+        "domain": "getfixed.com.au",
+        "title": "Best roofers in North Wahroonga - Get Fixed",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.facebook.com/razoredgemetalroofing/videos/ironstone-colorbond-total-roof-restoration/457073284916987/",
+        "domain": "facebook.com",
+        "title": "Total Roof Restoration in Wamberal NSW: Ironstone Colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofworxau.com.au/",
+        "domain": "roofworxau.com.au",
+        "title": "Roof Repairs & Restorations Sydney | RoofworxAU",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.roofinghornsby.com.au/metal-roofing.html",
+        "domain": "roofinghornsby.com.au",
+        "title": "Metal Roofing Hornsby & North Shore",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 98,
+        "url": "https://philwhicker.com/",
+        "domain": "philwhicker.com",
+        "title": "Phil Whicker – Roof Tiling Services",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://empireroofing.com.au/locations/wahroonga-roofing-services",
+    "https://roofingcorp.net.au/roof-leak-detection-and-repairs/wahroonga",
+    "https://www.aimlocal.com.au/locations/roofing/wahroonga/",
+    "https://www.northsideroofingrepairs.com.au/service-areas/wahroonga/",
+    "https://www.allroofingservices.com.au/wahroonga/"
+  ],
+  "chosenAt": "2026-12-28T06:41:27.546Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-wahroonga",
+    "ok": true,
+    "title": "Roof Repairs Wahroonga | Slate, Terracotta and Heritage",
+    "meta": "Wahroonga roof repairs for slate and terracotta roofs on heritage and character homes, carried out with care for original detail. Free quote.",
+    "h1": "Roof Repairs in Wahroonga",
+    "headings": [
+      "H1: Roof Repairs in Wahroonga",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Slate and Terracotta on Character Homes",
+      "H2: Working Within Heritage Rules",
+      "H2: Recent Jobs in Wahroonga",
+      "H3: Are your roofers licensed and insured for work in Wahroonga?",
+      "H3: Can I paint my heritage roof in Wahroonga?",
+      "H3: How soon can you inspect a roof in Wahroonga?",
+      "H3: What does roof work typically cost in Wahroonga?",
+      "H3: What warranty comes with roof work in Wahroonga?",
+      "H3: What happens on the day of a roof job in Wahroonga?",
+      "H3: What maintenance keeps a roof in Wahroonga in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 787,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://empireroofing.com.au/locations/wahroonga-roofing-services",
+      "ok": true,
+      "title": "Roofing & Roof Repairs Wahroonga | Empire Roofing",
+      "meta": "Roof repairs, restorations, painting, cleaning and Colorbond re-roofing in Wahroonga from a family-run roofer with 30+ years&#x27; experience. Call 0414 854 307.",
+      "h1": "Roofing services in Wahroonga",
+      "headings": [
+        "H1: Roofing services in Wahroonga",
+        "H2: Get a free quote",
+        "H3: Roof repairs",
+        "H3: Roof restoration",
+        "H3: Roof painting",
+        "H3: Roof cleaning",
+        "H3: Colorbond roofing",
+        "H3: Ridge repointing and rebedding",
+        "H3: Gutters, fascias and downpipes",
+        "H2: Roof repairs in Wahroonga",
+        "H2: Roof restoration in Wahroonga",
+        "H2: Roof cleaning in Wahroonga",
+        "H2: Roof painting in Wahroonga",
+        "H2: Colorbond roofing in Wahroonga",
+        "H3: Heritage areas in Wahroonga",
+        "H3: Heritage homes: Ku-ring-gai Council",
+        "H3: Heritage homes: Hornsby Shire Council",
+        "H3: Roof cleaning runoff: Hornsby Shire Council",
+        "H3: Bush fire areas in Wahroonga",
+        "H3: Leak repair",
+        "H3: Tile replacement",
+        "H3: Ridge repointing",
+        "H3: Roof cleaning",
+        "H3: Tile roof restoration",
+        "H3: Roof painting",
+        "H3: Roof repair cost in Sydney",
+        "H3: Roof restoration cost in Sydney",
+        "H2: Nearby suburbs we cover",
+        "H2: Need a roofer in Wahroonga?"
+      ],
+      "words": 1318,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "Place",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/wahroonga",
+      "ok": true,
+      "title": "Roof Leak Detection & Repairs Wahroonga | RoofingCorp",
+      "meta": "Roof leak detection and repairs in Wahroonga, Sydney&#x27;s North Shore. Fixed $99 leak check: we find the source or you don&#x27;t pay. Call 0414 424 878.",
+      "h1": "Roof Leak Detection & Repairs Wahroonga",
+      "headings": [
+        "H1: Roof Leak Detection & Repairs Wahroonga",
+        "H3: We find the source, or you don’t pay.",
+        "H2: Find the cause before the repair",
+        "H3: Can’t see where the water gets in? We find it first.",
+        "H2: Roof repair in Wahroonga",
+        "H3: Broken or slipped tiles",
+        "H3: Ridge capping and repointing",
+        "H3: Valleys",
+        "H3: Flashings",
+        "H3: Metal roofs",
+        "H3: Storm damage",
+        "H2: How the visit works",
+        "H3: We trace it and show you",
+        "H3: A written quote, then the repair",
+        "H3: Photos of the finished repair",
+        "H2: Questions about roof leaks in Wahroonga",
+        "H2: What customers say about RoofingCorp",
+        "H2: Nearby areas we service",
+        "H2: Other roofing services in Wahroonga",
+        "H2: Roof leaking in Wahroonga? Ask us about a leak check.",
+        "H3: Get a free quote"
+      ],
+      "words": 1417,
+      "faqs": 6,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress",
+        "ImageObject",
+        "EducationalOccupationalCredential",
+        "Organization",
+        "OpeningHoursSpecification",
+        "GeoCoordinates",
+        "City",
+        "AdministrativeArea",
+        "ContactPoint",
+        "State",
+        "Service"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.aimlocal.com.au/locations/roofing/wahroonga/",
+      "ok": true,
+      "title": "Roof Repairs Wahroonga | Local Roofing | AIM LOCAL",
+      "meta": "Roof leaking in Wahroonga? AIM LOCAL handles roof leaks, broken tiles, Colorbond, gutters and storm damage for local homes.",
+      "h1": "Roofing Services in Wahroonga",
+      "headings": [
+        "H1: Roofing Services in Wahroonga",
+        "H2: Need Emergency Help? We’re On Our Way - Anytime, Day or Night!",
+        "H2: Roofing services in Wahroonga",
+        "H2: What we see in Wahroonga",
+        "H2: How a Wahroonga job works",
+        "H2: Nearby suburbs we also service",
+        "H2: Related services",
+        "H3: Speak With Our Wahroonga Roofing Team",
+        "H3: Roofing Services We Provide in Wahroonga",
+        "H2: Why Choose AIM LOCAL for Roofing in Wahroonga?",
+        "H3: Experienced Roofing Professionals",
+        "H3: Detailed Roof Assessments",
+        "H3: Honest Pricing From the Start",
+        "H3: Respectful On-Site Work",
+        "H2: Get Roofing Help in Wahroonga Today",
+        "H3: Get in Touch",
+        "H2: Frequently Asked Questions"
+      ],
+      "words": 661,
+      "faqs": 7,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Service",
+        "LocalBusiness",
+        "Place"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.northsideroofingrepairs.com.au/service-areas/wahroonga/",
+      "ok": true,
+      "title": "Top Rated Roof Restoration Wahroonga Solution | Satisfaction Assured | Northside Roofing",
+      "meta": "☎ Call: 1300 615 695 - For a FREE Quote. Local Wahroonga Roof Restoration. Professional, efficient, reasonably-priced roofing solution.",
+      "h1": "Northside - Wahroonga Roof Restoration - NSW 2076",
+      "headings": [
+        "H1: Northside - Wahroonga Roof Restoration - NSW 2076",
+        "H2: Domestic & Commercial Roofing Wahroonga Solution",
+        "H2: The Neighborhood Wahroonga Roof Restoration Service Providers",
+        "H2: Our Dedicated Wahroonga Roofing Services:",
+        "H3: Roof Restoration Wahroonga:",
+        "H3: Roof Restoration Wahroonga",
+        "H3: Roof Replacement Wahroonga:",
+        "H3: Roof Replacement Wahroonga",
+        "H3: Roof Installing Wahroonga:",
+        "H3: Roof Installing Wahroonga",
+        "H3: Roof Maintenance And Repair Wahroonga:",
+        "H3: Roof Maintenance And Repair Wahroonga",
+        "H3: Aluminium Roofing System Wahroonga:",
+        "H3: Aluminium Roofing System Wahroonga",
+        "H3: Rain Gutter & Downpipe Services",
+        "H3: Rain Gutter & Downpipe Services",
+        "H2: So why Should You Go With Northside Roof Restoration Wahroonga?",
+        "H2: Top Rated Roof Restoration Wahroonga Solution | Satisfaction Assured",
+        "H2: What Our Client's Are Saying"
+      ],
+      "words": 816,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "Organization",
+        "ImageObject",
+        "WebPage",
+        "WebSite",
+        "ReadAction",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.allroofingservices.com.au/wahroonga/",
+      "ok": true,
+      "title": "Looking for a Trusted Roofing Specialist in Wahroonga ?",
+      "meta": "All Roofing Services offer Roofing Services in Wahroonga . Call Sydneys most Trusted Roofing Specialist on 02 8086 2059",
+      "h1": "Roofing Services in Wahroonga",
+      "headings": [
+        "H1: Roofing Services in Wahroonga",
+        "H2: Trusted Roofing Specialist Wahroonga",
+        "H3: Other Areas in Upper North Shore we service:",
+        "H2: Commercial Roofing Services Wahroonga​",
+        "H2: Residential Roofing Services​ Wahroonga",
+        "H2: What happens next?",
+        "H4: Start Your Journey ​",
+        "H4: Initial Consultation",
+        "H4: Detailed Quote",
+        "H4: Confirmation",
+        "H4: Scheduling the Job ​",
+        "H4: Project Execution",
+        "H4: Project Progression",
+        "H4: Clean Up",
+        "H3: Other Areas in Inner West we service:",
+        "H2: Why Choose Us",
+        "H4: Qualified Expert",
+        "H4: 7 Year Guarantee",
+        "H4: Quality Professionals",
+        "H4: Always On Time",
+        "H4: Colorbond Specialists",
+        "H4: Quotes & Inspection",
+        "H3: People recommend us because we&#8217;re professional, considerate and completely up front about everything.",
+        "H2: Get Your Free Inspection & Quote",
+        "H4: FAQ&#8217;s",
+        "H5: What is better – Tiles or Colorbond?",
+        "H5: Should I use Zincalume or Colorbond for my roof?",
+        "H5: Should I replace or repair my roof?",
+        "H5: How much does a roof replacement cost?",
+        "H5: How much does it cost to repair my roof?"
+      ],
+      "words": 1625,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject",
+        "RoofingContractor",
+        "Person"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers more buyer questions than most Wahroonga competitors (7 FAQs) and has a strong heritage angle with slate, terracotta and council rules, but at 787 words it is lighter than the 1,167 word competitor average. It has no schema, no table, placeholder job entries and no dedicated sections for ridge repointing, broken tiles or the inspection process, which RoofingCorp and Empire Roofing both cover.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 4 service cards plus slate, terracotta and heritage sections, while RoofingCorp lists 6 repair types (tiles, ridges, valleys, flashings, metal, storm) and Empire adds ridge repointing and bushfire areas."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The primary term is in the title and as the close variant 'Roof repairs in Wahroonga' in the H1 and intro, but supporting repair terms such as ridge repointing, broken tiles and leak repair appear in 0 headings, while RoofingCorp uses them in 6 H3s."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 commercial FAQs, matching AIM Local (7) and beating RoofingCorp (6), but one answer is maintenance education and none has FAQPage markup."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 787 words against 1,318 to 1,625 for Empire, RoofingCorp and All Roofing, and its Recent Jobs section is 4 unfilled placeholders."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has 4 H2s and 0 tables, while RoofingCorp has 7 H2s with repair type and process H3s; no competitor has a table, so a repair decision table would be a gain."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 schema types, while all 5 competitors carry schema, 3 use RoofingContractor or LocalBusiness and AIM Local adds FAQPage and Service."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and licence details with every quote, but has no licence number, does not mention the 25 years in business and has no real Wahroonga jobs, while RoofingCorp marks up a credential."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary location service intro",
+        "evidence": "H1: Roof Repairs in Wahroonga, intro 'Roof repairs in Wahroonga for slate and terracotta roofs on heritage and character homes'"
+      },
+      {
+        "topic": "Slate and terracotta repair like for like",
+        "evidence": "H2: Slate and Terracotta on Character Homes, 'We refix and replace with matching materials, keeping the original detail.'"
+      },
+      {
+        "topic": "Heritage conservation area rules",
+        "evidence": "H2: Working Within Heritage Rules, 'Changes to roof material or colour can need council approval'"
+      },
+      {
+        "topic": "Service overview",
+        "evidence": "H3s: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "'Leak detection from $98. Water showing on a ceiling? We find the source before anything is fixed.'"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Licence and insurance assurance",
+        "evidence": "FAQ: Are your roofers licensed and insured for work in Wahroonga?"
+      },
+      {
+        "topic": "What happens on the job",
+        "evidence": "FAQ: What happens on the day of a roof job in Wahroonga?"
+      },
+      {
+        "topic": "Area coverage link",
+        "evidence": "'Wahroonga is part of our roofing in Ku-ring-gai coverage'"
+      },
+      {
+        "topic": "Local proof section (unfilled)",
+        "evidence": "H2: Recent Jobs in Wahroonga, 4 lines reading 'Job details to add: suburb, problem and fix'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Ridge capping rebedding and repointing",
+        "why": "2 of 5 competitors (Empire, RoofingCorp) give it its own heading. Ridge mortar is the failure point our own page names.",
+        "keywords": [
+          "ridge repointing wahroonga",
+          "ridge capping repairs wahroonga"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Broken, cracked and slipped tile replacement",
+        "why": "2 of 5 competitors have a tile replacement H3. It is the core tile repair job for this business.",
+        "keywords": [
+          "broken roof tile replacement wahroonga",
+          "tile roof repairs wahroonga"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "How a Wahroonga repair visit works",
+        "why": "3 of 5 competitors (RoofingCorp, AIM Local, All Roofing) have a process section. Our page only has it as an FAQ.",
+        "keywords": [
+          "roof repairs wahroonga"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Real Wahroonga job write-ups",
+        "why": "AIM Local has 'What we see in Wahroonga' and RoofingCorp shows reviews. Our 4 job slots are placeholders, so the page has no local proof.",
+        "keywords": [
+          "roof repairs wahroonga"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof leak repair in Wahroonga",
+        "why": "RoofingCorp's whole page targets leak repairs in Wahroonga, and Empire has a leak repair H3. Our leak content is one card line.",
+        "keywords": [
+          "roof leak repairs wahroonga"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "All Roofing answers 'Should I replace or repair my roof?' No competitor uses a table, so a real table would add information gain.",
+        "keywords": [
+          "slate roof repairs wahroonga",
+          "terracotta roof repairs wahroonga"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Valleys and flashings",
+        "why": "RoofingCorp has separate Valleys and Flashings H3s. The flashing topic is owned by /roof-flashing-repairs, so mention it briefly and link there.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Bush fire prone land near Wahroonga",
+        "why": "Empire covers bush fire areas in Wahroonga as a local condition that affects repair materials.",
+        "keywords": [
+          "roof repairs wahroonga"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Nearby suburbs named in content",
+        "why": "4 of 5 competitors list nearby suburbs. Our page only links to the Ku-ring-gai coverage page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 4,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs wahroonga",
+        "volume": 10,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1 and opening sentence"
+      },
+      {
+        "keyword": "slate roof repairs wahroonga",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H2 Slate and Terracotta on Character Homes"
+      },
+      {
+        "keyword": "terracotta roof repairs wahroonga",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H2 Slate and Terracotta on Character Homes"
+      },
+      {
+        "keyword": "tile roof repairs wahroonga",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "meta and new section on tile replacement"
+      },
+      {
+        "keyword": "ridge capping repairs wahroonga",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under repair types"
+      },
+      {
+        "keyword": "broken roof tile replacement wahroonga",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under repair types"
+      },
+      {
+        "keyword": "roof leak repairs wahroonga",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H2 on finding and fixing leaks"
+      },
+      {
+        "keyword": "heritage roof repairs wahroonga",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "H2 Working Within Heritage Rules"
+      },
+      {
+        "keyword": "roofer wahroonga",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "process section and FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Wahroonga | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Wahroonga for slate and terracotta tile roofs: ridges, broken tiles and leaks fixed like for like. Leak detection from $98. Free quote.",
+      "h1": "Roof Repairs in Wahroonga for Slate and Terracotta Roofs"
+    },
+    "contentPlan": [
+      {
+        "action": "add",
+        "section": "Common Roof Repairs on Wahroonga Homes",
+        "what": "Add H3s for ridge capping rebedding and repointing, and for broken or slipped tile replacement. Answer each first in 40 to 60 words, covering what fails and how we fix it like for like. Mention valleys and flashings in one sentence and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Water Coming Through a Wahroonga Ceiling?",
+        "what": "Write 4 problem scenarios (stained ceiling, slipped tile after wind, cracked ridge mortar, leak near a chimney or valley), each with what it usually means and how we fix it. Mention the $98 leak detection and link once to /our-services/roof-leak-detection. Mention storm damage briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Leave the Original Roof?",
+        "what": "Build a real table comparing like-for-like repair, restoration and recolouring for slate and heritage terracotta, with when each applies and whether council approval may be needed. Do not include invented prices."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Wahroonga",
+        "what": "Replace the 4 placeholders with real Wahroonga jobs from the client, each giving the street area, the problem found and the fix, with a unique photo. Remove the section until real jobs are supplied."
+      },
+      {
+        "action": "add",
+        "section": "How a Wahroonga Roof Repair Visit Works",
+        "what": "Turn the booking copy into 3 steps: inspect and photograph, written quote including warranty, repair with photos of the finished work. Use list markup."
+      },
+      {
+        "action": "improve",
+        "section": "Working Within Heritage Rules",
+        "what": "Add one plain paragraph on Ku-ring-gai heritage conservation areas. For homes on the Hornsby side, mention briefly and link to /suburbs/roofing-hornsby. Add a sentence on bush fire prone land only if the client confirms how it affects their work."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Add the 25 years in business from the client brief and the licence number once the client supplies it. Quote only real Google reviews that name Wahroonga or nearby suburbs."
+      },
+      {
+        "action": "improve",
+        "section": "Wahroonga Roof Repair Questions",
+        "what": "Replace the maintenance FAQ with a decision FAQ on what usually fails on slate and terracotta roofs. Keep the cost answer short and link to /roof-repairs-cost-sydney for full pricing."
+      },
+      {
+        "action": "improve",
+        "section": "Coverage Around Wahroonga",
+        "what": "Name nearby suburbs in a sentence and link to /suburbs/roof-repairs-st-ives where St Ives is mentioned. Keep the up link to the Ku-ring-gai coverage page."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor with areaServed Wahroonga and no street address, plus Service, BreadcrumbList and FAQPage mirroring the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in Wahroonga?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts. We repair slate and terracotta roofs on Wahroonga's heritage and character homes, refixing and replacing with matching materials, and we photograph what we find before any work begins."
+      },
+      {
+        "q": "How much does a roof repair in Wahroonga cost?",
+        "a": "Leak detection starts from $98, and we find the source before anything is fixed. Repairs and restorations are quoted in writing after we inspect the roof, because the work depends on what has failed. Roof painting starts from $999, with terms and conditions applying, so call us for further information."
+      },
+      {
+        "q": "Do I need council approval to repair a heritage roof in Wahroonga?",
+        "a": "Usually not for like-for-like work. Much of Wahroonga is in heritage conservation areas, where changing roof material or colour can need council approval. Repairs that match the existing roof usually do not. We refix and replace with matching materials and keep original details such as decorative ridges and finials."
+      },
+      {
+        "q": "How soon can you inspect a leaking roof in Wahroonga?",
+        "a": "Usually within a few days, depending on the weather and the week. If water is coming in, tell us when you book and we will do what we can to get to Wahroonga sooner. We inspect the roof, photograph what we find and send you a written quote."
+      },
+      {
+        "q": "What usually fails on a slate or terracotta roof in Wahroonga?",
+        "a": "The tiles themselves rarely fail first. Slate and original terracotta last a long time, and the fixings, flashings and ridge mortar are what usually give way. We find the failed part, then refix or replace it with matching materials so the roof keeps its original look and detail."
+      },
+      {
+        "q": "What warranty comes with roof repairs in Wahroonga?",
+        "a": "Warranty depends on the job, so it is written into your quote. You see the warranty terms before you agree to anything. After the work is finished we leave the site clean and send you photos of the completed repair, so you have a record of what was done."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "empireroofing.com.au",
+        "note": "It covers ridge repointing, tile replacement, Ku-ring-gai and Hornsby heritage rules and bush fire areas in 1,318 words with separate H3s for each."
+      },
+      {
+        "domain": "roofingcorp.net.au",
+        "note": "It breaks repairs into 6 named H3s (tiles, ridges, valleys, flashings, metal, storm), explains a 3-step visit and carries RoofingContractor, Service and credential schema."
+      },
+      {
+        "domain": "aimlocal.com.au",
+        "note": "It has a local 'What we see in Wahroonga' section and FAQPage, Service and LocalBusiness schema, all in only 661 words."
+      },
+      {
+        "domain": "northsideroofingrepairs.com.au",
+        "note": "It uses Wahroonga in nearly every heading and carries RoofingContractor schema, although the copy is repetitive."
+      },
+      {
+        "domain": "allroofingservices.com.au",
+        "note": "It is the longest page at 1,625 words, with an 8-step process, a stated 7 year guarantee and repair or replace FAQs."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Storm damage after Upper North Shore storms",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      }
+    ]
+  },
+  "aiUsd": 0.2182,
+  "reportAt": "2026-12-28T06:42:46.398Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
