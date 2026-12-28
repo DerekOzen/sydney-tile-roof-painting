@@ -1,0 +1,1844 @@
+{
+  "pageId": "pg-47",
+  "path": "/which-roof-cleaning-method-is-safest-for-tiles",
+  "keyword": "how to clean roof tiles safely",
+  "createdAt": "2026-12-28T05:17:43.308Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594832",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+      "domain": "bunnings.com.au",
+      "title": "How To Clean Roof Tiles",
+      "position": 1
+    },
+    {
+      "url": "https://www.monier.com.au/roof-cleaning-and-maintenance/",
+      "domain": "monier.com.au",
+      "title": "Roof Cleaning and Maintenance - Monier",
+      "position": 2
+    },
+    {
+      "url": "https://www.bio-shield.com.au/pages/cleaning-clay-tile-roofs",
+      "domain": "bio-shield.com.au",
+      "title": "How To Clean Terracotta and Clay Roof Tiles",
+      "position": 4
+    },
+    {
+      "url": "https://www.roofingsuperstore.co.uk/help-and-advice/project-guides/pitched-roofing/how-to-clean-roof-tiles/",
+      "domain": "roofingsuperstore.co.uk",
+      "title": "How to clean roof tiles - Roofing Superstore Help & Advice",
+      "position": 5
+    },
+    {
+      "url": "https://eagleroofing.com/library/videos/how-to-properly-clean-your-concrete-tile-roof/",
+      "domain": "eagleroofing.com",
+      "title": "How To Properly Clean Your Concrete Tile Roof",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "tiles for roof",
+      "volume": 6600,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta tiles roof",
+      "volume": 2400,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning roof",
+      "volume": 1600,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning",
+      "volume": 1600,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop cleaning",
+      "volume": 1600,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners near me",
+      "volume": 1000,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning near me",
+      "volume": 1000,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clean tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning a tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tiled roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaner",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles cleaning",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaners",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof cleaning",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning tile roof",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "washing roof tiles",
+      "volume": 590,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean service",
+      "volume": 480,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning service",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning services",
+      "volume": 480,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing service",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof washing services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rooftop cleaning services",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen on roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaners sydney",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning canberra",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof lichen",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to wash roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal on roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "lichen removal roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss removal from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "moss removal from roofs",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power wash roof cleaner",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "power washing roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure clean roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure roof cleaner",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure wash roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washer roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washer roof cleaner",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washer roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing a roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pressure washing roof cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove lichen from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removing lichen from roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning melbourne",
+      "volume": 260,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning prices",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning pricing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure clean",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure cleaner",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure cleaning",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof pressure washing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof wash cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles supply",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a tile roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean a tiled roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof tiles",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "clean terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cleaning terracotta roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile maintenance",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles maintenance",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tiles cleaning",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof maintenance",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tiled roof maintenance",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean terracotta tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta roof tile cleaner",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta tile cleaner",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta tiles cleaner",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "terracotta tiles cleaning",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile cleaning products",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean outdoor terracotta tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean terracotta tile outdoors",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to clean terracotta tiles outdoor",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove moss on roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "remove moss roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "removing moss on roof tiles",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile moss",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tile roof moss",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0612,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594832",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:21:11.284Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+        "domain": "bunnings.com.au",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.monier.com.au/roof-cleaning-and-maintenance/",
+        "domain": "monier.com.au",
+        "title": "Roof Cleaning and Maintenance - Monier",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/ygge0j/maintaining_old_tile_roof/",
+        "domain": "reddit.com",
+        "title": "Maintaining old tile roof : r/AusRenovation",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.bio-shield.com.au/pages/cleaning-clay-tile-roofs",
+        "domain": "bio-shield.com.au",
+        "title": "How To Clean Terracotta and Clay Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.roofingsuperstore.co.uk/help-and-advice/project-guides/pitched-roofing/how-to-clean-roof-tiles/",
+        "domain": "roofingsuperstore.co.uk",
+        "title": "How to clean roof tiles - Roofing Superstore Help & Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.youtube.com/watch?v=NAqAb1y3ZSw",
+        "domain": "youtube.com",
+        "title": "How to Safely Soft Wash a Tile Roof #roofcleaning #howto",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://eagleroofing.com/library/videos/how-to-properly-clean-your-concrete-tile-roof/",
+        "domain": "eagleroofing.com",
+        "title": "How To Properly Clean Your Concrete Tile Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.realestate.com.au/lifestyle/how-to-clean-roof-tiles/",
+        "domain": "realestate.com.au",
+        "title": "How to Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.reddit.com/r/AusRenovation/comments/ygge0j/maintaining_old_tile_roof/",
+        "domain": "reddit.com",
+        "title": "Maintaining old tile roof : r/AusRenovation",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://pressureandsteam.com.au/roof-cleaning-a-few-things-you-should-to-know/",
+        "domain": "pressureandsteam.com.au",
+        "title": "Roof Cleaning: A few things you should to know",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://floorseal.co.uk/blog/how-to-clean-your-roof-tiles/",
+        "domain": "floorseal.co.uk",
+        "title": "How to clean your roof tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.wetandforget.com.au/blogs/tips-tricks-and-general-tidbits/roof-cleaning-information",
+        "domain": "wetandforget.com.au",
+        "title": "Roof Cleaning Information",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.youtube.com/watch?v=1QWdIlYIFCw&vl=en",
+        "domain": "youtube.com",
+        "title": "The only roof tile cleaning guide you need to watch",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.propertyinvesting.com/topic/4382451-cleaning-a-tile-roof/",
+        "domain": "propertyinvesting.com",
+        "title": "Cleaning a Tile Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://evolvingelements.com.au/roof-tile-cleaning-systems/",
+        "domain": "evolvingelements.com.au",
+        "title": "Roof Tile Cleaning Systems | Professional Methods",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.jjroofingsupplies.co.uk/good-roofing-guide/how-to-guides/how-to-clean-a-roof/",
+        "domain": "jjroofingsupplies.co.uk",
+        "title": "How to Clean a Roof - Roofing Guide and Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=EFudOTq5tLE",
+        "domain": "youtube.com",
+        "title": "Tile Roof Cleaning That Will Blow Your Mind #How to # ...",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.beesleyandfildes.co.uk/best-methods-for-cleaning-roof-tiles/",
+        "domain": "beesleyandfildes.co.uk",
+        "title": "The best methods for cleaning roof tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.tilesandpavers.com.au/cleaning-roof-tiles-without-pressure-washer/",
+        "domain": "tilesandpavers.com.au",
+        "title": "How to clean roof tiles without pressure washer - Tiles & Pavers",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.wienerberger.co.uk/tips-and-advice/roofing/how-to-clean-roof-tiles.html",
+        "domain": "wienerberger.co.uk",
+        "title": "How to Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://forums.whirlpool.net.au/archive/3nkmyy79",
+        "domain": "forums.whirlpool.net.au",
+        "title": "Pressure wash roof tiles and minimise water leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.mybuilder.com/roofing/articles/roof-tile-cleaning",
+        "domain": "mybuilder.com",
+        "title": "How to Clean Roof Tiles Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://rooftilerecyclers.net/how-to-clean-concrete-roof-tiles/",
+        "domain": "rooftilerecyclers.net",
+        "title": "How to Clean Concrete Roof Tiles Without Damaging Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.rawlinspaints.com/blog/a-homeowners-guide-to-safe-roof-cleaning-in-the-uk/",
+        "domain": "rawlinspaints.com",
+        "title": "A Homeowner's Guide to Safe Roof Cleaning in the UK",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://pressclean.com.au/guides/how-to-clean-roof-tiles/",
+        "domain": "pressclean.com.au",
+        "title": "How to Clean Roof Tiles: Concrete & Terracotta, Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.youtube.com/watch?v=zDD7MYhL15E",
+        "domain": "youtube.com",
+        "title": "Pressure cleaning roof tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://www.rawlinspaints.com/blog/a-homeowners-guide-to-safe-roof-cleaning-in-the-uk/",
+        "domain": "rawlinspaints.com",
+        "title": "A Homeowner's Guide to Safe Roof Cleaning in the UK",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://rooftilerecyclers.net/how-to-clean-concrete-roof-tiles/",
+        "domain": "rooftilerecyclers.net",
+        "title": "How to Clean Concrete Roof Tiles Without Damaging Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://roofplumbingexpert.repair/how-to-clean-roof-tiles-without-damaging-them-the-experts-guide/",
+        "domain": "roofplumbingexpert.repair",
+        "title": "How to Clean Roof Tiles Without Damaging Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://baysideroofrestorations.com.au/blog/low-pressure-cleaning-techniques-for-metal-and-tile-roofs/",
+        "domain": "baysideroofrestorations.com.au",
+        "title": "Low-Pressure Cleaning Techniques for Metal & Tile Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.bio-shield.com.au/pages/cleaning-concrete-tile-roofs",
+        "domain": "bio-shield.com.au",
+        "title": "How to Clean Concrete Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.theroofguysadelaide.com/how-to-clean-roof-tiles",
+        "domain": "theroofguysadelaide.com",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.rapidroofservices.com.au/how-to-clean-roof-tiles",
+        "domain": "rapidroofservices.com.au",
+        "title": "How to Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://tomkatroofing.com.au/how-to-clean-roof-tiles/",
+        "domain": "tomkatroofing.com.au",
+        "title": "How to Clean Roof Tiles - A Simple Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://gph.uk.com/blog/how-to-clean-roof-tiles",
+        "domain": "gph.uk.com",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://gph.uk.com/blog/how-to-clean-roof-tiles",
+        "domain": "gph.uk.com",
+        "title": "How To Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://aquajets.com.au/how-to-clean-a-roof/",
+        "domain": "aquajets.com.au",
+        "title": "How to Clean a Roof in Australia, and the Best Time to Do It",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.ramonroofing.com/blog/the-ultimate-tile-roof-cleaning-guide-tips-tools-and-common-questions-answered",
+        "domain": "ramonroofing.com",
+        "title": "The Ultimate Tile Roof Cleaning Guide: Tips, Tools, and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://evobuild.com.au/cleaning-roof-tiles-the-ultimate-guide/",
+        "domain": "evobuild.com.au",
+        "title": "Cleaning Roof Tiles: The Ultimate Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.youtube.com/watch?v=zDD7MYhL15E",
+        "domain": "youtube.com",
+        "title": "Pressure cleaning roof tiles",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://www.nevsroofrestoration.com.au/how-to-keep-your-roof-tiles-clean/",
+        "domain": "nevsroofrestoration.com.au",
+        "title": "How to Keep Your Roof Tiles Clean",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.roofingmegastore.co.uk/blog/how-to-clean-roof-tiles.html",
+        "domain": "roofingmegastore.co.uk",
+        "title": "How to Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.wikihow.life/Clean-a-Tile-Roof",
+        "domain": "wikihow.life",
+        "title": "3 Ways to Clean a Tile Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://newcastledistrictcleaning.co.uk/how-to-clean-roof-tiles/",
+        "domain": "newcastledistrictcleaning.co.uk",
+        "title": "How to Clean Roof Tiles Safely | Trusted Newcastle Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.justanswer.com/home-improvement/w3841-cleaning-clay-tile-roof-yourself.html",
+        "domain": "justanswer.com",
+        "title": "How Do I Clean a Dirty Clay Tile Roof Myself? - Expert Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.doityourself.com/forum/roofing-gutters-all-waterproofing-anywhere/86784-cleaning-tile-roof.html",
+        "domain": "doityourself.com",
+        "title": "cleaning a tile roof - DoItYourself.com Community Forums",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://newcastledistrictcleaning.co.uk/how-to-clean-roof-tiles/",
+        "domain": "newcastledistrictcleaning.co.uk",
+        "title": "How to Clean Roof Tiles Safely | Trusted Newcastle Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://theroofman.com.au/cleaning-a-roof/",
+        "domain": "theroofman.com.au",
+        "title": "Cleaning a Roof - Top Tips | The Roof Man",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://roofguardroofing.com.au/cleaning-roof-tiles-your-complete-guide/",
+        "domain": "roofguardroofing.com.au",
+        "title": "Cleaning Roof Tiles: Your Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.youtube.com/watch?v=pZR52iR4x9o",
+        "domain": "youtube.com",
+        "title": "Roof Cleaning Secrets You Need To See!",
+        "kind": "directory"
+      },
+      {
+        "position": 51,
+        "url": "https://www.simpolo.com/blog/how-to-maintain-and-clean-roof-tiles-of-your-home",
+        "domain": "simpolo.com",
+        "title": "How to Maintain and Clean Roof Tiles of Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.rawlinspaints.com/blog/the-ultimate-guide-to-cleaning-roof-tiles/",
+        "domain": "rawlinspaints.com",
+        "title": "The Ultimate Guide to Cleaning Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.roofclean-sprayteam.co.uk/how-to-clean-roof-tiles/",
+        "domain": "roofclean-sprayteam.co.uk",
+        "title": "How To Clean Roof Tiles - Roof Clean Spray Team",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.quora.com/What-is-the-best-way-to-clean-roof-tiles",
+        "domain": "quora.com",
+        "title": "What is the best way to clean roof tiles?",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://www.justanswer.com/home-improvement/w3841-cleaning-clay-tile-roof-yourself.html",
+        "domain": "justanswer.com",
+        "title": "How Do I Clean a Dirty Clay Tile Roof Myself? - Expert Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://duravex.com.au/ultimate-roof-tile-cleaning-a-step-by-step-guide-for-sparkling-results/",
+        "domain": "duravex.com.au",
+        "title": "Ultimate Roof Tile Cleaning A Guide for Sparkling Results",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://rhinoroofers.com/featured/cleaning-tile-roofs/",
+        "domain": "rhinoroofers.com",
+        "title": "Best Way to Clean a Tile Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://community.screwfix.com/threads/how-to-clean-roof-tiles.1795/",
+        "domain": "community.screwfix.com",
+        "title": "How to clean roof tiles?",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://shinebrightnsw.com.au/blog/can-i-pressure-clean-my-tiled-roof/",
+        "domain": "shinebrightnsw.com.au",
+        "title": "Can I Pressure Clean My Tiled Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://hipages.com.au/article/guide_to_cleaning_the_roof",
+        "domain": "hipages.com.au",
+        "title": "Beginner's guide: how to clean a roof",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://roofrepairliverpool.com.au/cleaning-roof-tiles-a-guide-for-liverpool-property-owners/",
+        "domain": "roofrepairliverpool.com.au",
+        "title": "Cleaning Roof Tiles: A Guide for Liverpool Property Owners",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.reddit.com/r/DIYIreland/comments/1tbrfhw/what_to_clean_roof_tiles_with/",
+        "domain": "reddit.com",
+        "title": "What to clean roof tiles with : r/DIYIreland",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://evolvingelements.com.au/best-roof-cleaners/",
+        "domain": "evolvingelements.com.au",
+        "title": "Best Roof Cleaners For Tile, Colorbond & Terracotta",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.localsearch.com.au/guides/roof-cleaning/how-to-clean-roof-tiles",
+        "domain": "localsearch.com.au",
+        "title": "How to Clean Roof Tiles | Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://questpaintings.com.au/how-to-clean-roof-tiles-before-painting/",
+        "domain": "questpaintings.com.au",
+        "title": "How To Clean Roof Tiles Before Painting - Definitive Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.tilesandpavers.com.au/how-to-clean-roof-tiles/",
+        "domain": "tilesandpavers.com.au",
+        "title": "how to clean roof tiles - Tiles & Pavers",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://pressurewashingresource.com/community/t/roof-tile-cleaning/2978",
+        "domain": "pressurewashingresource.com",
+        "title": "Roof Tile Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://evergreencleans.com/how-to-clean-roof-tiles/",
+        "domain": "evergreencleans.com",
+        "title": "Step-by-Step Guide on How to Clean Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.radiantclean.com/blog/cleaning-a-tile-roof",
+        "domain": "radiantclean.com",
+        "title": "Cleaning a Tile Roof: Algae Removal & How to Walk on Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://dolphinroofing.com.au/blog/best-methods-for-tile-roof-cleaning/",
+        "domain": "dolphinroofing.com.au",
+        "title": "Best Methods for Tile Roof Cleaning | Things No One Tells ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://pressurecleaningguys.com.au/blog/diy-guide-to-clean-a-roof-easy-steps-for-roof-tiles-cleaning-at-home/",
+        "domain": "pressurecleaningguys.com.au",
+        "title": "DIY Guide to Clean a Roof: Easy Steps for Roof Tiles ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.mpmoran.co.uk/blog/post/how-to-clean-roof-tiles",
+        "domain": "mpmoran.co.uk",
+        "title": "How to Clean Roof Tiles | Remove Moss, Dirt & Algae Safely",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=1QWdIlYIFCw&vl=en",
+        "domain": "youtube.com",
+        "title": "The only roof tile cleaning guide you need to watch",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://www.lbcclean.co.uk/how-to-clean-roof-tiles/",
+        "domain": "lbcclean.co.uk",
+        "title": "How to Clean Roof Tiles - LBC Exterior Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://evobuild.com.au/step-by-step-guide-on-how-to-clean-roof-tiles/",
+        "domain": "evobuild.com.au",
+        "title": "How to Clean Roof Tiles: A Step By Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://recyclingrooftiles.com.au/2021/11/17/how-to-clean-roof-tiles-a-step-by-step-guide/",
+        "domain": "recyclingrooftiles.com.au",
+        "title": "How To Clean Roof Tiles: A Step By Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.reddit.com/r/howto/comments/cy56zr/how_to_clean_a_tile_roof/",
+        "domain": "reddit.com",
+        "title": "How to clean a Tile Roof! : r/howto",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://refinedexteriorcleaning.com.au/how-to-clean-roof-tiles-without-a-pressure-washer/",
+        "domain": "refinedexteriorcleaning.com.au",
+        "title": "How to Clean Roof Tiles Without a Pressure Washer?",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.service.com.au/articles/roof-cleaning/how-to-clean-roof-tiles",
+        "domain": "service.com.au",
+        "title": "How to clean roof tiles?",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://tampasoftwashing.com/how-to-clean-roof-tiles/",
+        "domain": "tampasoftwashing.com",
+        "title": "How To Clean Roof Tiles - Everything You Need To Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.workshop.bunnings.com.au/discussion/185911/how-to-clean-outdoor-area-roof",
+        "domain": "workshop.bunnings.com.au",
+        "title": "How to clean outdoor area roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://ajcroofing.co.uk/how-to-clean-roof-tiles-3-effective-methods/",
+        "domain": "ajcroofing.co.uk",
+        "title": "How to Clean Roof Tiles? 3 Effective Methods!",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.shepherdtileroofing.com/blog/clean-tile-roof-safely/",
+        "domain": "shepherdtileroofing.com",
+        "title": "Clean Tile Roof Safely: Tips for Damage-Free Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.jjroofingsupplies.co.uk/blog/how-to-clean-roof-tiles/",
+        "domain": "jjroofingsupplies.co.uk",
+        "title": "How To Clean Roof Tiles?",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://pressureuphousewashing.com/blog/how-to-clean-roof-tiles/",
+        "domain": "pressureuphousewashing.com",
+        "title": "How to Clean Roof Tiles | DIY or Go With the Pros?",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://phcleaners.ie/how-to-clean-roof-tiles/",
+        "domain": "phcleaners.ie",
+        "title": "How to Clean Roof Tiles Safely | Remove Moss & Algae",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.youtube.com/watch?v=IPTioJ4PdO0",
+        "domain": "youtube.com",
+        "title": "Tiled Roof Cleaning and Mould Treatment Melbourne",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://roofrepairquote.com.au/your-complete-guide-to-roof-cleaning/",
+        "domain": "roofrepairquote.com.au",
+        "title": "How to Clean a Roof: Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.mybuilder.com/questions/v/64299/cleaning-roof-tiles",
+        "domain": "mybuilder.com",
+        "title": "Cleaning Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.reddit.com/r/oddlysatisfying/comments/1d3v147/cleaning_a_tile_roof/",
+        "domain": "reddit.com",
+        "title": "Cleaning a tile roof : r/oddlysatisfying",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.quora.com/Homes-and-Houses-What-are-the-way-to-clean-the-concrete-tile-roofs",
+        "domain": "quora.com",
+        "title": "What are the way to clean the concrete tile roofs?",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.askaboutmoney.com/threads/cleaning-roof-tiles.230242/",
+        "domain": "askaboutmoney.com",
+        "title": "Cleaning Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://waterattack.com.au/blog/roof-tile-cleaning/",
+        "domain": "waterattack.com.au",
+        "title": "How To Clean & Restore Roof Tiles Safely",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+    "https://www.monier.com.au/roof-cleaning-and-maintenance/",
+    "https://www.bio-shield.com.au/pages/cleaning-clay-tile-roofs",
+    "https://www.roofingsuperstore.co.uk/help-and-advice/project-guides/pitched-roofing/how-to-clean-roof-tiles/",
+    "https://eagleroofing.com/library/videos/how-to-properly-clean-your-concrete-tile-roof/"
+  ],
+  "chosenAt": "2026-12-28T05:21:11.533Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/which-roof-cleaning-method-is-safest-for-tiles",
+    "ok": true,
+    "title": "How to Clean Roof Tiles Safely | Methods Compared",
+    "meta": "The safest ways to clean concrete, terracotta and slate roof tiles, pressure washing and soft washing compared, plus the cleaning mistakes to avoid.",
+    "h1": "The Safest Way to Clean Roof Tiles",
+    "headings": [
+      "H1: The Safest Way to Clean Roof Tiles",
+      "H2: Methods Compared for Tile Roofs",
+      "H2: Concrete vs Terracotta vs Slate",
+      "H2: What Not to Do",
+      "H2: When to Call a Professional Roofer",
+      "H3: What is the safest way to clean roof tiles?",
+      "H3: Can pressure washing damage roof tiles?",
+      "H3: What is soft washing?"
+    ],
+    "words": 368,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.bunnings.com.au/diy-advice/building-construction/roofing/how-to-clean-roof-tiles",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://www.monier.com.au/roof-cleaning-and-maintenance/",
+      "ok": true,
+      "title": "Roof Cleaning and Maintenance - Monier",
+      "meta": "",
+      "h1": "Roof Cleaning and Maintenance",
+      "headings": [
+        "H1: Roof Cleaning and Maintenance",
+        "H2: Causes of cleaning and maintenance",
+        "H2: Cleaning and Maintenance"
+      ],
+      "words": 465,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.bio-shield.com.au/pages/cleaning-clay-tile-roofs",
+      "ok": true,
+      "title": "How To Clean Terracotta and Clay Roof Tiles &ndash; Bio Shield AU",
+      "meta": "Award Winning Bio-Shield® Outdoor Cleaner - Cleans and Removes Moss, Algae and Lichens From All Terracotta and Clay Roof Tiles. Easy DIY Application with No Pressure Cleaning or Scrubbing Required and No Leaks- Roofs Stay Cleaner, Longer. Australia Wide Delivery",
+      "h1": "Cleaning Terracotta and Clay Roofs",
+      "headings": [
+        "H2: Item added to your cart",
+        "H1: Cleaning Terracotta and Clay Roofs",
+        "H2: How To Clean Clay and Terracotta Roof Tiles with Bio-Shield ®",
+        "H3: Including cleaning of:",
+        "H3: Should I Pressure Clean or use Bio-Shield to clean a Terracotta tile roof?",
+        "H3: Why choose Bio-Shield ® for your D.I.Y Terracotta Tile Roof Cleaning?",
+        "H3: Bio-Shield ® Application Instructions",
+        "H3: Safety",
+        "H3: Walking on Clay Tile Roofs",
+        "H3: Preparation",
+        "H3: Bio-Shield ® Mixing Ratios - for Pressure Sprayers",
+        "H3: Application",
+        "H3: Saturation is the Key to Success - ensure saturation of any lichen or moss",
+        "H3: Clean Up",
+        "H3: Maintenance"
+      ],
+      "words": 1442,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.roofingsuperstore.co.uk/help-and-advice/project-guides/pitched-roofing/how-to-clean-roof-tiles/",
+      "ok": true,
+      "title": "",
+      "meta": "",
+      "h1": "JavaScript is disabled",
+      "headings": [
+        "H1: JavaScript is disabled"
+      ],
+      "words": 26,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://eagleroofing.com/library/videos/how-to-properly-clean-your-concrete-tile-roof/",
+      "ok": true,
+      "title": "How To Properly Clean Your Concrete Tile Roof - Eagle Roofing",
+      "meta": "",
+      "h1": "How To Properly Clean Your Concrete Tile Roof",
+      "headings": [
+        "H3: Corporate Office",
+        "H3: Customer Service",
+        "H3: Design Centers / Free Samples",
+        "H1: How To Properly Clean Your Concrete Tile Roof",
+        "H3: Eagle Resources",
+        "H3: Designer Resources",
+        "H3: Download Brochures",
+        "H3: Browse for Roof Tiles"
+      ],
+      "words": 148,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "Organization"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question well for its length, with a methods comparison table, a tile-type section, a what-not-to-do list and 3 answer-first FAQs, which is more structured than Monier (465 words, 0 tables) and Eagle Roofing (148 words). It trails Bio-Shield (1,442 words, 15 headings) on depth, safety at height, preparation and aftercare, and it carries no schema while Monier and Eagle each publish 9 types.",
+    "scoreNow": 53,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "Covers methods, three tile types, mistakes and when to call a pro, but misses the safety-at-height, preparation, step-by-step, causes and maintenance topics that Bio-Shield and Monier cover across 2 of 3 readable competitors."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "Uses 'clean roof tiles' and 'pressure washing' in the title and copy, but 'how to clean roof tiles' (110), 'cleaning a tile roof' (590), 'washing roof tiles' (590) and 'moss removal from roof' (260) are not worked into the 368 words."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 6,
+        "max": 10,
+        "reason": "3 FAQs against 0 on every competitor, but the 3 short answers fall below the 6-question Nifty floor and skip safety, runoff and frequency questions."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "368 words against 1,442 on Bio-Shield and 465 on Monier, so the page is the second shortest readable result and each section has only one or two sentences."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 12,
+        "max": 15,
+        "reason": "1 comparison table, 4 H2s, 3 H3s and a key takeaways block, ahead of Monier and Eagle (0 tables), though Bio-Shield uses 15 headings to break out safety, preparation and clean up."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types against 9 on Monier, 9 on Eagle Roofing and 1 on Bio-Shield, so there is no Article, BreadcrumbList or FAQPage markup."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "Shows a named author, a 'Updated 13 December 2026' date and a business byline, but does not mention the licence or the 25 years in business from the Client Fact Register."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Direct answer to the safest method",
+        "evidence": "The safest method depends on the tile. Sound concrete tiles take pressure washing; older terracotta and slate need a gentler soft wash."
+      },
+      {
+        "topic": "Method comparison table",
+        "evidence": "H2: Methods Compared for Tile Roofs (pressure washing, soft washing, hand cleaning)"
+      },
+      {
+        "topic": "Tile type differences",
+        "evidence": "H2: Concrete vs Terracotta vs Slate"
+      },
+      {
+        "topic": "Mistakes to avoid",
+        "evidence": "H2: What Not to Do (high pressure on old tiles, walking on wet tiles, chemical runoff, asbestos roofs)"
+      },
+      {
+        "topic": "When to hire a professional",
+        "evidence": "H2: When to Call a Professional Roofer"
+      },
+      {
+        "topic": "Pressure washing damage risk",
+        "evidence": "H3: Can pressure washing damage roof tiles?"
+      },
+      {
+        "topic": "Soft washing explained",
+        "evidence": "H3: What is soft washing?"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways: Match the method to the tile and its age..."
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Safety at height and walking on tiles",
+        "why": "Bio-Shield gives separate Safety and Walking on Clay Tile Roofs sections, and safety is the word that defines this page's keyword, yet the page covers it in one line.",
+        "keywords": [
+          "how to clean roof tiles",
+          "cleaning a tile roof"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Step-by-step cleaning process",
+        "why": "'how to clean a tile roof' and 'how to clean a tiled roof' (110 each) are process searches. Bio-Shield and Eagle Roofing both walk through the steps, while this page has no ordered process.",
+        "keywords": [
+          "how to clean a tile roof",
+          "how to clean a tiled roof",
+          "how to clean roof tiles"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Preparation before cleaning (gutters, downpipes, water tanks, gardens)",
+        "why": "Bio-Shield has a Preparation section. Our page only warns about runoff in one bullet and gives no preparation steps.",
+        "keywords": [
+          "washing roof tiles",
+          "cleaning tiled roof"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Pressure washing a roof in detail",
+        "why": "'pressure washing a roof' has 260 informational searches and the page gives it one table row and one FAQ.",
+        "keywords": [
+          "pressure washing a roof"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Moss removal from roof tiles",
+        "why": "Moss removal is 260 a month and Bio-Shield covers moss saturation, while our page only mentions moss inside the soft washing FAQ.",
+        "keywords": [
+          "moss removal from roof",
+          "remove moss on roof tiles",
+          "removing moss on roof tiles"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "What causes the growth and dirt",
+        "why": "Monier opens with 'Causes of cleaning and maintenance'. Lichen is owned by another page, so this should be a short summary with a link rather than a full section.",
+        "keywords": [
+          "how to clean roof"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Clean up and aftercare (checking for broken tiles, rinse, inspection)",
+        "why": "Bio-Shield has Clean Up and Maintenance sections, and our page does not say what to check once the roof is clean.",
+        "keywords": [
+          "cleaning a tile roof"
+        ],
+        "volume": 590,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How often tile roofs need cleaning",
+        "why": "Monier and Bio-Shield both frame cleaning as ongoing maintenance, and our page has no frequency guidance.",
+        "keywords": [
+          "how to clean roof tiles"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Spotting an asbestos roof before cleaning",
+        "why": "The page says never clean an asbestos roof but does not help readers recognise one, and the audience includes compliance-driven asbestos work.",
+        "keywords": [
+          "how to clean roof"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "how to clean roof tiles",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H1 and first sentence"
+      },
+      {
+        "keyword": "how to clean a tile roof",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "New step-by-step H2"
+      },
+      {
+        "keyword": "how to clean a tiled roof",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Intro paragraph or step-by-step section"
+      },
+      {
+        "keyword": "cleaning a tile roof",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Safety at height section"
+      },
+      {
+        "keyword": "cleaning tiled roof",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Preparation section"
+      },
+      {
+        "keyword": "washing roof tiles",
+        "volume": 590,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Methods Compared section intro"
+      },
+      {
+        "keyword": "pressure washing a roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Pressure washing H3 under Methods Compared"
+      },
+      {
+        "keyword": "moss removal from roof",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Soft washing paragraph and FAQ"
+      },
+      {
+        "keyword": "remove moss on roof tiles",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "how to clean roof",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Meta description or intro"
+      }
+    ],
+    "recommended": {
+      "title": "How to Clean Roof Tiles Safely | Sydney Tile Roof Painting",
+      "meta": "How to clean roof tiles safely in Sydney: pressure washing vs soft washing by tile type, safety at height, runoff care and when to call a licensed roofer.",
+      "h1": "How to Clean Roof Tiles Safely"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "The Safest Way to Clean Roof Tiles (intro)",
+        "what": "Open with a 40-60 word answer that uses 'how to clean roof tiles' verbatim and defines safe tile cleaning in one sentence, then add a line showing the licence and 25 years in business once the client confirms the licence details."
+      },
+      {
+        "action": "add",
+        "section": "Staying Safe on a Tile Roof",
+        "what": "Explain the risks of working wet at height, why wet or mossy tiles are slippery and how walking on the wrong part of a tile cracks it. Use 'cleaning a tile roof' in a natural sentence and avoid any figure the client has not confirmed."
+      },
+      {
+        "action": "add",
+        "section": "How to Clean a Tile Roof, Step by Step",
+        "what": "Give an ordered list covering inspection, preparation, treatment, rinse and check, with each step answer-first, so the section matches the 'how to clean a tile roof' searches."
+      },
+      {
+        "action": "add",
+        "section": "Preparing the Roof, Gutters and Garden",
+        "what": "Cover disconnecting water tank inlets, protecting plants from runoff and clearing gutters first. Mention gutter cleaning briefly and link to /how-do-you-clean-gutters-in-winter-safely."
+      },
+      {
+        "action": "improve",
+        "section": "Methods Compared for Tile Roofs",
+        "what": "Add an H3 on pressure washing a roof that explains when it suits sound concrete tiles and when it damages older tiles, and work 'washing roof tiles' into the intro sentence."
+      },
+      {
+        "action": "improve",
+        "section": "Concrete vs Terracotta vs Slate",
+        "what": "Keep the short comparison. For terracotta, mention it briefly and link to /terracotta-roof-tile-cleaning, and for slate, mention it briefly and link to /whats-the-best-way-to-clean-a-slate-roof-without-damage, rather than expanding either here."
+      },
+      {
+        "action": "add",
+        "section": "Moss, Lichen and What Causes the Growth",
+        "what": "Add a short summary of moss removal from roof tiles by soft wash. Mention lichen briefly and link to /what-causes-lichen-to-grow-on-your-roof, and mention chemical safety by tile type and link to /is-chemical-roof-cleaning-safe-for-all-roof-tile-types."
+      },
+      {
+        "action": "add",
+        "section": "After the Clean: What to Check",
+        "what": "Tell readers to look for cracked or slipped tiles and worn ridge capping after cleaning. Mention repairs briefly and link to /how-to-repair-broken-roof-tiles, and note that a clean roof is the first stage before painting, with a link to /our-services/roof-restoration."
+      },
+      {
+        "action": "improve",
+        "section": "What Not to Do",
+        "what": "Expand the asbestos bullet into two sentences on why an asbestos roof must not be cleaned, and link to /why-is-painting-an-asbestos-roof-dangerous."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Change the CTA anchor to a commercial link to /our-services/roof-cleaning so this guide funnels to the money page. Then add Article, BreadcrumbList and FAQPage schema that mirrors the visible FAQs verbatim, with a dateModified value."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the safest way to clean roof tiles?",
+        "a": "Match the method to the tile and its age. Pressure washing suits sound concrete tiles, especially before painting. Older terracotta and slate need a gentler soft wash, where a treatment kills the growth and a low pressure rinse removes it. For most older roofs, a soft wash is the safest choice."
+      },
+      {
+        "q": "Can pressure washing damage roof tiles?",
+        "a": "Yes, if the pressure is too high for the tile. Old terracotta and slate are most at risk. Older terracotta needs lower pressure to protect its fired surface, and slate is natural stone in thin layers that crack and delaminate under pressure, so slate should only ever be soft washed."
+      },
+      {
+        "q": "What is soft washing?",
+        "a": "Soft washing is a low pressure cleaning method for older or fragile tiles and heavy growth. A treatment is applied to kill moss and lichen, then the roof is rinsed gently instead of being blasted. The main thing to watch is runoff, which must be kept away from gardens, plants and water tanks."
+      },
+      {
+        "q": "Is it safe to walk on a roof while cleaning it?",
+        "a": "Never walk on wet, slippery tiles. Cleaning a roof means working wet at height, which is why the method and the gear matter. If the roof is high, steep or fragile, the safer option is to get a roof cleaning quote and let a professional team clean it."
+      },
+      {
+        "q": "Can you clean an asbestos roof?",
+        "a": "No. An asbestos roof should never be cleaned, whatever method is used. That is one of the firm rules in our list of things not to do when cleaning a roof. If you are unsure what your roof is made of, ask a licensed specialist to check before anyone starts work."
+      },
+      {
+        "q": "Which tiles can be pressure washed?",
+        "a": "Sound concrete tiles can take pressure washing, and it is commonly used on them before painting. The watch-out is using too much pressure on old tiles. Older terracotta needs lower pressure to protect its fired surface, and slate should never be pressure washed. Hand cleaning suits small areas and glazed tiles."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "bio-shield.com.au",
+        "note": "Uses 1,442 words and 15 headings to cover safety, walking on clay tiles, preparation, application, clean up and maintenance as separate sections."
+      },
+      {
+        "domain": "monier.com.au",
+        "note": "Explains what causes roof tiles to need cleaning before giving advice, and carries 9 schema types including BreadcrumbList and ImageObject."
+      },
+      {
+        "domain": "eagleroofing.com",
+        "note": "Pairs a concrete tile cleaning video with a page that carries 9 schema types, although the written content is only 148 words."
+      },
+      {
+        "domain": "roofingsuperstore.co.uk",
+        "note": "Its content could not be read (JavaScript disabled, 26 words), so it shows no measurable advantage over our page."
+      }
+    ]
+  },
+  "aiUsd": 0.1757,
+  "reportAt": "2026-12-28T05:22:12.242Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
