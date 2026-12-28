@@ -1,0 +1,1290 @@
+{
+  "pageId": "pg-18",
+  "path": "/blogs",
+  "keyword": "roofing guides and advice",
+  "createdAt": "2026-12-28T04:17:45.721Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594739",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.longlastingroofing.com.au/guides",
+      "domain": "longlastingroofing.com.au",
+      "title": "Roofing Guides & Advice | Long Lasting Roofing",
+      "position": 1
+    },
+    {
+      "url": "https://ironpeakroofing.com.au/blog",
+      "domain": "ironpeakroofing.com.au",
+      "title": "Roofing Guides & Advice for Melbourne Homeowners",
+      "position": 2
+    },
+    {
+      "url": "https://www.jsjroofing.com.au/guides/",
+      "domain": "jsjroofing.com.au",
+      "title": "Roofing Guides | Leaks, Repairs and Re-roofing",
+      "position": 3
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/blog/",
+      "domain": "aussieroofrepairs.com.au",
+      "title": "Roofing Guides & Advice | Aussie Roof Repairs Sydney",
+      "position": 4
+    },
+    {
+      "url": "https://www.paintaroof.com.au/roofing-guides-adelaide/",
+      "domain": "paintaroof.com.au",
+      "title": "Roofing Guides Adelaide | Expert Tips Owners Love",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "weep holes roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "vj roofing",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0482,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594739",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:22:07.434Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.longlastingroofing.com.au/guides",
+        "domain": "longlastingroofing.com.au",
+        "title": "Roofing Guides & Advice | Long Lasting Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://ironpeakroofing.com.au/blog",
+        "domain": "ironpeakroofing.com.au",
+        "title": "Roofing Guides & Advice for Melbourne Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.jsjroofing.com.au/guides/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roofing Guides | Leaks, Repairs and Re-roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://aussieroofrepairs.com.au/blog/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roofing Guides & Advice | Aussie Roof Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.paintaroof.com.au/roofing-guides-adelaide/",
+        "domain": "paintaroof.com.au",
+        "title": "Roofing Guides Adelaide | Expert Tips Owners Love",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://sevenroofing.com.au/blog/roof-maintenance-guide-melbourne/",
+        "domain": "sevenroofing.com.au",
+        "title": "Complete Guide to Roof Maintenance in Melbourne (2026)",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://spsroofing.com.au/roofing-basics-australia/",
+        "domain": "spsroofing.com.au",
+        "title": "Roofing Basics Explained: Materials, Components & Common ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.ascendroofinggroup.com.au/blog/",
+        "domain": "ascendroofinggroup.com.au",
+        "title": "Roofing Blog Brisbane | Tips, Costs & Guides 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://sunshinecoastroofingandguttering.com.au/blog/",
+        "domain": "sunshinecoastroofingandguttering.com.au",
+        "title": "Roofing Tips & Advice | Sunshine Coast Roofing and Guttering",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://shedblog.com.au/expert-guide-to-roof-maintenance-in-brisbane/",
+        "domain": "shedblog.com.au",
+        "title": "Expert Guide to Roof Maintenance in Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.perthroofingandgutters.com.au/top-must-know-roofing-tips/",
+        "domain": "perthroofingandgutters.com.au",
+        "title": "Top 10 Must-Know Roofing Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://alltekroofing.com.au/roof-replacement-sydney-guide-contractors-tips/",
+        "domain": "alltekroofing.com.au",
+        "title": "Roof Replacement Sydney: What Contractors Want You to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://roofrestorationplus.com.au/guides/",
+        "domain": "roofrestorationplus.com.au",
+        "title": "Melbourne Roofing Guides | Roof Restoration Plus",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.youtube.com/watch?v=sVZ7Yixo6ao",
+        "domain": "youtube.com",
+        "title": "Essential Guide Before You Roof With Roofing Tiles With Eng. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.urdesignmag.com/a-standard-guide-for-roofing-in-melbourne/",
+        "domain": "urdesignmag.com",
+        "title": "A Standard Guide for Roofing in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://austoplineroofing.com.au/blogs/",
+        "domain": "austoplineroofing.com.au",
+        "title": "Blogs",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.youtube.com/watch?v=Q6ND_8glacs",
+        "domain": "youtube.com",
+        "title": "HOW TO | Roofing Basics (Part 1 of 3)",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.roofingtownsville.com/roof-tips/",
+        "domain": "roofingtownsville.com",
+        "title": "Roof Tips - Townsville Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://iroofing.org/australia-roofing-guide-2026/",
+        "domain": "iroofing.org",
+        "title": "Australia Roofing: 2026 Contractor Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.roofandrender.com.au/resources/",
+        "domain": "roofandrender.com.au",
+        "title": "Expert Tips & Advice for Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://gawlerroofing.com.au/blog/",
+        "domain": "gawlerroofing.com.au",
+        "title": "Roofing Tips & Guides",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.rooroofing.com.au/ultimate-guide-australian-roof-types-ebook/",
+        "domain": "rooroofing.com.au",
+        "title": "The Ultimate Guide to Australian Roof Types eBook",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://skydogroofing.com.au/how-to-choose-the-right-roof-in-sydney/",
+        "domain": "skydogroofing.com.au",
+        "title": "How to Choose the Right Roof in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://unleashplumbing.com.au/metal-roofing-guide-melbourne-homeowners/",
+        "domain": "unleashplumbing.com.au",
+        "title": "Metal Roofing Guide for Melbourne Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.sydneyroofingcompany.com.au/the-sydney-homeowners-guide",
+        "domain": "sydneyroofingcompany.com.au",
+        "title": "Extend Your Sydney Roof's Life: Essential Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://rooferscoffsharbour.com.au/blog/",
+        "domain": "rooferscoffsharbour.com.au",
+        "title": "Roofing Guides & Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.youtube.com/watch?v=Pjr_63keC4c",
+        "domain": "youtube.com",
+        "title": "5 Easy Roofing Tips And Tricks For Your Home",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.architecture.com.au/archives/32647",
+        "domain": "architecture.com.au",
+        "title": "Practical considerations for roof design",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.ableroofrestoration.com.au/roof-guides/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Guides",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://adelaideroofers.com.au/blog",
+        "domain": "adelaideroofers.com.au",
+        "title": "Roofing Guides for Adelaide Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.rekoteroofing.com.au/blog/",
+        "domain": "rekoteroofing.com.au",
+        "title": "Roofing Advice & Tips | ReKote Roofing Wollongong",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://rooftopindustries.com.au/choosing-roof-step-step-guide/",
+        "domain": "rooftopindustries.com.au",
+        "title": "Choosing a Roof - Our Step by Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofgoldcoast.com.au/guides/",
+        "domain": "roofgoldcoast.com.au",
+        "title": "Gold Coast Roofing Guides | Costs, Upkeep, Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.stormguard.com.au/a-complete-guide-to-your-roofing-options",
+        "domain": "stormguard.com.au",
+        "title": "A Complete Guide To Your Roofing Options",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://apexroofingnewcastle.com/blog",
+        "domain": "apexroofingnewcastle.com",
+        "title": "Advice & Guides - Apex Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.certifiedroofing.com.au/category/roofing-advice/",
+        "domain": "certifiedroofing.com.au",
+        "title": "Roofing Advice Archives",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://ridgefox.com.au/blog/",
+        "domain": "ridgefox.com.au",
+        "title": "Adelaide Roofing Planning and Assessment Guides",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://ultimateroofingandguttering.com.au/blog/a-guide-to-roof-replacement-for-your-home/",
+        "domain": "ultimateroofingandguttering.com.au",
+        "title": "A Guide to Roof Replacements for Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://roofreplacementsadelaide.com.au/guides/",
+        "domain": "roofreplacementsadelaide.com.au",
+        "title": "Roofing Guides for Adelaide Homes | Plan, Diagnose, Choose",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.mjdroofing.com.au/blog",
+        "domain": "mjdroofing.com.au",
+        "title": "Read Our Blog | MJD Roofing | Sunshine Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofreplacementbrisbane.com.au/guides/",
+        "domain": "roofreplacementbrisbane.com.au",
+        "title": "Brisbane Roofing Guides | Damage, Materials, Rules",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.roofrestorationwarehouse.au/guide-to-roof-replacement-in-melbourne",
+        "domain": "roofrestorationwarehouse.au",
+        "title": "A Comprehensive Guide to Roof Replacement in Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.youtube.com/watch?v=oP3vJv95pis",
+        "domain": "youtube.com",
+        "title": "Helpful Roof Replacement Tips For Homeowners",
+        "kind": "directory"
+      },
+      {
+        "position": 44,
+        "url": "https://www.roofrite.com.au/resources/",
+        "domain": "roofrite.com.au",
+        "title": "Roofing Resources & Guides Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://evobuild.com.au/7-roofing-diy-tips-and-when-to-seek-a-professional/",
+        "domain": "evobuild.com.au",
+        "title": "7 Roofing DIY Tips and When to Seek a Professional",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://sydneyroofsrepair.com.au/blog/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Sydney Roofing Guides | Repairs, Costs, Rules & Materials",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.mtgroofing.com.au/roof-guide",
+        "domain": "mtgroofing.com.au",
+        "title": "Interactive roof guide Sydney - MTG Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.localsearch.com.au/guides/roofing-supplies",
+        "domain": "localsearch.com.au",
+        "title": "Roofing Supplies Guides & Cost Resources - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://sydneyroofingcontractors.com.au/uncategorized/a-6-step-guide-to-proper-roof-installation/",
+        "domain": "sydneyroofingcontractors.com.au",
+        "title": "A 6-Step Guide to Proper Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://adlroofing.com.au/guides",
+        "domain": "adlroofing.com.au",
+        "title": "Adelaide Roofing Guides | How to Choose, Vet, and Avoid Rip ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.top4.com.au/article/guide/roofing",
+        "domain": "top4.com.au",
+        "title": "Roofing | Top4 Online AU",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://infiniteroofing.com.au/blog/",
+        "domain": "infiniteroofing.com.au",
+        "title": "Roofing Advice & Tips Blog | Infinite Roofing Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://roofreplacementcentralcoast.com.au/guides/",
+        "domain": "roofreplacementcentralcoast.com.au",
+        "title": "Roofing Guides | Costs, Colorbond & NSW Rules",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://roofingperth.com.au/blog/",
+        "domain": "roofingperth.com.au",
+        "title": "Perth Roofing Guides | Repairs, Materials & Permits",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://roofingcontractorsnewcastle.com.au/guides/",
+        "domain": "roofingcontractorsnewcastle.com.au",
+        "title": "Newcastle Roofing Guides: Where to Start",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://newroofingguide.com.au/",
+        "domain": "newroofingguide.com.au",
+        "title": "https://newroofingguide.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.roofingrestoration.com.au/the-key-to-building-and-maintaining-a-good-roof/",
+        "domain": "roofingrestoration.com.au",
+        "title": "The key to building and maintaining a good roof | Rooftec",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.powerdriveroofing.com.au/new-homeowners-guide-perth-wa/",
+        "domain": "powerdriveroofing.com.au",
+        "title": "New Homeowner's Roof Guide Perth WA",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.roofhero.com.au/guides",
+        "domain": "roofhero.com.au",
+        "title": "Independent homeowner guides - RoofHero",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.gryphonroofing.com.au/reroof-guide",
+        "domain": "gryphonroofing.com.au",
+        "title": "Gryphon Roofing — Sydney Roofing Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://apexsydroofing.com.au/guide-to-roofing-materials/",
+        "domain": "apexsydroofing.com.au",
+        "title": "Guide To Roofing Materials - APEX Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.youtube.com/watch?v=1-baifyPosI",
+        "domain": "youtube.com",
+        "title": "100 Roof tricks and tips,Do IT YOURSELF Roofing , seal any ...",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://adelaideroofers.com.au/free-guide",
+        "domain": "adelaideroofers.com.au",
+        "title": "Free Guide: Before You Call a Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://www.ronnickelroofing.com.au/7-important-things-to-consider-before-replacing-your-roof",
+        "domain": "ronnickelroofing.com.au",
+        "title": "7 Important Things to Consider before Replacing Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.nevsroofrestoration.com.au/roof-maintenance-checklist-every-homeowner-should-follow/",
+        "domain": "nevsroofrestoration.com.au",
+        "title": "Roof Maintenance Checklist Every Homeowner Should ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://centralcoastroofing.au/blog/",
+        "domain": "centralcoastroofing.au",
+        "title": "Roofing Tips & Advice | Central Coast Roofing Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://onestoproofing.com.au/blog/",
+        "domain": "onestoproofing.com.au",
+        "title": "Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://roofrepairmelbournevic.com.au/guides/",
+        "domain": "roofrepairmelbournevic.com.au",
+        "title": "Roofing Guides for Melbourne Homeowners, by Topic",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.melbournequalityroofing.com.au/blog/post/roof-maintenance-and-inspection-guide-for-australian-homeowners/",
+        "domain": "melbournequalityroofing.com.au",
+        "title": "Roof maintenance and inspection guide for Australian ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://nuroofbrisbane.au/nuroof-brisbane-blog/",
+        "domain": "nuroofbrisbane.au",
+        "title": "Roof Replacement Advice & Guides | NuRoof Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.falconroofing.com.au/blog",
+        "domain": "falconroofing.com.au",
+        "title": "Roofing Tips & Guides Canberra | Falcon Roofing Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://rooftopindustries.com.au/z-roofing-australia/",
+        "domain": "rooftopindustries.com.au",
+        "title": "The A-Z of Roofing in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofingcompanies.com.au/roofing-projects/new-roof-planning/",
+        "domain": "roofingcompanies.com.au",
+        "title": "Planning a New Roof or Re-Roof: Repair, Restore or Replace ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.youtube.com/watch?v=XemtyHtlBVg",
+        "domain": "youtube.com",
+        "title": "How to secure roof valleys correctly",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://blog.rooroofing.com.au/roof-inspection-guide",
+        "domain": "blog.rooroofing.com.au",
+        "title": "Roof inspection guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://goldcoastroofingguide.com.au/blog/",
+        "domain": "goldcoastroofingguide.com.au",
+        "title": "Guides and news - Gold Coast Roofing Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://rooferscoffsharbour.com.au/roofers-materials-preparation-and-what-to-expect/",
+        "domain": "rooferscoffsharbour.com.au",
+        "title": "Roofers: Materials, Preparation and What to Expect",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://moeroofing.com.au/roofing-advice/",
+        "domain": "moeroofing.com.au",
+        "title": "Roofing Advice for Moe Homes | Guides from Moe Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://sydneyroofsrepair.com.au/how-to-maintain-a-new-roof-in-sydney/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "How to Maintain a New Roof in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://oziroofing.com.au/roofing-in-melbourne-the-complete-homeowners-guide/",
+        "domain": "oziroofing.com.au",
+        "title": "Roofing in Melbourne: Complete Homeowner's Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://roofingguide.com.au/",
+        "domain": "roofingguide.com.au",
+        "title": "roofingguide.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=n9rEfz5_L5c",
+        "domain": "youtube.com",
+        "title": "How To Prepare For Your New Roof: 7 PRO TIPS From A Roofer",
+        "kind": "directory"
+      },
+      {
+        "position": 83,
+        "url": "https://perthroofquotes.com/guides/",
+        "domain": "perthroofquotes.com",
+        "title": "Perth Roofing Guides: Roof Types, Leaks, Quotes & WA Rules",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://sydneyroofingandgutters.com.au/guides/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing & Guttering Guides",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://rooferslaunceston.com.au/blog/",
+        "domain": "rooferslaunceston.com.au",
+        "title": "Roofing Advice & Guides - Roofers Launceston",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://roofing-newcastle-nsw.pages.dev/roofing-guides/",
+        "domain": "roofing-newcastle-nsw.pages.dev",
+        "title": "Newcastle Roofing Guides | Costs, Repairs & Maintenance",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.kestrelroofingrenovations.com.au/guides",
+        "domain": "kestrelroofingrenovations.com.au",
+        "title": "Roofing Guides for Melbourne Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://roofmatch.com.au/blogs/",
+        "domain": "roofmatch.com.au",
+        "title": "Roofing guides for Australian homes | RoofMatch",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.roofgroup.com.au/blog/the-ultimate-guide-to-choosing-the-best-roofing-materials-in-sydney",
+        "domain": "roofgroup.com.au",
+        "title": "The Ultimate Guide to Choosing the Best Roofing Materials ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.strongguard.com.au/news/a-guide-to-choosing-a-roof-for-your-home/",
+        "domain": "strongguard.com.au",
+        "title": "A Guide To Choosing A Roof For Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://roofshelter.com.au/blog/",
+        "domain": "roofshelter.com.au",
+        "title": "Sydney Roofing Advice - RoofShelter Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://sydneylocalroofers.com.au/blog/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Roofing Tips, Repairs & Local Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=GhALMatdJMI",
+        "domain": "youtube.com",
+        "title": "Useful \"ROOFING TIPS\" watch this video",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://metalroofmelbourne.com.au/guides/",
+        "domain": "metalroofmelbourne.com.au",
+        "title": "Guides - Metal Roof Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.findmyroofer.com.au/guides/",
+        "domain": "findmyroofer.com.au",
+        "title": "Roofing guides: plain answers before you call anyone",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://singhroofing.com.au/the-insiders-guide-to-residential-roofing-systems/",
+        "domain": "singhroofing.com.au",
+        "title": "The Insider's Guide to Residential Roofing Systems",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://www.longlastingroofing.com.au/guides",
+    "https://ironpeakroofing.com.au/blog",
+    "https://www.jsjroofing.com.au/guides/",
+    "https://aussieroofrepairs.com.au/blog/",
+    "https://www.paintaroof.com.au/roofing-guides-adelaide/"
+  ],
+  "chosenAt": "2026-12-28T04:22:07.529Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/blogs",
+    "ok": true,
+    "title": "Roofing Guides and Advice | Sydney Tile Roof Painting",
+    "meta": "Guides on roof painting, restoration, leaks, cleaning and costs in Sydney, written by the team that does the work every day.",
+    "h1": "Roofing Guides and Advice",
+    "headings": [
+      "H1: Roofing Guides and Advice",
+      "H2: Cost Guides",
+      "H2: Roof Painting Guides",
+      "H2: Leaks and Repairs",
+      "H2: Cleaning and Maintenance",
+      "H2: Metal Roofs"
+    ],
+    "words": 215,
+    "faqs": 0,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.longlastingroofing.com.au/guides",
+      "ok": true,
+      "title": "Roofing Guides & Advice | Long Lasting Roofing",
+      "meta": "Practical roofing guides for Melbourne homeowners, Colorbond vs tile, restoration vs replacement, signs you need repairs, and storm-season protection. Clear, honest advice.",
+      "h1": "Roofing Guides & Advice",
+      "headings": [
+        "H1: Roofing Guides & Advice",
+        "H2: Featured guide",
+        "H3: Colorbond vs Tile Roofing in Melbourne: Which Is Right for Your Home?",
+        "H2: More guides",
+        "H3: Roof Restoration vs Replacement: Which Does Your Roof Really Need?",
+        "H3: 7 Signs You Need Roof Repairs (Before It Becomes a Bigger Problem)",
+        "H3: Protecting Your Roof Through Melbourne Storm Season: A Homeowner’s Guide",
+        "H2: Need a Reliable Roofer in Melbourne?"
+      ],
+      "words": 286,
+      "faqs": 0,
+      "schemaTypes": [
+        "ImageObject",
+        "Organization",
+        "PropertyValue",
+        "City",
+        "ContactPoint",
+        "WebSite",
+        "PostalAddress",
+        "OpeningHoursSpecification",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ironpeakroofing.com.au/blog",
+      "ok": true,
+      "title": "Roofing Guides & Advice for Melbourne Homeowners | IronPeak Roofing",
+      "meta": "Plain-English roofing guides from working Melbourne roofers — restoration costs, repointing vs rebedding, Colourbond vs tile, and how to spot problems early.",
+      "h1": "Straight answers about Melbourne roofs",
+      "headings": [
+        "H1: Straight answers about Melbourne roofs",
+        "H2: How Much Does Roof Restoration Cost in Melbourne? (2026 Price Guide)",
+        "H2: Repointing vs Rebedding: What Does Your Tile Roof Actually Need?",
+        "H2: Roof Restoration or Full Replacement? How Melbourne Homeowners Should Decide",
+        "H2: 7 Signs Your Melbourne Roof Needs Restoration (Before It Starts Leaking)",
+        "H2: How Long Does a Roof Restoration Take? A Realistic Day-by-Day Timeline",
+        "H2: Colourbond vs Tile Roofing in Melbourne: An Honest Comparison",
+        "H2: How Much Does Gutter Replacement Cost in Melbourne? (2026 Guide)",
+        "H2: Roof Leaking? What Melbourne Homeowners Should Do Right Now",
+        "H2: How to Choose a Roofing Company in Melbourne: A 10-Point Checklist",
+        "H2: Storm Season Roof Preparation: Getting Your Melbourne Roof Ready",
+        "H2: Storm-Damaged Roof in Melbourne? How to Handle the Insurance Claim",
+        "H2: Got a roof question a guide can&#x27;t answer?"
+      ],
+      "words": 557,
+      "faqs": 0,
+      "schemaTypes": [
+        "GeoCoordinates",
+        "PostalAddress",
+        "AdministrativeArea",
+        "Country",
+        "City",
+        "OpeningHoursSpecification",
+        "ContactPoint",
+        "AggregateRating",
+        "Review",
+        "Rating",
+        "Person",
+        "Offer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.jsjroofing.com.au/guides/",
+      "ok": true,
+      "title": "Roofing Guides | Leaks, Repairs and Re-roofing | JSJ Roofing",
+      "meta": "Plain-English roofing guides for Sydney home owners and strata managers: leaks, storms, ridges, box gutters, re-roofing and insurance.",
+      "h1": "Roofing guides",
+      "headings": [
+        "H1: Roofing guides",
+        "H2: Roof leaks in strata buildings: who’s responsible and what to do",
+        "H2: Strata roof inspections: common questions from strata managers and committees",
+        "H2: Scopes of works for strata roof repairs: what to include and how to compare quotes",
+        "H2: Roof reports for strata insurance claims: what the report should show",
+        "H2: Strata roof maintenance programs: how to plan roof and gutter upkeep",
+        "H2: Can you claim a leaking roof on insurance?",
+        "H2: Roof leak or condensation? How to tell",
+        "H2: When does a tiled roof need rebedding and repointing?",
+        "H2: Roof leaking in a storm: what to do now",
+        "H2: Repair or replace? How to tell when a roof needs replacing",
+        "H2: Changing a tiled roof to metal: what’s involved",
+        "H2: Why box gutters leak, and when to replace them",
+        "H2: Book a free roof inspection"
+      ],
+      "words": 814,
+      "faqs": 1,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PropertyValue",
+        "EducationalOccupationalCredential",
+        "GovernmentOrganization",
+        "PostalAddress",
+        "City",
+        "State",
+        "Place",
+        "OpeningHoursSpecification",
+        "Action",
+        "EntryPoint",
+        "WebSite"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/blog/",
+      "ok": true,
+      "title": "Roofing Guides & Advice | Aussie Roof Repairs Sydney",
+      "meta": "Plain-English guides on Sydney roof repairs from licensed roofers: leaks, tiles, sarking, gutters and when to repair rather than replace, with photos from real jobs.",
+      "h1": "Roofing guides",
+      "headings": [
+        "H1: Roofing guides",
+        "H2: Latest guides",
+        "H3: Roof Ember Protection for Bushfire Prone Homes in Sydney: What BAL Ratings Mean for Your Roof",
+        "H3: Storm Season Roof Checklist for Sydney Homes: What to Check Before November",
+        "H3: Colorbond Roof Colours: The Australian Guide to Choosing",
+        "H3: How to Fix a Leaking Roof (And When You Shouldn’t Try)",
+        "H2: Book your free roof inspection today"
+      ],
+      "words": 380,
+      "faqs": 0,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.paintaroof.com.au/roofing-guides-adelaide/",
+      "ok": true,
+      "title": "Roofing Guides Adelaide | Expert Tips Owners Love",
+      "meta": "Roofing Guides Adelaide — expert tips, repairs, restoration advice and real before‑and‑after insights for South Australian homeowners.",
+      "h1": "Roofing Guides Adelaide",
+      "headings": [
+        "H1: Roofing Guides Adelaide",
+        "H3: Trusted, Expert Advice and Guidance",
+        "H2: Guide Topics:",
+        "H3: Roof Restoration Guides",
+        "H3: Roof Repairs & Leak Guides",
+        "H3: Roof Cleaning & Maintenance",
+        "H3: Roof Painting & Coatings",
+        "H3: Adelaide Roofing Problems & Advice",
+        "H2: ...........................................",
+        "H2: Roof Restoration Guides: Tips & Insights",
+        "H3: Latest Guides",
+        "H2: ...........................................",
+        "H3: Why Roof Restorations Fail: Common Mistakes to Avoid (Adelaide Guide)",
+        "H3: Tile Roof Leaks: Causes & Fixes Before Roof Restoration",
+        "H3: Roof Restoration for Older Adelaide Homes (1940s–1990s Builds)",
+        "H3: Heat Reflective Roof Coatings: Do They Work in Adelaide?",
+        "H3: How Adelaide Heat Impacts Roof Paint and Coatings",
+        "H3: How Long Does a Roof Restoration Last in Adelaide? (2026 Guide)",
+        "H3: Signs Your Roof Needs Restoration Before It Leaks (Adelaide Guide 2026)",
+        "H3: Tile Roof Restoration Adelaide Guide: The 8 Essential Points Adelaide Homeowners Need to Know",
+        "H3: Roof Restoration vs Replacement Adelaide",
+        "H3: What Is Roof Restoration? (Adelaide Guide)",
+        "H3: ColorBond Roof Painting Adelaide",
+        "H3: Roof Painting vs Roof Restoration Adelaide",
+        "H3: How Much Does Roof Restoration Cost in Adelaide?",
+        "H3: Newcastle Roof Restoration lessons for Adelaide Homeowners",
+        "H3: Cool versus Dark Roofs",
+        "H3: Light versus Dark Roofs",
+        "H2: ...........................................",
+        "H2: Roof Repairs & Leak Guides Help for those Pesky Roofing Problems",
+        "H3: Latest Guides",
+        "H2: ...........................................",
+        "H2: Roof Cleaning & Maintenance Tips & Advice",
+        "H3: Latest Information",
+        "H2: ...........................................",
+        "H2: Roof Painting & Coatings: The Myriad of Choices",
+        "H3: Latest Information",
+        "H2: ...........................................",
+        "H2: Adelaide Roofing Problems & Advice: Stay Cool, Save Money, Be Green",
+        "H2: Blog Posts Directory"
+      ],
+      "words": 2128,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "AggregateRating"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The /blogs hub already links to about 90 guides across five clear topic groups, which is far more topical breadth than any of the five ranking competitors. Its visible text, at 215 words, is the thinnest in the set (competitors run 286 to 2,128). It also has no schema, no FAQs, no featured or start-here guides, and no storm, bushfire or strata advice, which several competitors use to stand out.",
+    "scoreNow": 54,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 20,
+        "max": 25,
+        "reason": "The page links to roughly 90 guides across 5 topic groups, against 4 to 12 guides on 4 of the 5 competitors, but it has no storm season, bushfire ember, strata or leak versus condensation guides, which 3 competitors cover."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The exact phrase sits in the title and H1, but Sydney appears only in the body and not in the H1, and neither listed keyword (weep holes roof 90, vj roofing 90) is used anywhere."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 0 FAQs against 1 on jsjroofing.com.au and 0 on the other 4, so the gap is small, but there is no answer-first block telling readers where to start."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "215 words of visible copy against a competitor average of about 833 words, with only one-line intros under each H2."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "5 topic H2s and an on-page jump menu match the best competitor (paintaroof.com.au), but the guides are plain links rather than H3 cards with summaries, there is no featured guide, and there are 0 tables."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while 5 of 5 competitors carry some markup (Organization, RoofingContractor, AggregateRating or BreadcrumbList)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "It shows a 5.0 rating from 17 Google reviews and says the guides are written by working roofers, but it gives no licence detail, no mention of 25 years in business and no named author, while jsjroofing.com.au shows credentials in schema."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Cost guides hub",
+        "evidence": "H2: Cost Guides, linking roof painting, restoration, repair, repointing, cleaning, gutter and inspection cost guides"
+      },
+      {
+        "topic": "Roof painting advice",
+        "evidence": "H2: Roof Painting Guides, about 37 guides on paint choice, primers, colours, terracotta and concrete tiles"
+      },
+      {
+        "topic": "Leaks and repairs advice",
+        "evidence": "H2: Leaks and Repairs, covering causes of leaks, finding leaks, flashing, sarking, ridge capping and broken tiles"
+      },
+      {
+        "topic": "Cleaning and maintenance",
+        "evidence": "H2: Cleaning and Maintenance, covering moss, algae, lichen, gutters, box gutters and safe tile cleaning"
+      },
+      {
+        "topic": "Metal roof advice",
+        "evidence": "H2: Metal Roofs, covering Colorbond, rusty corrugated iron and paint adhesion"
+      },
+      {
+        "topic": "Restoration vs replacement decision",
+        "evidence": "Roof Restoration vs Roof Replacement guide link under Roof Painting Guides"
+      },
+      {
+        "topic": "Insurance and storm damage",
+        "evidence": "Does Home Insurance Cover Roof Damage? and What to Document After Storm Damage to Your Roof"
+      },
+      {
+        "topic": "Choosing a roofer",
+        "evidence": "How to Spot a Dodgy Roofer (and What to Do If You Hire One)"
+      },
+      {
+        "topic": "Review proof and contact",
+        "evidence": "5.0, See our 17 Google reviews, plus Ask a Roofer 0492 000 020"
+      },
+      {
+        "topic": "On-page navigation",
+        "evidence": "On this page: Cost Guides, Roof Painting, Leaks and Repairs, Cleaning, Metal Roofs"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Answer-first intro explaining what the hub covers and where to start",
+        "why": "All 5 competitors open with a framing line or featured guide, while ours goes straight into a link list. 215 words is the thinnest page in the set.",
+        "keywords": [
+          "roofing guides and advice"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Featured or start-here guides",
+        "why": "longlastingroofing.com.au and aussieroofrepairs.com.au lead with featured or latest guides as H3 cards with summaries. Ours lists about 90 links with equal weight.",
+        "keywords": [
+          "roofing guides and advice"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Storm season roof preparation",
+        "why": "4 of 5 competitors have a storm season or storm leak guide. Ours only covers documenting storm damage after the event.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Weep holes in tile roofs",
+        "why": "This keyword is in the data at 90 searches a month and is a tile roof topic that no guide in the list covers.",
+        "keywords": [
+          "weep holes roof"
+        ],
+        "volume": 90,
+        "intent": "transactional",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Bushfire ember protection and BAL ratings for roofs",
+        "why": "aussieroofrepairs.com.au, a Sydney competitor, features this as a latest guide. Bushfire-edge Sydney suburbs make it relevant.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Repointing vs rebedding explained",
+        "why": "ironpeakroofing.com.au and jsjroofing.com.au both run this decision guide. We have only a repointing cost guide and a 'needs repointing' signs guide.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof leak or condensation",
+        "why": "jsjroofing.com.au covers this misdiagnosis question. Our leak guides do not separate condensation from water entry.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "How long a roof restoration or repaint takes",
+        "why": "ironpeakroofing.com.au and paintaroof.com.au publish timeline and lifespan guides. Ours covers repaint frequency but not job duration.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Strata roof leaks and responsibilities",
+        "why": "jsjroofing.com.au builds 5 strata guides. Sydney strata owners are a large audience, but this should only be written where it relates to tile roof painting and repair.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Hub FAQs",
+        "why": "Only 1 competitor has an FAQ, so a short set answering 'where do I start' and 'who writes these' is a cheap win on the 10-point FAQ area.",
+        "keywords": [
+          "roofing guides and advice"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Author and experience block",
+        "why": "Competitors carry Person or credential schema. Ours says 'written by working roofers' without naming a reviewer or stating 25 years in business.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing guides and advice",
+        "volume": null,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1 and the first sentence of the intro"
+      },
+      {
+        "keyword": "weep holes roof",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "a guide link under Leaks and Repairs, with the full topic in a new article that funnels to /our-services/roof-repair"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Guides and Advice Sydney | Sydney Tile Roof Painting",
+      "meta": "Roofing guides and advice for Sydney homes on roof painting, leaks, repairs, cleaning, metal roofs and costs, written by roofers with 25 years of experience.",
+      "h1": "Roofing Guides and Advice for Sydney Homes"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing Guides and Advice for Sydney Homes",
+        "what": "Open with a 40-60 word answer-first intro saying these roofing guides and advice come from the crew that paints and repairs Sydney tile roofs, how many guides there are, and how they are grouped. State 25 years in business and the licence only once the client supplies the number."
+      },
+      {
+        "action": "add",
+        "section": "Start Here: Our Most Useful Guides",
+        "what": "Feature 4 to 6 guides as H3 cards, each with a one-line summary, for example Roof Restoration vs Roof Replacement, Signs Your Roof Is Leaking and How Often Should You Repaint a Roof in Sydney. The roof painting cost topic should be mentioned briefly and linked to /roof-painting-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Which Guide Do I Need?",
+        "what": "Add a semantic table with three columns: your situation (leak after rain, faded or chalky tiles, moss, metal roof rust), the guide that explains it, and the service that fixes it. Mention each service briefly and link to /our-services/roof-repair, /our-services/roof-painting-sydney, /our-services/roof-moss-treatment and /metal-roof-painting."
+      },
+      {
+        "action": "improve",
+        "section": "Cost Guides",
+        "what": "Expand the intro to 2-3 sentences explaining that costs depend on roof type, condition and access, without giving any figures. Mention briefly and link to /roof-repairs-cost-sydney and /roof-replacement-cost-sydney rather than targeting those terms here."
+      },
+      {
+        "action": "improve",
+        "section": "Leaks and Repairs",
+        "what": "Add a weep holes guide link here and plan new guides on storm season preparation and leak versus condensation. Keep each 'how we fix it' line linking to /our-services/roof-repair."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Painting Guides",
+        "what": "Group the 37 links under H3 subheads (paint and coatings, colours and heat, terracotta and concrete tiles, problems and mistakes) so the list is scannable. Mention briefly and link to /terracotta-roof-painting and /our-services/concrete-tile-roof-painting where those tile types come up."
+      },
+      {
+        "action": "add",
+        "section": "Seasonal Roof Advice for Sydney",
+        "what": "Add a short section linking new storm season and bushfire ember guides, written as informational advice that funnels to repair and restoration services."
+      },
+      {
+        "action": "add",
+        "section": "Who Writes These Guides",
+        "what": "Add a named reviewer byline with their role, the 5.0 rating from 17 Google reviews, and the years in business. Leave the licence number as a client input until it is supplied, and add a visible last updated date."
+      },
+      {
+        "action": "add",
+        "section": "Roofing Guides FAQs",
+        "what": "Add 4-6 answer-first FAQs about using the hub and asking a roofer, mirrored verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add CollectionPage with an ItemList of the guides, BreadcrumbList (Home, Roofing Blog), and an Organization reference with AggregateRating only if it is drawn from the connected Google Business Profile. Use areaServed and no street address."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What roofing guides and advice can I find here?",
+        "a": "Our roofing guides and advice cover roof painting, restoration, leaks, cleaning and costs in Sydney. They are grouped into five topics: cost guides, roof painting, leaks and repairs, cleaning and maintenance, and metal roofs. You can jump straight to the group you need from the menu at the top of the page."
+      },
+      {
+        "q": "Who writes these roofing guides?",
+        "a": "The guides are written by our own team, the working roofers who paint, repair and clean Sydney roofs every day. The advice comes from jobs we actually do on tile and metal roofs, not from general information, so it reflects what we see on Sydney homes."
+      },
+      {
+        "q": "Where should I start if I want to know what my roof will cost?",
+        "a": "Start with the roof painting cost guide and the roof restoration cost guide. Then compare roof leak repair costs by roof type. The Cost Guides section also links to guides on roof repair, repointing, cleaning, gutter cleaning and roof inspection costs in Sydney."
+      },
+      {
+        "q": "Do you have guides for metal and Colorbond roofs?",
+        "a": "Yes. The Metal Roofs section covers painting, repairing and caring for Colorbond, galvanised and corrugated metal roofs. It includes which paint suits a rusty metal roof, whether a Colorbond roof can be painted, how to clean one safely, and the signs a metal roof needs repairs."
+      },
+      {
+        "q": "What if a guide does not answer my roof question?",
+        "a": "Call us on 0492 000 020 or send your details through the Ask a Roofer form. We answer roofing questions directly and quote any work in writing, so you get a clear answer about your own roof rather than a general guide."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "longlastingroofing.com.au",
+        "note": "Leads with a featured guide and H3 summaries and carries Organization, Service and AggregateRating schema, so its hub reads as curated rather than a long link list."
+      },
+      {
+        "domain": "ironpeakroofing.com.au",
+        "note": "Gives every guide a full question-style H2 aimed at real decisions, such as restoration timelines and repointing vs rebedding, and adds Person and Review schema for author trust."
+      },
+      {
+        "domain": "jsjroofing.com.au",
+        "note": "Runs 814 words with a cluster of strata guides, a leak versus condensation guide, credential schema and an FAQ, which gives it the strongest trust and niche depth."
+      },
+      {
+        "domain": "aussieroofrepairs.com.au",
+        "note": "As a Sydney competitor it targets local seasonal topics, such as bushfire BAL ember protection and the pre-November storm checklist, and adds BreadcrumbList schema."
+      },
+      {
+        "domain": "paintaroof.com.au",
+        "note": "Its 2,128-word hub uses category H2s with H3 guide titles and local intro copy, giving it far more indexable text than our 215 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1789,
+  "reportAt": "2026-12-28T04:23:10.211Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
