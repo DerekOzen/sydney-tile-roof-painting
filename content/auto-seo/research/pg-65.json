@@ -1,0 +1,1346 @@
+{
+  "pageId": "pg-65",
+  "path": "/suburbs/roofing-randwick",
+  "keyword": "roofing randwick",
+  "createdAt": "2026-12-28T05:52:09.725Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594886",
+  "serpDone": true,
+  "location": {
+    "code": 9192074,
+    "name": "Randwick, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.theroofingprofessionalseastside.com.au/roofing-randwick/",
+      "domain": "theroofingprofessionalseastside.com.au",
+      "title": "Roofing Randwick",
+      "position": 1
+    },
+    {
+      "url": "https://samsroofing.com.au/locations/eastern-suburbs/",
+      "domain": "samsroofing.com.au",
+      "title": "Roofers in Eastern Suburbs | Repairs, Restoration & Gutters",
+      "position": 2
+    },
+    {
+      "url": "https://fivestarroofing.com.au/sydney/locations/roofing-randwick/",
+      "domain": "fivestarroofing.com.au",
+      "title": "Roofing Services in Randwick for Homes and Commercial ...",
+      "position": 4
+    },
+    {
+      "url": "https://harwoodroofing.com/contact",
+      "domain": "harwoodroofing.com",
+      "title": "Slate and Tile Roof Specialist | Roof Repair NSW",
+      "position": 6
+    },
+    {
+      "url": "https://www.abcseamless.com.au/eastern-suburbs/randwick",
+      "domain": "abcseamless.com.au",
+      "title": "Roofing and Guttering in Randwick",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofing randwick",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "seed"
+    }
+  ],
+  "costUsd": 0.0481,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594886",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:56:20.095Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roofing-randwick/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roofing Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://samsroofing.com.au/locations/eastern-suburbs/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Eastern Suburbs | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/randwick-nsw-2031",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Randwick NSW 2031",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://fivestarroofing.com.au/sydney/locations/roofing-randwick/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Roofing Services in Randwick for Homes and Commercial ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.airtasker.com/au/services/roofing/randwick-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Randwick",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://harwoodroofing.com/contact",
+        "domain": "harwoodroofing.com",
+        "title": "Slate and Tile Roof Specialist | Roof Repair NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.abcseamless.com.au/eastern-suburbs/randwick",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://hipages.com.au/find/roofing/nsw/randwick",
+        "domain": "hipages.com.au",
+        "title": "Best Roofers in Randwick NSW (3 Free Quotes)",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://localroofingcompany.com.au/areas/randwick/",
+        "domain": "localroofingcompany.com.au",
+        "title": "Randwick - Local Roofing Company",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.yellowpages.com.au/randwick-nsw-2031-nsw-2031/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction & Services - Randwick Nsw 2031",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://sydneyroofrestorers.com.au/services/randwick-nsw-2031/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Randwick Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://whiteroseslateroofing.com.au/slate-roofing-randwick/",
+        "domain": "whiteroseslateroofing.com.au",
+        "title": "Slate Roofing Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://dbzcontracting.com.au/service-areas/eastern-suburbs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Eastern Suburbs | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.roofingguttersolar.com.au/locations/randwick",
+        "domain": "roofingguttersolar.com.au",
+        "title": "Randwick - Roofing. Gutter. Solar",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.truelocal.com.au/randwick-nsw-2031/roofing-construction-services",
+        "domain": "truelocal.com.au",
+        "title": "Roofing Construction Services in Randwick, NSW 2031",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://sydneywideroofingco.com.au/roofing-randwick/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roofing Randwick | Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://tomkatroofing.com.au/roof-repairs/randwick/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Professional Roof Repairs Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://sydneywideroofingco.com.au/roofing-randwick/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roofing Randwick | Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://platinumroofingspecialists.com.au/",
+        "domain": "platinumroofingspecialists.com.au",
+        "title": "Platinum Roofing Specialists Roof Replacement Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://tomkatroofing.com.au/roof-repairs/randwick/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Professional Roof Repairs Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://easternsuburbsroofinggroup.com.au/",
+        "domain": "easternsuburbsroofinggroup.com.au",
+        "title": "Eastern Suburbs Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://roofingcorp.net.au/",
+        "domain": "roofingcorp.net.au",
+        "title": "RoofingCorp | Sydney Roof Leak Detection & Repair Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-randwick/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.attractiveroofingsolutions.com.au/",
+        "domain": "attractiveroofingsolutions.com.au",
+        "title": "Attractive Roofing Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://roofranger.com.au/",
+        "domain": "roofranger.com.au",
+        "title": "Roof Ranger: Roof Restoration, Repairs & Replacement Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.whereis.com/randwick-nsw-2031/roof-restoration-repairs",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in Randwick, NSW 2031",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.roofingsolutions.com.au/",
+        "domain": "roofingsolutions.com.au",
+        "title": "Combined Roofing Australia — Heritage & Metal Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://ivyroofing.com.au/",
+        "domain": "ivyroofing.com.au",
+        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://tradecity.com.au/directory/city/nsw/randwick/roofers",
+        "domain": "tradecity.com.au",
+        "title": "Roofers in Randwick, NSW | Trade City Directory",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://harwoodroofing.com/",
+        "domain": "harwoodroofing.com",
+        "title": "Slate Roofing Installation & Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://hookysroofing.sydney/",
+        "domain": "hookysroofing.sydney",
+        "title": "Roofing Specialists Sydney | Roofing Contractors & Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.starofservice.com.au/dir/new-south-wales/sydney/randwick/roof-repair",
+        "domain": "starofservice.com.au",
+        "title": "The 10 best Roofing repair specialists in Randwick, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://silverleafroofing.com.au/",
+        "domain": "silverleafroofing.com.au",
+        "title": "Silverleaf Roofing: Roof Replacement in Penrith & Western ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://stormroofingnsw.com/",
+        "domain": "stormroofingnsw.com",
+        "title": "Storm Roofing NSW | Roof Replacement & Repairs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.rangerroofing.com.au/",
+        "domain": "rangerroofing.com.au",
+        "title": "Ranger Roofing: Slate Roof Repair Sydney Slate Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://affordablewesternsydneyroofing.com.au/",
+        "domain": "affordablewesternsydneyroofing.com.au",
+        "title": "Affordable Western Sydney Roofing: Roofing Services In Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://roofrestorationeasternsuburbs.com.au/locations/roofing-services-in-randwick/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Roofing Services in Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://redleafroofrepairs.com.au/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Sydney | Red Leaf Roof and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://kangaroof.com.au/",
+        "domain": "kangaroof.com.au",
+        "title": "Kangaroof: Roof Repairs & Leak Detection Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.austechbuilding.com.au/roofing-randwick/",
+        "domain": "austechbuilding.com.au",
+        "title": "Roofing Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://samsroofing.com.au/",
+        "domain": "samsroofing.com.au",
+        "title": "Sam's Roofing Experts: Roofers Sydney | Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.smea.org.au/randwick/roof-construction",
+        "domain": "smea.org.au",
+        "title": "Roof Construction Directory - Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.theroofingprofessionalseastside.com.au/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "The Roofing Professionals Eastside: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-randwick/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair Randwick | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://mzrooflogic.com.au/",
+        "domain": "mzrooflogic.com.au",
+        "title": "MZ Roof Logic | Roof Replacement | Sydney Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://lrrs.com.au/",
+        "domain": "lrrs.com.au",
+        "title": "Leaky Roof Repair Specialist – Sydney's First Choice for Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://smtre.com.au/",
+        "domain": "smtre.com.au",
+        "title": "Sydney Metal & Tiled Roofing Experts: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://roofrepairsrandwick.com.au/?detail%2F49937e213058",
+        "domain": "roofrepairsrandwick.com.au",
+        "title": "Best Roofing Company in Randwick NSW 2031",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.yellowpages.com.au/randwick-nsw-2031/roof-restoration-repairs?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Restoration Repairs in Randwick, NSW 2031",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-randwick/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://anythingroofing.au/",
+        "domain": "anythingroofing.au",
+        "title": "Anything Roofing in Western Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://www.mrroofer.com.au/randwick-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Randwick Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://tomkatroofing.com.au/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Tomkat Roofing: Roofing Contractors Sydney – Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/on-time-on-budget-and-another-happy-roofing-crew-for-roof-rangers-re-roof-in-hun/2189546575289254/",
+        "domain": "facebook.com",
+        "title": "On time, on budget and another happy roofing crew. For ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://auscityroofing.com.au/",
+        "domain": "auscityroofing.com.au",
+        "title": "Roofers Sydney | 440+ 5-Star Reviews — Auscity Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roofing-contractors-sydney/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roofing Contractors Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://roofrepairsmaroubra.com.au/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Roof Repairs Maroubra | Trusted Local Roofing Contractors ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roofing-randwick/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roofing Randwick | Maroubra and Coogee Roofers",
+        "kind": "own"
+      },
+      {
+        "position": 71,
+        "url": "https://sydneywideroofingco.com.au/roof-restoration-randwick/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Restoration Randwick, 2031 | Tiled & Metal ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://roofrepairsrandwick.net.au/",
+        "domain": "roofrepairsrandwick.net.au",
+        "title": "Roof Repairs Randwick – Best Roof Repairs Ranwick NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://sydneyroofmend.com.au/areas/randwick/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Randwick NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.instagram.com/reel/DdnuTrYCfth/",
+        "domain": "instagram.com",
+        "title": "Keeping your projects moving starts with reliable supply. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://roofling.com.au/roof-repairs/sydney/randwick/",
+        "domain": "roofling.com.au",
+        "title": "Roof Repairs Randwick - Roofling",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=rgnBLCd9V3g",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal - What is the Mission?",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneyroofingpros.com/randwick-nsw/",
+        "domain": "sydneyroofingpros.com",
+        "title": "Roofing Contractor in Randwick, NSW - Sydney Roofing Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://easyguttersandroof.com/gutter-and-roofing-services-in-randwick/",
+        "domain": "easyguttersandroof.com",
+        "title": "Roof Repairs & Gutter Services in Randwick, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.facebook.com/7NEWSsydney/videos/roof-repair-scam-targeting-elderly-homeowners-in-sydneys-inner-west/1680841933157329/",
+        "domain": "facebook.com",
+        "title": "Sydney police want help to find a fake tradie trying to scam ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.instagram.com/reel/DeGXE75kanh/",
+        "domain": "instagram.com",
+        "title": "Whatever the job calls for, we'll help you find the right materials. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.dlook.com.au/find/roofing-service-in-randwick-nsw-2031",
+        "domain": "dlook.com.au",
+        "title": "The best roofing services in Randwick, NSW 2031 [2026]",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://roofrepairsrandwick.com.au/services/roofing/",
+        "domain": "roofrepairsrandwick.com.au",
+        "title": "Roofing Randwick – Roofing Today",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.youtube.com/watch?v=P-2Gd1CZJlM",
+        "domain": "youtube.com",
+        "title": "metal have overtaken tile roofs in Australia. And by a large ...",
+        "kind": "directory"
+      },
+      {
+        "position": 84,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-randwick/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://nswslateroofing.com.au/project/slate-variety-sydney-roofing/",
+        "domain": "nswslateroofing.com.au",
+        "title": "SLATE VARIETY SYDNEY ROOFING",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.instagram.com/reel/DfTdONTgk30/",
+        "domain": "instagram.com",
+        "title": "When @roofrangersydney booked their delivery for 6:30 am, ...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://roofcontractorsydney.com/locations/randwick",
+        "domain": "roofcontractorsydney.com",
+        "title": "Roofing Services in Randwick | Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://sydneylocalroofers.com.au/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Sydney Local Roofers: Sydney Roofers | Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://roofrepairsrandwick.net.au/about/",
+        "domain": "roofrepairsrandwick.net.au",
+        "title": "About - Roof Repairs Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roofing-services/roof-repairs/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://tradiesnearyou.com.au/trades/roofers/new-south-wales/randwick/",
+        "domain": "tradiesnearyou.com.au",
+        "title": "Skilled Roofers in Randwick, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://roofchoice.com.au/guttering",
+        "domain": "roofchoice.com.au",
+        "title": "GUTTERING",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://roofrepairsrandwick.com.au/services/commercial-roofing-contractors/",
+        "domain": "roofrepairsrandwick.com.au",
+        "title": "Commercial Roofing Contractors Randwick",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 70
+  },
+  "chosen": [
+    "https://www.theroofingprofessionalseastside.com.au/roofing-randwick/",
+    "https://samsroofing.com.au/locations/eastern-suburbs/",
+    "https://fivestarroofing.com.au/sydney/locations/roofing-randwick/",
+    "https://harwoodroofing.com/contact",
+    "https://www.abcseamless.com.au/eastern-suburbs/randwick"
+  ],
+  "chosenAt": "2026-12-28T05:56:20.190Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roofing-randwick",
+    "ok": true,
+    "title": "Roofing Randwick | Maroubra and Coogee Roofers",
+    "meta": "Randwick, Maroubra and Coogee roofers repairing salt affected roofs and restoring terracotta on Federation homes near the coast.",
+    "h1": "Roofing in Randwick",
+    "headings": [
+      "H1: Roofing in Randwick",
+      "H2: Roofing From Randwick to Maroubra",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Coastal Salt and Terracotta Roofs",
+      "H2: Federation Homes Around Randwick and Coogee",
+      "H2: Recent Jobs in Randwick",
+      "H2: Suburbs We Cover in Randwick",
+      "H2: Reviews From Local Customers",
+      "H3: Can Federation terracotta roofs be restored?",
+      "H3: How soon can you inspect a roof in Randwick?",
+      "H3: What does roof work typically cost in Randwick?",
+      "H3: What warranty comes with roof work in Randwick?",
+      "H3: What happens on the day of a roof job in Randwick?",
+      "H3: What maintenance keeps a roof in Randwick in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 733,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.theroofingprofessionalseastside.com.au/roofing-randwick/",
+      "ok": true,
+      "title": "Roofing Randwick | The Roofing Professionals Eastside",
+      "meta": "Regularly maintaining your roofing in Randwick is important for its on going structural integrity. Trust the hands of trained professional roofers. Contact our expert team today on 0410 495 960.",
+      "h1": "",
+      "headings": [
+        "H2: Roofing Randwick",
+        "H3: Get Professional Roofing In Randwick",
+        "H3: One-Stop Roofing Solutions In Randwick",
+        "H3: Residential And Commercial Roofing Contractors In Randwick",
+        "H5: Want to learn more about our roof restoration services in Eastern Suburbs Sydney? Call us today!"
+      ],
+      "words": 438,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject",
+        "product",
+        "aggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://samsroofing.com.au/locations/eastern-suburbs/",
+      "ok": true,
+      "title": "Roofers in Eastern Suburbs | Repairs, Restoration & Gutters | Sam&#x27;s Roofing",
+      "meta": "Roof repairs, restoration, replacement and gutter work across Sydney&#x27;s Eastern Suburbs. Based in Gladesville, licensed and insured. Free quote: 0404 839 843.",
+      "h1": "Roofers in Eastern Suburbs",
+      "headings": [
+        "H1: Roofers in Eastern Suburbs",
+        "H2: Not tile country",
+        "H2: Salt and wind",
+        "H2: Parapets, box gutters and membranes",
+        "H2: Strata and who signs off",
+        "H2: Councils and heritage",
+        "H2: The faults we see most",
+        "H2: Access",
+        "H2: Travel from Gladesville",
+        "H2: Suburbs we cover in Eastern Suburbs",
+        "H3: Bondi",
+        "H3: Randwick",
+        "H3: Coogee",
+        "H3: Waverley",
+        "H3: Double Bay",
+        "H3: Maroubra",
+        "H3: Paddington",
+        "H2: Our work across Sydney",
+        "H2: Roofing in Eastern Suburbs: common questions",
+        "H2: Book a free roof inspection in Eastern Suburbs"
+      ],
+      "words": 2359,
+      "faqs": 6,
+      "schemaTypes": [
+        "QuantitativeValue",
+        "PostalAddress",
+        "GeoCoordinates",
+        "OpeningHoursSpecification",
+        "PropertyValue",
+        "ImageObject",
+        "ContactPoint",
+        "WebSite",
+        "AdministrativeArea",
+        "City",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://fivestarroofing.com.au/sydney/locations/roofing-randwick/",
+      "ok": true,
+      "title": "Roofing Services in Randwick for Homes and Commercial Sites",
+      "meta": "Fix leaks, restore worn roofs, or replace damaged systems in Randwick. Five Star Roofing handles tile, slate, and metal roofs. Call now for a free quote.",
+      "h1": "Roofing Randwick",
+      "headings": [
+        "H1: Roofing Randwick",
+        "H2: Call Us: 1300 782 755",
+        "H2: Trusted Roofing Experts in Randwick",
+        "H2: Our Roofing Services in Randwick",
+        "H3: Roof Replacement",
+        "H3: Roof Repair",
+        "H3: Roof Restorations",
+        "H3: Commercial Roof Replacement",
+        "H3: Metal Roof Replacement",
+        "H3: Colorbond® Roof Replacement",
+        "H2: Why Randwick Locals Choose Five Star Roofing",
+        "H3: Licensed, Insured, and Trusted",
+        "H3: 300+ Years of Real Experience",
+        "H3: Own Fleet of Access Equipment",
+        "H3: Capacity to Deliver at Scale",
+        "H2: Need a Hand? Call Our Local Roofers Today!",
+        "H2: Common Roofing Problems We Fix In Randwick",
+        "H3: Leaking Roofs After Heavy Rain",
+        "H3: Damaged or Missing Tiles and Roof Sheets",
+        "H3: Salt Corrosion on Metal Roofs and Fixtures",
+        "H3: Poor Workmanship and Non-Compliant Repairs",
+        "H2: What Our Clients Say About Us",
+        "H2: Areas We Service",
+        "H2: Frequently Asked Questions",
+        "H3: Do I need council approval for roof repairs or roof replacements in Randwick?",
+        "H3: What roofing materials are most suitable for Randwick’s coastal environment?",
+        "H3: How often should I get my roof inspected in Randwick, and what does Five Star Roofing look for?",
+        "H3: Are emergency roofing services available in Randwick, and how quickly can Five Star Roofing respond?",
+        "H2: Nearby Attractions"
+      ],
+      "words": 2198,
+      "faqs": 4,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://harwoodroofing.com/contact",
+      "ok": true,
+      "title": "Slate Roofing Sydney | Slate and Tile Roof Specialist | Roof Repair NSW",
+      "meta": "Harwood Roofing offers top-notch roofing services including roof repair, replacement, and maintenance. \nSpecialist in slating, tiling and roof repairs.",
+      "h1": "Contact Us",
+      "headings": [
+        "H1: Contact Us",
+        "H4: Drop us a line!",
+        "H4: Expert in Slate, Tile, Leadworks and Roof repairs.",
+        "H4: Harwood Roofing PTY",
+        "H2: Servicing all areas of Sydney and NSW",
+        "H4: Service Areas Include:",
+        "H4: This website uses cookies."
+      ],
+      "words": 263,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.abcseamless.com.au/eastern-suburbs/randwick",
+      "ok": true,
+      "title": "Roofing and Guttering in Randwick | ABC Seamless",
+      "meta": "Guttering and gutters in Randwick, plus roof restoration, metal roofing and leaf protection. 50+ years serving the Eastern Suburbs. Free quote.",
+      "h1": "Roofing and guttering in Randwick",
+      "headings": [
+        "H1: Roofing and guttering in Randwick",
+        "H4: Why choose ABC Seamless for guttering in Randwick",
+        "H2: Our services in Randwick",
+        "H3: Guttering",
+        "H3: Downpipes",
+        "H3: Fascia Cover",
+        "H3: Roof Restoration",
+        "H3: Metal Roofing",
+        "H3: Leaf Protection Products",
+        "H3: Whirlybirds",
+        "H3: Watertanks",
+        "H2: ABC Seamless - Eastern Suburbs"
+      ],
+      "words": 825,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "Organization",
+        "PostalAddress",
+        "Service",
+        "City",
+        "AdministrativeArea",
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "Our Randwick page has the clearest local angle in this set, with coastal salt, Federation terracotta, a seven-suburb coverage list and six FAQs, but at 733 words it is about a third of the length of the two deepest competitors (2,359 and 2,198 words). It also has no schema, no comparison table, placeholder job cards and no visible licence or experience detail, which are the main gaps behind its score.",
+    "scoreNow": 56,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers painting, repairs and leaks, restoration, cleaning, salt and Federation roofs, but lacks the common-problems, council and heritage, and access sections that 2 of 5 competitors carry, and treats leak detection, a main service, as one line."
+      },
+      {
+        "area": "Keywords used",
+        "points": 13,
+        "max": 20,
+        "reason": "The only measured term, roofing randwick (10 searches, navigational), is in the title and breadcrumb, but the H1 uses the close variant Roofing in Randwick and service-plus-Randwick phrases such as roof painting Randwick never appear as exact phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 7,
+        "max": 10,
+        "reason": "Six FAQs matches the best competitor (6) and beats Five Star (4), but most answers run 15 to 30 words, short of a 40 to 60 word answer-first lead."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "733 words against 2,359 (Sam's Roofing) and 2,198 (Five Star Roofing), and four recent-job cards still read 'Job details to add'."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 10,
+        "max": 15,
+        "reason": "Clean H1, 9 H2s and 10 H3s with question-style FAQ headings, but 0 tables; no competitor has a table either, so a repair, restore or paint decision table is an open win."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all, while 3 of 5 competitors ship BreadcrumbList and ABC Seamless adds LocalBusiness and Service with areaServed."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and photos before work, but no licence or the 25 years in business, while Five Star leads with a licensed and insured section."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local service overview",
+        "evidence": "H2: Roofing From Randwick to Maroubra, with H3s Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Coastal salt corrosion",
+        "evidence": "H2: Coastal Salt and Terracotta Roofs, 'Flashings, valley irons, fixings and gutters corrode faster near the sea'"
+      },
+      {
+        "topic": "Federation terracotta heritage roofs",
+        "evidence": "H2: Federation Homes Around Randwick and Coogee, 'rebed and repoint ridges, and source matching tiles'"
+      },
+      {
+        "topic": "Suburb coverage within Randwick council",
+        "evidence": "H2: Suburbs We Cover in Randwick, listing Coogee, Kensington, Kingsford, Little Bay, Malabar, Matraville, Randwick"
+      },
+      {
+        "topic": "Entry pricing",
+        "evidence": "'Leak detection from $98' and 'Roof painting from $999*' with terms note"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "'Rated 5.0 from 17 Google reviews' with link to the Google Business Profile"
+      },
+      {
+        "topic": "Leak detection before repair",
+        "evidence": "'Water showing on a ceiling? We find the source before anything is fixed.'"
+      },
+      {
+        "topic": "Process on the day",
+        "evidence": "FAQ H3: What happens on the day of a roof job in Randwick?"
+      },
+      {
+        "topic": "Written quote and warranty",
+        "evidence": "FAQ: 'The warranty for your job is set out in writing with your quote, before anything starts.'"
+      },
+      {
+        "topic": "Booking form by roof type",
+        "evidence": "H2: Book a Roof Inspection, form with Concrete Tiles, Terracotta Tiles, Metal or Colorbond options"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Structured data for a local service page",
+        "why": "3 of 5 competitors carry schema (BreadcrumbList, LocalBusiness, Service, areaServed); our page has none",
+        "keywords": [
+          "roofing randwick"
+        ],
+        "volume": 10,
+        "intent": "local",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Common roof problems in Randwick (scenario set)",
+        "why": "Five Star and Sam's Roofing both run a faults or problems section (leaks after heavy rain, damaged tiles, salt corrosion); money pages need at least four scenarios",
+        "keywords": [
+          "roof leak repairs randwick",
+          "cracked tiles randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real recent job write-ups",
+        "why": "Four job cards are placeholders; local proof is the main differentiator for a location page and none of the competitors show named local jobs either",
+        "keywords": [
+          "roofers randwick"
+        ],
+        "volume": null,
+        "intent": "local",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence and 25 years of experience shown on the page",
+        "why": "Five Star leads with a licensed, insured and experience section; our page shows neither despite 25 years in business",
+        "keywords": [
+          "licensed roofers randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof leak detection in Randwick as its own section",
+        "why": "Leak detection is a main service but only appears as a price tile; Five Star covers leaking roofs after heavy rain",
+        "keywords": [
+          "roof leak detection randwick"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair, restore or paint decision table",
+        "why": "0 of 5 competitors have a table, so a semantic table under a question heading is an information gain opportunity",
+        "keywords": [
+          "roof restoration randwick",
+          "roof painting randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Council and heritage considerations for Randwick roofs",
+        "why": "Sam's Roofing has 'Councils and heritage' and Five Star answers a council approval FAQ; fits our Federation angle",
+        "keywords": [
+          "heritage roof repairs randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Coastal-suitable materials and coatings",
+        "why": "Five Star answers which roofing materials suit Randwick's coastal environment; we cover salt but not coating choice for tile roofs",
+        "keywords": [
+          "tile roof painting randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Access on steep and two-storey roofs",
+        "why": "Sam's Roofing has an Access section and Five Star an access equipment section; Federation steep pitches make this relevant",
+        "keywords": [
+          "roof repairs randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Strata and who approves roof work",
+        "why": "Sam's Roofing covers strata sign-off; relevant to units in Kensington and Kingsford",
+        "keywords": [
+          "strata roof repairs randwick"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Roof inspection reports",
+        "why": "The booking form offers a roof inspection report and the audience includes buyers of detailed roof reporting, but the page never explains it",
+        "keywords": [
+          "roof inspection randwick"
+        ],
+        "volume": null,
+        "intent": "transactional",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roofing randwick",
+        "volume": 10,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "title, H1 close variant, opening sentence"
+      },
+      {
+        "keyword": "roofers randwick",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "opening paragraph"
+      },
+      {
+        "keyword": "roof repairs randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Repairs and Leaks section"
+      },
+      {
+        "keyword": "roof painting randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Painting section"
+      },
+      {
+        "keyword": "tile roof painting randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "meta and Roof Painting section"
+      },
+      {
+        "keyword": "roof restoration randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Restoration section"
+      },
+      {
+        "keyword": "roof leak detection randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "new leak detection section"
+      },
+      {
+        "keyword": "terracotta roof restoration randwick",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Federation Homes section"
+      },
+      {
+        "keyword": "roof cleaning randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H3 Roof Cleaning and Gutters section"
+      },
+      {
+        "keyword": "roof repairs coogee",
+        "volume": null,
+        "intent": "local",
+        "inPage": false,
+        "where": "Federation Homes section or a Coogee job write-up"
+      },
+      {
+        "keyword": "roof inspection randwick",
+        "volume": null,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Book a Roof Inspection section and FAQ"
+      }
+    ],
+    "recommended": {
+      "title": "Roofing Randwick and Coogee | Sydney Tile Roof Painting",
+      "meta": "Roofing in Randwick, Coogee and Kensington: tile roof painting, leak detection and repairs for salt exposed and Federation terracotta roofs. Book an inspection.",
+      "h1": "Roofing in Randwick and Coogee"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roofing From Randwick to Maroubra",
+        "what": "Rename to 'Roofing Across Randwick, Coogee and Kensington' and open with an answer-first sentence using 'roofing Randwick' verbatim; mention Maroubra only briefly and link to /suburbs/roof-repairs-maroubra rather than targeting it here."
+      },
+      {
+        "action": "improve",
+        "section": "Roof Repairs and Leaks",
+        "what": "Expand into 'Roof Leak Detection and Repairs in Randwick': how leak detection from $98 finds the source first, then salt worn flashings, slipped tiles and ridge repairs, with photos before any work."
+      },
+      {
+        "action": "add",
+        "section": "Common Roof Problems We Fix Around Randwick",
+        "what": "Four or more scenario blocks in the customer's words (water on a ceiling after a southerly, cracked ridge pointing, corroded valley irons, faded tiles), each with a two to four sentence answer and the next step."
+      },
+      {
+        "action": "add",
+        "section": "Should You Repair, Restore or Paint Your Tile Roof?",
+        "what": "A semantic table comparing repair, restoration and painting by when each suits, what is involved and whether it suits heritage terracotta; use only facts the client confirms and no invented prices beyond the stated from-prices."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Randwick",
+        "what": "Replace the four placeholder cards with real jobs from the client, each naming the suburb, roof type, what was found and what was fixed, with a unique photo per job."
+      },
+      {
+        "action": "add",
+        "section": "Licensed Tile Roof Specialists With 25 Years on Sydney Roofs",
+        "what": "State the 25 years in business and the licence, with the licence number supplied by the client (do not publish until provided), plus the 5.0 rating from 17 Google reviews."
+      },
+      {
+        "action": "add",
+        "section": "Heritage Streets and Council Checks",
+        "what": "Explain that Federation roofs are repaired like for like and that owners should check council or heritage requirements before major changes; confirm any specific rule with the client before publishing."
+      },
+      {
+        "action": "improve",
+        "section": "Randwick Roofing Questions",
+        "what": "Lengthen each answer to a 40 to 60 word answer-first lead and add a question on coatings for salt exposed tile roofs; if roof replacement is asked about, mention briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add LocalBusiness or Service schema with areaServed Randwick council suburbs (no street address for a service-area business), BreadcrumbList Home > Areas > Randwick, and FAQPage mirroring the visible FAQs verbatim."
+      },
+      {
+        "action": "improve",
+        "section": "Suburbs We Cover in Randwick",
+        "what": "Add a contextual link up to /suburbs (Areas We Service) inside the sentence about Sydney coverage and add one local detail per suburb only where it is true."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can Federation terracotta roofs in Randwick be restored?",
+        "a": "Yes. Most Federation terracotta roofs around Randwick and Coogee need ridges rebedded and repointed, broken tiles matched and the roof cleaned, rather than replacing the whole roof. We repair them like for like and source matching tiles, so the decorative ridges, finials and steep pitches keep the home's original character."
+      },
+      {
+        "q": "How soon can you inspect a roof in Randwick?",
+        "a": "Call us and we will book the earliest time we have in Randwick. If water is coming in now, tell us when you call so we know it is urgent. At the inspection we photograph what we find and then send you a written quote before any work starts."
+      },
+      {
+        "q": "What does roofing in Randwick cost?",
+        "a": "Leak detection starts from $98 and roof painting starts from $999, with terms and conditions applying. Everything else is priced on what we find on your roof. You receive photos of the problem and a written quote first, so you know the scope and price before anything is done."
+      },
+      {
+        "q": "Why does salt air damage Randwick roofs?",
+        "a": "Terracotta handles salt better than most roofing, but the parts around it do not. Flashings, valley irons, fixings and gutters corrode faster near the sea, and ridge pointing cracks with the wind and weather. We repair salt worn flashings, slipped tiles and leaks so the roof stays watertight."
+      },
+      {
+        "q": "What warranty comes with roof work in Randwick?",
+        "a": "It depends on the work being done, whether that is a repair, a restoration or a roof painting job. The warranty for your specific job is set out in writing with your quote, before anything starts, so you know exactly what is covered before you agree to go ahead."
+      },
+      {
+        "q": "What happens on the day of a roof job in Randwick?",
+        "a": "We arrive at the agreed time, set up safe access, and protect your gardens and paths before starting. We then do the work as quoted and clean up when we finish. Afterwards we send you photos of the finished roof, so you can see the result without going up yourself."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "samsroofing.com.au",
+        "note": "Writes 2,359 words of genuinely local detail (salt and wind, strata sign-off, councils and heritage, access, common faults) with suburb sub-sections and rich schema."
+      },
+      {
+        "domain": "fivestarroofing.com.au",
+        "note": "Leads with a licensed, insured and experience section and a 'Common Roofing Problems We Fix In Randwick' block that answers real buyer worries."
+      },
+      {
+        "domain": "theroofingprofessionalseastside.com.au",
+        "note": "Uses the exact phrase Roofing Randwick in its title and H2 and ships Organization, BreadcrumbList and aggregateRating schema despite only 438 words."
+      },
+      {
+        "domain": "abcseamless.com.au",
+        "note": "Ships LocalBusiness and Service schema with City and AdministrativeArea, giving a clear service-area signal our page lacks."
+      },
+      {
+        "domain": "harwoodroofing.com",
+        "note": "Ranks with a thin contact page, mainly on its slate and tile specialist positioning, which shows the term is winnable with a stronger dedicated page."
+      }
+    ]
+  },
+  "aiUsd": 0.1739,
+  "reportAt": "2026-12-28T05:57:26.962Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
