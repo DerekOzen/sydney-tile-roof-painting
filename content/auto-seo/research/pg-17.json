@@ -1,0 +1,1706 @@
+{
+  "pageId": "pg-17",
+  "path": "/about-us",
+  "keyword": "about sydney tile roof painting",
+  "createdAt": "2026-12-28T04:17:28.664Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594736",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.sydneyroofpainting.com.au/",
+      "domain": "sydneyroofpainting.com.au",
+      "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+      "position": 1
+    },
+    {
+      "url": "https://www.roofpaintingsydney.com/",
+      "domain": "roofpaintingsydney.com",
+      "title": "Sydney Roof Painting: Tile Repair Sydney | Tile Replacement ...",
+      "position": 4
+    },
+    {
+      "url": "https://sydneytileroofpainting-sydney.homeone.com.au/",
+      "domain": "sydneytileroofpainting-sydney.homeone.com.au",
+      "title": "Sydney Tile Roof Painting : Roof Repair & Restoration Sydney ...",
+      "position": 5
+    },
+    {
+      "url": "https://www.danicrete.com.au/roof-painting-sydney/",
+      "domain": "danicrete.com.au",
+      "title": "Roof Painting Sydney | Tile Roof Painting & Restoration",
+      "position": 7
+    },
+    {
+      "url": "https://www.australianroofers.com/sydney/roof-painting/",
+      "domain": "australianroofers.com",
+      "title": "Roof Painting Sydney 2026: 10 Best Companies Compared",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof painted",
+      "volume": 2900,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painter",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs painted",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile painter",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tile painting",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painter near me",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting near me",
+      "volume": 880,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint sydney",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting in sydney",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof painting",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painters near me",
+      "volume": 590,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting contractors",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painters",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration sydney",
+      "volume": 260,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting service",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting services",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repair service co",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof painting reviews",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restorers sydney",
+      "volume": 140,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restoration sydney",
+      "volume": 140,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing restorations sydney",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof restorations",
+      "volume": 140,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home roof painting",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof painted",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof painter",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof painting",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "professional roof painting",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof clean and paint",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof cleaning and painting",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof maintenance",
+      "volume": 90,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "tin roof painter",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "aq sydney roofing pty ltd",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "car roof painting",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint a roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting roof of car",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repaint",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney pty ltd",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof respray",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof restoration and painting",
+      "volume": 70,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney gutter and roof",
+      "volume": 70,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney tile roof painting",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney top roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "kathmandu roof painting",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting and repair",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof painting and repairs",
+      "volume": 50,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair and paint",
+      "volume": 50,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair and painting",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs and painting",
+      "volume": 50,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof construction pty ltd",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof tilers",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0246,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594736",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:21:44.224Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.sydneyroofpainting.com.au/",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.instagram.com/sydneytileroofpainting/",
+        "domain": "instagram.com",
+        "title": "Sydney Tile Roof Painting (@sydneytileroofpainting)",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.productreview.com.au/listings/sydney-roof-painting",
+        "domain": "productreview.com.au",
+        "title": "Sydney Roof Painting reviews",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.roofpaintingsydney.com/",
+        "domain": "roofpaintingsydney.com",
+        "title": "Sydney Roof Painting: Tile Repair Sydney | Tile Replacement ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://sydneytileroofpainting-sydney.homeone.com.au/",
+        "domain": "sydneytileroofpainting-sydney.homeone.com.au",
+        "title": "Sydney Tile Roof Painting : Roof Repair & Restoration Sydney ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.facebook.com/sydneytileroofpaintingandrestoration/",
+        "domain": "facebook.com",
+        "title": "Sydney tile roof painting and restoration | Strathfield NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.danicrete.com.au/roof-painting-sydney/",
+        "domain": "danicrete.com.au",
+        "title": "Roof Painting Sydney | Tile Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.australianroofers.com/sydney/roof-painting/",
+        "domain": "australianroofers.com",
+        "title": "Roof Painting Sydney 2026: 10 Best Companies Compared",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://roofingcorp.net.au/services/roof-painting-sydney",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Painting Sydney | 7-Year Warranty",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.localsearch.com.au/profile/sydney-tile-roof-painting/clg4cfb7z000c08ma1z40e6sk",
+        "domain": "localsearch.com.au",
+        "title": "Sydney Tile Roof Painting - Localsearch",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://www.trustindex.io/reviews/sydneytileroofpainting.com.au-1",
+        "domain": "trustindex.io",
+        "title": "Sydney Tile Roof Painting Reviews – 5.0/5 from 11 Reviews",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://sydneytileroofpainting.com.au/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Sydney Tile Roof Painting: Tile Roof Restoration Experts",
+        "kind": "own"
+      },
+      {
+        "position": 16,
+        "url": "https://www.top4.com.au/business/sydney-tile-roof-painting-229588",
+        "domain": "top4.com.au",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://actionroofing.com.au/roof-painting/",
+        "domain": "actionroofing.com.au",
+        "title": "Roof Painting Sydney Homeowners Trust - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/channel/UC0Mjn1YYp_IcrhpjopYR-Mw",
+        "domain": "youtube.com",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.facebook.com/groups/527805614002994/posts/29998459953177503/",
+        "domain": "facebook.com",
+        "title": "Please be careful using Sydney Roofing Painting to ...",
+        "kind": "directory"
+      },
+      {
+        "position": 20,
+        "url": "https://rhinopressurecleaning.com.au/services/roof-painting/",
+        "domain": "rhinopressurecleaning.com.au",
+        "title": "Roof Painting Sydney | Cement Tile Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://pristinesydney.com/roof-painting-sydney",
+        "domain": "pristinesydney.com",
+        "title": "Roof Painting Sydney | Tile Roof Coating | Pristine",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.perfectbathroomkitchen.com.au/roof-tile-painting-sydney/",
+        "domain": "perfectbathroomkitchen.com.au",
+        "title": "Roof Tile Painting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.sydneyroofpainters.com.au/",
+        "domain": "sydneyroofpainters.com.au",
+        "title": "Roof Painting Sydney | Sydney Roof Painters | 35% OFF This ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://localpainter.com.au/roof-painting-sydney/",
+        "domain": "localpainter.com.au",
+        "title": "Roof Painting Sydney | Tile, Metal & Colorbond Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.roofconstruction.com.au/services/roof-painting/",
+        "domain": "roofconstruction.com.au",
+        "title": "Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "Painted Terracotta Roof Tiles Peeling in Sydney West",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://brushuppainting.com.au/roof-painting/",
+        "domain": "brushuppainting.com.au",
+        "title": "Roof Painting Sydney | Metal and Tile Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://sydney-roof-painting.wheree.com/",
+        "domain": "sydney-roof-painting.wheree.com",
+        "title": "SYDNEY ROOF PAINTING - Reviews, Photos & Phone ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://commercialroofers.net.au/services/roof-painting-sydney-nsw/",
+        "domain": "commercialroofers.net.au",
+        "title": "Commercial Roof Painting Sydney NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.neatpaintinganddecorating.com.au/services/roof-painting",
+        "domain": "neatpaintinganddecorating.com.au",
+        "title": "Roof Painting Sydney | Neat Painting & Decorating",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.sydneyroofpainting.com.au/services/roof-painting",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Roof Painting Sydney | Roof Painters for Tile & Colorbond",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://sydneytileroofpainting.godaddysites.com/",
+        "domain": "sydneytileroofpainting.godaddysites.com",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://sydneytileroofpainting.godaddysites.com/",
+        "domain": "sydneytileroofpainting.godaddysites.com",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://sydneyroofrestorers.com.au/painting-sealing/",
+        "domain": "sydneyroofrestorers.com.au",
+        "title": "Sydney Roof Painting & Sealing | Colorbond, Terracotta & Tile",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.colourpalettepainting.com.au/services/roof-painting-sydney/",
+        "domain": "colourpalettepainting.com.au",
+        "title": "Roof Painting Sydney | Tile & Metal Roof Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://pricelesspaintingnsw.com.au/roof-tile-painting-sydney/",
+        "domain": "pricelesspaintingnsw.com.au",
+        "title": "Roof Tile Painting Sydney | Roof Restoration Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "Painted Terracotta Roof Tiles Peeling in Sydney West",
+        "kind": "directory"
+      },
+      {
+        "position": 38,
+        "url": "https://colourpaintsyd.com.au/residential-painting/roof-painting/",
+        "domain": "colourpaintsyd.com.au",
+        "title": "Roof Painting Sydney - Colour Paint SYD",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://7cpm.com.au/roof-painting-sydney/",
+        "domain": "7cpm.com.au",
+        "title": "How to Choose the Right Roof Paint in Sydney - 7CPM",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.sydneymetropainting.com.au/residential-painters/roof-painters/",
+        "domain": "sydneymetropainting.com.au",
+        "title": "Roof Painting Sydney | Roof Restoration, Repairs & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.tripadvisor.com.au/Attraction_Review-g552102-d23970926-Reviews-Roof_Painting_And_Restoration_Sydney-Lidcombe_Auburn_Greater_Sydney_New_South_Wa.html",
+        "domain": "tripadvisor.com.au",
+        "title": "Roof Painting And Restoration Sydney (Lidcombe, Australia)",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://aabacusroofing.com.au/roof-painting-sydney/",
+        "domain": "aabacusroofing.com.au",
+        "title": "Roof Painting Sydney | Expert Roof Coating Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://sydneywideroofingco.com.au/roof-painting-sydney/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Painting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://aslpainting.com.au/services/roof-painting/",
+        "domain": "aslpainting.com.au",
+        "title": "Roof Painting Sydney | Tile & Metal Roof Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://monkeysroofing.com.au/services/roof-painting/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roof Painting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.tripadvisor.com.au/Attraction_Review-g552102-d23970926-Reviews-Roof_Painting_And_Restoration_Sydney-Lidcombe_Auburn_Greater_Sydney_New_South_Wa.html",
+        "domain": "tripadvisor.com.au",
+        "title": "Roof Painting And Restoration Sydney (Lidcombe, Australia)",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://tjspaintingservices.com.au/painting-services/roof/",
+        "domain": "tjspaintingservices.com.au",
+        "title": "Roof Painting | Expert Painters in Sydney & Illawarra",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://roofrestohq.com.au/roofers/strathfield/sydney-tile-roof-painting/",
+        "domain": "roofrestohq.com.au",
+        "title": "Sydney Tile Roof Painting Strathfield New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://duravex.com.au/the-complete-guide-for-roof-painting-in-sydney/",
+        "domain": "duravex.com.au",
+        "title": "Transform Your Home: Roof Painting Guide Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://roofrestorationeasternsuburbs.com.au/services/tile-roof-painting/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Tile Roof Painting - Roof Restoration Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://roof.soudcoh.com.au/about",
+        "domain": "roof.soudcoh.com.au",
+        "title": "About ColourBond Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://blroofingsolutions.com.au/services/roof-painting-sydney",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roof Painting Sydney | Roof Coating & Colour Changes",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.sydneyroofpainting.com.au/gallery",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Gallery | Sydney Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.sydneypaintingexperts.com.au/service/hire-professional-roof-painters/",
+        "domain": "sydneypaintingexperts.com.au",
+        "title": "Roof Painting Sydney | Tile & Metal Roof Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.roofpaintingsydney.com/testimonial-1.html",
+        "domain": "roofpaintingsydney.com",
+        "title": "Testimonial 1",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://about.me/sydneytileroofpainting",
+        "domain": "about.me",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://tileandmetalroofing.com.au/roof-painting/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Painting Sydney | Roof Painting Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.roofpaintingsydney.net.au/services",
+        "domain": "roofpaintingsydney.net.au",
+        "title": "Services | Professional Roof painting in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.bizspot.com.au/australia/strathfield/sydney-tile-roof-painting-32995",
+        "domain": "bizspot.com.au",
+        "title": "Sydney Tile Roof Painting - Home Services - Bizspot Platform",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://localcitations.com.au/case_studies/sydney-tile-roof-painting/",
+        "domain": "localcitations.com.au",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "http://www.sydneyroofpaint.com.au/",
+        "domain": "sydneyroofpaint.com.au",
+        "title": "Sydney Painting | Professional Painting Services in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://sydneytileroofpainting.godaddysites.com/services",
+        "domain": "sydneytileroofpainting.godaddysites.com",
+        "title": "We're Here When You Need Us - Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://localcitations.com.au/case_studies/sydney-tile-roof-painting/",
+        "domain": "localcitations.com.au",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://sydneytileroofpainting.godaddysites.com/services",
+        "domain": "sydneytileroofpainting.godaddysites.com",
+        "title": "We're Here When You Need Us - Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.instagram.com/p/C2LcY1Brw7C/",
+        "domain": "instagram.com",
+        "title": "Invest in quality with our dedicated roof painting service ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://www.outdoorcleaningspecialists.com.au/residential/roof-painting/",
+        "domain": "outdoorcleaningspecialists.com.au",
+        "title": "Roof Painting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.mrroofer.com.au/roof-painting-sydney/",
+        "domain": "mrroofer.com.au",
+        "title": "Roof Painting Sydney - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/posts/were-your-true-one-stop-shop-for-everything-tile-roofing-with-direct-access-to-o/1379052017762059/",
+        "domain": "facebook.com",
+        "title": "We're your true one-stop shop for everything tile roofing. With ...",
+        "kind": "directory"
+      },
+      {
+        "position": 69,
+        "url": "https://innovateroofing.com.au/services/roof-painting-sydney",
+        "domain": "innovateroofing.com.au",
+        "title": "Premium Dulux Roof Paint & Coating Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.ableroofrestoration.com.au/services/roof-painting/",
+        "domain": "ableroofrestoration.com.au",
+        "title": "Roof Painting Sydney | Roof Repair | Roof Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.sydneyroofpainting.com.au/about",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "About Us | Sydney Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://paintingservicesydney.com.au/roof-painting-restoration/",
+        "domain": "paintingservicesydney.com.au",
+        "title": "Roof Painting & Restoration - Painting Services Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.facebook.com/sydneyroofpainting2023/",
+        "domain": "facebook.com",
+        "title": "Sydney Roof Painting | North Sydney NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneyelitepainters.com.au/roof-painting/",
+        "domain": "sydneyelitepainters.com.au",
+        "title": "Roof Painting Sydney | Tile & Metal Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://auspaintsydney.com.au/roof-painting-sydney/",
+        "domain": "auspaintsydney.com.au",
+        "title": "Roof Painting Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://sydneytileroofpainting.com.au/suburbs/roofing-sydney-cbd/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Painting, Cleaning & Repairs in the Sydney CBD",
+        "kind": "own"
+      },
+      {
+        "position": 78,
+        "url": "https://southsydneyroofing.com.au/roof-painting/",
+        "domain": "southsydneyroofing.com.au",
+        "title": "Roof Painting Sydney | Professional Roof Coating Experts",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.sydneypaintingexperts.com.au/roof-painting-sydney/",
+        "domain": "sydneypaintingexperts.com.au",
+        "title": "Roof Painting Sydney 2026 | Costs, Benefits and Expert ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://sydneytileroofpainting.godaddysites.com/reviews",
+        "domain": "sydneytileroofpainting.godaddysites.com",
+        "title": "Reviews - Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://highclassroofing.com.au/roof-painting-sydney/",
+        "domain": "highclassroofing.com.au",
+        "title": "Roof Painting Sydney - Expert Roof Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://bestpaintingandwaterproofing.com.au/blog/roof-painting-sydney-guide",
+        "domain": "bestpaintingandwaterproofing.com.au",
+        "title": "Roof Painting Sydney: Cost Factors, Process & When to Do It",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://mipainting.com.au/roof-painting/",
+        "domain": "mipainting.com.au",
+        "title": "Roof Painting Sydney | Tile & Colorbond Roof Painters",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://roofsure.com.au/roof-painting-sydney",
+        "domain": "roofsure.com.au",
+        "title": "Tile and Metal Roof Paint Costs - Sydney - RoofSure",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://sydneypaintinggroup.com.au/roof-painting/",
+        "domain": "sydneypaintinggroup.com.au",
+        "title": "Roof Painting - Sydney Painting Group | Top Painting Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.facebook.com/p/Sydney-Roof-Painting-61591272988207/",
+        "domain": "facebook.com",
+        "title": "Sydney Roof Painting",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=H6RY6l7CVTY",
+        "domain": "youtube.com",
+        "title": "What is up with quality roof repairs in Sydney",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://sydneypaintmasters.com.au/roof-painting/",
+        "domain": "sydneypaintmasters.com.au",
+        "title": "Roof Painting Sydney | Roof Painters & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-painting-sydney/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Painting Sydney | Specialist Roof Tile Painters",
+        "kind": "own"
+      },
+      {
+        "position": 93,
+        "url": "https://www.sydneyroofpainting.com.au/services",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Our Services | Sydney Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.facebook.com/groups/311312826616292/posts/1427292731684957/",
+        "domain": "facebook.com",
+        "title": "Sydney roof painting and restoration services",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://sydneyroofers.netlify.app/roofers/sydney-tile-roof-painting.html",
+        "domain": "sydneyroofers.netlify.app",
+        "title": "Sydney Tile Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=m78X8UfZGDw",
+        "domain": "youtube.com",
+        "title": "Beware of gypsy roofers in Sydney Inner West",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://www.instagram.com/p/Cjh-OmmvUXN/",
+        "domain": "instagram.com",
+        "title": "Our Roof painting services process…High pressure ...",
+        "kind": "directory"
+      },
+      {
+        "position": 99,
+        "url": "https://sydneytileroofpainting.com.au/about-us/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "About Sydney Tile Roof Painting | Licensed Sydney Roofers",
+        "kind": "own"
+      }
+    ],
+    "ownPosition": 15
+  },
+  "chosen": [
+    "https://www.sydneyroofpainting.com.au/",
+    "https://www.roofpaintingsydney.com/",
+    "https://sydneytileroofpainting-sydney.homeone.com.au/",
+    "https://www.danicrete.com.au/roof-painting-sydney/",
+    "https://www.australianroofers.com/sydney/roof-painting/"
+  ],
+  "chosenAt": "2026-12-28T04:21:44.345Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/about-us",
+    "ok": true,
+    "title": "About Sydney Tile Roof Painting | Licensed Sydney Roofers",
+    "meta": "Meet the Sydney Tile Roof Painting team: who we are, our licences and insurance, how we work and the warranty that backs every roof we paint or repair.",
+    "h1": "About Sydney Tile Roof Painting",
+    "headings": [
+      "H1: About Sydney Tile Roof Painting",
+      "H2: Who We Are",
+      "H2: Our Team and Experience",
+      "H2: Licences, Insurance and Warranty",
+      "H2: How We Work on Every Roof",
+      "H2: Where We Work"
+    ],
+    "words": 651,
+    "faqs": 0,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.sydneyroofpainting.com.au/",
+      "ok": true,
+      "title": "Sydney Roof Painting & Restoration | Roofing Services Sydney",
+      "meta": "Sydney Roof Painting &amp; Restoration. Sydney roof painting specialists with 20+ years of industry experience. Book your free roof inspection today.",
+      "h1": "Sydney Roof Painting & Restoration",
+      "headings": [
+        "H1: Sydney Roof Painting & Restoration",
+        "H2: Urgent roof leak or storm damage?",
+        "H2: What Problem Are You Seeing?",
+        "H2: Complete Roofing & Painting Services",
+        "H3: Roof Painting",
+        "H3: Roof Restoration",
+        "H3: Roof Cleaning",
+        "H3: Gutter & Downpipe Cleaning and Painting",
+        "H3: Roof Leak Repairs",
+        "H3: Pressure Washing",
+        "H3: Driveway Washing & Painting",
+        "H3: Exterior Painting",
+        "H3: Interior Painting",
+        "H2: Project Journey Timeline",
+        "H3: Roof Inspection & Repair",
+        "H3: Pressure Wash & Treatment",
+        "H3: Prime & Membrane Coat",
+        "H3: Final Quality Walkthrough",
+        "H2: Trusted across 1,000 + completed roofs",
+        "H2: See Real Roof Upgrades Across Sydney",
+        "H3: Terracotta Wash and Paint - Seaforth",
+        "H3: Roof Painting & Restoration - Seaforth",
+        "H3: Roof Washing, Painting & Pointing - West Pymble",
+        "H3: Roof Painting & Cleaning - Pymble",
+        "H3: Sarasota Tile Restoration - Concord",
+        "H3: Roof Painting - Naremburn",
+        "H3: Metal Roof Restoration - Coogee",
+        "H3: Roof Painting - Bondi",
+        "H3: Concrete Tile Wash - Berowra",
+        "H3: Roof Washing and Painting - Canley Vale",
+        "H3: Driveway Restoration - Bella Vista",
+        "H3: Roof Repair & Restoration - Seaforth",
+        "H3: Roof Washing and Painting - Ryde",
+        "H3: Roof Painting - Hornsby",
+        "H3: Roof Pressure Washing - Lane Cove",
+        "H3: Metal Roof Wash - Pendle Hill",
+        "H3: Terracotta Wash and Paint - Seaforth",
+        "H3: Roof Painting & Restoration - Seaforth",
+        "H3: Roof Washing, Painting & Pointing - West Pymble",
+        "H3: Roof Painting & Cleaning - Pymble"
+      ],
+      "words": 3210,
+      "faqs": 4,
+      "schemaTypes": [
+        "Organization",
+        "PropertyValue",
+        "City",
+        "AdministrativeArea",
+        "OpeningHoursSpecification",
+        "ContactPoint",
+        "OfferCatalog",
+        "Offer",
+        "Service",
+        "WebSite",
+        "FAQPage",
+        "Question"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.roofpaintingsydney.com/",
+      "ok": true,
+      "title": "Tile Repair Sydney | Tile Replacement Sydney | Sydney Roof Painting",
+      "meta": "Fast and Efficient Roof Inspection Service At A Very Competitive Rate Is your tile roof leaking, missing, or loose tiles? We provide basic repointing and",
+      "h1": "At Sydney Roof Painting, we deliver flawless finishes, meticulous craftsmanship, and industry-leading materials.",
+      "headings": [
+        "H6: Fully licensed & insured | Premium quality guaranteed",
+        "H1: At Sydney Roof Painting, we deliver flawless finishes, meticulous craftsmanship, and industry-leading materials.",
+        "H6: Fully licensed & insured | Premium quality guaranteed",
+        "H1: At Sydney Roof Painting, we deliver flawless finishes, meticulous craftsmanship, and industry-leading materials.",
+        "H6: Fully licensed & insured | Premium quality guaranteed",
+        "H1: At Sydney Roof Painting, we deliver flawless finishes, meticulous craftsmanship, and industry-leading materials.",
+        "H3: 4000 +",
+        "H3: 12",
+        "H3: 2026",
+        "H3: 4000 +",
+        "H6: About us",
+        "H2: Professional Roof Services Built for Sydney Conditions",
+        "H5: 4000+",
+        "H5: 12",
+        "H5: 2026",
+        "H2: Roof Cleaning, Repairs & Painting",
+        "H3: Need help with your roof?",
+        "H4: Professional Team",
+        "H4: Quality Workmanship",
+        "H4: Competitive Pricing",
+        "H6: More than just a roofing company",
+        "H2: Because your satisfaction is our priority",
+        "H4: Call Us",
+        "H4: Email Us",
+        "H4: Message Us",
+        "H4: Free Estimate",
+        "H4: Quality Workmanship",
+        "H4: Roof Repair",
+        "H4: Renovation Of Roof",
+        "H4: Roof Construction",
+        "H2: Loved by +4000 home and business owners",
+        "H6: Work Process",
+        "H2: 3 Easy Steps to Get Quick Help",
+        "H4: Free consultation",
+        "H4: Restore your roof",
+        "H4: Relax & enjoy your fresh new roof",
+        "H2: Need Reliable Roofers? Get a Free Quote Today",
+        "H3: Recent Search Keywords",
+        "H3: ${project.title}"
+      ],
+      "words": 558,
+      "faqs": 0,
+      "schemaTypes": [
+        "RoofingContractor",
+        "PostalAddress"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://sydneytileroofpainting-sydney.homeone.com.au/",
+      "ok": true,
+      "title": "Sydney Tile Roof Painting : Roof Repair & Restoration Sydney NSW",
+      "meta": "Roof repairs and restoration are often necessary due to damage or wear over time. If you suspect a leak in your home’s roof, contact Sydney Tile Roof Painting. We specialize in roofing services and conduct free inspections providing recommendations for repairing and restoring your roof.",
+      "h1": "",
+      "headings": [
+        "H2: Prep Makes Perfect on a Tile Roof: The Work That Decides How Long New Paint Lasts",
+        "H2: Sydney Roofs Under Pressure: Why Timely Restoration Makes Sense",
+        "H2: A Homeowner's Guide to Dealing with Storm Damage",
+        "H2: A Smarter Way to Handle Blocked Gutters",
+        "H2: How to Handle Roof Repairs Before They Get Worse",
+        "H2: How to Choose the Right Roofing Specialist",
+        "H2: Upgrade Your Home With Modern Roof Restoration",
+        "H2: How Roof Restoration Improves Property Value",
+        "H2: Sydney Roof Leaks: Cost of Restoration Solutions",
+        "H2: Don't Let Algae Attack: Quality Chemical Roof Cleaning",
+        "H2: Sydney Roofs: Sparkling Clean, Summer Ready",
+        "H2: Summer Roof Care: Beat the Heat and Protect Your Home",
+        "H2: Refresh Your Roof, Refresh Your Home",
+        "H2: Breathe New Life into Your Roof",
+        "H2: Enhance Your Home's Appeal: Colorbond Roof Cleaning Services",
+        "H2: Revive Your Roof: Sydney's Tile Roof Experts",
+        "H2: Beat The Asbestos Threat",
+        "H2: Don't Get Soaked! Winter Roof Leak Prevention",
+        "H2: Tile Roof Refresh: Update Its Look",
+        "H2: Choosing The Right Paint for Your Sydney Industrial Roof",
+        "H2: Don't Be Fooled! 7 Sneaky Signs You Need a Roof Repaint",
+        "H2: Finding A Reliable Roof Painter Near You In Sydney",
+        "H2: Can You Paint Over A Roof With Multiple Layers Of Existing Paint?",
+        "H2: Common Roof Painting Mistakes to Avoid",
+        "H2: Get A Fresh New Roof This Spring With Sydney Roof Painting",
+        "H2: What To Expect After Your Roof Is Painted In Sydney",
+        "H2: Roof Painting Problems: Why Your Paint Is Peeling Or Fading",
+        "H2: Where Can You Avail Best Quality Roof Painting Service?",
+        "H2: Why Are Roof Repairs Important?"
+      ],
+      "words": 2313,
+      "faqs": 0,
+      "schemaTypes": [
+        "LocalBusiness",
+        "PostalAddress",
+        "GeoCoordinates"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.danicrete.com.au/roof-painting-sydney/",
+      "ok": true,
+      "title": "Roof Painting Sydney | Tile Roof Painting & Restoration | DaniCrete",
+      "meta": "Roof painting Sydney for suitable concrete tile, terracotta and metal roofs. DaniCrete provides roof cleaning, surface preparation, repairs and roof coating options.",
+      "h1": "Roof Painting Sydney",
+      "headings": [
+        "H1: Roof Painting Sydney",
+        "H2: Roof Painting and Tile Roof Restoration in Sydney",
+        "H2: Why Consider Roof Painting?",
+        "H2: Signs Your Roof May Need Attention",
+        "H2: Roof Painting vs Roof Restoration",
+        "H3: Roof Painting",
+        "H3: Roof Restoration",
+        "H2: Our Roof Restoration Services",
+        "H3: Roof Cleaning",
+        "H3: Tile Replacement",
+        "H3: Rebedding",
+        "H3: Repointing",
+        "H3: Roof Painting",
+        "H2: Roof Types We Paint & Restore",
+        "H3: Concrete Tile Roofs",
+        "H3: Terracotta Tile Roofs",
+        "H3: Metal Roofs",
+        "H2: Concrete Tile Roof Painting Sydney",
+        "H2: Terracotta Tile Roofs",
+        "H2: Metal Roofs",
+        "H2: Our Roof Painting Process",
+        "H3: Roof Inspection & Assessment",
+        "H3: Roof Cleaning",
+        "H3: Tile Replacement & Repairs",
+        "H3: Rebedding & Repointing",
+        "H3: Surface Preparation",
+        "H3: Primer Application",
+        "H3: Roof Coating Application",
+        "H3: Final Inspection",
+        "H2: Why Roof Preparation Matters",
+        "H3: Roof Primers & Coating Systems",
+        "H2: Roof Colour Selection",
+        "H2: Before & After Roof Restoration",
+        "H2: Why Choose DaniCrete?",
+        "H2: Frequently Asked Questions",
+        "H2: Request an Inspection & Quote",
+        "H2: Important Information"
+      ],
+      "words": 2543,
+      "faqs": 11,
+      "schemaTypes": [
+        "Service",
+        "City",
+        "LocalBusiness",
+        "PostalAddress",
+        "OfferCatalog",
+        "Offer"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.australianroofers.com/sydney/roof-painting/",
+      "ok": true,
+      "title": "Roof Painting Sydney 2026: 10 Best Companies Compared",
+      "meta": "Sydney Roof Painting, Innovative Roof Painting and Excel Roof Restoration lead our 2026 ranking of Sydney roof painters. Compare all 10 and get free quotes.",
+      "h1": "Best Roof Painting Companies in Sydney 2026",
+      "headings": [
+        "H1: Best Roof Painting Companies in Sydney 2026",
+        "H2: One request, the Sydney roofers you choose",
+        "H3: Tell us about the job",
+        "H3: Which firms would you like to hear from?",
+        "H3: Where should the quotes go?",
+        "H3: Request sent",
+        "H2: One request, up to 10 Sydney roofing companies",
+        "H2: Roof project cost estimator",
+        "H2: Roof painting in Sydney, answered",
+        "H3: Who are the best roof painters in Sydney?",
+        "H3: How did you choose these 10 roof painters?",
+        "H3: How much does it cost to paint a roof in Sydney?",
+        "H3: Is it worth painting your roof?",
+        "H3: Can a Colorbond roof be repainted?",
+        "H3: Do roof painters need a licence in NSW?",
+        "H3: How do I get quotes from several roof painters at once?",
+        "H2: Looking elsewhere?",
+        "H2: Built for Australian homeowners",
+        "H3: Real Google reviews",
+        "H3: Verified contact details",
+        "H3: Free to use",
+        "H2: Guides for homeowners, builders & renovators",
+        "H2: Compare Sydney roofers"
+      ],
+      "words": 4222,
+      "faqs": 11,
+      "schemaTypes": [],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The About page is a clear, honest trust page with a brand H1, a five step process, a Sydney service map and a 5.0 rating from 17 Google reviews. It is thin next to the pages ranking for the brand term: 651 words against a competitor average of about 2,570. It has no FAQs, no schema, no table, and it does not state the 25 years of experience, a licence number or project proof.",
+    "scoreNow": 44,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "Covers who we are, team, licences, process and service area. It lacks the project proof by suburb, roof types and full service list that 3 of 5 competitors show, such as the 16 suburb project cards on sydneyroofpainting.com.au."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "The brand term 'sydney tile roof painting' (70/mo) is in the title and H1. Experience and trust terms such as 'licensed roofers', 'tile roof painters' and '25 years' do not appear in the headings."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has 0 FAQs, while danicrete.com.au and australianroofers.com carry 11 each and sydneyroofpainting.com.au carries 4."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "651 words against 3,210, 2,543, 2,313 and 4,222 on four of the five competitors. Only roofpaintingsydney.com (558) is shorter."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 7,
+        "max": 15,
+        "reason": "There are 5 H2s, a numbered process and a jump menu, but 0 tables and 0 H3s. Two competitors use a table and danicrete.com.au uses 36 structured headings."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema at all. Four of five competitors mark up Organization, LocalBusiness or RoofingContractor, and two add FAQPage or OfferCatalog."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "Shows a 5.0 rating from 17 Google reviews, licensed and insured claims and own job photos. It gives no licence number, does not state the 25 years in business, and has no completed job count, unlike competitors citing 1,000+ and 4,000+ roofs."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Brand and who we are",
+        "evidence": "H2: Who We Are, 'We are roofers, not a marketing company that hands your job to whoever is free.'"
+      },
+      {
+        "topic": "In house crew, no subcontracting",
+        "evidence": "H2: Our Team and Experience, 'The same team that inspects your roof is the team that does the work'"
+      },
+      {
+        "topic": "Licences, insurance and written warranty",
+        "evidence": "H2: Licences, Insurance and Warranty, 'Licence and insurance details are supplied with every quote'"
+      },
+      {
+        "topic": "Five step working method",
+        "evidence": "H2: How We Work on Every Roof, steps 'Look at the whole roof' to 'Leave it tidy'"
+      },
+      {
+        "topic": "Sydney service area",
+        "evidence": "H2: Where We Work, Inner West, Eastern Suburbs, Hills, Northern Suburbs, Sutherland Shire, Western Sydney to Penrith and Campbelltown"
+      },
+      {
+        "topic": "Google rating",
+        "evidence": "'5.0 See our 17 Google reviews'"
+      },
+      {
+        "topic": "Photo evidence of faults",
+        "evidence": "'Photos of every fault, before and after'"
+      },
+      {
+        "topic": "Own job photos, no stock",
+        "evidence": "'Every photo on our website comes from our own jobs, not stock libraries.'"
+      },
+      {
+        "topic": "Service groups summary",
+        "evidence": "Cards: Painting and restoration, Leaks and repairs, Cleaning and gutters"
+      },
+      {
+        "topic": "Free inspection and written quote",
+        "evidence": "'Book a free inspection. We photograph the roof, explain what we see and quote it in writing.'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Years in business and experience story",
+        "why": "The page never states the 25 years in business. Competitors lead with experience stats (1,000+ and 4,000+ roofs, 12 years) on 2 of 5 pages.",
+        "keywords": [
+          "sydney tile roof painting"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Organization or RoofingContractor schema with areaServed",
+        "why": "4 of 5 competitors carry business schema and this page has none. It must not include a streetAddress, because this is a service area business.",
+        "keywords": [
+          "sydney tile roof painting"
+        ],
+        "volume": 70,
+        "intent": "navigational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "About FAQ section",
+        "why": "3 of 5 competitors answer buyer questions (licence in NSW, who does the work, warranty) and this page has 0.",
+        "keywords": [
+          "sydney tile roof painting"
+        ],
+        "volume": 70,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Licence number and insurance detail",
+        "why": "australianroofers.com answers 'Do roof painters need a licence in NSW?' and two competitors badge 'fully licensed'. Our page says 'Licence' only, so the number is a client input.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Recent projects by suburb (proof)",
+        "why": "sydneyroofpainting.com.au lists 16 named suburb jobs. Mention briefly and link to /portfolio rather than duplicating it here.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof types we work on",
+        "why": "danicrete.com.au has H3s for concrete, terracotta and metal. Mention briefly and link to /our-services/concrete-tile-roof-painting, /terracotta-roof-painting and /metal-roof-painting.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Specialist services the audience hires us for",
+        "why": "The audience includes asbestos removal and structural roof reports, but neither is mentioned. Mention briefly and link to /our-services/asbestos-roof-removal and /our-services/roof-condition-reports.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "What sets us apart table",
+        "why": "2 of 5 competitors use a table, and the rules require a real comparison table. A 'what you get with us' table built from verified page facts fits an About page.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Review summary with quotes",
+        "why": "Competitors show 'Loved by +4000' and 'Trusted across 1,000+' review sections. Show the 5.0 rating and link to /reviews, which owns review terms.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "sydney tile roof painting",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1 and the opening sentence of Who We Are"
+      },
+      {
+        "keyword": "about sydney tile roof painting",
+        "volume": null,
+        "intent": "navigational",
+        "inPage": true,
+        "where": "H1"
+      },
+      {
+        "keyword": "licensed roofers sydney",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Licences, Insurance and Warranty section and FAQ"
+      },
+      {
+        "keyword": "tile roof painters",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Our Team and Experience section, one sentence"
+      }
+    ],
+    "recommended": {
+      "title": "About Our Sydney Roofing Team | Sydney Tile Roof Painting",
+      "meta": "Meet Sydney Tile Roof Painting: 25 years painting, repairing and leak testing tile roofs across Sydney. Licensed, insured and rated 5.0 on Google. Book today.",
+      "h1": "About Sydney Tile Roof Painting"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Who We Are",
+        "what": "Open with a one sentence definition: Sydney Tile Roof Painting is a licensed Sydney roofing team with 25 years in tile roof painting, repairs and leak detection. Then keep the existing roofers not marketers line."
+      },
+      {
+        "action": "improve",
+        "section": "Our Team and Experience",
+        "what": "State the 25 years in business and the roof types the crew works on, linking concrete, terracotta and metal to their own service pages. Ask the client for named team members and a real completed roof count; never estimate one."
+      },
+      {
+        "action": "improve",
+        "section": "Licences, Insurance and Warranty",
+        "what": "Add the licence number, insurer cover level and warranty length once the client supplies them, and flag them as client inputs until then. Keep the link to the dodgy roofer guide in the prose."
+      },
+      {
+        "action": "add",
+        "section": "What You Get When We Work on Your Roof",
+        "what": "Add a semantic table with columns for what we do and why it matters, built only from page facts: same crew inspects and works, photos of every fault, written quote first, repairs before paint, daily clean up."
+      },
+      {
+        "action": "add",
+        "section": "Specialist Work Beyond Painting",
+        "what": "Briefly cover asbestos roof removal, roof condition reports and leak detection in prose. Mention briefly and link to /our-services/asbestos-roof-removal, /our-services/roof-condition-reports and /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "Roofs We Have Finished Around Sydney",
+        "what": "Add two or three real recent jobs with suburb and photo from the client's records. Mention briefly and link to /portfolio for the full set."
+      },
+      {
+        "action": "add",
+        "section": "What Sydney Homeowners Say",
+        "what": "Show the 5.0 rating from 17 Google reviews with one or two real quotes from the Business Profile. Mention briefly and link to /reviews."
+      },
+      {
+        "action": "add",
+        "section": "Questions About Our Team",
+        "what": "Add 5 to 6 answer first FAQs from the faq list below, and mirror them verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema (no visible heading)",
+        "what": "Add RoofingContractor and Organization schema with areaServed Sydney, aggregateRating only from real Google data, sameAs Business Profile, plus BreadcrumbList and FAQPage. Include no streetAddress."
+      },
+      {
+        "action": "improve",
+        "section": "Where We Work",
+        "what": "Keep the Sydney wide map, and link each suburb that has its own page (Penrith, Campbelltown, Blacktown, Castle Hill, Baulkham Hills, Northern Beaches) once in the prose."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who actually does the work on my roof?",
+        "a": "Our own crew. The same hands on roofers who inspect your roof are the team that does the work, so what we promise at the quote is what happens on the roof. We are roofers, not a marketing company that hands your job to whoever is free."
+      },
+      {
+        "q": "Are you licensed and insured?",
+        "a": "Yes. We are licensed, qualified roofers with public liability insurance, and we follow safe work practices at height. Licence and insurance details are supplied with every quote, so you can check them before you sign anything or any work starts on your roof."
+      },
+      {
+        "q": "Do you give a warranty on your roof work?",
+        "a": "Yes. Warranty terms are set out in writing in your quote before any work starts, so you know exactly what is covered on the roof we paint or repair. Ask us to walk you through those terms during your free inspection if anything is unclear."
+      },
+      {
+        "q": "What happens at a free roof inspection?",
+        "a": "We inspect every plane of the roof, not just the problem spot, and photograph every fault we find so you see what we see. We then explain the findings and quote the work in writing. No work starts until you have that written quote in hand."
+      },
+      {
+        "q": "Which parts of Sydney do you cover?",
+        "a": "We work Sydney wide, from the Inner West and Eastern Suburbs to the Hills, the Northern Suburbs, the Sutherland Shire and Western Sydney out to Penrith and Campbelltown. If you are not sure we cover your suburb, call us on 0492 000 020 and ask."
+      },
+      {
+        "q": "Do you fix problems before painting the roof?",
+        "a": "Always. We fix the cause first, repairing cracked tiles, ridges, valleys and flashings before any paint goes on. The coating only goes onto a clean, dry, repaired surface, and we clear job debris from the gutters and clean up the site when the job is done."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "sydneyroofpainting.com.au",
+        "note": "Proves experience with a '1,000+ completed roofs' section and 16 named suburb project cards, backed by Organization, OfferCatalog and FAQPage schema."
+      },
+      {
+        "domain": "roofpaintingsydney.com",
+        "note": "Leads with experience stats (4000+ customers, 12 years) and RoofingContractor schema, despite only 558 words."
+      },
+      {
+        "domain": "sydneytileroofpainting-sydney.homeone.com.au",
+        "note": "A third party profile using our brand name in its title, with 2,313 words and a table, so our own About page needs stronger brand schema and depth to outrank it."
+      },
+      {
+        "domain": "danicrete.com.au",
+        "note": "Covers roof types, a detailed 8 step process and 11 FAQs, with Service and LocalBusiness schema."
+      },
+      {
+        "domain": "australianroofers.com",
+        "note": "Answers licence and cost questions in 11 FAQs and a cost estimator table across 4,222 words."
+      }
+    ]
+  },
+  "aiUsd": 0.1813,
+  "reportAt": "2026-12-28T04:22:44.041Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
