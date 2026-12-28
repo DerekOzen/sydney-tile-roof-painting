@@ -1,0 +1,2022 @@
+{
+  "pageId": "pg-137",
+  "path": "/what-are-the-causes-of-a-roof-leak",
+  "keyword": "causes of roof leaks",
+  "createdAt": "2026-12-28T08:03:08.382Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595126",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+      "domain": "racv.com.au",
+      "title": "Guide to house roof leaks, repairs, maintenance and ...",
+      "position": 1
+    },
+    {
+      "url": "https://www.sydneyroofingcompany.com.au/most-common-causes-of-roof-leaks",
+      "domain": "sydneyroofingcompany.com.au",
+      "title": "7 Roof Leak Causes in NSW Homes: A Roofer's Perspective",
+      "position": 3
+    },
+    {
+      "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+      "domain": "rac.com.au",
+      "title": "How to Find and Fix Leaks in Your Roof",
+      "position": 4
+    },
+    {
+      "url": "https://www.cloud9roofing.com.au/post/leaking-roof-dee-why-7-causes-a-roofer-will-check",
+      "domain": "cloud9roofing.com.au",
+      "title": "Leaking Roof Dee Why: 7 Causes a Roofer Will Check",
+      "position": 6
+    },
+    {
+      "url": "https://scootsroofing.com.au/top-5-reasons-the-roof-is-leaking-and-how-to-fix-it/",
+      "domain": "scootsroofing.com.au",
+      "title": "Top 5 Reasons The Roof Is Leaking And How To Fix It",
+      "position": 7
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "repair a roof",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix a leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leak",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leaking",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing leaky roof",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair leak in roof",
+      "volume": 3600,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repairing a leaky roof",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leakage repair",
+      "volume": 3600,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking fix",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repair",
+      "volume": 3600,
+      "difficulty": 3,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking repairs",
+      "volume": 3600,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair leak",
+      "volume": 3600,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs leak",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak from roof",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking",
+      "volume": 1600,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs leaking",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rebuild relief",
+      "volume": 880,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tarping",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix a roof",
+      "volume": 320,
+      "difficulty": 8,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "raking roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leakage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leaks",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for repairing roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost for roof leak repair",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of fixing a leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of fixing roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof leak repair",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost of roof repair leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix roof leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cost to fix roof leaks",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "cover roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fix roof leak cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak in roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak on the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage in ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage on ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repair roof leak cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof coverage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leakage repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaks repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair cost leak",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repair costs for leaking roof",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing coverage",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak repair cost",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leakage in the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking from ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking in the ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaks from ceiling",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leak water",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leakage",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i fix a leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling leaking water",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leaking",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ceiling water leaks",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "fixing a leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix a leaking roof",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix roof leak",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in a roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in the roof",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak on a roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak on roof",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leaking roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leaky roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a roof leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaking roof",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaking roofs",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaks in roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leak",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leakage",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leaks",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leak in roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leaking roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leaky roof",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a roof leak",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leak in roof",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leak roof",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leaking roof",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair roof leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof water leak",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water leakage in roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water in roof damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "causes of roof leaks",
+      "volume": 10,
+      "difficulty": 36,
+      "intent": "informational",
+      "source": "seed"
+    },
+    {
+      "keyword": "leak on roof",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.044,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595126",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T08:07:17.592Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+        "domain": "racv.com.au",
+        "title": "Guide to house roof leaks, repairs, maintenance and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.youtube.com/watch?v=7T-zzORTI3o",
+        "domain": "youtube.com",
+        "title": "5 main reasons why roofs leak",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.sydneyroofingcompany.com.au/most-common-causes-of-roof-leaks",
+        "domain": "sydneyroofingcompany.com.au",
+        "title": "7 Roof Leak Causes in NSW Homes: A Roofer's Perspective",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+        "domain": "rac.com.au",
+        "title": "How to Find and Fix Leaks in Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.youtube.com/watch?v=XXYtjVpESZ4",
+        "domain": "youtube.com",
+        "title": "The Five Most–Common Causes of Roof Leaks – And What ...",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.cloud9roofing.com.au/post/leaking-roof-dee-why-7-causes-a-roofer-will-check",
+        "domain": "cloud9roofing.com.au",
+        "title": "Leaking Roof Dee Why: 7 Causes a Roofer Will Check",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://scootsroofing.com.au/top-5-reasons-the-roof-is-leaking-and-how-to-fix-it/",
+        "domain": "scootsroofing.com.au",
+        "title": "Top 5 Reasons The Roof Is Leaking And How To Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://ipswichroofandgutters.com.au/5-reasons-your-roof-could-be-leaking/",
+        "domain": "ipswichroofandgutters.com.au",
+        "title": "5 Reasons Why You Have A Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://tsrd.com.au/top-7-common-causes-of-roof-leaks-in-sydney-homes/",
+        "domain": "tsrd.com.au",
+        "title": "Top 7 Common Causes of Roof Leaks in Sydney Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://tsrd.com.au/top-7-common-causes-of-roof-leaks-in-sydney-homes/",
+        "domain": "tsrd.com.au",
+        "title": "Top 7 Common Causes of Roof Leaks in Sydney Homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://platinumroofingga.com/blog/why-is-my-roof-leaking-common-sources",
+        "domain": "platinumroofingga.com",
+        "title": "Why Is My Roof Leaking? The 6 Most Common Sources and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://www.roofrite.com.au/roof-problems/what-causes-metal-roofing-leaks-roof-penetrations/",
+        "domain": "roofrite.com.au",
+        "title": "What Causes Metal Roof Leaks? 9 Common Causes & Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://theroofingprofessionalswestside.com.au/7-most-common-reasons-why-roofs-leak/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Roof leaks - seven common reasons and why heavy rain ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://blog.rooroofing.com.au/roof-leak-causes",
+        "domain": "blog.rooroofing.com.au",
+        "title": "Top Causes of Roof Leaks in Heavy Rain",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://builderquotes.com.au/guides/roof-leak-causes",
+        "domain": "builderquotes.com.au",
+        "title": "Roof leak causes: where water gets in and what to do",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://richrayburnroofing.com/why-is-my-roof-leaking/",
+        "domain": "richrayburnroofing.com",
+        "title": "Why Is My Roof Leaking? 10 Common Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.hewitsonroofing.com/roofing-advice/why-is-my-roof-leaking/",
+        "domain": "hewitsonroofing.com",
+        "title": "Why Is My Roof Leaking? Common Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://drroofinc.com/roof-leak-causes-hidden-problems/",
+        "domain": "drroofinc.com",
+        "title": "Roof Leak Causes: 10 Hidden Problems Homeowners Miss",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://sydneywideroofingco.com.au/blogs/roof-leaks-in-sydney-10-common-causes-and-what-each-one-means/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Leaking Roof in Sydney? 10 Common Causes Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://actionroofing.com.au/8-reasons-for-your-roof-leaking/",
+        "domain": "actionroofing.com.au",
+        "title": "Top 8 Reasons Your Roof Leaking | Common Causes & Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://brisbaneroofingsolutions.com.au/what-is-causing-roof-leaks/",
+        "domain": "brisbaneroofingsolutions.com.au",
+        "title": "Why Is Your Roof Leaking?",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.powerdriveroofing.com.au/blog/why-is-my-roof-leaking-the-most-common-causes/",
+        "domain": "powerdriveroofing.com.au",
+        "title": "Why Is My Roof Leaking? The Most Common Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://rickyjennerroofing.com.au/common-causes-for-roof-leaks-ricky-jenner/",
+        "domain": "rickyjennerroofing.com.au",
+        "title": "Roof Leaking? Common Causes and What to Do",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://topglaze.com.au/blog/why-does-my-roof-keep-leaking/",
+        "domain": "topglaze.com.au",
+        "title": "Why Does My Roof Keep Leaking? 6 Common Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://oz-roof.com.au/top-8-reasons-your-roof-is-leaking/",
+        "domain": "oz-roof.com.au",
+        "title": "Top 8 Reasons Your Roof Is Leaking – And What You Can ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://dcgenerals.com/blog/5-common-causes-of-roof-leaks",
+        "domain": "dcgenerals.com",
+        "title": "5 Common Causes of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.adaptroofing.com.au/unveiling-the-culprits-determining-the-causes-of-roof-leaks",
+        "domain": "adaptroofing.com.au",
+        "title": "Unveiling the Culprits: Determining the Causes of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.roofdoctors.com.au/top-5-reasons-roof-is-leaking-and-how-to-fix-it/",
+        "domain": "roofdoctors.com.au",
+        "title": "Top 5 Reasons The Roof Is Leaking And How To Fix It",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://bondroofs.com/why-is-my-roof-leaking-6-common-causes-of-a-roof-leak/",
+        "domain": "bondroofs.com",
+        "title": "Why Is My Roof Leaking? 6 Common Causes of a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://actionreroofing.co.nz/10-most-common-causes-of-roof-leaks/",
+        "domain": "actionreroofing.co.nz",
+        "title": "10 Most Common Causes Of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://roofmaxx.com/learning-hub/10-most-common-causes-for-roof-leaks/",
+        "domain": "roofmaxx.com",
+        "title": "The Top 10 Most Common Causes of Roof Leaks Explained",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.gerrysroofing.ca/resources/the-10-most-common-causes-of-leaking-roofs-and-what-to-do",
+        "domain": "gerrysroofing.ca",
+        "title": "Leaking Roof? 10 Common Causes and What to Do Next",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofandbuildingservice.com.au/5-top-reasons-your-roof-might-be-leaking/",
+        "domain": "roofandbuildingservice.com.au",
+        "title": "5 top reasons your roof might be leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.fhsroofing.co.nz/blog/common-causes-of-roof-leaks",
+        "domain": "fhsroofing.co.nz",
+        "title": "Common Causes of roof leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.watermasterroofing.com.au/4-common-causes-metal-roof-leaks/",
+        "domain": "watermasterroofing.com.au",
+        "title": "4 common causes of metal roof leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://www.allroofingservices.com.au/Leak_Repair_Manual-2020.pdf",
+        "domain": "allroofingservices.com.au",
+        "title": "SOME COMMON ROOF LEAKS & HOW TO FIX THEM",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.waterleakdetective.com.au/understanding-roof-leaks-causes-consequences-and-solutions/",
+        "domain": "waterleakdetective.com.au",
+        "title": "Understanding Roof Leaks: Causes, Consequences, and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://guardianroofing.com.au/the-most-common-reasons-for-roof-leaks-and-how-to-repair-them/",
+        "domain": "guardianroofing.com.au",
+        "title": "The Most Common Reasons for Roof Leaks and How to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://laserplumbingteatatu.co.nz/the-10-most-common-causes-of-a-roof-leak/",
+        "domain": "laserplumbingteatatu.co.nz",
+        "title": "The 10 Most Common Causes of a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://briscoroofing.net.au/the-three-most-common-cause-of-a-roof-leak/",
+        "domain": "briscoroofing.net.au",
+        "title": "The Three Most Common Cause Of A Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofsbyus.com.au/10-roof-leak-causes-and-roof-repair-solutions-you-need-to-know/",
+        "domain": "roofsbyus.com.au",
+        "title": "10 Roof Leak Causes and Roof Repair Solutions You Need to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://www.raywhiteroofing.com/blog/what-causes-roof-leaks-and-how-to-prevent-them",
+        "domain": "raywhiteroofing.com",
+        "title": "What Causes Roof Leaks and How to Prevent Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://roofingcorp.net.au/blog/what-causes-roof-leak",
+        "domain": "roofingcorp.net.au",
+        "title": "What Causes A Roof To Leak? Common Causes & Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.outrightplumbing.com.au/blog/causes-of-roof-leaks",
+        "domain": "outrightplumbing.com.au",
+        "title": "Common Causes of Roof Leaks and How to Fix Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://cobexcg.com/why-does-the-roof-leak-the-5-most-common-causes/",
+        "domain": "cobexcg.com",
+        "title": "Why does the roof leak? The 5 most common causes!",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.gotcharoofcovered.com/common-causes-of-roof-leaks-and-how-to-fix-them",
+        "domain": "gotcharoofcovered.com",
+        "title": "Common Causes Of Roof Leaks And How To Fix Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://roofinspectionreports.com.au/why-your-roof-may-still-leak-even-if-it-looks-fine/",
+        "domain": "roofinspectionreports.com.au",
+        "title": "Why Your Roof May Still Leak Even If It Looks Fine",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.anthonybowlesroofrepairs.com.au/blog/what-causes-roof-leaks/",
+        "domain": "anthonybowlesroofrepairs.com.au",
+        "title": "What causes roof leaks in Perth homes?",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://aabacusroofing.com.au/common-reasons-why-your-roof-leaks/",
+        "domain": "aabacusroofing.com.au",
+        "title": "8 Common Reasons Why Your Roof Leaks in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://www.oatesroofing.com.au/6-risks-that-roof-leaks-may-cause-to-your-home/",
+        "domain": "oatesroofing.com.au",
+        "title": "6 risks that roof leaks may cause to your home",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.abbey-roofing.co.uk/5-most-common-causes-leaking-roof/",
+        "domain": "abbey-roofing.co.uk",
+        "title": "5 Most Common Causes of a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://remedyroofing.com/the-most-common-causes-for-roof-leaks/",
+        "domain": "remedyroofing.com",
+        "title": "The Most Common Causes For Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.rekoteroofing.com.au/5-main-causes-of-a-leaking-roof/",
+        "domain": "rekoteroofing.com.au",
+        "title": "5 Main Causes of a Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://stapleford-roofing.co.uk/common-causes-roof-leaks/",
+        "domain": "stapleford-roofing.co.uk",
+        "title": "Common Causes of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://urbnroofing.com.au/roof-is-leaking-identifying-common-sources-of-leaks-and-fix-it-right-away/",
+        "domain": "urbnroofing.com.au",
+        "title": "Roof Leaking? Find & Fix Common Sources of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://vertecroofing.com.au/what-causes-roof-leaks/",
+        "domain": "vertecroofing.com.au",
+        "title": "What Causes Roof Leaks? - Vertec Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.roofingmegastore.co.uk/blog/roof-leak-causes.html",
+        "domain": "roofingmegastore.co.uk",
+        "title": "The Top 19 Causes of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.homefix.com/posts/why-is-my-roof-leaking-a-guide-to-causes-detection-and-prevention",
+        "domain": "homefix.com",
+        "title": "Common Causes of Roof Leaks - A Guide | Homefix",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://asirfg.com/5-causes-for-roof-leaks-and-how-to-spot-them/",
+        "domain": "asirfg.com",
+        "title": "5 Causes for Roof Leaks and How to Spot Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.watermasterplumbing.com.au/melbourne-plumber-explains-roof-leaks-how-to-fix/",
+        "domain": "watermasterplumbing.com.au",
+        "title": "Causes of Roof Leaks and How to Fix Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://wakaflex.com.au/blog/why-roof-leaks-are-a-common-problem-in-australia-and-how-to-solve-them/",
+        "domain": "wakaflex.com.au",
+        "title": "Roof Leaks: Common Causes and How to Fix Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.youtube.com/watch?v=aX0UcqP_yLA",
+        "domain": "youtube.com",
+        "title": "How to find a roof leak, and a simple roof leak repair!",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://queenslandpropertyexperts.com.au/leaking-roof/",
+        "domain": "queenslandpropertyexperts.com.au",
+        "title": "What Causes a Leaking Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://sandhurstroofing.com.au/blog/5-most-common-causes-for-a-leaking-roof/",
+        "domain": "sandhurstroofing.com.au",
+        "title": "5 Most Common Causes For A Leaking Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.greenfrogroofing.com.au/5-common-causes-of-roof-leaks-and-how-to-prevent-them/",
+        "domain": "greenfrogroofing.com.au",
+        "title": "5 Common Causes of Roof Leaks and How to Prevent Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://msrs.com/roof-damage/common-roof-leaks/",
+        "domain": "msrs.com",
+        "title": "The 5 Most Common Causes of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://www.leakyroof.com.au/blog/identifying-and-fixing-common-roof-leaks",
+        "domain": "leakyroof.com.au",
+        "title": "Identifying and Fixing Roof Leaks - Canberra Repair Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://www.vivifyroofing.com.au/roof-restoration/leaking-roofs-melbourne/",
+        "domain": "vivifyroofing.com.au",
+        "title": "Leaking Roofs in Melbourne: Causes, Risks, and Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.smart-roof.com.au/8-common-causes-of-leaking-metal-roof-metal-roof-repair/",
+        "domain": "smart-roof.com.au",
+        "title": "8 Common Causes of Leaking Metal Roof | Metal Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://gravesbros.com/common-causes-of-roof-leaks/",
+        "domain": "gravesbros.com",
+        "title": "What Causes a Leaky Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://tomkatroofing.com.au/roof-leak-warning-signs/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roof Leak Warning Signs to Catch Before They Spread",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://atyourmaintenance.com.au/most-common-cause-of-a-roof-leak/",
+        "domain": "atyourmaintenance.com.au",
+        "title": "The Most Common Cause of a Roof Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.upside-down.com.au/blog/top-5-reasons-your-roof-is-leaking/",
+        "domain": "upside-down.com.au",
+        "title": "Top 5 Reasons Your Roof is Leaking | Upside Down",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://www.retexroofing.com/the-five-most-common-causes-of-roof-leaks-and-what-you-can-do-about-it-immediately",
+        "domain": "retexroofing.com",
+        "title": "The 5 Most-Common Causes of Roof Leaks & What You ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.youtube.com/watch?v=xfqoWQPwHJI",
+        "domain": "youtube.com",
+        "title": "Roof Leaks Explained: Low Pitch, Poor Flashing, and Insulation ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://mottplumbing.com.au/plumbing-tips/top-8-causes-of-roof-leaks/",
+        "domain": "mottplumbing.com.au",
+        "title": "Top 8 Causes of Roof Leaks - Mott Plumbing Adelaide",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.bravarooftile.com/blog/common-types-of-roof-leaks-what-causes-them/",
+        "domain": "bravarooftile.com",
+        "title": "Common Types of Roof Leaks & What Causes Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://waterproofing.com.sg/7-most-common-reasons-why-roofs-leak/",
+        "domain": "waterproofing.com.sg",
+        "title": "7 most common reasons why roofs leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://primeroofingfl.com/blog/7-causes-of-leaks/",
+        "domain": "primeroofingfl.com",
+        "title": "7 Common Causes of Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.ozroofworks.com.au/major-problems-caused-leaky-roof/",
+        "domain": "ozroofworks.com.au",
+        "title": "Leaky Roof? Here Are 7 Major Problems It Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.masterroof.com/most-common-causes-of-roof-leaks",
+        "domain": "masterroof.com",
+        "title": "Common roof leak causes and how to prevent them",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://northshoreroofrepairs.com.au/blog/common-causes-of-roof-leaks/",
+        "domain": "northshoreroofrepairs.com.au",
+        "title": "7 Common Causes of Roof Leaks and Expert Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.adileakdetection.co.uk/roof-leak-detection/common-causes/",
+        "domain": "adileakdetection.co.uk",
+        "title": "Common Causes of Roof Leaks and Who Fixes Each One",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.roofrite.com.au/roof-problems/commercial-roof-repairs-common-causes-leaks/",
+        "domain": "roofrite.com.au",
+        "title": "Commercial Roof Repairs – Common Causes of Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.roofdoctors.com.au/most-common-reasons-generally-give-way-to-leaking-roofs/",
+        "domain": "roofdoctors.com.au",
+        "title": "The Most Common Reasons That Generally Give Way To ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.youtube.com/watch?v=e4vt3Hnh514",
+        "domain": "youtube.com",
+        "title": "What Causes Roof Leaks? Most Of The Time It's THIS...",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://sydneytileroofpainting.com.au/what-are-the-causes-of-a-roof-leak/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Causes of Roof Leaks | Why Sydney Roofs Let Water In",
+        "kind": "own"
+      },
+      {
+        "position": 88,
+        "url": "https://actionroofing.com.au/signs-of-roof-leaks/",
+        "domain": "actionroofing.com.au",
+        "title": "Signs of Roof Leaks & How They Damage - Action Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.billraganroofing.com/blog/most-common-roof-leaks",
+        "domain": "billraganroofing.com",
+        "title": "The 7 Most Common Roof Leaks (How to Fix a Leaking Roof)",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://libertyplus.libertymutual.com/article/10-common-causes-of-roof-leaks-and-how-to-fix-them",
+        "domain": "libertyplus.libertymutual.com",
+        "title": "10 common causes of roof leaks and how to fix them - Liberty+",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://greatcanadian.ca/blog/common-reasons-your-roof-is-leaking-great-canadian-roofing-siding/",
+        "domain": "greatcanadian.ca",
+        "title": "Common Reasons Your Roof is Leaking",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://lyndseyroofing.com/10-most-common-causes-of-roof-leaks-and-how-to-prevent-them/",
+        "domain": "lyndseyroofing.com",
+        "title": "10 Common Causes of Roof Leaks and Prevention Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=ZqfIIRuUpoQ",
+        "domain": "youtube.com",
+        "title": "Most Common Roof Leaks",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://silverwaterplumbing.com.au/leaking-roof-causes-and-solutions/",
+        "domain": "silverwaterplumbing.com.au",
+        "title": "Leaking Roof: 8 Common Causes",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=rLUPOWYB3SE",
+        "domain": "youtube.com",
+        "title": "Roof Leaks Coming Back? You're Fixing the Wrong Thing",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 87
+  },
+  "chosen": [
+    "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+    "https://www.sydneyroofingcompany.com.au/most-common-causes-of-roof-leaks",
+    "https://rac.com.au/horizons/lifestyle/roof-leaks",
+    "https://www.cloud9roofing.com.au/post/leaking-roof-dee-why-7-causes-a-roofer-will-check",
+    "https://scootsroofing.com.au/top-5-reasons-the-roof-is-leaking-and-how-to-fix-it/"
+  ],
+  "chosenAt": "2026-12-28T08:07:18.001Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/what-are-the-causes-of-a-roof-leak",
+    "ok": true,
+    "title": "Causes of Roof Leaks | Why Sydney Roofs Let Water In",
+    "meta": "The most common causes of roof leaks in Sydney homes, why older roofs and winter storms bring them out, and how each is fixed.",
+    "h1": "What Are the Causes of a Roof Leak?",
+    "headings": [
+      "H1: What Are the Causes of a Roof Leak?",
+      "H2: The Most Common Leak Causes in Sydney",
+      "H2: Why Older Homes Leak",
+      "H2: Why Leaks Show Up in Winter Storms",
+      "H2: Matching the Cause to the Fix",
+      "H2: When to Call a Professional Roofer",
+      "H3: What is the most common cause of roof leaks?",
+      "H3: Why does my roof only leak in heavy rain?",
+      "H3: Can I find the leak myself?"
+    ],
+    "words": 342,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 1
+  },
+  "outlines": [
+    {
+      "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+      "ok": true,
+      "title": "Guide to house roof leaks, repairs, maintenance and reroofing | RACV",
+      "meta": "A roof protects your home against the elements, but it needs to be kept in good condition to help protect your asset. Here’s a guide to roofing materials, common roof issues, dealing with solar panels, and maintenance tips.",
+      "h1": "Guide to house roof leaks, repairs, maintenance and reroofing",
+      "headings": [
+        "H1: Guide to house roof leaks, repairs, maintenance and reroofing",
+        "H5: RACV",
+        "H4: Roofing and guttering both protect your home from water damage",
+        "H2: Roofing repairs and maintenance guide",
+        "H3: Common causes of roof leaks in Victorian homes",
+        "H4: Cracked or dislodged roof tiles",
+        "H4: Rusted corrugated iron or Colorbond sheets",
+        "H4: Blocked gutters and downpipes",
+        "H4: Damaged flashings and valleys",
+        "H4: Poor installation or workmanship",
+        "H4: Moss and lichen growing on the roof",
+        "H3: Signs your roof may be leaking",
+        "H3: What to do if your roof is leaking",
+        "H4: Contain the water",
+        "H4: Call a roofing professional",
+        "H4: Contact your insurer",
+        "H3: Reroofing: when repairs aren&#39;t enough",
+        "H4: Signs you may need to reroof",
+        "H4: What&#39;s involved in reroofing?",
+        "H4: What factors do I need to consider if I need a new roof?",
+        "H3: Best roofing materials for Victorian homes",
+        "H4: Colorbond steel",
+        "H4: Terracotta tiles",
+        "H4: Concrete tiles",
+        "H4: Slate roofs",
+        "H4: Galvanised iron",
+        "H4: Zincalume",
+        "H3: Choosing a reputable roofing contractor in Victoria",
+        "H3: Insurance and roof work in Victoria",
+        "H4: What may be covered",
+        "H4: What&#39;s not covered",
+        "H3: How do I check if my roof is ready for solar panels?",
+        "H3: Preventative roof maintenance for Victorian homes",
+        "H4: Clean gutters twice annually",
+        "H4: Book an annual roof inspection",
+        "H4: Trim overhanging trees",
+        "H4: Monitor interior signs",
+        "H4: RACV Trades can help you get your home in order",
+        "H2: Related reading",
+        "H4: The most common home emergencies for calls to tradies"
+      ],
+      "words": 2444,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "Organization",
+        "VideoObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.sydneyroofingcompany.com.au/most-common-causes-of-roof-leaks",
+      "ok": true,
+      "title": "7 Roof Leak Causes in NSW Homes: A Roofer's Perspective",
+      "meta": "Discover the most common roof leak culprits in Sydney homes, from broken tiles to flashing failures.",
+      "h1": "The Most Common Causes of Roof Leaks I've Found in NSW Homes",
+      "headings": [
+        "H1: The Most Common Causes of Roof Leaks I've Found in NSW Homes",
+        "H2: The Surprising Impact of Sydney's Harsh Weather on Your Roof",
+        "H2: Cracked and Broken Tiles: The Number One Culprit I've Encountered",
+        "H2: What I've Learned About Blocked Gutters and Downpipes",
+        "H2: Flashing Failures: My Experiences with This Often Overlooked Problem",
+        "H2: The Hidden Damage of Improper Roof Installations I've Discovered",
+        "H2: How Tree Damage Creates Leaks: Stories from Eastern Suburbs Homes",
+        "H2: My Observations on Skylight and Roof Vent Leaks",
+        "H2: The Age Factor: What I've Seen in Older Sydney Homes",
+        "H2: Leaking Roof Repairs: My Approach to Fixing These Common Issues",
+        "H2: Conclusion"
+      ],
+      "words": 1693,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "Article",
+        "WebPage",
+        "Person",
+        "ImageObject"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://rac.com.au/horizons/lifestyle/roof-leaks",
+      "ok": true,
+      "title": "How to Find and Fix Leaks in Your Roof | RAC WA",
+      "meta": "Even new homes are susceptible to roof leaks. Here are just some of the reasons why a perfectly sound-looking roof may not be that watertight and what you need to do about it.",
+      "h1": "",
+      "headings": [
+        "H2: Related articles",
+        "H2: What causes a leaky roof?",
+        "H2: Why you shouldn&#x27;t ignore even minor leaks",
+        "H2: If you need to claim...",
+        "H3: 10 winter home maintenance tips",
+        "H3: How to get rid of and prevent mould and mildew in your bathroom",
+        "H3: 5 signs your house may have termites"
+      ],
+      "words": 1222,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.cloud9roofing.com.au/post/leaking-roof-dee-why-7-causes-a-roofer-will-check",
+      "ok": true,
+      "title": "Leaking Roof Dee Why: 7 Causes a Roofer Will Check",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H3: TL;DR: Summary",
+        "H2: Why can a small ceiling stain mean a bigger roof leak problem?",
+        "H2: Why isn’t the ceiling stain the real leak location?",
+        "H2: What are the 7 causes a roofer will check for a leaking roof in Dee Why?",
+        "H2: How does a roofer trace a roof leak step by step?",
+        "H2: How do flashings and penetrations cause water entry?",
+        "H2: Are blocked gutters and valley gutters different leak risks?",
+        "H2: Should you repair or replace a leaking roof in Dee Why?",
+        "H2: What should you do in the first 24 hours after a roof leak?",
+        "H2: How can you reduce the chance of another roof leak on the Northern Beaches?"
+      ],
+      "words": 2009,
+      "faqs": 0,
+      "schemaTypes": [
+        "BlogPosting",
+        "Person",
+        "ItemPage",
+        "ImageObject",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://scootsroofing.com.au/top-5-reasons-the-roof-is-leaking-and-how-to-fix-it/",
+      "ok": true,
+      "title": "Top 5 Reasons The Roof Is Leaking And How To Fix It",
+      "meta": "Top 5 reasons a roof leaks in Adelaide: loose tiles, poor installation, age, chimneys and blocked gutters. Scoots Roofing explains how to fix them.",
+      "h1": "",
+      "headings": [
+        "H3: Protect Your Investment And Stay Leak Free",
+        "H3: Get Professional Roofing Contractor For Roof Repairs Adelaide",
+        "H2: What our Customers are saying?"
+      ],
+      "words": 801,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person",
+        "ImageObject",
+        "product"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "Our page names the five main Sydney leak causes in a clear table, but at 342 words, 5 H2s and 3 short FAQs it is far thinner than the ranking pages (801 to 2,444 words) and has no schema. Competitors also cover gutters and downpipes, skylights and vents, tree damage, poor installation, leak signs, first steps after a leak and repair versus replace, none of which our page addresses.",
+    "scoreNow": 40,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 10,
+        "max": 25,
+        "reason": "The page covers 5 causes plus older homes and winter storms, while competitors cover about 12 topics, including gutters and downpipes (4 of 5), signs of a leak (2 of 5), skylights and vents, tree damage and poor installation."
+      },
+      {
+        "area": "Keywords used",
+        "points": 11,
+        "max": 20,
+        "reason": "The page uses 'causes of roof leaks' in the title and 'roof leaks' in the body, but none of the ceiling terms (260 each) or 'roof leaking' and 'leak from roof' (1,600 each)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 FAQs, each under 20 words, while cloud9roofing answers 9 question-style H2s at length."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 342 words the page is less than half the shortest competitor (801) and about a fifth of the average across the 5 competitors (about 1,630)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "The page has the only table in the set (cause vs where it shows), but just 5 H2s and 3 H3s, against 10 to 30 headings on competitors and question-led H2s on cloud9roofing."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while 4 of 5 competitors use Article or BlogPosting, and 3 add Person and Organization."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page has a named author and an updated date, but no first-hand job examples, no years in business and no licence mention, while sydneyroofingcompany writes from a roofer's experience with Person schema."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Common leak causes in a table",
+        "evidence": "H2: The Most Common Leak Causes in Sydney (table: cracked ridge pointing, blocked or rusted valley, cracked or slipped tile, failed flashing, loose metal fixings)"
+      },
+      {
+        "topic": "Roof age as a cause",
+        "evidence": "H2: Why Older Homes Leak"
+      },
+      {
+        "topic": "Weather and seasonal leaks",
+        "evidence": "H2: Why Leaks Show Up in Winter Storms"
+      },
+      {
+        "topic": "Matching each cause to its repair",
+        "evidence": "H2: Matching the Cause to the Fix"
+      },
+      {
+        "topic": "When to get a professional",
+        "evidence": "H2: When to Call a Professional Roofer"
+      },
+      {
+        "topic": "Water travels before it drips",
+        "evidence": "H3: Can I find the leak myself?"
+      },
+      {
+        "topic": "Named author and update date",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Blocked gutters and downpipes as a leak cause",
+        "why": "Covered by 4 of 5 competitors, and our page mentions gutters only in passing",
+        "keywords": [
+          "roof leaks",
+          "roof leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 4,
+        "priority": "high"
+      },
+      {
+        "topic": "Signs of a roof leak inside the house (ceiling stains, drips, mould)",
+        "why": "Ceiling leak terms carry 260 searches a month each, and RACV and cloud9roofing cover signs",
+        "keywords": [
+          "leaking ceiling",
+          "ceiling leaks",
+          "leak on the ceiling"
+        ],
+        "volume": 260,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Why the ceiling stain is not where the leak is",
+        "why": "Cloud9roofing gives it 2 H2s, and our page has only one line on it",
+        "keywords": [
+          "ceiling water leak",
+          "roof water leak"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Skylights, vents and pipe penetrations",
+        "why": "sydneyroofingcompany and cloud9roofing both treat penetrations as a separate cause",
+        "keywords": [
+          "water leakage in roof"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Poor installation or workmanship",
+        "why": "RACV and sydneyroofingcompany list it as a cause",
+        "keywords": [
+          "leak from roof"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Tree damage and overhanging branches",
+        "why": "sydneyroofingcompany has an H2 on it, and RACV covers trimming trees",
+        "keywords": [
+          "roofs leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "What to do in the first hours after a leak",
+        "why": "RACV, RAC and cloud9roofing all cover containing the water and next steps",
+        "keywords": [
+          "water in roof damage"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "Moss and lichen holding water on tiles",
+        "why": "RACV lists it as a cause, so it should be mentioned briefly here and the detail left to the lichen guide",
+        "keywords": [
+          "roof leak"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Repair or replace when leaks keep returning",
+        "why": "RACV and cloud9roofing both cover it",
+        "keywords": [
+          "leak on roof"
+        ],
+        "volume": 10,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      },
+      {
+        "topic": "Home insurance and storm leaks",
+        "why": "RACV and RAC both cover what insurers may and may not accept",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "causes of roof leaks",
+        "volume": 10,
+        "intent": "informational",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "roof leaks",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "intro and the common causes H2"
+      },
+      {
+        "keyword": "roof leak",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "intro definition sentence"
+      },
+      {
+        "keyword": "roof leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "new section on signs of a leak"
+      },
+      {
+        "keyword": "leak from roof",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "poor installation section"
+      },
+      {
+        "keyword": "roofs leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "older homes section"
+      },
+      {
+        "keyword": "leaking ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "signs of a leak H2"
+      },
+      {
+        "keyword": "ceiling leaks",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ"
+      },
+      {
+        "keyword": "leak on the ceiling",
+        "volume": 260,
+        "intent": "informational",
+        "inPage": false,
+        "where": "stain is not the source section"
+      },
+      {
+        "keyword": "ceiling water leak",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "stain is not the source section"
+      },
+      {
+        "keyword": "roof water leak",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "winter storms section"
+      },
+      {
+        "keyword": "water leakage in roof",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "penetrations section"
+      },
+      {
+        "keyword": "water in roof damage",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "first steps section"
+      },
+      {
+        "keyword": "leak on roof",
+        "volume": 10,
+        "intent": "informational",
+        "inPage": false,
+        "where": "repair or replace section"
+      }
+    ],
+    "recommended": {
+      "title": "Causes of Roof Leaks in Sydney | Sydney Tile Roof Painting",
+      "meta": "Why Sydney roofs leak: cracked ridges, blocked valleys, broken tiles, failed flashings and gutters. See where each cause shows inside and how a roofer fixes it.",
+      "h1": "Causes of Roof Leaks in Sydney Homes"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "The Most Common Leak Causes in Sydney",
+        "what": "Open with a 40 to 60 word answer-first definition of a roof leak and its main causes. Add table rows for gutters and downpipes, skylights and vents, and poor installation. Add a short H3 under each cause and mention ridge repointing briefly with a link to /our-services/roof-repointing."
+      },
+      {
+        "action": "add",
+        "section": "Signs Your Roof Is Leaking Before the Ceiling Drips",
+        "what": "Describe ceiling stains, bubbling paint, damp insulation and mould as signs of a leaking ceiling. Keep it informational, with no DIY roof access advice."
+      },
+      {
+        "action": "add",
+        "section": "Why the Stain on Your Ceiling Is Not the Leak",
+        "what": "Explain how water runs along battens and sarking before it drips, using the ceiling water leak and leak on the ceiling terms naturally. Mention leak detection briefly and link to /our-services/roof-leak-detection."
+      },
+      {
+        "action": "add",
+        "section": "Gutters, Downpipes and Box Gutters That Overflow",
+        "what": "Explain how overflowing gutters push water back under the roof. Mention box gutters briefly and link to /what-is-a-box-gutter."
+      },
+      {
+        "action": "add",
+        "section": "Skylights, Vents and Pipe Penetrations",
+        "what": "Cover sealant and flashing failure around penetrations. Mention flashing repair briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "add",
+        "section": "Trees, Moss and Poor Workmanship",
+        "what": "Cover branch strikes, leaf build-up and poorly installed tiles or sheets. Mention lichen briefly and link to /what-causes-lichen-to-grow-on-your-roof, and mention metal roof rust briefly with a link to /colorbond-roof-repair."
+      },
+      {
+        "action": "add",
+        "section": "What to Do in the First Hours After a Leak",
+        "what": "Give safe indoor steps only: contain the water, move belongings and photograph the damage. Mention urgent storm help briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Matching the Cause to the Fix",
+        "what": "Turn this into a table of cause, typical fix and when repair may not be enough. Mention cost briefly and link to /how-does-roof-leak-repair-cost-vary-by-roof-type, and mention replacement briefly with a link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the business's 25 years of experience and its licence details once the client confirms the licence number, and keep the written quote and photographed inspection detail."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article schema with Person author Amir Aboueemehrizi, dateModified, BreadcrumbList and an Organization reference. Add FAQPage schema that mirrors the visible FAQs word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What are the most common causes of roof leaks in Sydney?",
+        "a": "On Sydney tile roofs, the most common causes of roof leaks are cracked ridge pointing and blocked or rusted valleys. On metal roofs, loose fixings along sheet laps and failed flashings are the usual culprits. Cracked or slipped tiles, often after storms, and failed flashings near walls, chimneys and pipes complete the list."
+      },
+      {
+        "q": "Why does my roof only leak in heavy rain?",
+        "a": "Long, wind driven rain reaches places normal rain does not. It pushes water sideways under tiles and past worn flashings that cope with short summer storms. Leaves from autumn also block valleys and gutters, so in winter the water has fewer places to drain and can back up into the roof."
+      },
+      {
+        "q": "Can I find the leak myself?",
+        "a": "Water travels before it drips, so the source is often far from the stain on your ceiling. Getting onto a steep, high, fragile or wet roof is risky. A professional leak detection, which starts from $98, inspects the roof, photographs what is found and provides a free written quote."
+      },
+      {
+        "q": "Why do older Sydney homes leak more often?",
+        "a": "Older roofs carry decades of weathered ridge mortar, rusted valleys and brittle tiles. As each part ages, every storm finds a new weak point, so leaks can appear in more than one place. Matching each leak to its real cause avoids paying for a repair that does not stop the water."
+      },
+      {
+        "q": "How is each cause of a roof leak fixed?",
+        "a": "Each cause has its own fix. Cracked ridges are repointed, blocked or rusted valleys are replaced, cracked or slipped tiles are replaced, failed flashings are resealed or replaced, and loose metal fixings are replaced. Fixing the wrong one wastes money, so the source should be confirmed before any repair starts."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "racv.com.au",
+        "note": "Covers six causes plus leak signs, first steps, insurance, reroofing and maintenance in 2,444 words, with Article and Organization schema."
+      },
+      {
+        "domain": "sydneyroofingcompany.com.au",
+        "note": "Writes from first-hand roofer experience about NSW homes, with dedicated H2s on tree damage, skylights and vents, and poor installation, backed by Person schema."
+      },
+      {
+        "domain": "rac.com.au",
+        "note": "Explains why even minor leaks should not be ignored and how to approach an insurance claim."
+      },
+      {
+        "domain": "cloud9roofing.com.au",
+        "note": "Uses question-style H2s, a TL;DR summary, an explanation of why the stain is not the leak, and a step-by-step guide to how a roofer traces a leak."
+      },
+      {
+        "domain": "scootsroofing.com.au",
+        "note": "Pairs Article and BreadcrumbList schema with customer reviews on the page, a trust layer our page lacks."
+      }
+    ]
+  },
+  "aiUsd": 0.2044,
+  "reportAt": "2026-12-28T08:08:27.779Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
