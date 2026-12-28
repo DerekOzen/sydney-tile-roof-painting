@@ -1,0 +1,1361 @@
+{
+  "pageId": "pg-44",
+  "path": "/when-can-you-safely-walk-on-a-freshly-painted-roof",
+  "keyword": "walking on a freshly painted roof",
+  "createdAt": "2026-12-28T05:12:08.191Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594823",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.ontimepainting.com.au/roof-painting/",
+      "domain": "ontimepainting.com.au",
+      "title": "Roof Painting & Restoration",
+      "position": 2
+    },
+    {
+      "url": "https://theroofingprofessionalswestside.com.au/faq-how-do-i-get-my-roof-painted/",
+      "domain": "theroofingprofessionalswestside.com.au",
+      "title": "Painting roofs in Sydney - why you should think twice",
+      "position": 3
+    },
+    {
+      "url": "https://www.adelaidehomepainting.com.au/how-a-freshly-painted-roof-protects-your-home-all-year-round/",
+      "domain": "adelaidehomepainting.com.au",
+      "title": "How a Freshly Painted Roof Protects Your Home All Year ...",
+      "position": 7
+    },
+    {
+      "url": "https://thinkingpaint.com.au/the-best-way-to-paint-a-metal-roof-a-complete-guide/",
+      "domain": "thinkingpaint.com.au",
+      "title": "The Best Way to Paint a Metal Roof: A Complete Guide",
+      "position": 8
+    },
+    {
+      "url": "https://urbnroofing.com.au/how-to-prepare-your-roof-for-painting/",
+      "domain": "urbnroofing.com.au",
+      "title": "How to prepare your roof for painting",
+      "position": 9
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roofs painted",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint roof tiles",
+      "volume": 1300,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "colorbond roof painting",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof painting reviews",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint colorbond roofs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roof painted",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "house roofs painted",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting house roof",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint a tiled roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint roof tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint roofing tiles",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "can you paint tile roofs",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "painting a roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "repaint roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spray painting roof",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0498,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594823",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:16:26.203Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.facebook.com/FuturePaintingFCoast/videos/another-roof-done-and-dusted-easily-over-100-roofs-under-the-belt-by-now-3-coats/40601602896154808/",
+        "domain": "facebook.com",
+        "title": "Another roof done and dusted! Easily over 100 roofs under the ...",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://www.ontimepainting.com.au/roof-painting/",
+        "domain": "ontimepainting.com.au",
+        "title": "Roof Painting & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://theroofingprofessionalswestside.com.au/faq-how-do-i-get-my-roof-painted/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Painting roofs in Sydney - why you should think twice",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://www.reddit.com/r/diynz/comments/pr1hwr/how_soon_after_painting_roof_will_rain_be_an_issue/",
+        "domain": "reddit.com",
+        "title": "How soon after painting roof will rain be an issue? : r/diynz",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://sydneytileroofpainting.com.au/when-can-you-safely-walk-on-a-freshly-painted-roof/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Walking on a Freshly Painted Roof | Drying Times",
+        "kind": "own"
+      },
+      {
+        "position": 6,
+        "url": "https://www.facebook.com/newypaintcrew/videos/re-roof-or-repaint-before-you-spend-big-on-a-new-roof-its-worth-asking-if-a-fres/1162936229785228/",
+        "domain": "facebook.com",
+        "title": "Re-Roof or Repaint? Roof Painting in Newcastle & Hunter Valley",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.adelaidehomepainting.com.au/how-a-freshly-painted-roof-protects-your-home-all-year-round/",
+        "domain": "adelaidehomepainting.com.au",
+        "title": "How a Freshly Painted Roof Protects Your Home All Year ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://thinkingpaint.com.au/the-best-way-to-paint-a-metal-roof-a-complete-guide/",
+        "domain": "thinkingpaint.com.au",
+        "title": "The Best Way to Paint a Metal Roof: A Complete Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://urbnroofing.com.au/how-to-prepare-your-roof-for-painting/",
+        "domain": "urbnroofing.com.au",
+        "title": "How to prepare your roof for painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.youtube.com/watch?v=gvrt2Zxj4Cs",
+        "domain": "youtube.com",
+        "title": "How to Walk on Tile Roofs SAFELY",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://shedblog.com.au/is-roof-painting-worth-it-sydney-experts-weigh-in/",
+        "domain": "shedblog.com.au",
+        "title": "Is Roof Painting Worth It? Sydney Experts Weigh In",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://abcpaintdeco.com.au/services/roof-painting/",
+        "domain": "abcpaintdeco.com.au",
+        "title": "Roof Painting Perth",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://coveragebydesign.com.au/how-to-paint-a-roof/",
+        "domain": "coveragebydesign.com.au",
+        "title": "How To Paint A Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://granddesignpainting.com.au/blog/want-to-paint-your-roof/",
+        "domain": "granddesignpainting.com.au",
+        "title": "Can You Paint a Roof Yourself? Camden Advice",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.facebook.com/Sydney.Painting.Experts.Pty.Ltd/videos/from-faded-and-weathered-to-fresh-modern-and-fully-protected-watch-this-roof-tra/28318333707856466/",
+        "domain": "facebook.com",
+        "title": "From faded and weathered to fresh, modern and fully protected ...",
+        "kind": "directory"
+      },
+      {
+        "position": 16,
+        "url": "https://adelaidepainters.website3.me/what-are-the-signs-that-your-roof-needs-repainting",
+        "domain": "adelaidepainters.website3.me",
+        "title": "What Are the Signs That Your Roof Needs Repainting?",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.irv2.com/threads/cure-time-before-walking-on-fiberglass-paint.1892208/",
+        "domain": "irv2.com",
+        "title": "Cure time before walking on fiberglass paint - iRV2 Forums",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://roofrestorersperth.com.au/posts/how-long-after-roof-painting-can-it-rain/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "How Long After Roof Painting Can It Rain?",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.irv2.com/threads/cure-time-before-walking-on-fiberglass-paint.1892208/",
+        "domain": "irv2.com",
+        "title": "Cure time before walking on fiberglass paint - iRV2 Forums",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://roofrestorersperth.com.au/posts/how-long-after-roof-painting-can-it-rain/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "How Long After Roof Painting Can It Rain?",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://rochele.com.au/service/tiled-roof-painting/",
+        "domain": "rochele.com.au",
+        "title": "Tile Roof Painting | ROCHELE®",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://www.facebook.com/groups/173750747824373/posts/944306477435459/",
+        "domain": "facebook.com",
+        "title": "How to safely walk on a metal roof for painting?",
+        "kind": "directory"
+      },
+      {
+        "position": 23,
+        "url": "https://www.youtube.com/watch?v=zEUXkaMLUWk",
+        "domain": "youtube.com",
+        "title": "How To Wash A Roof On A Newly Painted House!",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://paintpoint.com.au/how-roof-painting-works-from-pressure-wash-to-final-coat/",
+        "domain": "paintpoint.com.au",
+        "title": "How Roof Painting Works: From Pressure Wash to Final Coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://roofingexpert.co.nz/blog/roof-walking-damage-nz/",
+        "domain": "roofingexpert.co.nz",
+        "title": "Walking on Your Roof: Damage Risks in NZ",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://westpropainting.com.au/signs-that-indicate-that-your-roof-requires-a-new-paint/",
+        "domain": "westpropainting.com.au",
+        "title": "Signs That Indicate That Your Roof Requires a New Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://oz-roof.com.au/your-comprehensive-guide-to-painting-roof-tiles/",
+        "domain": "oz-roof.com.au",
+        "title": "Your Comprehensive Guide to Painting Roof Tiles",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://qqcpm.com.au/how-to-paint-a-roof/",
+        "domain": "qqcpm.com.au",
+        "title": "How to Paint a Roof: Step-by-Step Guide for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.youtube.com/watch?v=fFLgTpd-7Lo",
+        "domain": "youtube.com",
+        "title": "How To PAINT concrete tile roof",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://pristinewashing.com.au/services/roof-cleaning/painted-roof-cleaning/",
+        "domain": "pristinewashing.com.au",
+        "title": "Painted Roof Cleaning Mackay",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.mrhighlightsroofing.com.au/?post=how-to-maintain-a-painted-roof",
+        "domain": "mrhighlightsroofing.com.au",
+        "title": "How to Maintain a Painted Roof in Queensland",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://theroofingprofessionalswestside.com.au/the-perils-of-roof-restorations-in-sydney/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "The perils of roof restoration (also known as roof painting ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://www.waggapaintingservices.com.au/services/roof-painting",
+        "domain": "waggapaintingservices.com.au",
+        "title": "Roof Painting in Wagga Wagga, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://homeroofrestorations.com/blogs-the-risks-of-diy-roof-painting/",
+        "domain": "homeroofrestorations.com",
+        "title": "Safety Matters: Understanding the Risks of DIY Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.painttalk.com/threads/walking-on-roofs.11738/",
+        "domain": "painttalk.com",
+        "title": "walking on roofs | Professional Painting Contractors Forum",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://mossrooftreatment.com.au/roof-cleaning/painted",
+        "domain": "mossrooftreatment.com.au",
+        "title": "Pre-Painted Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.airroofing.com/staying-safe-on-your-roof/",
+        "domain": "airroofing.com",
+        "title": "Staying Safe on Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://gopaintingcompany.com/general-information/hot-roof-walking/",
+        "domain": "gopaintingcompany.com",
+        "title": "Hot Roof Walking",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://homepaintingservice.wixsite.com/dan-home-painting/post/roof-painting-services-in-melbourne-7-mistakes-that-shorten-the-life-of-a-painted-roof",
+        "domain": "homepaintingservice.wixsite.com",
+        "title": "7 Mistakes That Shorten the Life of a Painted Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://dupaint.com.au/how-to-paint-a-roof/",
+        "domain": "dupaint.com.au",
+        "title": "How to Paint a Roof | Dupaint Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.facebook.com/ecossepaint/videos/is-your-roof-looking-faded-worn-or-in-need-of-a-refresh-a-fresh-roof-coating-can/1823873395507117/",
+        "domain": "facebook.com",
+        "title": "Roof Painting Transformation in Brisbane: Fresh Roof Coating ...",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://setex.com.au/what-are-the-consequences-of-neglecting-roof-painting-safety/",
+        "domain": "setex.com.au",
+        "title": "Risks of Ignoring Roof Painting Safety: Protect Your Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.cougarpaws.com/blogs/blogs/will-walking-on-a-metal-roof-scratch-the-paint",
+        "domain": "cougarpaws.com",
+        "title": "Will Walking on a Metal Roof Scratch the Paint?",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://lifecoat.com.au/painting-process-sydney/",
+        "domain": "lifecoat.com.au",
+        "title": "7-Step Trusted Expert Painting Process – Roof & Interior ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://globalcote.com.au/roof-maintenance-after-painting-hack-that-doesnt-cost-a-cent/",
+        "domain": "globalcote.com.au",
+        "title": "Roof Maintenance after Painting (Hack that Doesn't Cost a ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://ipswichroofandgutters.com.au/the-process-of-roof-painting/",
+        "domain": "ipswichroofandgutters.com.au",
+        "title": "The Process Of Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.degrootroofpainting.com.au/frequently-asked-questions/",
+        "domain": "degrootroofpainting.com.au",
+        "title": "Frequently Asked Questions",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.suntuffcoatings.com.au/common-mistakes-in-roof-painting-how-to-avoid-them/",
+        "domain": "suntuffcoatings.com.au",
+        "title": "Common Mistakes in Roof Painting & How to Avoid Them",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.youtube.com/watch?v=_2TcVa9SNI0",
+        "domain": "youtube.com",
+        "title": "How To Walk On A Roof Safely [Roofer Tips]",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://unitedroofrestorations.com.au/what-you-should-know-before-repainting-your-roof-in-sydney/",
+        "domain": "unitedroofrestorations.com.au",
+        "title": "What You Should Know Before Repainting Your Roof In ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.leakyroof.com.au/blog/signs-your-roof-needs-painting",
+        "domain": "leakyroof.com.au",
+        "title": "Signs Your Roof Needs Painting - Canberra Roof Care Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://guttercleaningmelbourne.com.au/blog/can-you-climb-on-any-roof/",
+        "domain": "guttercleaningmelbourne.com.au",
+        "title": "Can You Climb on Any Roof? - Grayson's Gutter Cleaning",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.reddit.com/r/Roofing/comments/1avs4dv/is_it_safe_to_sit_and_readsmokedo_photography_on/",
+        "domain": "reddit.com",
+        "title": "Is it safe to sit and read/smoke/do photography on my roof? ...",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.rapidroofservices.com.au/the-benefits-of-painting-your-roof",
+        "domain": "rapidroofservices.com.au",
+        "title": "The Benefits of Painting Your Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://roofshield.com.au/roof-paint-colours-brisbane-gold-coast/",
+        "domain": "roofshield.com.au",
+        "title": "Roof Paint Colours Guide for Brisbane & Gold Coast",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.wixpainting.com.au/signs-your-roof-needs-repainting-mackay",
+        "domain": "wixpainting.com.au",
+        "title": "8 Signs Your Roof Needs Repainting in Mackay",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://thinkingpaint.com.au/the-best-way-to-paint-a-tile-roof-a-step-by-step-guide/",
+        "domain": "thinkingpaint.com.au",
+        "title": "The Best Way to Paint a Tile Roof: A Step-by-Step Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://homepulsegroup.com.au/blogs/",
+        "domain": "homepulsegroup.com.au",
+        "title": "Painting, Carpentry & Roofing Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.facebook.com/newypaintcrew/videos/newcastle-roof-tired-dont-replace-it-yet-a-fresh-coat-can-bring-a-faded-metal-ro/4375940235871567/",
+        "domain": "facebook.com",
+        "title": "Newcastle Roof Painting: Refresh Your Faded Metal ...",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "https://roofguardroofing.com.au/painting-roof-tiles-yourself-heres-why-you-shouldnt/",
+        "domain": "roofguardroofing.com.au",
+        "title": "DIY Roof Tile Painting: Why You Shouldn't",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://warepaintingroofs.com.au/what-to-expect-when-you-ask-a-professional-to-paint-your-roof/",
+        "domain": "warepaintingroofs.com.au",
+        "title": "What To Expect When You Ask A Professional To Paint ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.innovativeroofpainting.com.au/blog/",
+        "domain": "innovativeroofpainting.com.au",
+        "title": "Transform Your Home | Innovative Roof Painting | 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://westpropainting.com.au/steps-of-roof-painting-followed-by-professionals-in-their-job/",
+        "domain": "westpropainting.com.au",
+        "title": "Steps of Roof Painting Followed By Professionals in Their Job",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://lysaght.com/support-technical/support/installation/walking-roofs-during-installation",
+        "domain": "lysaght.com",
+        "title": "Walking on Roofs During Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=IVcbLpoY_xo",
+        "domain": "youtube.com",
+        "title": "How to walk on an old tile roof",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://roofrestorersperth.com.au/posts/can-you-walk-on-roof-tiles/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Can You Walk on Roof Tiles Without Cracking Them?",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://retroroof.com.au/blogs/",
+        "domain": "retroroof.com.au",
+        "title": "Roof Restoration Articles",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://perthroofquotes.com/guides/roof-safety-for-homeowners/",
+        "domain": "perthroofquotes.com",
+        "title": "Is It Safe to Walk on My Roof? Roof Safety for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://forum.homeone.com.au/viewtopic.php?f=1&t=56002",
+        "domain": "forum.homeone.com.au",
+        "title": "Walking on a Colourbond Roof - homeone Forum",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://novacoatpainting.com.au/roof-painting-cherrybrook",
+        "domain": "novacoatpainting.com.au",
+        "title": "Painters & Roof Painting Cherrybrook | Nova Coat",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://hardshoreexteriors.com/walk-on-restored-roof/",
+        "domain": "hardshoreexteriors.com",
+        "title": "When Is It Safe to Walk on My Restored Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.findmyroofer.com.au/roof-painting/",
+        "domain": "findmyroofer.com.au",
+        "title": "Roof painting: when it's worth it and what the job involves",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://skhomespropertycare.co.nz/blog/roof-painting-safety-height-nz",
+        "domain": "skhomespropertycare.co.nz",
+        "title": "Roof painting safety at height: what to expect - sk homes",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://primebuildingpainters.com/signs-its-time-for-roof-restoration-and-painting/",
+        "domain": "primebuildingpainters.com",
+        "title": "5 Signs It's Time for Roof Restoration and Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.instagram.com/reel/DL7AvKtvyPX/",
+        "domain": "instagram.com",
+        "title": "Spray and pray? Not us. We use a Dulux wet film comb after ...",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.colourmepainting.com.au/9-things-you-need-to-know-about-house-roof-painting",
+        "domain": "colourmepainting.com.au",
+        "title": "9 Things You Need to Know About House Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.adelaidehomepainting.com.au/blog/",
+        "domain": "adelaidehomepainting.com.au",
+        "title": "Painting Tips & Home Inspiration | Blog",
+        "kind": "competitor"
+      },
+      {
+        "position": 78,
+        "url": "https://askaboutroofing.com.au/how-to-walk-on-a-metal-roof/",
+        "domain": "askaboutroofing.com.au",
+        "title": "Walking On A Metal Roof: Everything You NEED To Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.facebook.com/newypaintcrew/videos/faded-roof-tiles-these-tiles-had-faded-to-a-tired-pink-over-the-years-watch-the-/1443114887933044/",
+        "domain": "facebook.com",
+        "title": "Faded Roof Tiles Restored to Dark Finish in Newcastle, Australia",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://roofpainting.stck.me/post/993364/What-to-Know-Before-Roof-Painting-in-Sydney",
+        "domain": "roofpainting.stck.me",
+        "title": "What to Know Before Roof Painting in Sydney - Oakley Barez",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=a1-60YkDRcU",
+        "domain": "youtube.com",
+        "title": "How to walk on a Tile Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://ucrampainting.com.au/roof-painting-and-why-you-should-leave-it-to-a-professional/",
+        "domain": "ucrampainting.com.au",
+        "title": "Roof Painting and why you Should Leave it to a Professional",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.sydneymetropainting.com.au/blog/",
+        "domain": "sydneymetropainting.com.au",
+        "title": "Blog | Painting Tips, Ideas & Inspiration",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://urbnroofing.com.au/roof-paint-how-to-prepare-roof-painting-in-increasing-curb-appeal-and-protect-your-home/",
+        "domain": "urbnroofing.com.au",
+        "title": "How to prepare roof painting in Increasing Curb Appeal",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.facebook.com/DRPaintGoldCoast/videos/essential-part-of-roof-painting/2801734789989052/",
+        "domain": "facebook.com",
+        "title": "Huge roof in reedy creek getting ready for paint. The most ...",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://rochele.com.au/service/roof-painting/",
+        "domain": "rochele.com.au",
+        "title": "Roof Painting Brisbane",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://roofrestorationnorthernsuburbs.com.au/can-you-walk-on-roof-tiles/",
+        "domain": "roofrestorationnorthernsuburbs.com.au",
+        "title": "Can You Walk on Roof Tiles? Safety Guide for Homeowners",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.vivifyroofing.com.au/roof-painting/how-long-does-roof-paint-last/",
+        "domain": "vivifyroofing.com.au",
+        "title": "How Long Does Roof Paint Last ?",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://homeroofrestorations.com/blogs-dos-and-donts-of-roof-painting/",
+        "domain": "homeroofrestorations.com",
+        "title": "Paint Your Roof: Dos And Don'ts Of Roof Painting",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://www.instagram.com/reel/DQHTTmNDlL6/?hl=en",
+        "domain": "instagram.com",
+        "title": "Can you walk on a roof without damaging it?",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://roofbros.com.au/blog/how-to-paint-a-roof/",
+        "domain": "roofbros.com.au",
+        "title": "Paint Your Roof Like a Pro: Essential Tools and Expert Tips",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.facebook.com/mikesroofandhousepaintinb/videos/finally-some-nice-sunshine-to-get-some-work-done-a-quick-before-and-after-shot-t/2448865572293085/",
+        "domain": "facebook.com",
+        "title": "Finally, some nice sunshine to get some work done a quick ...",
+        "kind": "directory"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=yTV5Tp2qI_Q",
+        "domain": "youtube.com",
+        "title": "Getting on Roofs EASY and SAFE! Painting A House.",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://www.reddit.com/r/Housepainting101/comments/1plbx9h/how_long_do_i_have_to_wait_before_i_can_start/",
+        "domain": "reddit.com",
+        "title": "How long do I have to wait before I can start walking on ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 5
+  },
+  "chosen": [
+    "https://www.ontimepainting.com.au/roof-painting/",
+    "https://theroofingprofessionalswestside.com.au/faq-how-do-i-get-my-roof-painted/",
+    "https://www.adelaidehomepainting.com.au/how-a-freshly-painted-roof-protects-your-home-all-year-round/",
+    "https://thinkingpaint.com.au/the-best-way-to-paint-a-metal-roof-a-complete-guide/",
+    "https://urbnroofing.com.au/how-to-prepare-your-roof-for-painting/"
+  ],
+  "chosenAt": "2026-12-28T05:16:27.576Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/when-can-you-safely-walk-on-a-freshly-painted-roof",
+    "ok": true,
+    "title": "Walking on a Freshly Painted Roof | Drying Times",
+    "meta": "How long roof paint takes to dry and cure, how weather changes it and when it is safe to walk on a newly painted roof.",
+    "h1": "When Can You Safely Walk on a Freshly Painted Roof?",
+    "headings": [
+      "H1: When Can You Safely Walk on a Freshly Painted Roof?",
+      "H2: Drying vs Curing Time",
+      "H2: Weather and Drying in Sydney",
+      "H2: Protecting the New Finish",
+      "H2: When to Call a Professional Roofer",
+      "H3: How long after painting can I walk on my roof?",
+      "H3: How long does roof paint take to dry?",
+      "H3: What happens if it rains after roof painting?"
+    ],
+    "words": 453,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.ontimepainting.com.au/roof-painting/",
+      "ok": true,
+      "title": "Roof Painting & Restoration | On Time Painting",
+      "meta": "Give your roof a new lease of life. Specialist roof painting and restoration across the Mid North Coast for lasting weather protection.",
+      "h1": "Bringing Your Roof Back to Life",
+      "headings": [
+        "H1: Bringing Your Roof Back to Life",
+        "H3: Honest Advice",
+        "H3: Peace of Mind",
+        "H3: Money Well Spent",
+        "H2: A Fresh Look From the Top Down",
+        "H3: Tile Roof Painting",
+        "H3: Metal Roof Painting",
+        "H3: Roof Colour Changes",
+        "H3: Sheds & Commercial Roofs",
+        "H2: Roof Restoration is More Than a Repaint",
+        "H3: It's the Little Things That Count",
+        "H3: What's Underneath Matters",
+        "H3: It's Not Just About Sunshine",
+        "H2: Looking Like New Again",
+        "H5: Craig G",
+        "H2: Our Painting Process",
+        "H3: Consult & Quote",
+        "H3: Clean & Prepare",
+        "H3: Prime & Coat",
+        "H3: Final Inspection",
+        "H2: Questions About Roof Painting?",
+        "H2: Looking to Transform Your Roof?"
+      ],
+      "words": 1025,
+      "faqs": 6,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://theroofingprofessionalswestside.com.au/faq-how-do-i-get-my-roof-painted/",
+      "ok": true,
+      "title": "Painting roofs in Sydney - why you should think twice",
+      "meta": "Painting tile roofs can pose many dangers. Not only does the painting peel with time, painting will cause leaks...",
+      "h1": "Why is painting roofs so common, and how (and why) is it done?",
+      "headings": [
+        "H1: Why is painting roofs so common, and how (and why) is it done?",
+        "H2: There are various reasons why people consider painting roofs. I do not do any roof painting &#8211; so my opinions h",
+        "H2: Looking for a roof restoration (AKA roof painting)?",
+        "H2: 2 responses to &#8220;FAQ – How do I get my roof painted?&#8221;",
+        "H3: Leave a Reply Cancel reply"
+      ],
+      "words": 1167,
+      "faqs": 0,
+      "schemaTypes": [
+        "ItemList",
+        "VideoObject",
+        "InteractionCounter",
+        "WatchAction",
+        "Person",
+        "ImageObject",
+        "SiteNavigationElement"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.adelaidehomepainting.com.au/how-a-freshly-painted-roof-protects-your-home-all-year-round/",
+      "ok": true,
+      "title": "How a Freshly Painted Roof Protects Your Home All Year Round | Adelaide Roof Painters",
+      "meta": "Learn how roof painting protects your home from UV, heat, moisture, mold, and weather damage. Discover why a freshly painted roof offers year-round protection for Adelaide homes.",
+      "h1": "How a Freshly Painted Roof Protects Your Home All Year Round",
+      "headings": [
+        "H1: How a Freshly Painted Roof Protects Your Home All Year Round",
+        "H2: Get A Free Estimate",
+        "H3: Why Choose Adelaide Home Painting",
+        "H2: Not convinced? See how our work speaks for itself.",
+        "H2: Recent Posts",
+        "H3: How a Full House Repaint Can Increase Property Value",
+        "H3: How Much Does It Cost to Paint a House in Adelaide in 2026?",
+        "H3: How Adelaide’s Climate Shortens Roof Lifespan (And How to Prevent It)",
+        "H3: Give Your Home a Complete Exterior Makeover: Roof, Exterior & Driveway Painting",
+        "H3: Is Driveway Painting Worth It? Cost vs Long-Term Benefits",
+        "H3: Signs Your Timber Deck Needs Restaining"
+      ],
+      "words": 1158,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://thinkingpaint.com.au/the-best-way-to-paint-a-metal-roof-a-complete-guide/",
+      "ok": true,
+      "title": "The Best Way to Paint a Metal Roof: Step-by-Step Guide",
+      "meta": "How to paint a metal roof with a complete step-by-step guide. Use Roof Protect and Metal Primer Plus for lasting results.",
+      "h1": "The Best Way to Paint a Metal Roof: A Complete Guide",
+      "headings": [
+        "H1: The Best Way to Paint a Metal Roof: A Complete Guide",
+        "H3: Why Paint Your Metal Roof?",
+        "H3: Step 1: Prepare the Roof",
+        "H3: Step 2: Addressing Rust on the Roof",
+        "H3: Step 3: Applying Roof Paint",
+        "H3: Step 4: Final Inspection and Maintenance",
+        "H3: Why Choose Thinking Paint for Your Metal Roof",
+        "H3: Conclusion",
+        "H2: Related articles",
+        "H3: Terracotta Roof Tiles vs Concrete: How to Tell Them Apart and Coat Them Right",
+        "H3: Loose Ridge Caps? When to Use Roof Tile Bedding Mortar or Flexible Pointing",
+        "H3: How to Paint a Concrete Driveway: Choosing a Coating That Lasts",
+        "H2: Your cart"
+      ],
+      "words": 992,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://urbnroofing.com.au/how-to-prepare-your-roof-for-painting/",
+      "ok": true,
+      "title": "How to prepare your roof for painting | Urbn Roofing",
+      "meta": "Paint your roof and protect it from the harsh sun and rain with these simple steps.Roof painting is a great way to protect your home.",
+      "h1": "How to prepare your roof for painting",
+      "headings": [
+        "H1: How to prepare your roof for painting",
+        "H2: Clean your roof - remove any dirt, leaves, or other debris",
+        "H2: Repair any damage that may need to be fixed before painting",
+        "H2: Protect areas of the roof that should not be painted, such as chimneys and vents",
+        "H2: Apply a primer to the roof surface to help the paint stick better",
+        "H2: Paint the roof using a high-quality exterior paint",
+        "H2: Inspect the work periodically to ensure it's holding up well",
+        "H2: Conclusion"
+      ],
+      "words": 1342,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "This blog page is the only result in the set written specifically about walking on a freshly painted roof. At 453 words, with 3 FAQs, no schema and no table, it is thinner than the ranking competitors, which average about 1,140 words and include Article and BreadcrumbList schema on 3 of 5 pages.",
+    "scoreNow": 48,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers drying vs curing, Sydney weather, protecting the finish and when to call a pro (4 H2s), but it does not cover recoat timing, what damage from early foot traffic looks like or how it is fixed, which competitors' process sections touch on (On Time Painting has 4 process H3s)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 10,
+        "max": 20,
+        "reason": "The owned phrase is in the title and is close in the H1, but the exact phrase 'walking on a freshly painted roof' does not appear in the body, and related terms such as 'roof painted' and 'spray painting roof' are not used."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 short FAQ answers, against 6 on ontimepainting.com.au and 0 on the other 4 competitors, and each answer is under 30 words."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 453 words the page is less than half the competitor range of 992 to 1,342 words."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "The page has a clear H2 structure, key takeaways and a quick answer block, but no table, and no competitor has one either, so a conditions table would be a gain."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema was detected, while 3 of 5 competitors carry Article or BlogPosting with Person and BreadcrumbList."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has a named author byline and an updated date, but the business's 25 years and licensed status are not shown, and ontimepainting.com.au displays a customer review."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Drying vs curing explained",
+        "evidence": "H2: Drying vs Curing Time, with 'Touch dry' and 'Cured' definitions"
+      },
+      {
+        "topic": "Product data sheet as the timing authority",
+        "evidence": "The product data sheet gives the recoat and foot traffic times for that coating."
+      },
+      {
+        "topic": "Sydney weather effect on drying",
+        "evidence": "H2: Weather and Drying in Sydney"
+      },
+      {
+        "topic": "Where to step if you must go up",
+        "evidence": "step on the lower part of the tile, not the edges"
+      },
+      {
+        "topic": "Coordinating trades after painting",
+        "evidence": "Ask before solar, antenna or air conditioning work"
+      },
+      {
+        "topic": "Rain after painting",
+        "evidence": "H3: What happens if it rains after roof painting?"
+      },
+      {
+        "topic": "When to call a professional",
+        "evidence": "H2: When to Call a Professional Roofer"
+      },
+      {
+        "topic": "Key takeaways summary",
+        "evidence": "Key takeaways: Touch dry is not the same as cured."
+      },
+      {
+        "topic": "Author and freshness",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "What happens if you walk on the roof too soon",
+        "why": "This is the core search intent of the owned keyword. None of the 5 competitors answer it, so it is clear information gain.",
+        "keywords": [
+          "walking on a freshly painted roof"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Conditions vs drying speed table",
+        "why": "No competitor has a table (0 of 5). A question-headed table of weather conditions vs effect on drying is an extractable asset.",
+        "keywords": [
+          "roof paint drying time"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Time between coats (recoat window) and why roofers stay off between coats",
+        "why": "Process sections on ontimepainting.com.au and urbnroofing.com.au cover the coating stages, and our page mentions recoat only in one line.",
+        "keywords": [
+          "roofs painted",
+          "painting a roof"
+        ],
+        "volume": 2900,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Spray-applied coats and foot traffic",
+        "why": "'spray painting roof' has 50 searches a month (informational). How coats are applied affects when the roof can be walked on.",
+        "keywords": [
+          "spray painting roof"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Repairing marks or scuffs from early foot traffic",
+        "why": "This is a natural follow-up question. It links to the repairs and painting money pages rather than becoming a DIY tutorial.",
+        "keywords": [
+          "walking on a freshly painted roof"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 0,
+        "priority": "medium"
+      },
+      {
+        "topic": "Gutter cleaning, pets and debris on a newly painted roof",
+        "why": "Our page has only one line on gutters. urbnroofing.com.au covers inspecting the work after painting.",
+        "keywords": [
+          "house roof painted"
+        ],
+        "volume": 110,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Safe access and fall risk on a slippery new coating",
+        "why": "Our page says call a pro when the roof is steep or wet. A short mention should link to the safety page rather than repeat its content.",
+        "keywords": [],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Expanded FAQ set",
+        "why": "ontimepainting.com.au answers 6 questions and our page answers 3.",
+        "keywords": [
+          "walking on a freshly painted roof"
+        ],
+        "volume": null,
+        "intent": "informational",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "walking on a freshly painted roof",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Title, opening paragraph and a new H2 on what happens if you walk on it too soon"
+      },
+      {
+        "keyword": "walking on a freshly painted",
+        "volume": null,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H1 and first sentence"
+      },
+      {
+        "keyword": "roofs painted",
+        "volume": 2900,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Recoat and stay-off section"
+      },
+      {
+        "keyword": "house roof painted",
+        "volume": 110,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Protecting the New Finish section"
+      },
+      {
+        "keyword": "painting a roof",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Drying vs Curing Time intro"
+      },
+      {
+        "keyword": "spray painting roof",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "New H3 on spray-applied coats"
+      }
+    ],
+    "recommended": {
+      "title": "Walking on a Freshly Painted Roof | Sydney Tile Roof Painting",
+      "meta": "How long to stay off a freshly painted roof in Sydney, drying vs curing, how weather changes it, where to step if you must, and how to protect the new coating.",
+      "h1": "Walking on a Freshly Painted Roof: When Is It Safe?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Intro",
+        "what": "Open with one answer-first sentence that uses 'walking on a freshly painted roof' and defines touch dry vs cured. Fix the duplicated 'Our our' in the professional section."
+      },
+      {
+        "action": "add",
+        "section": "What Happens If You Walk on Fresh Roof Paint Too Soon?",
+        "what": "Explain that early foot traffic can leave marks and lift the coating, which the page already states, and that the affected area then needs professional attention. Link 'roof painting service' to the painting money page."
+      },
+      {
+        "action": "add",
+        "section": "How Do Sydney Conditions Change Drying Time?",
+        "what": "Add a semantic table of conditions (warm and dry, cool, humid, shaded, still, heavy dew, shower before touch dry) against their effect on drying. Use qualitative effects only, with no invented hours."
+      },
+      {
+        "action": "improve",
+        "section": "Drying vs Curing Time",
+        "what": "Add a paragraph on the recoat window between coats once a house roof is painted, and explain why roofers time the second coat and any walking from the data sheet."
+      },
+      {
+        "action": "add",
+        "section": "Does a Spray-Applied Coat Change Foot Traffic Timing?",
+        "what": "Briefly explain that spray painting a roof still follows the data sheet foot traffic time. Refer readers to the product data sheet rather than quoting figures."
+      },
+      {
+        "action": "improve",
+        "section": "Protecting the New Finish",
+        "what": "Expand to cover clearing leaves and debris, keeping pets off and booking gutter work around the cure. Mention briefly and link to /which-roof-cleaning-method-is-safest-for-tiles for later cleaning."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Mention fall risk on a fresh coating briefly and link to /which-additional-safety-gear-is-crucial-for-safe-roof-painting. Add a trust line with the business's licensed status and 25 years in roof painting."
+      },
+      {
+        "action": "add",
+        "section": "Related reading in body prose",
+        "what": "Mention briefly and link to /can-you-paint-over-old-roof-paint where touch-ups are discussed, and to /our-services/concrete-tile-roof-painting where concrete tiles come up, with no new sections on those topics."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer FAQs",
+        "what": "Expand each answer to 40-60 words, answer-first, and add questions on stepping technique, trades after painting and gutters."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article schema with a Person author, dateModified, BreadcrumbList, and FAQPage schema that mirrors the visible FAQs verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long after painting can I walk on my roof?",
+        "a": "Follow the foot traffic time on the coating's product data sheet, because it varies by product and weather. Touch dry is not the same as cured, and curing often takes days to weeks. Walking on it too soon leaves marks and can lift the coating, so keep off for anything that can wait."
+      },
+      {
+        "q": "How long does roof paint take to dry?",
+        "a": "Roof paint can be touch dry within hours in warm, dry weather, but the coating underneath is still soft. Full curing, when the coating has hardened and reached its strength, takes much longer, often days to weeks depending on the product and the weather. Cool, humid, shaded or still days slow it down."
+      },
+      {
+        "q": "What happens if it rains after roof painting?",
+        "a": "Rain or a heavy dew before the coating is touch dry can mark or wash it. This is why roofers plan around the forecast and stop early on damp afternoons in Sydney. Once the coating is touch dry the risk drops, but it still needs time to cure fully."
+      },
+      {
+        "q": "Where should I step if I have to go on a freshly painted roof?",
+        "a": "Avoid going up until the coating has cured wherever you can. If you must go up, step on the lower part of the tile, not the edges. If the roof is steep, two storeys, fragile or wet, call a professional roofer rather than going up yourself."
+      },
+      {
+        "q": "Can solar, antenna or air conditioning work go ahead after painting?",
+        "a": "Ask before booking solar, antenna or air conditioning work on a newly painted roof. These trades walk on the tiles, and foot traffic before the coating has cured can leave marks or lift it. Time their visit around the foot traffic time on the product data sheet."
+      },
+      {
+        "q": "Is drying the same as curing for roof paint?",
+        "a": "No. Touch dry means the surface no longer feels tacky, even though the coating underneath is still soft. Cured means the coating has fully hardened and reached its strength. Roofers time the second coat and any walking from the recoat and foot traffic figures on the product data sheet."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ontimepainting.com.au",
+        "note": "Shows a 4-step painting process, 6 FAQs and a named customer review, which gives stronger trust and question coverage."
+      },
+      {
+        "domain": "theroofingprofessionalswestside.com.au",
+        "note": "Uses over 1,100 words of first-person, opinionated Sydney roofing advice plus video schema, which signals experience."
+      },
+      {
+        "domain": "adelaidehomepainting.com.au",
+        "note": "Carries Article schema with a Person author and BreadcrumbList on a 1,158-word post about a freshly painted roof."
+      },
+      {
+        "domain": "thinkingpaint.com.au",
+        "note": "Breaks the job into numbered H3 steps, including final inspection and maintenance, inside a 992-word guide with Article schema."
+      },
+      {
+        "domain": "urbnroofing.com.au",
+        "note": "Uses 6 descriptive H2s and 1,342 words, including inspecting the work after painting, with BlogPosting schema."
+      }
+    ]
+  },
+  "aiUsd": 0.1559,
+  "reportAt": "2026-12-28T05:17:34.924Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
