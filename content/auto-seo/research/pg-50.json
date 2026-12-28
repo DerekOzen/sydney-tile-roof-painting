@@ -1,0 +1,1642 @@
+{
+  "pageId": "pg-50",
+  "path": "/our-services/roof-repairs-eastern-suburbs",
+  "keyword": "roof repairs eastern suburbs",
+  "createdAt": "2026-12-28T05:22:19.133Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594841",
+  "serpDone": true,
+  "location": {
+    "code": 9056904,
+    "name": "Eastern Suburbs, SA"
+  },
+  "competitors": [
+    {
+      "url": "https://www.australianroofers.com/sydney/eastern-suburbs/",
+      "domain": "australianroofers.com",
+      "title": "Best Roofing Companies in Eastern Suburbs 2026",
+      "position": 1
+    },
+    {
+      "url": "https://www.sydneyeasternsuburbsroofing.com.au/roofing/",
+      "domain": "sydneyeasternsuburbsroofing.com.au",
+      "title": "Sydney Eastern Suburbs Roofing | Roofing Contractors ...",
+      "position": 2
+    },
+    {
+      "url": "https://www.theroofingprofessionalseastside.com.au/roof-repairs-eastern-suburbs/",
+      "domain": "theroofingprofessionalseastside.com.au",
+      "title": "Roof Repairs Eastern Suburbs",
+      "position": 3
+    },
+    {
+      "url": "https://everythingrg.com.au/eastern-suburbs-roof-repairs/",
+      "domain": "everythingrg.com.au",
+      "title": "Eastern Suburbs Roof Repairs",
+      "position": 4
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/roof-repairs-eastern-suburbs/",
+      "domain": "aussieroofrepairs.com.au",
+      "title": "Roof repairs Eastern Suburbs: licensed local roofers",
+      "position": 5
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "eastern roofing",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofers sydney",
+      "volume": 1300,
+      "difficulty": 8,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing supplies",
+      "volume": 1000,
+      "difficulty": 28,
+      "intent": "transactional",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "eme roofing",
+      "volume": 720,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing repairs sydney",
+      "volume": 720,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs",
+      "volume": 720,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing company sydney",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractors sydney",
+      "volume": 480,
+      "difficulty": 35,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing company",
+      "volume": 480,
+      "difficulty": 15,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roofing contractors",
+      "volume": 480,
+      "difficulty": 26,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "a&c roofing",
+      "volume": 390,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofers in sydney",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofers sydney",
+      "volume": 260,
+      "difficulty": 9,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialist sydney",
+      "volume": 260,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing specialists sydney",
+      "volume": 260,
+      "difficulty": 10,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof replacement sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof replacements sydney",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me roof repair sydney",
+      "volume": 170,
+      "difficulty": 6,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing in sydney",
+      "volume": 170,
+      "difficulty": 13,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney affordable roofing services",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak repair bunnings",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "anything roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "anz roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "east west roofing",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ian's roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "ians roofing",
+      "volume": 110,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing plumbers sydney",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney local roofers",
+      "volume": 110,
+      "difficulty": 17,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs sydney pty ltd",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "eastern roofing wantirna",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "eden roofing",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractor sydney",
+      "volume": 70,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof contractors sydney",
+      "volume": 70,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing contractor sydney",
+      "volume": 70,
+      "difficulty": 37,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs hornsby",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof installers sydney",
+      "volume": 50,
+      "difficulty": 7,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roofing companies sydney",
+      "volume": 50,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "niland roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiler sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tilers sydney",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofer near me chatswood",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs eastern suburbs",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "roofing eastern suburbs",
+      "volume": 20,
+      "difficulty": 41,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "east roofing",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof repair sydney",
+      "volume": 20,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs eastern suburbs sydney",
+      "volume": 10,
+      "difficulty": 11,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney reviews",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "bloom roofing",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0552,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594841",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T05:26:21.604Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.australianroofers.com/sydney/eastern-suburbs/",
+        "domain": "australianroofers.com",
+        "title": "Best Roofing Companies in Eastern Suburbs 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.sydneyeasternsuburbsroofing.com.au/roofing/",
+        "domain": "sydneyeasternsuburbsroofing.com.au",
+        "title": "Sydney Eastern Suburbs Roofing | Roofing Contractors ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roof-repairs-eastern-suburbs/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roof Repairs Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://everythingrg.com.au/eastern-suburbs-roof-repairs/",
+        "domain": "everythingrg.com.au",
+        "title": "Eastern Suburbs Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://aussieroofrepairs.com.au/roof-repairs-eastern-suburbs/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "Roof repairs Eastern Suburbs: licensed local roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/eastern-suburbs/",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://hipages.com.au/find/roof_repairs/sydney_eastern_suburbs_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Repairs & Restoration in Sydney Eastern ...",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://skydogroofing.com.au/locations/eastern-suburbs/",
+        "domain": "skydogroofing.com.au",
+        "title": "Roofing Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://samsroofing.com.au/locations/eastern-suburbs/",
+        "domain": "samsroofing.com.au",
+        "title": "Roofers in Eastern Suburbs | Repairs, Restoration & Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.crownroofers.com.au/areas/eastern-suburbs",
+        "domain": "crownroofers.com.au",
+        "title": "Roofing Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://www.localsearch.com.au/find/roofing-contractors/melbourne-eastern-suburbs-vic",
+        "domain": "localsearch.com.au",
+        "title": "10 BEST Roofing Contractors in Melbourne Eastern Suburbs ...",
+        "kind": "directory"
+      },
+      {
+        "position": 15,
+        "url": "https://www.jsjroofing.com.au/service-areas/eastern-suburbs/",
+        "domain": "jsjroofing.com.au",
+        "title": "Roof Repairs Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://easternsuburbsroofing.com.au/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "Eastern Suburbs Roofing Experts | #1 Local Roofing Restorers",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://easternsuburbsroofinggroup.com.au/",
+        "domain": "easternsuburbsroofinggroup.com.au",
+        "title": "Eastern Suburbs Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://slateandcopper.com.au/slate-roofs-eastern-suburbs/",
+        "domain": "slateandcopper.com.au",
+        "title": "Slate roofs Eastern Suburbs. Repairs, replacement and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.swrp.com.au/areas/eastern-suburbs-sydney",
+        "domain": "swrp.com.au",
+        "title": "Roof Plumber Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://easternsuburbsroofrestoration.com.au/",
+        "domain": "easternsuburbsroofrestoration.com.au",
+        "title": "Eastern Suburbs Roof Restoration | Roof Repair Experts | 20+ ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.firstclassslate.com.au/areas-serviced-eastern-suburbs/",
+        "domain": "firstclassslate.com.au",
+        "title": "Slate Roofing Experts | Eastern Suburbs NSW",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://aptroofing.com.au/",
+        "domain": "aptroofing.com.au",
+        "title": "APT Roofing PTY LTD | Roof Replacement and Roof Repair ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://fivestarroofing.com.au/sydney/locations/roofing-eastern-suburbs/",
+        "domain": "fivestarroofing.com.au",
+        "title": "Trusted Roofing in Eastern Suburbs of Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.airtasker.com/au/services/roof-repair/sydney-eastern-suburbs/",
+        "domain": "airtasker.com",
+        "title": "Find a roof repair professional in Sydney Eastern Suburbs",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://dbzcontracting.com.au/service-areas/eastern-suburbs",
+        "domain": "dbzcontracting.com.au",
+        "title": "Roofing Eastern Suburbs | Roof Repairs & Re-roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.bondibeachroofrepairs.com/",
+        "domain": "bondibeachroofrepairs.com",
+        "title": "Bondi Beach Roof Repairs / Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://easternmelbourneroofing.com.au/",
+        "domain": "easternmelbourneroofing.com.au",
+        "title": "Eastern Melbourne Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://proximityplumbing.com.au/roofing/matraville/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Roof & Gutter Repairs Matraville",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://youroofrepair.com.au/services/roof-repairs-eastern-suburbs/",
+        "domain": "youroofrepair.com.au",
+        "title": "Roof Repairs Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.easternsuburbsroofandgutters.com.au/",
+        "domain": "easternsuburbsroofandgutters.com.au",
+        "title": "Eastern Suburbs Roof and Gutters | Roof Repairs, Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.crownroofers.com.au/suburbs/bondi-junction/roof-repairs",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Repairs Bondi Junction — From $300, Licensed",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://roofrepairadl.com.au/areas/region/eastern-suburbs/",
+        "domain": "roofrepairadl.com.au",
+        "title": "Roof Repairs Eastern Suburbs Adelaide | Local Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://sydneyroofsrepair.com.au/roof-repairs-areas/eastern-suburbs/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Roof Repairs Eastern Suburbs Sydney | Coastal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://sydneyprestigeplumbing.com.au/roof-repairs-eastern-suburbs-sydney/",
+        "domain": "sydneyprestigeplumbing.com.au",
+        "title": "Roof Repairs Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://roofrestorationeasternsuburbs.com.au/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Roof Restoration Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://kangaroof.com.au/locations/eastern-suburbs/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Eastern Suburbs | Coastal Roofers - Kangaroof",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://sevenroofing.com.au/areas-we-serve/eastern-suburbs/",
+        "domain": "sevenroofing.com.au",
+        "title": "Roof Repairs & Restoration Eastern Suburbs Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.sydneyroofpainting.com.au/service-areas/eastern-suburbs",
+        "domain": "sydneyroofpainting.com.au",
+        "title": "Roof Painting Eastern Suburbs | Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://tomkatroofing.com.au/roofing-contractor/eastern-suburbs/",
+        "domain": "tomkatroofing.com.au",
+        "title": "Roofing Contractor Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.allseasonsroofrepair.com.au/",
+        "domain": "allseasonsroofrepair.com.au",
+        "title": "All Seasons Roofing & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://sydneywideroofingco.com.au/roofing-eastern-suburbs/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roofing Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://roofernearme.com.au/",
+        "domain": "roofernearme.com.au",
+        "title": "Roofer Sydney - Roof Repair & Roof Replacement in Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://actionroofing.com.au/roofers-in-eastern-suburbs/",
+        "domain": "actionroofing.com.au",
+        "title": "Roofers in Eastern Suburbs | Roof Repairs & Restorations",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.sydneyeasternsuburbsroofing.com.au/roofing/roof-repairs-sydney-eastern-suburbs/",
+        "domain": "sydneyeasternsuburbsroofing.com.au",
+        "title": "Roof Repairs Sydney Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://www.eastroofing.com.au/",
+        "domain": "eastroofing.com.au",
+        "title": "Melbourne Roofing | Melbourne Eastern Suburbs Roofing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.rooftopservices.com.au/",
+        "domain": "rooftopservices.com.au",
+        "title": "Roofing | Rooftop Services | New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.bloxmaintenanceworx.com.au/services/roof-restoration-eastern-suburbs/",
+        "domain": "bloxmaintenanceworx.com.au",
+        "title": "Roof Restoration Eastern Suburbs - Blox Maintenance Worx",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.airtasker.com/au/services/roofing/sydney-eastern-suburbs/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Sydney Eastern Suburbs",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://icareroofing.com.au/locations/eastern-suburbs",
+        "domain": "icareroofing.com.au",
+        "title": "Roofing Services Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://rooftogutter.com/areas/eastern-suburbs/",
+        "domain": "rooftogutter.com",
+        "title": "Roofing in Sydney's Eastern Suburbs — Bondi to Maroubra",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.easternsuburbsroofandgutters.com.au/roof-repairs-replacement",
+        "domain": "easternsuburbsroofandgutters.com.au",
+        "title": "Roof Repairs & Replacement in Sydney's Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.homeimprovement2day.com.au/directory/category/roofing-gutters/location/sa/adelaide-region/eastern-suburbs/",
+        "domain": "homeimprovement2day.com.au",
+        "title": "Roof & Gutter Services in the Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://easternsuburbsroofinggroup.com.au/about/",
+        "domain": "easternsuburbsroofinggroup.com.au",
+        "title": "Who We Are - Eastern Suburbs Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://easternsuburbsroofing.com.au/roofing-repairs/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "1 Colorbond, Terracotta & Tile Roofing Repairer",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://roofingcorp.net.au/",
+        "domain": "roofingcorp.net.au",
+        "title": "RoofingCorp | Sydney Roof Leak Detection & Repair Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 58,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roof-restoration-eastern-suburbs-sydney/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roof Restoration Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://eastwoodroofing.com.au/",
+        "domain": "eastwoodroofing.com.au",
+        "title": "Eastwood Roofing & Roof Repairs | Reliable Eastwood ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://hipages.com.au/find/roof_repairs_general_maintenance/sydney_eastern_suburbs_region",
+        "domain": "hipages.com.au",
+        "title": "Best Roof Maintenance Services in Sydney Eastern ...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://easternsuburbsroofrestoration.com.au/services/",
+        "domain": "easternsuburbsroofrestoration.com.au",
+        "title": "Our Specialised Services | Eastern Suburbs Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://proximityplumbing.com.au/roofing/bondi/",
+        "domain": "proximityplumbing.com.au",
+        "title": "Roof & Gutter Repairs Bondi",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://sydneyroofingandgutters.com.au/roofing-eastern-suburbs/",
+        "domain": "sydneyroofingandgutters.com.au",
+        "title": "Roofing Services Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://northernbeachesroofrestoration.com.au/",
+        "domain": "northernbeachesroofrestoration.com.au",
+        "title": "Northern Beaches Roofing & Roof Repairs | Reliable Northern ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.sydneyroofers.net.au/",
+        "domain": "sydneyroofers.net.au",
+        "title": "Sydney Roofers: Roof Repairs, Installation & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 67,
+        "url": "https://puremetalroofing.com.au/roof-repairs-eastern-suburbs-sydney/",
+        "domain": "puremetalroofing.com.au",
+        "title": "Roof Repairs Eastern Suburbs Sydney | Licensed & Insured",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://agraderoofing.com.au/locations/eastern-suburbs/",
+        "domain": "agraderoofing.com.au",
+        "title": "Eastern Suburbs Roof Restoration and Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://roofrestorationeasternsuburbs.com.au/services/roof-repairs/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Roof Repairs - Roof Restoration Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.northsideroofingrepairs.com.au/service-areas/epping/",
+        "domain": "northsideroofingrepairs.com.au",
+        "title": "Epping Roof Restoration - Proficient Roofing Service | Northside",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://auscityroofing.com.au/service-areas/roof-repairs-eastern-suburbs/",
+        "domain": "auscityroofing.com.au",
+        "title": "Roof Repairs Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://empireroofing.com.au/locations/eastwood-roofing-services",
+        "domain": "empireroofing.com.au",
+        "title": "Roofing & Roof Repairs Eastwood - Empire Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://everestroofrepairs.com.au/",
+        "domain": "everestroofrepairs.com.au",
+        "title": "Everest Roof Repairs: Roof Repair & Roof Restoration Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://tileandmetalroofing.com.au/eastern-sydney/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roof Repair Services in Eastern Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://kangaroof.com.au/locations/northern-suburbs/",
+        "domain": "kangaroof.com.au",
+        "title": "Roof Repairs Northern Suburbs Sydney | Expert Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://easternsuburbsroofing.com.au/about/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "About Eastern Suburbs Roofing Experts | Power Washing ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://easternsuburbsroofrestoration.com.au/about/",
+        "domain": "easternsuburbsroofrestoration.com.au",
+        "title": "About Us | 100% Customer Satisfaction",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.easternsuburbsroofandgutters.com.au/about",
+        "domain": "easternsuburbsroofandgutters.com.au",
+        "title": "About Us - Eastern Suburbs Roof and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://www.theroofingprofessionalseastside.com.au/roof-replacement-eastern-suburbs/",
+        "domain": "theroofingprofessionalseastside.com.au",
+        "title": "Roof Replacement Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://roofguardroofing.com.au/areas-we-service/south-eastern-suburbs/",
+        "domain": "roofguardroofing.com.au",
+        "title": "Roofing Services Across South Eastern Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://roofrestorationeasternsuburbs.com.au/about/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "About Us - Roof Restoration Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://www.roofandpowerco.com.au/service-areas/eastern-suburbs",
+        "domain": "roofandpowerco.com.au",
+        "title": "Roofing, Solar & Gutters Eastern Suburbs Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.roofmaintenancesydney.com.au/service-areas/regions/sydney-eastern-suburbs",
+        "domain": "roofmaintenancesydney.com.au",
+        "title": "Roofing services in Eastern Suburbs, Sydney | Mel One",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 86,
+        "url": "https://sydneyroofmend.com.au/areas/eastern-suburbs/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Eastern Suburbs NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://sydneytileroofpainting.com.au/our-services/roof-repairs-eastern-suburbs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Roof Repairs Eastern Suburbs | Coastal Roof Specialists",
+        "kind": "own"
+      },
+      {
+        "position": 88,
+        "url": "https://www.roofingdynamix.com.au/locations/roofers-eastern-suburbs/",
+        "domain": "roofingdynamix.com.au",
+        "title": "Roof Repair Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 89,
+        "url": "https://www.crownroofers.com.au/suburbs/cabramatta",
+        "domain": "crownroofers.com.au",
+        "title": "Roof Repairs & Replacement Cabramatta — Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://vertecroofing.com.au/roof-repairs/roof-repairs-eastern-suburbs-sydney",
+        "domain": "vertecroofing.com.au",
+        "title": "Roof Repairs Eastern Suburbs Sydney - Vertec Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://easternsuburbsroofing.com.au/replacement-installation-reroofing/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "Eastern Suburbs Re-Roofing & New Roof Installation",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://www.easternsuburbsroofandgutters.com.au/services",
+        "domain": "easternsuburbsroofandgutters.com.au",
+        "title": "Roofing & Gutter Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.youtube.com/watch?v=5wYakoVCqDs",
+        "domain": "youtube.com",
+        "title": "Sydney roofing stories prologue",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrestorationeasternsuburbs.com.au/services/",
+        "domain": "roofrestorationeasternsuburbs.com.au",
+        "title": "Services - Roof Restoration Eastern Suburbs",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://agraderoofing.com.au/locations/",
+        "domain": "agraderoofing.com.au",
+        "title": "Inner West & Eastern Suburbs Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 96,
+        "url": "https://easternsuburbsroofing.com.au/repointing/",
+        "domain": "easternsuburbsroofing.com.au",
+        "title": "Eastern Suburbs Roof Repointing & Rebedding",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 98,
+        "url": "https://sydneylocalroofers.com.au/",
+        "domain": "sydneylocalroofers.com.au",
+        "title": "Sydney Local Roofers: Sydney Roofers | Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 99,
+        "url": "https://www.youtube.com/watch?v=Is8ugwhVWBU",
+        "domain": "youtube.com",
+        "title": "Sydney Roof Repairs - who are the best roofers?",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 87
+  },
+  "chosen": [
+    "https://www.australianroofers.com/sydney/eastern-suburbs/",
+    "https://www.sydneyeasternsuburbsroofing.com.au/roofing/",
+    "https://www.theroofingprofessionalseastside.com.au/roof-repairs-eastern-suburbs/",
+    "https://everythingrg.com.au/eastern-suburbs-roof-repairs/",
+    "https://aussieroofrepairs.com.au/roof-repairs-eastern-suburbs/"
+  ],
+  "chosenAt": "2026-12-28T05:26:22.051Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/our-services/roof-repairs-eastern-suburbs",
+    "ok": true,
+    "title": "Roof Repairs Eastern Suburbs | Coastal Roof Specialists",
+    "meta": "Roof repairs across Sydney",
+    "h1": "Roof Repairs in Sydney's Eastern Suburbs",
+    "headings": [
+      "H1: Roof Repairs in Sydney's Eastern Suburbs",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Coastal Corrosion and Wind Driven Leaks",
+      "H2: Terraces, Units and Character Homes",
+      "H2: Recent Repair Jobs",
+      "H3: Why does my terrace leak at the parapet?",
+      "H3: How soon can you inspect a roof in Sydney's Eastern Suburbs?",
+      "H3: What does roof work typically cost in Sydney's Eastern Suburbs?",
+      "H3: What warranty comes with roof work in Sydney's Eastern Suburbs?",
+      "H3: What happens on the day of a roof job in Sydney's Eastern Suburbs?",
+      "H3: What maintenance keeps a roof in Sydney's Eastern Suburbs in good shape?",
+      "H2: Book a Roof Inspection"
+    ],
+    "words": 851,
+    "faqs": 6,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.australianroofers.com/sydney/eastern-suburbs/",
+      "ok": true,
+      "title": "Best Eastern Suburbs Roofers (Sydney) 2026 — Compare & Get Free Quotes",
+      "meta": "7 verified roofers serving Sydney&#x27;s Eastern Suburbs, ranked by the AustralianRoofers Trust Score. Filter by service and rating, compare, and send one quote request.",
+      "h1": "Best Roofing Companies in Eastern Suburbs 2026",
+      "headings": [
+        "H1: Best Roofing Companies in Eastern Suburbs 2026",
+        "H2: One request, the Sydney roofers you choose",
+        "H3: Tell us about the job",
+        "H3: Which firms would you like to hear from?",
+        "H3: Where should the quotes go?",
+        "H3: Request sent",
+        "H2: One request, up to 10 Sydney roofing companies",
+        "H2: Roof project cost estimator",
+        "H2: Looking elsewhere?",
+        "H2: Built for Australian homeowners",
+        "H3: Real Google reviews",
+        "H3: Verified contact details",
+        "H3: Free to use",
+        "H2: Guides for homeowners, builders & renovators",
+        "H2: Compare Sydney roofers"
+      ],
+      "words": 2907,
+      "faqs": 8,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "ItemList",
+        "RoofingContractor",
+        "AggregateRating"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.sydneyeasternsuburbsroofing.com.au/roofing/",
+      "ok": true,
+      "title": "Sydney Eastern Suburbs Roofing | Roofing Contractors Eastern Suburbs",
+      "meta": "Roof Repairs, Roof Restoration &amp; Complete Re-Roofing | Sydney Eastern Suburbs Roofing. Tile Roofs, Metal &amp; Colorbond, New and Recycled Slate.",
+      "h1": "Complete Roofing Services Sydney Eastern Suburbs",
+      "headings": [
+        "H1: Complete Roofing Services Sydney Eastern Suburbs",
+        "H4: One Step Ahead",
+        "H2: Why We Are The Best",
+        "H2: Our Google reviews",
+        "H4: Ian’s Eastern Suburbs Roofing",
+        "H2: What We Are Doing Better",
+        "H2: Request a free quote",
+        "H4: Sydney Eastern Suburbs Roofing | Roofing Contractors Eastern Suburbs",
+        "H2: Common Sydney Roofs",
+        "H3: tiles",
+        "H3: Steel",
+        "H3: Slate",
+        "H4: What People Say About Us",
+        "H2: Client Testimonials",
+        "H2: You can relax with Ian’s Eastern Suburbs Roofing",
+        "H4: We have lots of experience",
+        "H2: Recently Completed",
+        "H3: New Roof in Woolloomooloo",
+        "H3: Mercedes-Benz Alexandria Roof Replacement",
+        "H3: New Roof Bondi",
+        "H3: Sydney CBD Roofing",
+        "H3: Roof Renovation Maroubra",
+        "H3: New Tile Roof Maroubra"
+      ],
+      "words": 1652,
+      "faqs": 0,
+      "schemaTypes": [
+        "Product",
+        "Organization",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.theroofingprofessionalseastside.com.au/roof-repairs-eastern-suburbs/",
+      "ok": true,
+      "title": "Roof Repairs Eastern Suburbs | The Roofing Professionals Eastside",
+      "meta": "Get premium Roof Repairs Eastern Suburbs and get your yourself protected with a perfectly functioning cover over your head. Call us today on 0410 495 960!",
+      "h1": "",
+      "headings": [
+        "H2: Roof Repairs Eastern Suburbs",
+        "H3: Over 25 Years Of Roof Repairs In Eastern Suburbs",
+        "H3: The Number Choice For Roof Repairs In Eastern Suburbs",
+        "H3: Roof Repairs In The Eastern Suburbs Have Never Been Easier",
+        "H5: To learn more about our roof repairs in the Eastern Suburbs, call us today!"
+      ],
+      "words": 540,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject",
+        "product",
+        "aggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://everythingrg.com.au/eastern-suburbs-roof-repairs/",
+      "ok": true,
+      "title": "Eastern Suburbs Roof Repairs | Everything Roofing & Guttering",
+      "meta": "",
+      "h1": "Eastern Suburbs of Melbourne Roof Repairs and Replacement",
+      "headings": [
+        "H1: Eastern Suburbs of Melbourne Roof Repairs and Replacement",
+        "H2: Reliable Roofing and Guttering Solutions &#8211; Eastern Suburbs",
+        "H2: Our Services",
+        "H3: Roof Repairs and Replacements",
+        "H3: Gutter Repairs and Replacements",
+        "H3: Fascia Repairs and Replacements",
+        "H3: Tile Roof Restoration",
+        "H3: Metal Roofing Solutions",
+        "H3: Architectural Cladding"
+      ],
+      "words": 926,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization",
+        "ImageObject",
+        "PostalAddress",
+        "AggregateRating"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://aussieroofrepairs.com.au/roof-repairs-eastern-suburbs/",
+      "ok": true,
+      "title": "Roof Repairs Eastern Suburbs | Licensed Local Roofers & Fixed Quotes",
+      "meta": "Licensed Eastern Suburbs roofers: roof repairs, leak detection, tile and metal roofs, gutters and storm damage. Free inspection and fixed written quotes.",
+      "h1": "Roof repairs Eastern Suburbs: licensed local roofers",
+      "headings": [
+        "H1: Roof repairs Eastern Suburbs: licensed local roofers",
+        "H2: Do we cover your suburb?",
+        "H2: Roofing services in the Eastern Suburbs",
+        "H3: Roof leak detection & repair",
+        "H3: Tile roof repairs",
+        "H3: Metal & Colorbond roof repairs",
+        "H3: Roof restoration",
+        "H3: Gutters, downpipes & fascia",
+        "H3: Emergency & storm damage",
+        "H2: Roof repairs Eastern Suburbs: FAQs",
+        "H2: One real job, start to finish",
+        "H2: Book your free roof inspection today"
+      ],
+      "words": 925,
+      "faqs": 3,
+      "schemaTypes": [
+        "Service",
+        "RoofingContractor",
+        "PostalAddress",
+        "City",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The page is a solid local page for roof repairs in Sydney's Eastern Suburbs, with coastal leak and terrace content, 6 FAQs, a 15-suburb coverage list and 17 Google reviews, matching or beating the three direct roofer competitors on local specifics. It falls behind on schema (none, while all 5 competitors carry Organization or RoofingContractor markup), on real job write-ups (4 placeholders), on visible licence and experience proof, and on a breakdown of repairs by roof material.",
+    "scoreNow": 59,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 17,
+        "max": 25,
+        "reason": "The page covers leaks, flashings, slates, box gutters, coastal corrosion and terraces, but it has no tile, slate and metal repair breakdown (covered by 3 of 5 competitors) and no storm damage section (aussieroofrepairs covers it)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 14,
+        "max": 20,
+        "reason": "'Roof repairs eastern suburbs' (40/mo) is in the title, but the body only has 'Roof Repairs Across the Eastern Suburbs', and 'roofing eastern suburbs' (20/mo) and 'roof repairs eastern suburbs sydney' (10/mo) are not used as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 6 FAQs against 8 on australianroofers, 3 on aussieroofrepairs and 0 on the other three competitors, but the cost and warranty answers are thin."
+      },
+      {
+        "area": "Depth and length",
+        "points": 6,
+        "max": 10,
+        "reason": "At 851 words the page is below aussieroofrepairs (925), everythingrg (926), sydneyeasternsuburbsroofing (1,652) and australianroofers (2,907), and its 4 job cards hold no content yet."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 9,
+        "max": 15,
+        "reason": "There are 17 headings with a clear H2 flow, but there are 0 tables (australianroofers has 1), and the service H3s sit above the first H2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema, while all 5 competitors carry Organization or RoofingContractor markup, 4 have BreadcrumbList and 4 have AggregateRating."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows 5.0 from 17 Google reviews and photos before work, but no licence and no 25 years of experience, which theroofingprofessionalseastside ('Over 25 Years') and aussieroofrepairs ('licensed local roofers' in H1) both show."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Coastal leak causes and fixes",
+        "evidence": "H2: Coastal Corrosion and Wind Driven Leaks"
+      },
+      {
+        "topic": "Local housing types (terraces, units, character homes)",
+        "evidence": "H2: Terraces, Units and Character Homes"
+      },
+      {
+        "topic": "Leak detection pricing",
+        "evidence": "Leak detection from $98"
+      },
+      {
+        "topic": "Suburb coverage list",
+        "evidence": "Suburbs We Cover in the Eastern Suburbs: 15 suburbs across Waverley and Woollahra council areas"
+      },
+      {
+        "topic": "Google reviews",
+        "evidence": "Rated 5.0 from 17 Google reviews"
+      },
+      {
+        "topic": "Parapet and box gutter leaks",
+        "evidence": "H3: Why does my terrace leak at the parapet?"
+      },
+      {
+        "topic": "Service overview",
+        "evidence": "H3: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Photos and written quote before work",
+        "evidence": "for anything else you get photos and a written quote before work starts"
+      },
+      {
+        "topic": "Job day process",
+        "evidence": "H3: What happens on the day of a roof job in Sydney's Eastern Suburbs?"
+      },
+      {
+        "topic": "Booking form with roof type",
+        "evidence": "H2: Book a Roof Inspection with Concrete Tiles, Terracotta Tiles, Metal or Colorbond options"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Schema: RoofingContractor with areaServed, Service, BreadcrumbList, FAQPage",
+        "why": "All 5 competitors carry business schema, 4 have BreadcrumbList and AggregateRating, and our page has none.",
+        "keywords": [
+          "roof repairs eastern suburbs"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 5,
+        "priority": "high"
+      },
+      {
+        "topic": "Real completed Eastern Suburbs repair jobs",
+        "why": "sydneyeasternsuburbsroofing lists 6 completed jobs (e.g. New Roof Bondi) and aussieroofrepairs has 'One real job, start to finish', while our 4 job cards are still placeholders.",
+        "keywords": [
+          "roof repairs eastern suburbs"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repairs by roof material: terracotta, concrete tile and slate",
+        "why": "3 of 5 competitors split repairs by roof type (tiles, steel, slate; tile and metal roof repairs), and our page only mentions slate and terracotta in passing.",
+        "keywords": [
+          "roofing eastern suburbs"
+        ],
+        "volume": 20,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Visible licence and years of experience",
+        "why": "theroofingprofessionalseastside headlines 'Over 25 Years' and aussieroofrepairs puts 'licensed' in its H1, while our page shows neither, although the client has a licence and 25 years in business.",
+        "keywords": [
+          "roof repairs eastern suburbs sydney"
+        ],
+        "volume": 10,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or restore decision table",
+        "why": "australianroofers carries a cost estimator table, our page has 0 tables, and the Nifty ruleset requires one decision table on every money page.",
+        "keywords": [
+          "roof repairs eastern suburbs"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Metal and Colorbond roof repairs",
+        "why": "3 competitors cover metal roofs. This topic is owned by /colorbond-roof-repair, so it should be a short mention with a link.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Ridge capping and pointing on older tile roofs",
+        "why": "This is a common tile roof repair on Eastern Suburbs character homes. It is owned by /our-services/roof-repointing, so it should be a mention with a link.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs eastern suburbs",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, and verbatim in the opening paragraph and the new materials section"
+      },
+      {
+        "keyword": "roofing eastern suburbs",
+        "volume": 20,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Terraces, Units and Character Homes section"
+      },
+      {
+        "keyword": "roof repairs eastern suburbs sydney",
+        "volume": 10,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "meta description and the Recent Repair Jobs intro"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Eastern Suburbs | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Sydney's Eastern Suburbs, from Bondi to Vaucluse. Leaks, salt worn flashings, slipped slates and box gutters. Leak detection from $98. Book now.",
+      "h1": "Roof Repairs in Sydney's Eastern Suburbs"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs Across the Eastern Suburbs",
+        "what": "Open with the exact phrase 'roof repairs eastern suburbs' in a one-sentence definition of what we fix, then state the licence and 25 years in business. The licence number is a client input and must not be invented."
+      },
+      {
+        "action": "add",
+        "section": "Terracotta, Concrete Tile and Slate Roof Repairs",
+        "what": "Add an H3 for each material covering the faults we fix on it in Waverley and Woollahra homes. For metal roofs, mention them briefly and link to /colorbond-roof-repair, and for ridge capping, link to /our-services/roof-repointing."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Eastern Suburbs Roof?",
+        "what": "Add a real table with the columns roof condition, what we recommend, and next step, built only from confirmed client facts. For replacement, mention it briefly and link to /our-services/roof-replacement."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Repair Jobs",
+        "what": "Replace the 4 placeholders with real jobs (suburb, problem, fix, photo) supplied by the client. Do not publish the section until real jobs exist."
+      },
+      {
+        "action": "improve",
+        "section": "Coastal Corrosion and Wind Driven Leaks",
+        "what": "Add one paragraph on storm damage to exposed beach roofs, then mention it briefly and link to /emergency-roof-repairs. For valley and chimney work, mention it briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Terraces, Units and Character Homes",
+        "what": "Work 'roofing eastern suburbs' into a natural sentence about shared parapets and box gutters on Paddington and Bondi terraces."
+      },
+      {
+        "action": "improve",
+        "section": "What does roof work typically cost in Sydney's Eastern Suburbs?",
+        "what": "Keep the $98 and $999* figures, explain that roof type, access and scope drive the quote, then mention it briefly and link to /roof-repairs-cost-sydney."
+      },
+      {
+        "action": "add",
+        "section": "Structured data",
+        "what": "Add RoofingContractor schema with areaServed for the 15 listed suburbs and no street address, plus Service, BreadcrumbList, and FAQPage that mirrors the visible FAQs verbatim. Add AggregateRating only if it matches the Google Business Profile."
+      },
+      {
+        "action": "improve",
+        "section": "Reviews From Local Customers",
+        "what": "Show 2 or 3 real Google reviews from Eastern Suburbs customers, pulled from the connected Business Profile and never written by us."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why does my terrace leak at the parapet?",
+        "a": "Parapet leaks usually come from a failed flashing where the roof meets the wall, or from a blocked or rusted box gutter behind it. Terraces in Paddington and Bondi share walls, parapets and box gutters with their neighbours, so we find the source first. Leak detection starts from $98."
+      },
+      {
+        "q": "Why do Eastern Suburbs roofs leak in wind driven rain?",
+        "a": "Strong winds off the ocean push rain sideways, under tiles and past flashings that would stay dry inland. Salt then works on metal flashings, valley irons, fixings and gutters. Most coastal leaks are fixed by resealing or replacing flashings, refixing lifted tiles or slates, and replacing corroded valleys."
+      },
+      {
+        "q": "What does a roof repair cost in Sydney's Eastern Suburbs?",
+        "a": "It depends on the roof. Leak detection starts from $98 and roof painting from $999*. For any other work, you get photos of what we found and a written quote before anything starts, so you know the scope and price up front. *Terms and conditions apply, so please call for details."
+      },
+      {
+        "q": "Which Eastern Suburbs areas do you cover?",
+        "a": "We repair roofs across the Waverley and Woollahra council areas, including Bellevue Hill, Bondi, Bondi Beach, Bondi Junction, Bronte, Darling Point, Double Bay, Edgecliff, Paddington, Point Piper, Queens Park, Tamarama, Vaucluse, Waverley and Woollahra. Tell us your suburb when you book your inspection."
+      },
+      {
+        "q": "What warranty comes with roof work in the Eastern Suburbs?",
+        "a": "Each job carries its own warranty terms, and they are set out in writing on the quote before we start. That way you know exactly what is covered for your repair, painting or restoration before you approve the work. Ask us to explain any term you are unsure about."
+      },
+      {
+        "q": "What happens on the day of a roof repair?",
+        "a": "Access and safety gear go up first, and plants and paths are protected. The repair is then carried out, the site is cleaned, and you receive photos of the finished result. If you have an urgent leak, mention it when you call, because urgent leaks get priority booking."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "australianroofers.com",
+        "note": "It runs 2,907 words, 8 FAQs, a cost estimator table, and RoofingContractor, ItemList and AggregateRating schema."
+      },
+      {
+        "domain": "sydneyeasternsuburbsroofing.com.au",
+        "note": "It shows 6 named completed jobs (Bondi, Maroubra, Woolloomooloo) and splits roofs into tiles, steel and slate."
+      },
+      {
+        "domain": "theroofingprofessionalseastside.com.au",
+        "note": "It puts 'Over 25 Years Of Roof Repairs In Eastern Suburbs' in a heading and backs the page with Organization and aggregateRating schema."
+      },
+      {
+        "domain": "everythingrg.com.au",
+        "note": "It lists separate repair services by component, including gutters and fascia, but it targets Melbourne's Eastern Suburbs, not Sydney."
+      },
+      {
+        "domain": "aussieroofrepairs.com.au",
+        "note": "It puts 'licensed local roofers' in its H1, splits repairs by tile and metal, walks through one real job start to finish, and carries Service and RoofingContractor schema."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "Storm damage on exposed coastal roofs",
+        "path": "/what-to-document-after-storm-damage-roof",
+        "owner": "storm damage to your"
+      },
+      {
+        "keyword": "recommended H1: Roof Repairs in Sydney's Eastern Suburbs",
+        "path": "/our-services/roof-repair",
+        "owner": "roof repairs sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.2081,
+  "reportAt": "2026-12-28T05:27:34.247Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
