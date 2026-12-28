@@ -1,0 +1,1729 @@
+{
+  "pageId": "pg-93",
+  "path": "/can-rubber-roof-paint-be-used-on-metal-roofs",
+  "keyword": "rubber roof paint on metal roofs",
+  "createdAt": "2026-12-28T06:47:37.979Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594979",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://liquidrubberdiy.com.au/collections/roofs",
+      "domain": "liquidrubberdiy.com.au",
+      "title": "Waterproof, Restore and Heat-Protect Your Roof.",
+      "position": 1
+    },
+    {
+      "url": "https://inlandcoatings.com/resources/blog/what-is-the-best-coating-for-metal-roofs/",
+      "domain": "inlandcoatings.com",
+      "title": "What Is the Best Coating for Metal Roofs? | Inland",
+      "position": 4
+    },
+    {
+      "url": "https://waterproofingfew.com.au/waterproofing-product-metal-roof/",
+      "domain": "waterproofingfew.com.au",
+      "title": "Best Waterproofing Membrane for Leaking Metal Roofs",
+      "position": 5
+    },
+    {
+      "url": "https://www.desertcart.com.au/products/777117249-liquid-rubber-color-roof-sealant-elastomeric-waterproof-small-repair-coating-for-flat-low-slope-metal-roofs-flexible-uv-stable-membrane-barn-red-1-quart",
+      "domain": "desertcart.com.au",
+      "title": "Liquid Rubber Color Roof Sealant Flat And Metal Roofs Barn",
+      "position": 7
+    },
+    {
+      "url": "https://singhroofingsupplies.com.au/product/rgl-xtreme-roof-paint/",
+      "domain": "singhroofingsupplies.com.au",
+      "title": "RGL XTREME Roof Paint | High Gloss Acrylic Roof Coating",
+      "position": 8
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "coating for roof",
+      "volume": 2900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof seals",
+      "volume": 1900,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof waterproofing",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "silicone on roof",
+      "volume": 480,
+      "difficulty": 6,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "silicone roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water proof roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproof roof",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sealants",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sealers",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles sealer",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sealants",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "seal roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "seal roofing",
+      "volume": 320,
+      "difficulty": 1,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing for roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing roof",
+      "volume": 320,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "liquid applied waterproofing membranes",
+      "volume": 170,
+      "difficulty": 11,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on roof sealer",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on roof waterproofing",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof coating waterproof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint sealant",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof paint sealer",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sealing paint",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof waterproof paint",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof waterproofing paint",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing paint sealer",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproof roof coating",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproofing paint for roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproofing paint roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproofing roof coating",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproof paint roof",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof rubber seal",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sealing spray",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof spray",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof spray sealant",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing sealant",
+      "volume": 140,
+      "difficulty": 10,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rubber roofing sealant",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rubber sealant for roofs",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "seal rubber roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing a rubber roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealing rubber roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spray roof sealant",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "spray roof sealer",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "coating roof",
+      "volume": 110,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "home roof paint",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof coating",
+      "volume": 110,
+      "difficulty": 4,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak roof sealant",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak sealer for roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof sealant",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof sealer",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaky roof sealant",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "paint on rubber roof coating",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak seal",
+      "volume": 90,
+      "difficulty": 1,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak sealant",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak sealer",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof rubber paint",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sealant leaks",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof sealer for leaks",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofing leak sealer",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rtt sealant",
+      "volume": 90,
+      "difficulty": 3,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "rubber paint for roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "seal roof leak",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "sealant for metal roof",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water proof roof sheet",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproof sheet roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "waterproof sheets for roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "metal roof waterproofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0565,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594979",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:51:24.400Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://liquidrubberdiy.com.au/collections/roofs",
+        "domain": "liquidrubberdiy.com.au",
+        "title": "Waterproof, Restore and Heat-Protect Your Roof.",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://www.facebook.com/groups/roofingindustry/posts/2552515308445473/",
+        "domain": "facebook.com",
+        "title": "Spray on rubber over metal roof pros and cons?",
+        "kind": "directory"
+      },
+      {
+        "position": 3,
+        "url": "https://www.reddit.com/r/centuryhomes/comments/u7jyc2/rubberized_coating_for_leaky_metal_porch_roof/",
+        "domain": "reddit.com",
+        "title": "Rubberized coating for leaky metal porch roof?",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://inlandcoatings.com/resources/blog/what-is-the-best-coating-for-metal-roofs/",
+        "domain": "inlandcoatings.com",
+        "title": "What Is the Best Coating for Metal Roofs? | Inland",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://waterproofingfew.com.au/waterproofing-product-metal-roof/",
+        "domain": "waterproofingfew.com.au",
+        "title": "Best Waterproofing Membrane for Leaking Metal Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.youtube.com/watch?v=k9Sqy3g9NAM",
+        "domain": "youtube.com",
+        "title": "Never Coat a Metal Roof to fix leaks",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://www.desertcart.com.au/products/777117249-liquid-rubber-color-roof-sealant-elastomeric-waterproof-small-repair-coating-for-flat-low-slope-metal-roofs-flexible-uv-stable-membrane-barn-red-1-quart",
+        "domain": "desertcart.com.au",
+        "title": "Liquid Rubber Color Roof Sealant Flat And Metal Roofs Barn",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://singhroofingsupplies.com.au/product/rgl-xtreme-roof-paint/",
+        "domain": "singhroofingsupplies.com.au",
+        "title": "RGL XTREME Roof Paint | High Gloss Acrylic Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 9,
+        "url": "https://www.duluxtrade.com.au/technical-advice/application/roof-application-guides/roof-coating-system-for-metal-and-commercial-roofs/",
+        "domain": "duluxtrade.com.au",
+        "title": "Residential and Commercial Metal Roof Application Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.instagram.com/popular/rubberized-coating-for-metal-roof/",
+        "domain": "instagram.com",
+        "title": "Rubberized Coating For Metal Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 11,
+        "url": "https://www.paintworld.com.au/products/nutech-flexishield-roof-coating-matt-15ltr",
+        "domain": "paintworld.com.au",
+        "title": "Nutech FlexiShield Roof Coating Matt 15Ltr - Paint World",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://arprofessionalpainting.com.au/roof-sealant-paint-for-australian-weather-conditions/",
+        "domain": "arprofessionalpainting.com.au",
+        "title": "Roof Sealant Paint for Harsh Australian Weather",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://paints4trade.com/blogs/how-to-apply-liquid-rubber-roof-paint",
+        "domain": "paints4trade.com",
+        "title": "How To Apply Liquid Rubber Roof Paint",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://rubber-paint.com/pages/metal-protection-rust-proofing",
+        "domain": "rubber-paint.com",
+        "title": "Rust-Proof Rubber Paint for Metal Roofs, Fences & Gates",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://energystar.com.au/pages/industrial-roof-coatings",
+        "domain": "energystar.com.au",
+        "title": "Industrial Roof Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://soudal.com.au/how-to-seal-a-metal-roof-against-water-leaks/",
+        "domain": "soudal.com.au",
+        "title": "How to Seal a Metal Roof Against Water Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.liquidrubbermelb.com.au/waterproof-coating-metal-roof/",
+        "domain": "liquidrubbermelb.com.au",
+        "title": "Waterproof Coating for Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://liquidrubberkits.com/roof-kit",
+        "domain": "liquidrubberkits.com",
+        "title": "DIY Roof Waterproofing & Paint Kit",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://shieldcoat.com.au/roof-paint-systems/",
+        "domain": "shieldcoat.com.au",
+        "title": "Roof Paint & Roof Coating Systems",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.dulux.com.au/specifier/products/acratex-roofing/",
+        "domain": "dulux.com.au",
+        "title": "Acratex roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.accio.com/plp/rubber-roof-coating-for-metal-roof",
+        "domain": "accio.com",
+        "title": "Rubber Roof Coating for Metal Roof: Durable & UV Resistant",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://rttsealant.com/collections/roof",
+        "domain": "rttsealant.com",
+        "title": "Learn how to waterproof your metal roof. - RTT Sealant",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://harbourpaintingsolutions.com.au/best-coatings-for-metal-roofs/",
+        "domain": "harbourpaintingsolutions.com.au",
+        "title": "Best Coatings for Metal Roofs That Last",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://oz-roof.com.au/can-you-paint-a-metal-roof/",
+        "domain": "oz-roof.com.au",
+        "title": "Can You Paint a Metal Roof? Expert Guide for a Perfect ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://blog.rooroofing.com.au/roof-coating-sealing-difference",
+        "domain": "blog.rooroofing.com.au",
+        "title": "Roof Coating vs. Roof Sealing: What's the Difference?",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://inlandcoatings.com/resources/blog/applying-rc-2000-rubber-roof-coating-to-your-metal-roof-in-the-wet-months/",
+        "domain": "inlandcoatings.com",
+        "title": "Inland - Applying Rubber Roof Coating in Wet Months",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.facebook.com/100089192648142/posts/7-steps-to-rubberise-a-metal-roof-plan-ahead-for-a-dry-day-its-never-a-good-idea/160366643613090/",
+        "domain": "facebook.com",
+        "title": "7 Steps to Rubberise a Metal Roof Plan Ahead for a Dry ...",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://www.youtube.com/watch?v=eRVMXcfwRY0",
+        "domain": "youtube.com",
+        "title": "Roof Coating Restoration over Metal Application Instructions",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://globalcote.com.au/how-to-paint-a-metal-roof/",
+        "domain": "globalcote.com.au",
+        "title": "How to Paint a Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://mpcpainting.com.au/roof-painting/",
+        "domain": "mpcpainting.com.au",
+        "title": "Roof Painting Melbourne with Rust Protection & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.youtube.com/watch?v=DxiXFmAe3_E",
+        "domain": "youtube.com",
+        "title": "Butyl Liquid Rubber: Easy Metal Roof Coating & Leak Fix",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://jagpaintingsolutions.com/best-coatings-for-metal-roofs/",
+        "domain": "jagpaintingsolutions.com",
+        "title": "Best Coatings for Metal Roofs in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://hipages.com.au/article/how_to_paint_metal_roof",
+        "domain": "hipages.com.au",
+        "title": "How to paint a metal roof the right way",
+        "kind": "directory"
+      },
+      {
+        "position": 34,
+        "url": "https://shieldcoat.com.au/products/rustshield-al/",
+        "domain": "shieldcoat.com.au",
+        "title": "Rustshield AL | Self-Priming Rusty Metal Roof Coating",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://www.coating.com.au/rubber-coating-australia/",
+        "domain": "coating.com.au",
+        "title": "Liquid Rubber Paint Australia - Coating.com",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://roofseal.com.au/roof-coatings/",
+        "domain": "roofseal.com.au",
+        "title": "Roof Coatings Australia | Ellemex & Reflect",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.liquidrubbermelb.com.au/metal-roof-coating-to-stop-leaks/",
+        "domain": "liquidrubbermelb.com.au",
+        "title": "Metal Roof Coating to Stop Leaks - Liquid Rubber Waterproofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.smartroofrestorationbrisbane.com.au/guide-to-metal-roof-restoration-australia/",
+        "domain": "smartroofrestorationbrisbane.com.au",
+        "title": "Metal Roof Restoration in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://liquidrubbercoatings.com.au/pages/roofs",
+        "domain": "liquidrubbercoatings.com.au",
+        "title": "Industrial Roof Waterproofing - Liquid Rubber Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.youtube.com/watch?v=7eg9wxCPun8",
+        "domain": "youtube.com",
+        "title": "Does Rubberized Roof Coating Work?",
+        "kind": "directory"
+      },
+      {
+        "position": 41,
+        "url": "https://shopliquidrubber.com/blogs/posts/repairing-a-metal-roof",
+        "domain": "shopliquidrubber.com",
+        "title": "Metal Roof Repair: Leaks, Seams and Sealing Rusted Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://waterproofingfew.com.au/waterproof-metal-roof-melbourne/",
+        "domain": "waterproofingfew.com.au",
+        "title": "Effective Waterproofing Membranes for Your Metal Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://inlandcoatings.com/resources/blog/can-you-coat-a-rubber-roof/",
+        "domain": "inlandcoatings.com",
+        "title": "Can You Coat a Rubber Roof? - Inland Coatings",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://globalcote.com.au/how-to-apply-a-roof-membrane-to-metal-roof-surface/",
+        "domain": "globalcote.com.au",
+        "title": "Metal Roof Membrane Application: What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://arprofessionalpainting.com.au/painting-a-rusted-metal-roof-in-coastal-australia/",
+        "domain": "arprofessionalpainting.com.au",
+        "title": "Paint Rusted Metal Roof Coastal Australia Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://diywaterproofing.com.au/blogs/diy-projects/diy-roof-revolution-with-liquid-rubber",
+        "domain": "diywaterproofing.com.au",
+        "title": "Why Liquid Rubber is Taking the Metal Roof Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://www.roofcoonline.com/blog/rubber-roof-coating/",
+        "domain": "roofcoonline.com",
+        "title": "A Rubber Roof Coating Can Enhance roof Durability",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://www.facebook.com/100089370097142/videos/%EF%B8%8Frubberized-roof-paint-with-solvent-base-%EF%B8%8Fsay-goodbye-to-rust-and-leaks-we-trave/1127045913023579/",
+        "domain": "facebook.com",
+        "title": "Rubberized Roof Paint: Stop Leaks & Rust with 10-Year ...",
+        "kind": "directory"
+      },
+      {
+        "position": 49,
+        "url": "https://www.youtube.com/watch?v=KIS1p_Ee-7Q",
+        "domain": "youtube.com",
+        "title": "Applying a Liquid Rubber Membrane to a Shed Roof! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://www.liquidrubbershop.com.au/gutter-and-roof",
+        "domain": "liquidrubbershop.com.au",
+        "title": "500",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://dupaint.com.au/how-to-paint-a-metal-roof/",
+        "domain": "dupaint.com.au",
+        "title": "How to Paint a Metal Roof - The Right Way",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://www.liquidrubbermelb.com.au/liquid-rubber/roof-waterproofing/",
+        "domain": "liquidrubbermelb.com.au",
+        "title": "Roof & Rooftop Waterproofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://sydneytileroofpainting.com.au/can-rubber-roof-paint-be-used-on-metal-roofs/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Rubber Roof Paint on Metal Roofs | Pros and Cons",
+        "kind": "own"
+      },
+      {
+        "position": 54,
+        "url": "https://shopliquidrubber.com/blogs/posts/the-ultimate-guide-to-metal-roof-paint-liquid-rubber-technology",
+        "domain": "shopliquidrubber.com",
+        "title": "Rubber Paint for Metal? Why a Rubberized Sealant Works ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=lFQXZB6OKKE",
+        "domain": "youtube.com",
+        "title": "How to seal your roof liquid rubber",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://shieldcoat.com.au/solutions/metal-roof-restoration/",
+        "domain": "shieldcoat.com.au",
+        "title": "Metal Roof Restoration | Professional Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://www.facebook.com/fb-answers/rubber-coating-for-metal-roof-application-guide/",
+        "domain": "facebook.com",
+        "title": "Rubber Coating for Metal Roof Application Guide",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://diywaterproofing.com.au/blogs/diy-projects/choosing-liquid-rubber-for-metal-roofs",
+        "domain": "diywaterproofing.com.au",
+        "title": "Choosing Liquid Rubber for Metal Roofs: An In-Depth Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.liquidrubbermelb.com.au/metal-roof-leaks-melbourne/",
+        "domain": "liquidrubbermelb.com.au",
+        "title": "How to Stop a Metal Roof from Leaking – Melbourne",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.youtube.com/watch?v=QPLra80okkA",
+        "domain": "youtube.com",
+        "title": "Watch this before you Coat your Metal Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.youtube.com/watch?v=ylKhKWRDVEU",
+        "domain": "youtube.com",
+        "title": "METAL ROOF COATING RESTORATION",
+        "kind": "directory"
+      },
+      {
+        "position": 62,
+        "url": "https://www.brisbaneroofinggroup.com.au/best-paint-for-metal-roof/",
+        "domain": "brisbaneroofinggroup.com.au",
+        "title": "Best Paint For Metal Roof: Ultimate Solutions For Durability",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://shopliquidrubber.com/blogs/posts/the-best-paint-for-corrugated-metal-roof-an-in-depth-look-at-liquid-rubber",
+        "domain": "shopliquidrubber.com",
+        "title": "Can You Paint Corrugated Metal? Try Sealing It Instead",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://diywaterproofing.com.au/blogs/diy-projects/conquer-metal-roof-leaks-with-the-best-metal-roof-coating-products",
+        "domain": "diywaterproofing.com.au",
+        "title": "Conquer Metal Roof Leaks Like a Pro",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://www.youtube.com/watch?v=JeYxOgHRycY",
+        "domain": "youtube.com",
+        "title": "How to restore metal roofs using RD-Elastometal, a unique ...",
+        "kind": "directory"
+      },
+      {
+        "position": 66,
+        "url": "https://sydneytileroofpainting.com.au/what-kind-of-paint-can-be-used-on-a-rusty-metal-roof/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Paint for a Rusty Metal Roof | What Works and What Fails",
+        "kind": "own"
+      },
+      {
+        "position": 67,
+        "url": "https://www.youtube.com/watch?v=U7Cbm14RvvQ",
+        "domain": "youtube.com",
+        "title": "Liquid Butyl Rubber on Corrugated Metal Roof | One-Coat Leak ...",
+        "kind": "directory"
+      },
+      {
+        "position": 68,
+        "url": "https://diywaterproofing.com.au/blogs/diy-projects/diy-metal-roof-waterproofing-apply-liquid-rubber",
+        "domain": "diywaterproofing.com.au",
+        "title": "DIY Metal Roof Waterproofing: How to Apply Liquid Rubber ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://shopliquidrubber.com/blogs/posts/the-ultimate-guide-to-using-metal-roof-waterproof-sealant",
+        "domain": "shopliquidrubber.com",
+        "title": "How to Seal a Metal Roof: A DIY Sealant Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.youtube.com/watch?v=ycEKojEtqeg",
+        "domain": "youtube.com",
+        "title": "Metal Roof Liquid Rubber Coating - MetalSafe Sealant",
+        "kind": "directory"
+      },
+      {
+        "position": 71,
+        "url": "https://www.youtube.com/watch?v=4zAf9nj3lTU",
+        "domain": "youtube.com",
+        "title": "Metal Roof Waterproofing",
+        "kind": "directory"
+      },
+      {
+        "position": 72,
+        "url": "https://diywaterproofing.com.au/blogs/diy-projects/metal-roof-leaks-conquer-with-liquid-rubber-advantages",
+        "domain": "diywaterproofing.com.au",
+        "title": "Metal Roof Leaks? Conquer Them with These 5 Liquid ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=0e31zfKaPQ4",
+        "domain": "youtube.com",
+        "title": "How to waterproof a leaking roof with Liquid Rubber DIY and ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://shopliquidrubber.com/blogs/posts/diy-guide-how-to-waterproof-metal-roofing-with-liquid-rubber-technology",
+        "domain": "shopliquidrubber.com",
+        "title": "Waterproofing a Metal Roof: A DIY Metal Roof Coating Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://www.facebook.com/fb-answers/how-to-coat-metal-with-rubber/",
+        "domain": "facebook.com",
+        "title": "How to Coat Metal With Rubber",
+        "kind": "directory"
+      },
+      {
+        "position": 76,
+        "url": "https://www.youtube.com/watch?v=e0TXImn-YM8",
+        "domain": "youtube.com",
+        "title": "Manual Application Guidelines For Liquid Rubber And ...",
+        "kind": "directory"
+      },
+      {
+        "position": 77,
+        "url": "https://www.youtube.com/watch?v=qVtYec_CfEw",
+        "domain": "youtube.com",
+        "title": "Painting roof with white reflective rubber acrylic elastomeric ...",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://diywaterproofing.com.au/blogs/diy-projects/liquid-rubber-metal-roof-sealant-leak-free-roof",
+        "domain": "diywaterproofing.com.au",
+        "title": "Liquid Rubber Metal Roof Sealant: Your Ultimate Guide to ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://www.youtube.com/watch?v=5Qv27FQ83lA",
+        "domain": "youtube.com",
+        "title": "Metal Roof 360 Liquid Rubber - Rubber Sealant waterproofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 80,
+        "url": "https://www.youtube.com/watch?v=gA9BJj4Q6UQ",
+        "domain": "youtube.com",
+        "title": "How to Paint a Metal Roof from Rust 2 Restored using ...",
+        "kind": "directory"
+      },
+      {
+        "position": 81,
+        "url": "https://www.youtube.com/watch?v=2hYQ-XayDP8",
+        "domain": "youtube.com",
+        "title": "How to SEAL a Metal Pitch Roof with Liquid Rubber",
+        "kind": "directory"
+      },
+      {
+        "position": 82,
+        "url": "https://www.youtube.com/watch?v=g3nJ-iEaBeE",
+        "domain": "youtube.com",
+        "title": "How to repair and paint a Rubber roof with Silicone Liquid ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 53
+  },
+  "chosen": [
+    "https://liquidrubberdiy.com.au/collections/roofs",
+    "https://inlandcoatings.com/resources/blog/what-is-the-best-coating-for-metal-roofs/",
+    "https://waterproofingfew.com.au/waterproofing-product-metal-roof/",
+    "https://www.desertcart.com.au/products/777117249-liquid-rubber-color-roof-sealant-elastomeric-waterproof-small-repair-coating-for-flat-low-slope-metal-roofs-flexible-uv-stable-membrane-barn-red-1-quart",
+    "https://singhroofingsupplies.com.au/product/rgl-xtreme-roof-paint/"
+  ],
+  "chosenAt": "2026-12-28T06:51:24.670Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/can-rubber-roof-paint-be-used-on-metal-roofs",
+    "ok": true,
+    "title": "Rubber Roof Paint on Metal Roofs | Pros and Cons",
+    "meta": "Whether rubberised roof paint works on metal roofs, where it fails and better options for a leaking metal roof.",
+    "h1": "Can Rubber Roof Paint Be Used on Metal Roofs?",
+    "headings": [
+      "H1: Can Rubber Roof Paint Be Used on Metal Roofs?",
+      "H2: What Rubberised Roof Paint Is",
+      "H2: Where It Works and Where It Fails",
+      "H2: Better Options for Leaking Metal Roofs",
+      "H2: When to Call a Professional Roofer",
+      "H3: Does rubber roof paint stop leaks?",
+      "H3: Can I use rubber paint on a rusty roof?",
+      "H3: What is the proper fix for a leaking metal roof?"
+    ],
+    "words": 299,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://liquidrubberdiy.com.au/collections/roofs",
+      "ok": true,
+      "title": "ROOFS &ndash; Liquid Rubber DIY",
+      "meta": "Step by step instructions Wash/waterblast the entire surface. Use a leaf blower to remove excess water. Once dry, apply waterproof sealant by brush, roller or LRDIY spray machine to cracks, seams, holes, roofing screws, gaps, corners, protrusions, or over the top of applied seam tape. Apply the corr",
+      "h1": "Waterproof, Restore and Heat-Protect Your Roof .",
+      "headings": [
+        "H2: Your cart is empty",
+        "H2: Your cart",
+        "H2: Estimated total",
+        "H1: Waterproof, Restore and Heat-Protect Your Roof .",
+        "H2: TRUSTED BY INDUSTRY LEADERS:",
+        "H2: HOW TO WATERPROOF AND THERMAL COAT YOUR ROOF.",
+        "H2: WHAT AUSTRALIAN HOMEOWNERS SAY",
+        "H3: I saved 20k on roof replacement",
+        "H3: Excellent",
+        "H3: Liquid Rubber fixed my leaking roof!",
+        "H3: Saviour",
+        "H3: Works as advertised!",
+        "H2: ROOF KIT BUILDER",
+        "H2: How Big is Your Roof?",
+        "H2: WATERPROOF YOUR ROOF IN 5 SIMPLE DIY STEPS",
+        "H3: Step 1: Pressure Wash the Roof",
+        "H3: Step 2: Seal Seams, Cracks, Screws & Penetrations",
+        "H3: Step 3: Prime the Roof Surface",
+        "H3: Step 4: Apply First Thermal Roof Coating",
+        "H3: Step 5: Apply Second Thermal Roof Coating",
+        "H2: Roof Thermal Coating. Advanced Heat Reflective Protection",
+        "H3: Reduce heat, save on energy, and extend the life of your roof.",
+        "H3: Fun Facts About Liquid Rubber",
+        "H2: Liquid Rubber DIY vs. Traditional Roof Sealants",
+        "H3: Waterproofing",
+        "H3: Flexibility & Durability",
+        "H3: DIY Friendly",
+        "H3: UV & Weather Proof",
+        "H3: Eco & Cost Effective",
+        "H3: Adhesion & Maintenance",
+        "H2: Roof Waterproofing FAQs",
+        "H2: DOCUMENTATION & MAINTENANCE",
+        "H3: Roof Maintenance Tips for Thermal Coating",
+        "H3: DOWNLOAD APPLICATION GUIDE & TECHNICAL DOCUMENTS",
+        "H2: Technical Data Sheets",
+        "H2: Safety Data Sheets",
+        "H3: Liquid Rubber DIY Waterproof Sealant",
+        "H3: Liquid Rubber DIY Waterproof Sealant",
+        "H3: Liquid Rubber DIY Waterproof Sealant",
+        "H3: Thermal Coating"
+      ],
+      "words": 3056,
+      "faqs": 16,
+      "schemaTypes": [
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://inlandcoatings.com/resources/blog/what-is-the-best-coating-for-metal-roofs/",
+      "ok": true,
+      "title": "What Is the Best Coating for Metal Roofs? | Inland",
+      "meta": "Metal roofs are incredibly durable, but over time, they can rust, corrode or experience issues of wear and tear. Leaving roof system issues untreated can",
+      "h1": "",
+      "headings": [
+        "H2: Rubber Coating (SEBS)",
+        "H2: Silicone Coating",
+        "H2: Recommendation",
+        "H2: Related Posts",
+        "H3: How to Fix a Commercial Roof Leak",
+        "H3: Featured Product: RC-2000 Rubber Roof Coating",
+        "H3: Commercial Roof Restoration: What Makes a Good Candidate?",
+        "H3: How to Prepare Your Commercial Roof for Winter"
+      ],
+      "words": 656,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Person"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://waterproofingfew.com.au/waterproofing-product-metal-roof/",
+      "ok": true,
+      "title": "Best Waterproofing Membranes: Solution for Leaking Metal Roofs",
+      "meta": "Experience the efficiency of Liquid Applied Waterproofing for durable, fully sealed, and restored roofs. It is perfect for busy rooftops with multiple services &amp; utilities.",
+      "h1": "Best Waterproofing Membrane for Leaking Metal Roofs",
+      "headings": [
+        "H1: Best Waterproofing Membrane for Leaking Metal Roofs",
+        "H1: How to Repair Leaking Metal Roof",
+        "H3: Best Waterproofing System to Stop Leaking Roof",
+        "H3: Liquid Membranes Ideal for Metal Roof with Contours & Profile",
+        "H3: Why Use Spray-On Waterproofing Membrane",
+        "H4: Case Study &#8211; Video Below",
+        "H3: Best Waterproof Coating for Metal Roofs",
+        "H4: Case Study &#8211; Video Below",
+        "H3: Roof Repairs Using Liquid Waterproofing Systems",
+        "H3: Roof Coatings",
+        "H3: Fix Leaking Roof with Lasting Waterproofing Repair",
+        "H4: Case Study &#8211; Video Below",
+        "H3: Heat Reflective & Solar Roof Coatings",
+        "H3: Elastomeric Liquid Roof Coatings",
+        "H3: Case Study",
+        "H4: Metal Roof Waterproofing Membrane for Shipping Container",
+        "H4: Case Study &#8211; Video Below",
+        "H3: Edited Video Transcript Below",
+        "H4: A waterproofing company that thinks CONSTRUCTION"
+      ],
+      "words": 1154,
+      "faqs": 0,
+      "schemaTypes": [
+        "Organization",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.desertcart.com.au/products/777117249-liquid-rubber-color-roof-sealant-elastomeric-waterproof-small-repair-coating-for-flat-low-slope-metal-roofs-flexible-uv-stable-membrane-barn-red-1-quart",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://singhroofingsupplies.com.au/product/rgl-xtreme-roof-paint/",
+      "ok": true,
+      "title": "RGL XTREME Roof Paint | High Gloss Acrylic Roof Coating",
+      "meta": "RGL XTREME Roof Paint, a 100% acrylic water-based roof membrane made in Australia. High gloss, rapid recoat, 10-year warranty. Australia-wide delivery.",
+      "h1": "RGL XTREME ROOF PAINT",
+      "headings": [
+        "H1: RGL XTREME ROOF PAINT",
+        "H1: RGL XTREME ROOF PAINT",
+        "H4: SSL Protection",
+        "H4: Delivery or Pickup",
+        "H4: 100% Satisfaction",
+        "H2: The Full Kit",
+        "H2: More Information",
+        "H2: RGL XTREME Roof Paint",
+        "H2: Key Features",
+        "H2: Specifications",
+        "H2: Recommended Application System",
+        "H2: Applications",
+        "H2: What You Need To Complete The Job",
+        "H2: Frequently Asked Questions",
+        "H3: How is XTREME different from RGL Roof Paint?",
+        "H3: How many coats do I need?",
+        "H3: What colours are available?",
+        "H3: Is it safe for a rainwater tank?",
+        "H3: Can I order for delivery or pickup?",
+        "H2: Related Products",
+        "H2: Related products",
+        "H2: 12 X 50MM TYPE 17 TIMBER SCREW, HEX WITH NEO, CLASS 4. 100 PACK",
+        "H2: 3/8 MAGNETIC HEX SOCKET, LONG (150MM).",
+        "H2: 8&#8243; NYLON CABLE TIES, BLACK.",
+        "H2: CHIPBOARD SCREW, CSK RIBBED, CLASS 3. 1000",
+        "H2: Get a Quote"
+      ],
+      "words": 1125,
+      "faqs": 0,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "ProductGroup",
+        "Brand",
+        "QuantitativeValue",
+        "Product"
+      ],
+      "tables": 2
+    }
+  ],
+  "report": {
+    "summary": "The page gives a correct, honest answer to whether rubber roof paint works on metal roofs, but at 299 words, 3 short FAQs, no table and no schema it is far thinner than the ranking pages (656 to 3,056 words, up to 16 FAQs and 2 tables). Competitors win on coating comparisons (rubber vs silicone vs acrylic), preparation detail, structured FAQs and schema; this page wins only on its professional, decision-support angle.",
+    "scoreNow": 32,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 10,
+        "max": 25,
+        "reason": "The page covers what rubberised paint is, where it works and fails, and 4 better options, but misses the rubber vs silicone vs acrylic comparison (2 of 4 competitors), preparation and seam sealing (3 of 4) and durability and UV (2 of 4)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 7,
+        "max": 20,
+        "reason": "The title and H1 carry the rubber roof paint and metal roofs terms, but none of the 66 listed related terms appear in the body, including roof rubber paint (90), sealant for metal roof (90) and liquid applied waterproofing membranes (170)."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "There are 3 one-line answers against 16 on liquidrubberdiy.com.au and 5 on singhroofingsupplies.com.au, and none of the answers leads with a 40 to 60 word direct answer."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 299 words the page is less than half the shortest competitor (656 words) and about a tenth of the longest (3,056 words)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "There are 4 clear H2s and 3 FAQ H3s plus a works and fails list, but 0 tables against 1 on liquidrubberdiy.com.au and 2 on singhroofingsupplies.com.au."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema types were detected, while all 4 competitors carry schema (Article, BlogPosting, FAQPage, BreadcrumbList or Product)."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page has a named author, an updated date and a free written quote offer, but it shows no licence or years of experience, and liquidrubberdiy.com.au shows 5 customer reviews."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Direct answer near the top",
+        "evidence": "Rubberised roof paints can seal some leaks on low pitch metal roofs for a while, but they are not a substitute for fixing rusted sheets, loose screws or failed flashings."
+      },
+      {
+        "topic": "Definition of rubberised roof paint",
+        "evidence": "H2: What Rubberised Roof Paint Is"
+      },
+      {
+        "topic": "Where it works and where it fails",
+        "evidence": "H2: Where It Works and Where It Fails (small gaps, laps and fixings vs untreated rust, rusted through sheets, ponding water)"
+      },
+      {
+        "topic": "Better options for leaking metal roofs",
+        "evidence": "H2: Better Options for Leaking Metal Roofs (screws and washers, rust, flashings, membrane system)"
+      },
+      {
+        "topic": "When to call a professional",
+        "evidence": "H2: When to Call a Professional Roofer"
+      },
+      {
+        "topic": "Rust and rubber paint",
+        "evidence": "H3: Can I use rubber paint on a rusty roof?"
+      },
+      {
+        "topic": "Does it stop leaks",
+        "evidence": "H3: Does rubber roof paint stop leaks?"
+      },
+      {
+        "topic": "Author byline and freshness",
+        "evidence": "Amir Aboueemehrizi, Updated 13 December 2026"
+      },
+      {
+        "topic": "Link to the metal repair service",
+        "evidence": "Our metal roof repair service: we inspect, photograph what we find and quote in writing, free."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Rubber vs silicone vs acrylic coatings on metal roofs",
+        "why": "Inlandcoatings.com is built around rubber (SEBS) vs silicone, and liquidrubberdiy.com.au compares liquid rubber with traditional sealants; silicone roof searches show 480 a month",
+        "keywords": [
+          "silicone roof",
+          "silicone on roof",
+          "roof rubber paint"
+        ],
+        "volume": 480,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Rubber coating vs a liquid applied membrane system",
+        "why": "waterproofingfew.com.au covers liquid and spray membranes for metal roofs; liquid applied waterproofing membranes has 170 searches",
+        "keywords": [
+          "liquid applied waterproofing membranes",
+          "waterproof roof coating",
+          "roof coating waterproof"
+        ],
+        "volume": 170,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Sealing screws, laps and penetrations before coating",
+        "why": "liquidrubberdiy.com.au has a step on sealing seams, cracks, screws and penetrations; sealant for metal roof has 90 searches",
+        "keywords": [
+          "sealant for metal roof",
+          "rubber roofing sealant",
+          "rubber sealant for roofs"
+        ],
+        "volume": 90,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Can rubber paint seal a leaking metal roof",
+        "why": "Leak sealant searches total several terms at 90 each; 2 competitors frame the coating as a leak fix",
+        "keywords": [
+          "roof leak sealant",
+          "leaking roof sealer",
+          "seal roof leak"
+        ],
+        "volume": 90,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Rubber paint for metal roof waterproofing",
+        "why": "Waterproofing is the main promise on 3 of 4 competitors; metal roof waterproofing has 50 searches and roof waterproofing paint 170",
+        "keywords": [
+          "metal roof waterproofing",
+          "roof waterproofing paint",
+          "waterproof paint roof"
+        ],
+        "volume": 170,
+        "intent": "transactional",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "How long a rubber coating lasts and UV exposure",
+        "why": "liquidrubberdiy.com.au covers flexibility, durability and UV, and inlandcoatings.com covers coating lifespan",
+        "keywords": [
+          "paint on rubber roof coating",
+          "rubber paint for roof"
+        ],
+        "volume": 90,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Ponding water and low pitch roofs",
+        "why": "Inlandcoatings.com recommends silicone where water ponds; our page mentions ponding in one line only",
+        "keywords": [
+          "roof coating",
+          "coating roof"
+        ],
+        "volume": 110,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Coats, preparation and adhesion basics",
+        "why": "singhroofingsupplies.com.au answers how many coats and liquidrubberdiy.com.au covers priming; priming and adhesion are owned by other pages so mention briefly and link",
+        "keywords": [
+          "paint on roof sealer",
+          "roof paint sealer"
+        ],
+        "volume": 170,
+        "intent": "transactional",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Rainwater tank safety of roof coatings",
+        "why": "singhroofingsupplies.com.au answers whether its coating is safe for a rainwater tank, a common Sydney question",
+        "keywords": [
+          "roof sealing paint"
+        ],
+        "volume": 170,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Spray applied rubber coatings",
+        "why": "waterproofingfew.com.au covers spray-on membranes; spray sealant terms show 140 searches each",
+        "keywords": [
+          "roof sealing spray",
+          "spray roof sealant"
+        ],
+        "volume": 140,
+        "intent": "transactional",
+        "competitorsHaving": 1,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof rubber paint",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Opening answer and H2: What Rubberised Roof Paint Is"
+      },
+      {
+        "keyword": "rubber paint for roof",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2: What Rubberised Roof Paint Is"
+      },
+      {
+        "keyword": "paint on rubber roof coating",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "New comparison table section"
+      },
+      {
+        "keyword": "sealant for metal roof",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "New H2 on screws, laps and penetrations"
+      },
+      {
+        "keyword": "rubber roofing sealant",
+        "volume": 140,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "New H2 on screws, laps and penetrations"
+      },
+      {
+        "keyword": "silicone roof",
+        "volume": 480,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "New comparison table H2"
+      },
+      {
+        "keyword": "liquid applied waterproofing membranes",
+        "volume": 170,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2: Better Options for Leaking Metal Roofs"
+      },
+      {
+        "keyword": "waterproof roof coating",
+        "volume": 170,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Comparison table section"
+      },
+      {
+        "keyword": "metal roof waterproofing",
+        "volume": 50,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2: Better Options for Leaking Metal Roofs"
+      },
+      {
+        "keyword": "roof leak sealant",
+        "volume": 90,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "FAQ: Does rubber roof paint stop leaks?"
+      },
+      {
+        "keyword": "roof waterproofing paint",
+        "volume": 170,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "H2: Where It Works and Where It Fails"
+      },
+      {
+        "keyword": "roof coating",
+        "volume": 110,
+        "intent": "transactional",
+        "inPage": true,
+        "where": "Ponding water paragraph"
+      },
+      {
+        "keyword": "roof spray sealant",
+        "volume": 140,
+        "intent": "transactional",
+        "inPage": false,
+        "where": "Comparison table row on spray applied coatings"
+      }
+    ],
+    "recommended": {
+      "title": "Rubber Roof Paint on Metal Roofs | Sydney Tile Roof Painting",
+      "meta": "Does rubber roof paint work on metal roofs? Where rubberised coatings seal leaks, where they fail over rust and ponding, and the proper fix in Sydney.",
+      "h1": "Can Rubber Roof Paint Be Used on Metal Roofs?"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Can Rubber Roof Paint Be Used on Metal Roofs?",
+        "what": "Expand the opening into a 40 to 60 word answer-first paragraph that uses the exact phrase rubber paint on metal roofs and defines roof rubber paint in one plain sentence, then add a short Key takeaways block."
+      },
+      {
+        "action": "improve",
+        "section": "What Rubberised Roof Paint Is",
+        "what": "Explain what a rubber paint for roof use is made to do (elastic film, bridging small cracks, sealing laps and fixings) and how it differs from a standard acrylic roof paint, without naming product claims we cannot verify."
+      },
+      {
+        "action": "add",
+        "section": "Rubber, Silicone or Acrylic: Which Coating Suits a Metal Roof?",
+        "what": "Add a real HTML table comparing rubber, silicone and acrylic coatings by where each suits, ponding water, flexibility and what must be fixed first, with figures only if verified by the client, and mention silicone roof coatings for ponding areas."
+      },
+      {
+        "action": "improve",
+        "section": "Where It Works and Where It Fails",
+        "what": "Turn the two lines into a fuller works and fails section covering ponding on low pitch roofs, rust, and UV exposure; for rust mention briefly and link to /what-kind-of-paint-can-be-used-on-a-rusty-metal-roof, and for low pitch roofs link to /our-services/flat-metal-roofing."
+      },
+      {
+        "action": "add",
+        "section": "Sealing Screws, Laps and Penetrations Before Any Coating",
+        "what": "Explain why a sealant for metal roof fixings and laps, or replacing perished washers, comes before any rubber roofing sealant coat; mention priming briefly and link to /is-it-important-to-prime-your-roof-before-painting, and adhesion to /is-there-a-way-to-enhance-paint-adhesion-on-metal-roofs."
+      },
+      {
+        "action": "improve",
+        "section": "Better Options for Leaking Metal Roofs",
+        "what": "Give each of the 4 options a short paragraph, explain how liquid applied waterproofing membranes differ from a single rubber paint coat for metal roof waterproofing, and link the repair option to /colorbond-roof-repair."
+      },
+      {
+        "action": "add",
+        "section": "How Long Does a Rubber Coating Last on Metal?",
+        "what": "Describe what shortens coating life in Sydney (sun, poor prep, ponding) in general terms, and record a client input for any lifespan or warranty figure rather than inventing one; for heat reflective claims mention briefly and link to /is-solar-reflective-roof-coating-cost-effective-for-cooling."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Add the business's licensed status and 25 years in business from the client notes, keep the free written quote line, and link to /metal-roof-painting where a full recoat is the right fix."
+      },
+      {
+        "action": "improve",
+        "section": "Quick Answer",
+        "what": "Rename as a FAQ section, expand each answer to 40 to 60 words answer-first, add questions on rainwater tanks, ponding and rubber vs silicone, and mirror them in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add Article schema with the named author (Person), dateModified, BreadcrumbList for Home / Roofing Blog / this page, and FAQPage matching the visible questions verbatim."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does rubber roof paint stop leaks on a metal roof?",
+        "a": "It can seal small gaps for a while, mainly on sound sheets, laps and around fixings on low pitch roofs. It will not stop leaks from rusted through sheets, untreated rust or failed flashings. Those faults need the screws, sheets or flashings fixed first, or the leak returns under the coating."
+      },
+      {
+        "q": "Can I use rubber paint on a rusty metal roof?",
+        "a": "Not over untreated rust. A rubberised coating applied over rust that has not been treated tends to fail, and it cannot bridge sheets that have rusted through. Treat the rusted areas first, or replace the affected sheets, then decide whether a coating or a proper roof membrane system is the right next step."
+      },
+      {
+        "q": "What is the proper fix for a leaking metal roof?",
+        "a": "The proper fix is to replace loose screws and perished washers, treat rust and replace rusted sheets, and reseal or replace failed flashings. Once the roof is sound, it can be recoated with a proper roof membrane system. A coating alone is not a substitute for fixing these underlying faults."
+      },
+      {
+        "q": "Where does rubberised roof paint work best?",
+        "a": "Rubberised roof paints are thick, elastic coatings sold to bridge small cracks and seal laps and fixings. They work best on flat or low pitch metal roofs where the sheets are still sound and the gaps are small. They fail where water ponds for long periods or the metal is badly rusted."
+      },
+      {
+        "q": "When should I call a professional instead of using rubber roof paint?",
+        "a": "Call a professional when the roof is steep, high, fragile or wet, or when you want the job done once and done properly. Sydney Tile Roof Painting inspects the roof, photographs what is found and provides a written quote for free, so you know which fix your metal roof actually needs."
+      },
+      {
+        "q": "Will rubber roof paint work where water ponds?",
+        "a": "Usually not for long. Rubberised paints tend to fail where water sits on the roof for long periods, which is common on flat and low pitch metal roofs. Ponding usually points to a fall or drainage problem, so the roof needs to be assessed and the cause fixed before any coating is chosen."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "liquidrubberdiy.com.au",
+        "note": "Covers 3,056 words with 16 FAQs in FAQPage schema, a comparison table against traditional sealants, a 5 step preparation and seam sealing process and 5 customer reviews."
+      },
+      {
+        "domain": "inlandcoatings.com",
+        "note": "Directly compares rubber (SEBS) and silicone coatings for metal roofs with a clear recommendation, backed by Article, Person and BreadcrumbList schema."
+      },
+      {
+        "domain": "waterproofingfew.com.au",
+        "note": "Explains liquid and spray-on membranes for metal roofs with case study videos and BlogPosting schema, positioning membranes as the lasting leak fix."
+      },
+      {
+        "domain": "singhroofingsupplies.com.au",
+        "note": "Uses 2 specification tables and answers practical questions such as how many coats and rainwater tank safety, with Product schema."
+      }
+    ]
+  },
+  "aiUsd": 0.187,
+  "reportAt": "2026-12-28T06:52:34.672Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
