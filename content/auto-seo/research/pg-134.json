@@ -1,0 +1,1665 @@
+{
+  "pageId": "pg-134",
+  "path": "/temporary-fixes-vs-proper-roof-leak-repair-in-2026-why-quick-patches-often-fail-in-sydneys-climate",
+  "keyword": "temporary roof leak fixes vs proper repairs",
+  "createdAt": "2026-12-28T07:58:00.369Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249595108",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://www.oceanbluepr.com.au/temporary-fixes-vs-permanent-roof-leak-repairs/",
+      "domain": "oceanbluepr.com.au",
+      "title": "Temporary Fixes vs Permanent Roof Leak Repairs",
+      "position": 1
+    },
+    {
+      "url": "https://royceroofing.com.au/what-to-do-when-your-roof-leaks/",
+      "domain": "royceroofing.com.au",
+      "title": "Roof Leak? What to Do and Who to Call",
+      "position": 2
+    },
+    {
+      "url": "https://roofleakrepairsydney.com.au/diy-roof-leak-fixes-that-often-make-the-problem-worse/",
+      "domain": "roofleakrepairsydney.com.au",
+      "title": "DIY Roof Leak “Fixes” That Often Make the Problem Worse",
+      "position": 5
+    },
+    {
+      "url": "https://roofrestorersperth.com.au/posts/temporary-roof-leak-fixes/",
+      "domain": "roofrestorersperth.com.au",
+      "title": "Temporary Roof Leak Fixes That Actually Work",
+      "position": 7
+    },
+    {
+      "url": "https://roofrestorationnorthernsuburbs.com.au/how-to-stop-a-roof-leak-temporarily/",
+      "domain": "roofrestorationnorthernsuburbs.com.au",
+      "title": "How to Stop a Roof Leak Temporarily",
+      "position": 10
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "fix a leaking roof",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking fix",
+      "volume": 3600,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leaking",
+      "volume": 1600,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roofs leaking",
+      "volume": 1600,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do i fix a leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how do you fix a leaking roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix a leaking roof",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how fix leaking roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in a roof",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak in the roof",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak on a roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leak on roof",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a leaking roof",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix a roof leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaking roof",
+      "volume": 210,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaking roofs",
+      "volume": 210,
+      "difficulty": 6,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix leaks in roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leak",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leakage",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to fix roof leaks",
+      "volume": 210,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leak in roof",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a leaking roof",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair a roof leak",
+      "volume": 210,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leak in roof",
+      "volume": 210,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leak roof",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair leaking roof",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair roof leak",
+      "volume": 210,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair roof leakage",
+      "volume": 210,
+      "difficulty": 9,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair roof leaking",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "how to repair roof leaks",
+      "volume": 210,
+      "difficulty": 3,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof water leak",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water leakage in roof",
+      "volume": 140,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof tiles leaking",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof water damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage in roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage on roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damage roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water damaged roof",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "water in roof damage",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak in roof who to call",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leaking roof who to call",
+      "volume": 50,
+      "difficulty": 1,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak stop",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak stopper",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof leak who to call",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "stop leak roofing",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "competitor"
+    },
+    {
+      "keyword": "stop roof leak",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "transactional",
+      "source": "competitor"
+    },
+    {
+      "keyword": "leak on roof",
+      "volume": 10,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    }
+  ],
+  "costUsd": 0.0539,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249595108",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T08:01:21.193Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.oceanbluepr.com.au/temporary-fixes-vs-permanent-roof-leak-repairs/",
+        "domain": "oceanbluepr.com.au",
+        "title": "Temporary Fixes vs Permanent Roof Leak Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 2,
+        "url": "https://royceroofing.com.au/what-to-do-when-your-roof-leaks/",
+        "domain": "royceroofing.com.au",
+        "title": "Roof Leak? What to Do and Who to Call",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://www.facebook.com/johnnycanes/videos/installing-temporary-roof-repairs-to-stop-leaks-i-discuss-the-importance-of-maki/1268296841300609/",
+        "domain": "facebook.com",
+        "title": "Temporary Roof Repair: How to Stop Leaks Until Insurance ...",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.reddit.com/r/DIY/comments/1sgzcet/temporary_fix_for_roof_leak/",
+        "domain": "reddit.com",
+        "title": "Temporary fix for roof leak : r/DIY",
+        "kind": "directory"
+      },
+      {
+        "position": 5,
+        "url": "https://roofleakrepairsydney.com.au/diy-roof-leak-fixes-that-often-make-the-problem-worse/",
+        "domain": "roofleakrepairsydney.com.au",
+        "title": "DIY Roof Leak “Fixes” That Often Make the Problem Worse",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.youtube.com/watch?v=mWKjPfswvx4",
+        "domain": "youtube.com",
+        "title": "Emergency Roof Leak Repair in the Rain | DIY Step-by- ...",
+        "kind": "directory"
+      },
+      {
+        "position": 7,
+        "url": "https://roofrestorersperth.com.au/posts/temporary-roof-leak-fixes/",
+        "domain": "roofrestorersperth.com.au",
+        "title": "Temporary Roof Leak Fixes That Actually Work",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.facebook.com/yourfriendinroofing/posts/the-difference-between-a-roof-repair-and-another-expensive-temporary-fixknowing-/28936933492654497/",
+        "domain": "facebook.com",
+        "title": "Roof repair vs temporary fix with custom flashing",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://www.facebook.com/yourfriendinroofing/posts/the-difference-between-a-roof-repair-and-another-expensive-temporary-fixknowing-/28936933492654497/",
+        "domain": "facebook.com",
+        "title": "Roof repair vs temporary fix with custom flashing",
+        "kind": "directory"
+      },
+      {
+        "position": 10,
+        "url": "https://roofrestorationnorthernsuburbs.com.au/how-to-stop-a-roof-leak-temporarily/",
+        "domain": "roofrestorationnorthernsuburbs.com.au",
+        "title": "How to Stop a Roof Leak Temporarily",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.quora.com/Are-there-DIY-methods-for-temporary-roof-leak-repairs-or-is-it-always-best-to-hire-a-professional",
+        "domain": "quora.com",
+        "title": "Are there DIY methods for temporary roof leak repairs, or is ...",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://perthroofquotes.com/guides/what-to-do-when-your-roof-leaks/",
+        "domain": "perthroofquotes.com",
+        "title": "What to do when your roof leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://jan-roofer.com/roofing-services-cost/leak-stop-options-my-honest-guide-to-temporary-fixes-vs-proper-roof-repairs-in-sussex/",
+        "domain": "jan-roofer.com",
+        "title": "Leak Stop Products: Help or Harm Your Roof? - jan-roofer.com",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://fixitfastsolutions.com.au/emergency-roof-leak-repair-guide/",
+        "domain": "fixitfastsolutions.com.au",
+        "title": "Your 5-Minute Emergency Roof Leak Repair Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://imperviousw.com/temporary-roof-repair-solutions-best-practices-guide/",
+        "domain": "imperviousw.com",
+        "title": "Temporary Roof Repair Solutions: Best Practices Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.youtube.com/watch?v=wUtONlSW-_k",
+        "domain": "youtube.com",
+        "title": "How to do a temporary roof repair",
+        "kind": "directory"
+      },
+      {
+        "position": 17,
+        "url": "https://rhinoroofingnwfl.com/temporary-vs-permanent-roof-leak-repair/",
+        "domain": "rhinoroofingnwfl.com",
+        "title": "Temporary vs. permanent roof leak repair: what a tarp does",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://ecorise.com.au/who-fixes-leaking-roofs-heres-what-you-need-to-know/",
+        "domain": "ecorise.com.au",
+        "title": "Who Fixes Leaking Roofs? Here's What You Need to Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 19,
+        "url": "https://www.homeone.com.au/articles/roof_repair/what_are_the_most_common_leaky_roof_repairs",
+        "domain": "homeone.com.au",
+        "title": "What Are The Most Common Leaky Roof Repairs?",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://www.facebook.com/pjfitzpatrickllc/videos/how-to-patch-a-roof-leak-watch-the-video-for-a-quick-step-by-step-guide-on-makin/1816770216398095/",
+        "domain": "facebook.com",
+        "title": "How to Patch a Roof Leak: DIY Temporary Roof Repair Guide",
+        "kind": "directory"
+      },
+      {
+        "position": 21,
+        "url": "https://www.oldportroofing.com.au/common-roof-repair-issues-in-adelaide-and-how-to-fix-them/",
+        "domain": "oldportroofing.com.au",
+        "title": "Common Roof Repair Issues in Adelaide and How to Fix ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://proroofandgutter.com.au/emergency-roof-repairs-adelaide",
+        "domain": "proroofandgutter.com.au",
+        "title": "Emergency Roof Repairs Adelaide | Same-Day",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.algroofinglimited.com/blog/5-temporary-roof-repair-solutions-for-leaks-and-roof-holes/",
+        "domain": "algroofinglimited.com",
+        "title": "5 temporary roof repair solutions for leaks and roof holes",
+        "kind": "competitor"
+      },
+      {
+        "position": 24,
+        "url": "https://www.youtube.com/watch?v=_W7eZ64-3yM",
+        "domain": "youtube.com",
+        "title": "How to do a Temporary Roof Repair (Dry-In)",
+        "kind": "directory"
+      },
+      {
+        "position": 25,
+        "url": "https://www.racv.com.au/royalauto/property/maintenance/roof-leaks-repairs-and-maintenance.html",
+        "domain": "racv.com.au",
+        "title": "Guide to house roof leaks, repairs, maintenance and ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://www.leakyroof.com.au/blog/identifying-and-fixing-common-roof-leaks",
+        "domain": "leakyroof.com.au",
+        "title": "Identifying and Fixing Roof Leaks - Canberra Repair Guide",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://eagleeyeroofs.com/temporary-fix-for-leaking-roof/",
+        "domain": "eagleeyeroofs.com",
+        "title": "4 Temporary Fixes For A Leaking Roof (Homeowners Guide)",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.youtube.com/watch?v=Z4nctqVod-g",
+        "domain": "youtube.com",
+        "title": "How To Fix A Roof Leak | THE HANDYMAN",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://www.perthroof.repair/common-types-of-roof-repairs/",
+        "domain": "perthroof.repair",
+        "title": "What are the Most Common Types of Roof Repairs?",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://aussieroofrepairs.com.au/blog/how-to-fix-a-leaking-roof/",
+        "domain": "aussieroofrepairs.com.au",
+        "title": "How to Fix a Leaking Roof (And When You Shouldn't Try)",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://www.quora.com/Are-there-temporary-fixes-for-roof-leaks-until-a-permanent-repair-can-be-made",
+        "domain": "quora.com",
+        "title": "Are there temporary fixes for roof leaks until a permanent ...",
+        "kind": "directory"
+      },
+      {
+        "position": 32,
+        "url": "https://mpcpainting.com.au/commercial-metal-roof-repair-vs-restoration-vs-replacement/",
+        "domain": "mpcpainting.com.au",
+        "title": "What To Do With a Leaking, Rusting, or Overheating ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofingcontractorsnewcastle.com.au/roof-replacement-vs-roof-repair-which-is-right/",
+        "domain": "roofingcontractorsnewcastle.com.au",
+        "title": "Roof Replacement vs Roof Repair: Which Is Right?",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.paulmilne.co.nz/patching-a-roof-leak-until-you-can-call-a-professional/",
+        "domain": "paulmilne.co.nz",
+        "title": "Patching a Roof Leak Until You Can Call a Professional",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://r1roofingservices.com.au/roof-repairs-common-roofing-problems-and-why-timely-repairs-matter/",
+        "domain": "r1roofingservices.com.au",
+        "title": "Common Roofing Problems and Why Timely Repairs Matter",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://gillinghamroofingservices.co.uk/leaking-roofs-temporary-fixes-vs-permanent-solutions/",
+        "domain": "gillinghamroofingservices.co.uk",
+        "title": "Leaking Roofs: Temporary Fixes vs. Permanent Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://thetimes.com.au/house-garden/32755-get-your-roof-done-why-you-need-to-repair-restore-or-replace-your-roof-promptly",
+        "domain": "thetimes.com.au",
+        "title": "Get Your Roof Done: Why You Need to Repair, Restore or ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.coreyandcorey.com/4-cheap-temporary-fixes-for-a-leaking-roof-corey-corey-guide/",
+        "domain": "coreyandcorey.com",
+        "title": "4 Budget-Friendly Temporary Roof Leak Fixes [2026 Guide]",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://www.youtube.com/watch?v=ElemyqnfRP8",
+        "domain": "youtube.com",
+        "title": "How to Fix a Leaking Roof - Temporary Solution",
+        "kind": "directory"
+      },
+      {
+        "position": 40,
+        "url": "https://topdeckcarpentry.com.au/guide-common-types-roof-repairs/",
+        "domain": "topdeckcarpentry.com.au",
+        "title": "Guide to Most Common Types of Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://aptroofing.com.au/roof-repair-sydney-signs-your-roof-leak-needs-urgent-repair/",
+        "domain": "aptroofing.com.au",
+        "title": "Roof Repair Sydney: Signs Your Roof Leak Needs Urgent ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://tomkatroofing.com.au/how-to-temporarily-repair-a-leaking-roof-from-the-inside/",
+        "domain": "tomkatroofing.com.au",
+        "title": "How to Temporarily Repair a Leaking Roof From Inside",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.fawcettplumbing.com.au/blog/leaking-roof-repair-or-replacement-which-costs-less/",
+        "domain": "fawcettplumbing.com.au",
+        "title": "Leaking Roof Repair or Replacement: Which Costs Less",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://www.oatesroofing.com.au/should-you-fix-a-roof-leak-yourself/",
+        "domain": "oatesroofing.com.au",
+        "title": "Should You Fix A Roof Leak Yourself?",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.ronnickelroofing.com.au/plumber-or-roofer-who-to-call-for-leaky-roofs",
+        "domain": "ronnickelroofing.com.au",
+        "title": "Plumber Or Roofer? Who To Call For Leaky Roofs",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://adelaideroofers.com.au/blog/repair-vs-replace",
+        "domain": "adelaideroofers.com.au",
+        "title": "Repair vs. Replace: Which Does Your Roof Need?",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://roofleakrepairsydney.com.au/emergency-vs-routine-roof-repairs-understanding-the-difference-and-acting-safely/",
+        "domain": "roofleakrepairsydney.com.au",
+        "title": "Emergency vs Routine Roof Repairs: How to Tell the Difference",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://sydneyroofsrepair.com.au/roof-repairs-vs-roof-replacement-which-one/",
+        "domain": "sydneyroofsrepair.com.au",
+        "title": "Roof Repairs vs Roof Replacement: Which One?",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://topglaze.com.au/diy-roof-repair-vs-professional-roofing-which-fits-your-roof/",
+        "domain": "topglaze.com.au",
+        "title": "DIY Roof Repair vs Professional Roofing: Which Fits Your ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://roofingnorthernbeaches.com.au/guides/roof-leaking-what-to-do/",
+        "domain": "roofingnorthernbeaches.com.au",
+        "title": "Roof leaking? What to do first - Northern Beaches",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://bluestarroofingco.com/temporary-roof-fix/",
+        "domain": "bluestarroofingco.com",
+        "title": "Temporary Roof Fix: 5 Proven Steps to Stop a Leak",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://wymondhamroofingservices.co.uk/the-difference-between-temporary-fixes-and-proper-repairs/",
+        "domain": "wymondhamroofingservices.co.uk",
+        "title": "The Difference Between Temporary Fixes and Proper Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://tsrd.com.au/common-roof-repairs-a-guide-to-fixing-roof-leaks/",
+        "domain": "tsrd.com.au",
+        "title": "Tips For Fixing Roof Leaks",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://enderbyroofingrepairs.co.uk/diy-temporary-roof-repairs-what-works-and-what-doesnt/",
+        "domain": "enderbyroofingrepairs.co.uk",
+        "title": "DIY Temporary Roof Repairs: What Works and What Doesn't",
+        "kind": "competitor"
+      },
+      {
+        "position": 55,
+        "url": "https://www.youtube.com/watch?v=eAdRsvkQgRU",
+        "domain": "youtube.com",
+        "title": "How to Temporarily Patch a Roof Leak",
+        "kind": "directory"
+      },
+      {
+        "position": 56,
+        "url": "https://alldayplumbing.com.au/roof-leak-repair-vs-roof-replacement-sydney/",
+        "domain": "alldayplumbing.com.au",
+        "title": "Roof Leak Repair vs Roof Replacement",
+        "kind": "competitor"
+      },
+      {
+        "position": 57,
+        "url": "https://sydneytileroofpainting.com.au/temporary-fixes-vs-proper-roof-leak-repair-in-2026-why-quick-patches-often-fail-in-sydneys-climate/",
+        "domain": "sydneytileroofpainting.com.au",
+        "title": "Temporary Roof Leak Fixes vs Proper Repairs",
+        "kind": "own"
+      },
+      {
+        "position": 58,
+        "url": "https://awsroofing.com.au/roof-repair-vs-replacement-when-is-it-time-to-replace-your-roof/",
+        "domain": "awsroofing.com.au",
+        "title": "Roof Repair vs Replacement | When It's Time to Replace",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://mycovenantroofer.com/how-to-temporarily-fix-a-roof-leak/",
+        "domain": "mycovenantroofer.com",
+        "title": "How to Temporarily Fix a Roof Leak Before It Gets Worse",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.oldportroofing.com.au/emergency-roof-repairs-adelaide-residents-should-know-about/",
+        "domain": "oldportroofing.com.au",
+        "title": "Emergency Roof Repairs Adelaide Residents Should ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 61,
+        "url": "https://www.gvroofs.ca/temporarily-fix-a-roof-leak-until-a-roofer-arrives",
+        "domain": "gvroofs.ca",
+        "title": "Temporary Roof Leak Fix: Safe Steps",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://royceroofing.com.au/what-are-the-most-common-types-of-roof-repairs/",
+        "domain": "royceroofing.com.au",
+        "title": "Types of Roof Repairs: Common Fixes",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://www.quora.com/Are-there-any-temporary-fixes-for-roof-damage-until-a-professional-can-be-called",
+        "domain": "quora.com",
+        "title": "Are there any temporary fixes for roof damage until a ...",
+        "kind": "directory"
+      },
+      {
+        "position": 64,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 65,
+        "url": "https://www.leakyroof.com.au/blog/stop-roof-leaks-before-they-damage-your-home-what-you-need-to-know",
+        "domain": "leakyroof.com.au",
+        "title": "Stop Roof Leaks Before They Damage Your Home - Leaky Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://reconroof.com/blog/roof-leak-repair/",
+        "domain": "reconroof.com",
+        "title": "10 Roof Leak Repair Tips To Use In A Pinch",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://tradecomgroup.com/when-to-call-a-specialist-roof-leak-repairs-vs-general-repairs-in-australia/",
+        "domain": "tradecomgroup.com",
+        "title": "When to Call a Specialist for Roof Leak Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://12stonesroofing.com/blog/quick-roof-leak-repair/",
+        "domain": "12stonesroofing.com",
+        "title": "Stop the Drip: Quick Fixes for Your Roof Leak Until Help ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://theroofingprofessionalswestside.com.au/what-to-do-if-you-have-a-lemon-roof/",
+        "domain": "theroofingprofessionalswestside.com.au",
+        "title": "Is it better to repair or replace a roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 70,
+        "url": "https://www.roof-crafters.com/learn/how-do-i-temporarily-fix-my-roof",
+        "domain": "roof-crafters.com",
+        "title": "Temporary Roof Repairs: Can You Fix Leaks Yourself?",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://www.holymessrepairs.com.au/most-common-types-of-roof-repairs/",
+        "domain": "holymessrepairs.com.au",
+        "title": "7 Most Common Types Of Roof Repairs You Should Know",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://www.roofdoctors.com.au/facts-leaked-roof-homeowners-must-know-repair-restoration/",
+        "domain": "roofdoctors.com.au",
+        "title": "Facts about leaked roof which homeowners must know about ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://www.youtube.com/watch?v=MqmCRcwlxxQ",
+        "domain": "youtube.com",
+        "title": "How To Fix Leaking Roof Yourself Cheap And Quick I Clear ...",
+        "kind": "directory"
+      },
+      {
+        "position": 74,
+        "url": "https://roofleakrepairlittleton.com/temporary-roof-leak-fix",
+        "domain": "roofleakrepairlittleton.com",
+        "title": "Temporary Roof Leak Fix: What Works, What Does Not",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://springfieldroofing.com/blog/temporary-roof-leak-repair/",
+        "domain": "springfieldroofing.com",
+        "title": "Temporary Roof Leak Repair (Quick Fixes)",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://www.permacoat.com.au/blog/emergency-roof-repair-how-to-handle-a-damaged-roof/",
+        "domain": "permacoat.com.au",
+        "title": "Emergency Roof Repair: How to Handle a Damaged Roof",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.youtube.com/watch?v=sESFp7EAJtw",
+        "domain": "youtube.com",
+        "title": "Emergency Roof Leak Fix Before a Full Roof Replacement!",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://my-pittsburghroofing.com/blog/4-temporary-fixes-for-a-leaking-roof-that-will-eventually-need-repairs/",
+        "domain": "my-pittsburghroofing.com",
+        "title": "4 Temporary Fixes for a Leaking Roof Before Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 79,
+        "url": "https://roofinghobartptyltd.com.au/why-you-shouldnt-delay-emergency-roof-repairs-across-tasmania/",
+        "domain": "roofinghobartptyltd.com.au",
+        "title": "Why You Shouldn't Delay Emergency Roof Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://perfectionroofing.com.au/how-timely-roof-repairs-save-you-money/",
+        "domain": "perfectionroofing.com.au",
+        "title": "Why Timely Roof Repairs Save You Money - Perfection Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://northeastplumbing.com.au/how-to-fix-a-leaking-roof-from-the-inside/",
+        "domain": "northeastplumbing.com.au",
+        "title": "How to Fix a Leaking Roof from the Inside: The Easy Way",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://www.dragonroofing.com.au/blog/roof-leak-repair-products",
+        "domain": "dragonroofing.com.au",
+        "title": "Roof Leak Repair Products - Dragonroofing.com.au",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://weathershieldroofers.com/blog/how-to-temporarily-fix-leaking-roof-fast/",
+        "domain": "weathershieldroofers.com",
+        "title": "How to Temporarily Fix a Leaking Roof (5 Emergency Steps)",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://roofrepairsperthwa.com.au/2022/05/24/buyers-guide-for-roof-restoration/",
+        "domain": "roofrepairsperthwa.com.au",
+        "title": "Buyers Guide for Roof Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 85,
+        "url": "https://wildliferoofing.com/guides/temporary-roof-leak-fixes/",
+        "domain": "wildliferoofing.com",
+        "title": "Temporary Roof Leak Fixes: What Works Until Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://heanorroofingrepairs.co.uk/leaking-roof-dilemmas-temporary-fixes-before-professional-help-arrives/",
+        "domain": "heanorroofingrepairs.co.uk",
+        "title": "Leaking Roof Dilemmas: Temporary Fixes Before Professional ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 87,
+        "url": "https://www.findmyroofer.com.au/roof-repairs/",
+        "domain": "findmyroofer.com.au",
+        "title": "Roof repairs: what's worth fixing and when it needs more",
+        "kind": "competitor"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=WTBV6KktewE",
+        "domain": "youtube.com",
+        "title": "How To Stop A Leaking Roof Until Roofers Arrive To Repair It",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://rooferslaunceston.com.au/roof-repairs-vs-roof-replacement/",
+        "domain": "rooferslaunceston.com.au",
+        "title": "Roof Repairs vs Roof Replacement: What Is Right for You?",
+        "kind": "competitor"
+      },
+      {
+        "position": 90,
+        "url": "https://colonyroofers.com/learningcenter/temporary-fixes-leaking-roof",
+        "domain": "colonyroofers.com",
+        "title": "FAQ: What Are Some Temporary Fixes for a Leaking Roof?",
+        "kind": "competitor"
+      },
+      {
+        "position": 91,
+        "url": "https://roofsure.com.au/services/roof-leak-repairs",
+        "domain": "roofsure.com.au",
+        "title": "Roof Leak Repairs | Causes, Costs and What to Do First",
+        "kind": "competitor"
+      },
+      {
+        "position": 92,
+        "url": "https://lyonsroofing.com/blog/patching-vs-replacement-the-best-way-to-solve-roof-leaks/",
+        "domain": "lyonsroofing.com",
+        "title": "Patching vs. Replacement: The Best Way to Solve Roof ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://thetimes.com.au/house-garden/38087-why-roof-replacement-is-the-best-solution-for-roofs-with-major-leaks",
+        "domain": "thetimes.com.au",
+        "title": "Why Roof Replacement Is the Best Solution for Roofs with ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 94,
+        "url": "https://www.youtube.com/watch?v=DBU0TJO57gk",
+        "domain": "youtube.com",
+        "title": "Roof leak repair DIY",
+        "kind": "directory"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=wo36N_iQ1oI",
+        "domain": "youtube.com",
+        "title": "When To Repair vs Replace Your Roof",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://www.youtube.com/watch?v=V3VuaPYXH1U&vl=en",
+        "domain": "youtube.com",
+        "title": "Patching a Leaking Terrace Roof | Temporary DIY Roof Repair",
+        "kind": "directory"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": 57
+  },
+  "chosen": [
+    "https://www.oceanbluepr.com.au/temporary-fixes-vs-permanent-roof-leak-repairs/",
+    "https://royceroofing.com.au/what-to-do-when-your-roof-leaks/",
+    "https://roofleakrepairsydney.com.au/diy-roof-leak-fixes-that-often-make-the-problem-worse/",
+    "https://roofrestorersperth.com.au/posts/temporary-roof-leak-fixes/",
+    "https://roofrestorationnorthernsuburbs.com.au/how-to-stop-a-roof-leak-temporarily/"
+  ],
+  "chosenAt": "2026-12-28T08:01:22.482Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/temporary-fixes-vs-proper-roof-leak-repair-in-2026-why-quick-patches-often-fail-in-sydneys-climate",
+    "ok": true,
+    "title": "Temporary Roof Leak Fixes vs Proper Repairs",
+    "meta": "When a temporary roof patch is fine, why quick fixes fail in Sydney weather and how to turn a patch into a proper repair.",
+    "h1": "Temporary Roof Leak Fixes vs Proper Repairs",
+    "headings": [
+      "H1: Temporary Roof Leak Fixes vs Proper Repairs",
+      "H2: When a Temporary Fix Is Fine",
+      "H2: Why Quick Patches Fail",
+      "H2: Turning a Patch Into a Proper Repair",
+      "H2: When to Call a Professional Roofer",
+      "H3: Is a tarp a good fix for a leaking roof?",
+      "H3: Why does silicone not fix roof leaks?",
+      "H3: How long can a temporary fix last?"
+    ],
+    "words": 288,
+    "faqs": 3,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://www.oceanbluepr.com.au/temporary-fixes-vs-permanent-roof-leak-repairs/",
+      "ok": false,
+      "error": "Took too long to load"
+    },
+    {
+      "url": "https://royceroofing.com.au/what-to-do-when-your-roof-leaks/",
+      "ok": true,
+      "title": "Roof Leak? What to Do and Who to Call | Royce Roofing",
+      "meta": "What to do when your roof leaks: protect the room, when to call VICSES 132 500 or a roofer, safe temporary fixes, insurance, and finding the real cause.",
+      "h1": "Roof Leak? What to Do Right Now, Who to Call and How to Fix It",
+      "headings": [
+        "H1: Roof Leak? What to Do Right Now, Who to Call and How to Fix It",
+        "H4: Latest Comments",
+        "H2: What to do right now",
+        "H2: When to call VICSES and when to call a roofer",
+        "H2: Temporary fixes while you wait",
+        "H2: Got a leak?",
+        "H2: Finding where the leak is coming from",
+        "H2: Common causes of tiled roof leaks",
+        "H2: Insurance and storm damage",
+        "H2: Getting it fixed properly",
+        "H2: Common questions",
+        "H3: What should I do first when my roof leaks?",
+        "H3: Should I call the SES for a leaking roof?",
+        "H3: Can I fix a leaking roof myself?",
+        "H3: Why is the leak not where the stain is?",
+        "H3: Will insurance cover a roof leak?",
+        "H3: Is a tarp a permanent fix?",
+        "H3: Related"
+      ],
+      "words": 1517,
+      "faqs": 1,
+      "schemaTypes": [
+        "Place",
+        "GeoCoordinates",
+        "PostalAddress",
+        "ImageObject",
+        "WebSite",
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage",
+        "Person",
+        "BlogPosting",
+        "FAQPage",
+        "Question"
+      ],
+      "tables": 2
+    },
+    {
+      "url": "https://roofleakrepairsydney.com.au/diy-roof-leak-fixes-that-often-make-the-problem-worse/",
+      "ok": true,
+      "title": "7 Common DIY Roof Leak “Fixes” That Make Things Worse",
+      "meta": "A quick smear of silicone or a blue-tarp weekend project can turn a minor drip into major ceiling damage. Discover the DIY roof leak mistakes Sydney homeowners make, safer short-term options, and the signs you need professional help.",
+      "h1": "DIY Roof Leak “Fixes” That Often Make the Problem Worse",
+      "headings": [
+        "H1: DIY Roof Leak “Fixes” That Often Make the Problem Worse",
+        "H2: Why DIY Roof Leak Fixes Seem Appealing – and Where the Hidden Risks Lurk",
+        "H2: 7 Popular DIY “Quick Fixes” and How They Can Create Bigger Problems",
+        "H3: 1. Blanket Silicone Sealing",
+        "H3: 2. Spray-On Rubber Coatings",
+        "H3: 3. Tarp Over the Whole Roof",
+        "H3: 4. Nail-On Flashing “Upgrades”",
+        "H3: 5. Expanding Foam in Gaps",
+        "H3: 6. Roof Cement Over Cracked Mortar",
+        "H3: 7. “One-Size-Fits-All” DIY Repair Kits",
+        "H4: Quick Comparison: Shortcuts vs Safer Alternatives",
+        "H2: How to Make a Safer Temporary Patch (If You Really Must)",
+        "H2: Early Warning Signs You Shouldn’t Ignore",
+        "H2: Questions to Ask Before Taking the Next Step",
+        "H2: Mistakes That Drive Up Insurance Claims",
+        "H2: Frequently Asked Questions",
+        "H3: 1. Is it legal to repair my own roof in NSW?",
+        "H3: 2. How long will a temporary roof tarp last?",
+        "H3: 3. Can clear roofing silicone match any material?",
+        "H3: 4. Will a spray-on sealant void my metal roof warranty?",
+        "H3: 5. How do I know if the leak is from a broken tile or flashing?",
+        "H2: Final Thoughts",
+        "H2: Recent Posts",
+        "H2: Categories"
+      ],
+      "words": 1689,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebSite",
+        "WebPage",
+        "ImageObject",
+        "RoofingContractor",
+        "PostalAddress",
+        "Place",
+        "OpeningHoursSpecification",
+        "BlogPosting",
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://roofrestorersperth.com.au/posts/temporary-roof-leak-fixes/",
+      "ok": false,
+      "error": "The site answered 403"
+    },
+    {
+      "url": "https://roofrestorationnorthernsuburbs.com.au/how-to-stop-a-roof-leak-temporarily/",
+      "ok": true,
+      "title": "How to Stop a Roof Leak Temporarily | Emergency Guide Melbourne",
+      "meta": "How to stop a roof leak temporarily during a storm or emergency. Learn safe DIY fixes that buy you time until a professional roofer can inspect and repair properly.",
+      "h1": "How to Stop a Roof Leak Temporarily: What to Do Right Now While You Wait for a Professional",
+      "headings": [
+        "H1: How to Stop a Roof Leak Temporarily: What to Do Right Now While You Wait for a Professional",
+        "H2: Quick Overview:",
+        "H2: Step 1: Contain the Damage Inside First",
+        "H2: Step 2: Identify Where the Water Is Coming In",
+        "H2: Step 3: Apply a Temporary Fix",
+        "H2: What NOT to Do During a Roof Leak Emergency",
+        "H2: After the Emergency: What Happens Next",
+        "H2: How to Stop a Roof Leak Temporarily",
+        "H3: Step-by-Step Emergency Response",
+        "H3: 1. Contain Inside",
+        "H3: 2. Find the Source",
+        "H3: 3. Apply Temp Fix",
+        "H3: 4. Call a Professional",
+        "H3: Temporary Fix Methods Compared",
+        "H3: Tarp Over Roof",
+        "H3: Sealant from Inside",
+        "H3: Waterproof Tape",
+        "H3: Replace Broken Tile",
+        "H3: Critical Safety Rules",
+        "H3: Never Climb a Wet Roof",
+        "H3: No Regular Duct Tape",
+        "H3: Do Not Leave Tarps Long Term",
+        "H3: 💡 The Bottom Line",
+        "H2: Frequently Asked Questions",
+        "H3: Q1. Can I fix a roof leak myself permanently?",
+        "H3: Q2. How long will a temporary roof repair last?",
+        "H3: Q3. Is it safe to go on my roof during rain to fix a leak?",
+        "H3: Q4. Why does my roof only leak in heavy rain?",
+        "H3: Q5. Should I file an insurance claim for a roof leak?",
+        "H3: Contact us today for a free, no‑obligation roof assessment and quote.",
+        "H3: admin",
+        "H3: Founder & Author"
+      ],
+      "words": 2434,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "SiteNavigationElement",
+        "Article",
+        "ImageObject",
+        "Person",
+        "Organization",
+        "WebPage",
+        "Service",
+        "AdministrativeArea",
+        "Offer",
+        "PriceSpecification"
+      ],
+      "tables": 1
+    }
+  ],
+  "report": {
+    "summary": "The page answers the core question in the right order, but at 288 words, 3 short FAQs, no table and no schema it is far thinner than the three ranking guides, which run 1,517 to 2,434 words and each carry a comparison table and Article or BlogPosting schema. Competitors also cover safety, containing water inside, who to call (SES or roofer), insurance and specific temporary methods compared, and this page covers none of these.",
+    "scoreNow": 33,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 9,
+        "max": 25,
+        "reason": "The page covers 4 topics (when a patch is fine, why patches fail, converting a patch, when to call a pro), while competitors cover 8 to 10, including containing damage inside, SES vs roofer, insurance and method comparisons."
+      },
+      {
+        "area": "Keywords used",
+        "points": 7,
+        "max": 20,
+        "reason": "The page uses 'temporary', 'tarp', 'sealant' and 'leak' but never the 3,600 volume 'fix a leaking roof' phrase or terms like 'roof water damage' (70) and 'leaking roof who to call' (50), which competitors work in."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 3 one-line answers, while competitors carry 5 or 6 question headings each, covering SES, insurance, DIY legality and how long a tarp lasts."
+      },
+      {
+        "area": "Depth and length",
+        "points": 2,
+        "max": 10,
+        "reason": "At 288 words the page is about 15 percent of the competitor average of roughly 1,880 words (1,517, 1,689 and 2,434)."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 6,
+        "max": 15,
+        "reason": "The page has 8 headings and 0 tables, while every competitor has 1 or 2 tables and 18 to 35 headings, including a shortcut vs safer alternative comparison."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema is detected, while all 3 competitors use BlogPosting or Article with BreadcrumbList, and 1 uses FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 4,
+        "max": 10,
+        "reason": "The page has a named author, an updated date and a free written photo quote, but shows no licence, years of experience or reviews, while competitors show author Person schema and business details."
+      }
+    ],
+    "have": [
+      {
+        "topic": "When a temporary fix is acceptable",
+        "evidence": "H2: When a Temporary Fix Is Fine (during or just after a storm, while waiting for a roofer)"
+      },
+      {
+        "topic": "Why sealant and tarps fail in Sydney weather",
+        "evidence": "H2: Why Quick Patches Fail, 'Sealants crack in Sydney's sun and heat cycles, tarps shift in wind'"
+      },
+      {
+        "topic": "Sealant blocking tile laps and valleys",
+        "evidence": "'Sealant smeared into tile laps or valleys can also stop water draining, creating new leaks.'"
+      },
+      {
+        "topic": "What a proper repair involves",
+        "evidence": "H2: Turning a Patch Into a Proper Repair, 'the source is found and repaired with the right method, and the area is checked after the next rain'"
+      },
+      {
+        "topic": "Safety triggers for calling a roofer",
+        "evidence": "H2: When to Call a Professional Roofer, 'when the roof is steep, high, fragile or wet'"
+      },
+      {
+        "topic": "Leak detection entry price and free written quote",
+        "evidence": "'Leak detection starts from $98' and 'we inspect, photograph what we find and quote in writing, free'"
+      },
+      {
+        "topic": "Tarp as a short term cover",
+        "evidence": "H3: Is a tarp a good fix for a leaking roof?"
+      },
+      {
+        "topic": "Silicone failure",
+        "evidence": "H3: Why does silicone not fix roof leaks?"
+      },
+      {
+        "topic": "Author byline and freshness",
+        "evidence": "Written by Amir Aboueemehrizi, Updated 13 December 2026"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Temporary fix vs proper repair comparison table",
+        "why": "All 3 competitors carry at least 1 table. A side by side of tarp, sealant, tape and tile swap against a proper repair is the core answer to this page's keyword.",
+        "keywords": [
+          "fix a leaking roof",
+          "temporary roof leak fix vs proper repair"
+        ],
+        "volume": 3600,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Contain the water inside first",
+        "why": "2 of 3 competitors open with buckets, moving valuables, power and ceiling safety. This is the first thing a reader with a leak needs.",
+        "keywords": [
+          "roof water damage",
+          "water damage in roof"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Temporary methods compared one by one (tarp, sealant, tape, swapped tile)",
+        "why": "All 3 competitors break down specific temporary methods. This page names only tarp and sealant in one sentence.",
+        "keywords": [
+          "how to fix a leaking roof",
+          "how to repair a roof leak"
+        ],
+        "volume": 210,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "How long each temporary fix lasts",
+        "why": "All 3 competitors answer the question of tarp or temporary repair lifespan. This page answers only 'Not long'.",
+        "keywords": [
+          "roof leak",
+          "roof leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "high"
+      },
+      {
+        "topic": "Who to call: SES or a roofer",
+        "why": "Royce Roofing has an H2 and an FAQ on this. 'leaking roof who to call' and its variants have 50 searches each.",
+        "keywords": [
+          "leaking roof who to call",
+          "roof leak who to call",
+          "leak in roof who to call"
+        ],
+        "volume": 50,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Insurance and storm damage",
+        "why": "All 3 competitors cover insurance claims, including mistakes that hurt a claim and why photos of the patch matter.",
+        "keywords": [
+          "water damaged roof",
+          "roof water damage"
+        ],
+        "volume": 70,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "medium"
+      },
+      {
+        "topic": "What not to do in a leak emergency",
+        "why": "2 competitors list safety rules (no wet roof, no duct tape, no long term tarps). Mention this briefly and link to the DIY mistakes guide rather than repeating it.",
+        "keywords": [
+          "roofs leaking"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Tiled roof specifics: why tile leaks need a proper repair",
+        "why": "'roof tiles leaking' has 90 searches, and Royce covers common causes on tiled roofs. This fits the client's tile focus.",
+        "keywords": [
+          "roof tiles leaking"
+        ],
+        "volume": 90,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Finding the real source after the patch",
+        "why": "All 3 competitors cover finding the source. Mention this briefly and link to /how-to-find-a-roof-leak, which owns the topic.",
+        "keywords": [
+          "roof water leak",
+          "water leakage in roof"
+        ],
+        "volume": 140,
+        "intent": "informational",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "fix a leaking roof",
+        "volume": 3600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Intro definition sentence and the comparison table heading"
+      },
+      {
+        "keyword": "roof leak",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": true,
+        "where": "Intro and H2 on temporary methods"
+      },
+      {
+        "keyword": "roof leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Contain the water inside section"
+      },
+      {
+        "keyword": "roofs leaking",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "What not to do section"
+      },
+      {
+        "keyword": "how to repair a roof leak",
+        "volume": 210,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Turning a Patch Into a Proper Repair section"
+      },
+      {
+        "keyword": "roof water leak",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Finding the source paragraph"
+      },
+      {
+        "keyword": "water leakage in roof",
+        "volume": 140,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Why Quick Patches Fail section"
+      },
+      {
+        "keyword": "roof tiles leaking",
+        "volume": 90,
+        "intent": "informational",
+        "inPage": false,
+        "where": "New H2 on tiled roofs"
+      },
+      {
+        "keyword": "roof water damage",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Contain the water inside section"
+      },
+      {
+        "keyword": "water damaged roof",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Insurance section"
+      },
+      {
+        "keyword": "leaking roof who to call",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "FAQ and the SES or roofer section"
+      },
+      {
+        "keyword": "roof leak who to call",
+        "volume": 50,
+        "intent": "informational",
+        "inPage": false,
+        "where": "When to Call a Professional Roofer section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Leak Patch vs Proper Repair | Sydney Tile Roof Painting",
+      "meta": "A tarp or sealant can get you through a Sydney storm, but it is not a repair. When a temporary roof leak fix is fine, why patches fail and how we fix it.",
+      "h1": "Temporary Roof Leak Fixes vs Proper Repairs in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Temporary Roof Leak Fixes vs Proper Repairs in Sydney (intro)",
+        "what": "Open with a one sentence definition: a temporary fix stops water for now, while a proper repair removes the cause. Use 'fix a leaking roof' naturally and add a short key takeaways block."
+      },
+      {
+        "action": "add",
+        "section": "Contain the Water Inside First",
+        "what": "Cover buckets, moving belongings, switching off power near wet ceilings and photographing roof water damage. Answer first in 40 to 60 words."
+      },
+      {
+        "action": "add",
+        "section": "Which Temporary Fixes Work, and for How Long?",
+        "what": "Write H3s for tarp, sealant, waterproof tape and a swapped tile, each with when it helps and its limits. Do not invent lifespans and keep the wording qualitative unless the client confirms figures."
+      },
+      {
+        "action": "add",
+        "section": "Temporary Fix or Proper Repair: How Do They Compare?",
+        "what": "Add a real semantic table with columns for method, what it does, common failure in Sydney sun and wind, and what the proper repair is. For flashing faults, mention briefly and link to /roof-flashing-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Why Quick Patches Fail",
+        "what": "Expand on heat cycles, wind lift on tarps, and sealant blocking tile laps and valleys. For more on this, mention briefly and link to /what-are-the-common-mistakes-made-in-diy-roof-repair."
+      },
+      {
+        "action": "add",
+        "section": "Why Tiled Roofs Need More Than a Patch",
+        "what": "Explain roof tiles leaking at laps, ridges and valleys, and why a patch hides the source. For finding the source, mention briefly and link to /how-to-find-a-roof-leak, and for causes, link to /what-are-the-causes-of-a-roof-leak."
+      },
+      {
+        "action": "improve",
+        "section": "Turning a Patch Into a Proper Repair",
+        "what": "Describe the process already stated: the patch comes off, the source is found and repaired with the right method, and the area is checked after the next rain. For broken tiles, mention briefly and link to /how-to-repair-broken-roof-tiles."
+      },
+      {
+        "action": "add",
+        "section": "Patches, Insurance and Storm Damage",
+        "what": "Advise photographing the damage and any temporary cover before and after, and keeping the written report. Make no claims about specific insurer rules."
+      },
+      {
+        "action": "improve",
+        "section": "When to Call a Professional Roofer",
+        "what": "Answer 'leaking roof who to call', covering the SES in a storm emergency and a roofer for the repair. For urgent jobs, mention briefly and link to /emergency-roof-repairs, and link the leak detection mention to /our-services/roof-leak-detection. For pricing, link to /how-does-roof-leak-repair-cost-vary-by-roof-type."
+      },
+      {
+        "action": "add",
+        "section": "Common Questions (schema)",
+        "what": "Expand to 6 answer-first FAQs and add BlogPosting, BreadcrumbList, Person (author) and FAQPage schema that matches the visible Q&As word for word."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is a tarp a good fix for a leaking roof?",
+        "a": "Only as a short term cover until a roofer can repair it. A tarp can get you through a storm, but tarps shift in wind and do not fix the source of the leak. Treat it as a holding measure and book a proper repair, where the source is found and fixed with the right method."
+      },
+      {
+        "q": "Why does silicone not fix roof leaks?",
+        "a": "Silicone and similar sealants crack in Sydney's sun and heat cycles, so the seal does not last. Smeared into tile laps or valleys, sealant can also stop water draining and create new leaks. It often misses the real source too, which makes the proper repair harder later."
+      },
+      {
+        "q": "How long can a temporary roof fix last?",
+        "a": "Not long. A tarp or a dab of sealant is meant to get you through a storm or the wait for a roofer, not to stay on the roof. Sealants crack in heat and tarps shift in wind, so book a proper repair as soon as you can."
+      },
+      {
+        "q": "When is a temporary roof leak fix fine?",
+        "a": "A temporary fix is fine during or just after a storm, while you are waiting for a roofer, and when the leak source is obvious and can be reached safely. If the roof is steep, high, fragile or wet, leave it to a professional rather than climbing up yourself."
+      },
+      {
+        "q": "What does a proper roof leak repair involve?",
+        "a": "The temporary patch comes off, the real source of the leak is found and repaired with the right method, and the area is checked after the next rain. Sydney Tile Roof Painting inspects the roof, photographs what it finds and provides a free written quote before any repair work starts."
+      },
+      {
+        "q": "How much does roof leak detection cost?",
+        "a": "Leak detection with Sydney Tile Roof Painting starts from $98. During the visit the roof is inspected, what is found is photographed, and you receive a quote in writing, free. That gives you a clear record of the problem and the proper repair, rather than guessing with another temporary patch."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "royceroofing.com.au",
+        "note": "It walks the reader from 'what to do right now' through SES vs roofer, finding the source, tiled roof causes and insurance, with 2 tables and FAQPage, BlogPosting and Person schema."
+      },
+      {
+        "domain": "roofleakrepairsydney.com.au",
+        "note": "It names 7 specific DIY quick fixes with a shortcut vs safer alternative table and adds NSW specific questions such as whether repairing your own roof is legal."
+      },
+      {
+        "domain": "roofrestorationnorthernsuburbs.com.au",
+        "note": "At 2,434 words it gives a step by step emergency sequence, compares 4 temporary methods individually and lists critical safety rules, backed by Article, Person and Service schema."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "how to fix a leaking roof",
+        "path": "/whats-the-best-roof-leak-repair-method-for-homes",
+        "owner": "how to fix a leaking"
+      }
+    ]
+  },
+  "aiUsd": 0.1886,
+  "reportAt": "2026-12-28T08:02:47.458Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
