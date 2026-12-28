@@ -1,0 +1,1632 @@
+{
+  "pageId": "pg-83",
+  "path": "/suburbs/roof-repairs-marrickville",
+  "keyword": "roof repairs marrickville",
+  "createdAt": "2026-12-28T06:27:37.493Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594949",
+  "serpDone": true,
+  "location": {
+    "code": 9197853,
+    "name": "Marrickville, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://roofrepairsmarrickville.com.au/",
+      "domain": "roofrepairsmarrickville.com.au",
+      "title": "Roof Repairs Marrickville | Local Roofing Repairs ...",
+      "position": 2
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/inner-west/roofer-marrickville",
+      "domain": "ivyroofing.com.au",
+      "title": "Roof Repairs Marrickville - Local Roofers & Free Quote",
+      "position": 3
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-marrickville/",
+      "domain": "spsroofing.com.au",
+      "title": "Roof Repairs Marrickville | Same Day Service ⭐️",
+      "position": 4
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-marrickville/",
+      "domain": "topviewroofing.com.au",
+      "title": "Roof Repairs Marrickville",
+      "position": 5
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/areas/marrickville/",
+      "domain": "innerwestroofrepairs.com.au",
+      "title": "Roof & Gutter Repairs in Marrickville 2204: Tile & Metal",
+      "position": 6
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "roof repairs near me",
+      "volume": 5400,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing sydney",
+      "volume": 1300,
+      "difficulty": 28,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs near me",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs perth",
+      "volume": 1300,
+      "difficulty": 5,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof leak repairs near me",
+      "volume": 1300,
+      "difficulty": 14,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney",
+      "volume": 720,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "green frog roofing",
+      "volume": 260,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "leaking roof repairs sydney",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "inner west roof repairs",
+      "volume": 170,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs near me",
+      "volume": 170,
+      "difficulty": 2,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof repairs near me",
+      "volume": 110,
+      "difficulty": 25,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs northern beaches",
+      "volume": 90,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roofing inner west",
+      "volume": 70,
+      "difficulty": 30,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs near me prices",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "patio roof repair near me",
+      "volume": 70,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "roof repairs perth reviews",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs marrickville",
+      "volume": 40,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "seed"
+    },
+    {
+      "keyword": "inner west roof repairs reviews",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "cheap roof repairs near me",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "ian's inner west roofing",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "inner west local roofing",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs sydney",
+      "volume": 20,
+      "difficulty": 23,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "roof specialist sydney",
+      "volume": 10,
+      "difficulty": 23,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "roof repairs sydney reviews",
+      "volume": 10,
+      "difficulty": 42,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration",
+      "volume": 10,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "best roof repairs marrickville",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "metal roof repairs marrickville",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "sydney roof repairs and restoration reviews",
+      "volume": null,
+      "difficulty": null,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "mobile roof repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "inner west roof repairs near me",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "inner west roof repairs cost",
+      "volume": null,
+      "difficulty": null,
+      "intent": "commercial",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0517,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594949",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T06:31:27.962Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://hipages.com.au/find/roof_repairs/nsw/marrickville",
+        "domain": "hipages.com.au",
+        "title": "Top Rated Roof Repairs & Restoration in Marrickville NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://roofrepairsmarrickville.com.au/",
+        "domain": "roofrepairsmarrickville.com.au",
+        "title": "Roof Repairs Marrickville | Local Roofing Repairs ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://ivyroofing.com.au/roof-repairs-locations/inner-west/roofer-marrickville",
+        "domain": "ivyroofing.com.au",
+        "title": "Roof Repairs Marrickville - Local Roofers & Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 4,
+        "url": "https://spsroofing.com.au/roof-repairs-marrickville/",
+        "domain": "spsroofing.com.au",
+        "title": "Roof Repairs Marrickville | Same Day Service ⭐️",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://www.topviewroofing.com.au/roof-repairs-marrickville/",
+        "domain": "topviewroofing.com.au",
+        "title": "Roof Repairs Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 6,
+        "url": "https://www.innerwestroofrepairs.com.au/areas/marrickville/",
+        "domain": "innerwestroofrepairs.com.au",
+        "title": "Roof & Gutter Repairs in Marrickville 2204: Tile & Metal",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://duravex.com.au/roof-repair-services-marrickville/",
+        "domain": "duravex.com.au",
+        "title": "Roof Repair Services Marrickville: Get a Free Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 8,
+        "url": "https://www.whereis.com/marrickville-nsw-2204/roof-restoration-repairs",
+        "domain": "whereis.com",
+        "title": "Roof Restoration Repairs in Marrickville, NSW 2204",
+        "kind": "competitor"
+      },
+      {
+        "position": 12,
+        "url": "https://tqnconstruct.com/services/roof-repairs/nsw/marrickville/",
+        "domain": "tqnconstruct.com",
+        "title": "Licensed Roof Repairs Marrickville | Free Quote ⭐ 5-Star ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 13,
+        "url": "https://www.facebook.com/fb-answers/metal-roof-repairs-marrickville/",
+        "domain": "facebook.com",
+        "title": "Metal Roof Repairs Marrickville",
+        "kind": "directory"
+      },
+      {
+        "position": 14,
+        "url": "https://monkeysroofing.com.au/areas/inner-west/marrickville/",
+        "domain": "monkeysroofing.com.au",
+        "title": "Roof Repairs Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://redleafroofrepairs.com.au/roof-repairs-marrickville/",
+        "domain": "redleafroofrepairs.com.au",
+        "title": "Roof Repairs Marrickville | Red Leaf Roof and Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.allroofingservices.com.au/marrickville/",
+        "domain": "allroofingservices.com.au",
+        "title": "Roofing Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://sydneywideroofingco.com.au/roof-repair-marrickville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Repair & Maintenance Marrickville 2204",
+        "kind": "competitor"
+      },
+      {
+        "position": 18,
+        "url": "https://www.airtasker.com/au/services/roofing/marrickville-nsw/",
+        "domain": "airtasker.com",
+        "title": "Find Roofing Contractors in Marrickville",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://roofingcorp.net.au/roof-leak-detection-and-repairs/marrickville",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Leak Detection & Repairs Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://roofplumbingsydney.com.au/gutters-downpipes-marrickville/",
+        "domain": "roofplumbingsydney.com.au",
+        "title": "Gutters & Downpipes Marrickville - #1 ? Repair & ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.sydney-roofing.com.au/roof-repointing-marrickville/",
+        "domain": "sydney-roofing.com.au",
+        "title": "Roof Repointing Marrickville - Sydney Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 22,
+        "url": "https://marrickvilleroofrepairs.com.au/",
+        "domain": "marrickvilleroofrepairs.com.au",
+        "title": "Marrickville Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://www.yellowpages.com.au/marrickville-nsw-2204/roofing-construction-services",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Marrickville, NSW 2204",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://innerwestroofers.com.au/service-areas/marrickville/",
+        "domain": "innerwestroofers.com.au",
+        "title": "Roof Repairs Marrickville - Inner West Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://sydneyroofingspecialists.com/",
+        "domain": "sydneyroofingspecialists.com",
+        "title": "Sydney Roofing Specialists – Residential & Commecial",
+        "kind": "competitor"
+      },
+      {
+        "position": 26,
+        "url": "https://fairdinkumroofing.com.au/location/roof-repairs-and-maintenance-in-marrickville/",
+        "domain": "fairdinkumroofing.com.au",
+        "title": "Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 27,
+        "url": "https://www.jsjroofing.com.au/",
+        "domain": "jsjroofing.com.au",
+        "title": "JSJ Roofing | Sydney Roof Repairs, Leaks and Replacements",
+        "kind": "competitor"
+      },
+      {
+        "position": 28,
+        "url": "https://www.yelp.com/search?cflt=roofing&find_near=dj-daisley-and-sons-marrickville",
+        "domain": "yelp.com",
+        "title": "The Best 10 Roofing near DJ Daisley & Sons in Marrickville ...",
+        "kind": "directory"
+      },
+      {
+        "position": 29,
+        "url": "https://lrrs.com.au/roofing-services-marrickville/",
+        "domain": "lrrs.com.au",
+        "title": "Roofing Services Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 30,
+        "url": "https://www.mapquest.com/au/new-south-wales/roof-repairs-marrickville-795334684",
+        "domain": "mapquest.com",
+        "title": "Roof Repairs Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 31,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://jsiuroofing.com/",
+        "domain": "jsiuroofing.com",
+        "title": "JSIU.roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://roofingcorp.net.au/roof-painting/marrickville",
+        "domain": "roofingcorp.net.au",
+        "title": "Roof Painting Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.roofingandgutteringexperts.com.au/areas-we-service/marrickville",
+        "domain": "roofingandgutteringexperts.com.au",
+        "title": "Professional Roofing Services Marrickville NSW 2204",
+        "kind": "competitor"
+      },
+      {
+        "position": 35,
+        "url": "https://ivyroofing.com.au/",
+        "domain": "ivyroofing.com.au",
+        "title": "Ivy Roofing Specialists: Leaking Roof Repairs & Maintenance ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 36,
+        "url": "https://tileandmetalroofing.com.au/roofers-in-marrickville/",
+        "domain": "tileandmetalroofing.com.au",
+        "title": "Roofers in Marrickville | Expert Tile & Metal Roofing Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://mxroofingandrepairs.com/",
+        "domain": "mxroofingandrepairs.com",
+        "title": "MX Roofing and Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.youtube.com/watch?v=CYeOrQ7NhCk",
+        "domain": "youtube.com",
+        "title": "How this roof got repaired by the best roofers for free",
+        "kind": "directory"
+      },
+      {
+        "position": 39,
+        "url": "https://blroofingsolutions.com.au/locations/marrickville",
+        "domain": "blroofingsolutions.com.au",
+        "title": "Roofing Services Marrickville | Roof Repairs & Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.roofoz.com.au/",
+        "domain": "roofoz.com.au",
+        "title": "RoofOz: Roof Repairs & Replacement | Skylights, Gutters",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://roofrestohq.com.au/roofers/marrickville/sydney-roofing-specialists/",
+        "domain": "roofrestohq.com.au",
+        "title": "Sydney Roofing Specialists Marrickville New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 42,
+        "url": "https://innerwestroofingexperts.com.au/services/marrickville-nsw-2204/",
+        "domain": "innerwestroofingexperts.com.au",
+        "title": "Marrickville Roof Restoration | Repair, Repointing, Gutters ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 43,
+        "url": "https://www.abcseamless.com.au/inner-west/marrickville",
+        "domain": "abcseamless.com.au",
+        "title": "Roofing and Guttering in Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://adkoroofing.com.au/locations/inner-west/roof-repairs-marrickville/",
+        "domain": "adkoroofing.com.au",
+        "title": "Roof Repairs Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.quicksilverroofing.com.au/",
+        "domain": "quicksilverroofing.com.au",
+        "title": "Quicksilver Roofing | metal roofing sydney | Sydney NSW ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 46,
+        "url": "https://mumbersonroofingspecialists.com.au/roof-repairs-restoration-macarthur/",
+        "domain": "mumbersonroofingspecialists.com.au",
+        "title": "Roof Repairs & Restorations Macarthur",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://sydneyroofing.com.au/",
+        "domain": "sydneyroofing.com.au",
+        "title": "Sydney Roofing – Affordable Roofing Services & Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 48,
+        "url": "https://marrickvilleroofrepairs.com.au/about/",
+        "domain": "marrickvilleroofrepairs.com.au",
+        "title": "Who We Are - Marrickville Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://sydneywideroofingco.com.au/roof-leak-repair-marrickville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Leak Repair Marrickville | 24/7 Emergency ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 50,
+        "url": "https://kangarooroofrepairs.com.au/",
+        "domain": "kangarooroofrepairs.com.au",
+        "title": "Roof Repair and Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://campbelltownmacarthurgutteringservices.com.au/roof-repair/new-south-wales/gregory-hills/",
+        "domain": "campbelltownmacarthurgutteringservices.com.au",
+        "title": "Roof Repair in Gregory Hills, New South Wales",
+        "kind": "competitor"
+      },
+      {
+        "position": 52,
+        "url": "https://merimbularoofing.com.au/",
+        "domain": "merimbularoofing.com.au",
+        "title": "Sapphire Coast Roofing | Re-Roofs from Merimbula to Eden",
+        "kind": "competitor"
+      },
+      {
+        "position": 53,
+        "url": "https://www.australianroofers.com/sydney/marrickville/",
+        "domain": "australianroofers.com",
+        "title": "Best Roofing Companies in Marrickville 2026",
+        "kind": "competitor"
+      },
+      {
+        "position": 54,
+        "url": "https://www.youtube.com/watch?v=lA5v6jRpHRM",
+        "domain": "youtube.com",
+        "title": "The 80/20 rule on roof repairs in Sydney. How does it work?",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://www.mrroofer.com.au/marrickville-roof-repair/",
+        "domain": "mrroofer.com.au",
+        "title": "Marrickville Roof Repair - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.airtasker.com/au/services/roof-repair/marrickville-nsw/",
+        "domain": "airtasker.com",
+        "title": "Top 10 Best Rated Roof Repairers in Marrickville",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://www.instagram.com/reel/DgjaB1Dv6bv/",
+        "domain": "instagram.com",
+        "title": "Another full re-roof complete in Hunters Hill, and what a result! ...",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://brarroofingsolutionptyltd.com/",
+        "domain": "brarroofingsolutionptyltd.com",
+        "title": "Brar Roofing Solution: Roof Restoration & Repairs Blacktown",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://www.allroofingservices.com.au/roof-replacement-marrickville/",
+        "domain": "allroofingservices.com.au",
+        "title": "Roof Replacement Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 60,
+        "url": "https://www.yellowpages.com.au/marrickville-council-nsw-1435/roof-cleaning?page=3",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Cleaning in Marrickville Council, NSW 1435",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://www.advancedroofrestoration.com.au/",
+        "domain": "advancedroofrestoration.com.au",
+        "title": "Roof Cleaning and Roof Restoration near Castle Hill ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://smtre.com.au/",
+        "domain": "smtre.com.au",
+        "title": "Sydney Metal & Tiled Roofing Experts: Home",
+        "kind": "competitor"
+      },
+      {
+        "position": 63,
+        "url": "https://agraderoofing.com.au/locations/inner-west/marrickville-south/",
+        "domain": "agraderoofing.com.au",
+        "title": "Marrickville South Roof Restoration & Repair",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://platinumroofingspecialists.com.au/",
+        "domain": "platinumroofingspecialists.com.au",
+        "title": "Platinum Roofing Specialists Roof Replacement Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 65,
+        "url": "https://millstone-services.com.au/",
+        "domain": "millstone-services.com.au",
+        "title": "Millstone Services |",
+        "kind": "competitor"
+      },
+      {
+        "position": 66,
+        "url": "https://marrickvilleroofrepairs.com.au/home-2/",
+        "domain": "marrickvilleroofrepairs.com.au",
+        "title": "Contact Us | Marrickville Roof Repairs",
+        "kind": "competitor"
+      },
+      {
+        "position": 67,
+        "url": "https://roofrestohq.com.au/roofers/australia/new-south-wales/marrickville/",
+        "domain": "roofrestohq.com.au",
+        "title": "Roofers",
+        "kind": "competitor"
+      },
+      {
+        "position": 68,
+        "url": "https://abpmservices.com.au/",
+        "domain": "abpmservices.com.au",
+        "title": "Local Roof Plumbers Near Me",
+        "kind": "competitor"
+      },
+      {
+        "position": 69,
+        "url": "https://www.youtube.com/watch?v=hkgo4K0PeCQ",
+        "domain": "youtube.com",
+        "title": "Client abandoned roof repairs and invested in a colorbond ...",
+        "kind": "directory"
+      },
+      {
+        "position": 70,
+        "url": "https://roofinginnerwest.com.au/locations/roofing-services-in-marrickville/",
+        "domain": "roofinginnerwest.com.au",
+        "title": "Roofing Services in Marrickville - Roofing Inner West",
+        "kind": "competitor"
+      },
+      {
+        "position": 71,
+        "url": "https://mrwhirlybird.com.au/roof-repairs-campbelltown/",
+        "domain": "mrwhirlybird.com.au",
+        "title": "Roof Repairs Campbelltown",
+        "kind": "competitor"
+      },
+      {
+        "position": 72,
+        "url": "https://roofrepairsmarrickville.com.au/roof-rebedding/",
+        "domain": "roofrepairsmarrickville.com.au",
+        "title": "Roof Rebedding Marrickville | Ridge Tile Repair Specialists",
+        "kind": "competitor"
+      },
+      {
+        "position": 73,
+        "url": "https://roofrepairsmaroubra.com.au/",
+        "domain": "roofrepairsmaroubra.com.au",
+        "title": "Roof Repairs Maroubra | Trusted Local Roofing Contractors ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 74,
+        "url": "https://sydneyroofmend.com.au/areas/marrickville/",
+        "domain": "sydneyroofmend.com.au",
+        "title": "Roof Repairs Marrickville NSW | Ellis Services",
+        "kind": "competitor"
+      },
+      {
+        "position": 75,
+        "url": "https://sydneywideroofingco.com.au/roof-restoration-marrickville/",
+        "domain": "sydneywideroofingco.com.au",
+        "title": "Roof Restoration Marrickville, 2204 | Tiled Restoration",
+        "kind": "competitor"
+      },
+      {
+        "position": 76,
+        "url": "https://innerwestlocalroofing.com.au/roofing-marrickville/",
+        "domain": "innerwestlocalroofing.com.au",
+        "title": "Roofing Marrickville",
+        "kind": "competitor"
+      },
+      {
+        "position": 77,
+        "url": "https://www.yellowpages.com.au/marrickville-nsw/roofing-construction-services?page=6",
+        "domain": "yellowpages.com.au",
+        "title": "Roofing Construction Services in Marrickville, NSW",
+        "kind": "directory"
+      },
+      {
+        "position": 78,
+        "url": "https://www.youtube.com/watch?v=O462DBYe5uI",
+        "domain": "youtube.com",
+        "title": "Meet Jack the Roofer from Sydney as he talks about his roofing ...",
+        "kind": "directory"
+      },
+      {
+        "position": 79,
+        "url": "https://jandssonsroofing.com.au/roofers-marrickville.php",
+        "domain": "jandssonsroofing.com.au",
+        "title": "Roofers in Marrickville - J&S Sons Roofing & Cladding",
+        "kind": "competitor"
+      },
+      {
+        "position": 80,
+        "url": "https://easyguttersandroof.com/gutter-and-roofing-services-in-marrickville/",
+        "domain": "easyguttersandroof.com",
+        "title": "Roof Repairs and Restoration in Marrickville, Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 81,
+        "url": "https://www.mrroofer.com.au/marrickville-roof-restoration/",
+        "domain": "mrroofer.com.au",
+        "title": "Marrickville Roof Restoration - Mr Roofer",
+        "kind": "competitor"
+      },
+      {
+        "position": 82,
+        "url": "https://marrickvilleplumbing.com.au/roof-gutter-repair/",
+        "domain": "marrickvilleplumbing.com.au",
+        "title": "Roof & Gutter Repairs Marrickville | Roof Plumbing Help",
+        "kind": "competitor"
+      },
+      {
+        "position": 83,
+        "url": "https://sydneyroofingpros.com/marrickville-nsw/",
+        "domain": "sydneyroofingpros.com",
+        "title": "Roofing Contractor in Marrickville, NSW - Sydney Roofing Pros",
+        "kind": "competitor"
+      },
+      {
+        "position": 84,
+        "url": "https://www.youtube.com/watch?v=kX4N8i7Q9Sk",
+        "domain": "youtube.com",
+        "title": "Roof Repairs Sydney 2024",
+        "kind": "directory"
+      },
+      {
+        "position": 85,
+        "url": "https://roofrepairsmarrickville.com.au/contact-us/",
+        "domain": "roofrepairsmarrickville.com.au",
+        "title": "Contact Roof Repairs Marrickville | Get a Free Roofing Quote",
+        "kind": "competitor"
+      },
+      {
+        "position": 86,
+        "url": "https://www.yellowpages.com.au/marrickville-nsw-2204/roof-cleaning?page=4",
+        "domain": "yellowpages.com.au",
+        "title": "Roof Cleaning in Marrickville, NSW 2204",
+        "kind": "directory"
+      },
+      {
+        "position": 87,
+        "url": "https://www.facebook.com/RoofBrosTileRecycling/videos/on-time-on-budget-and-another-happy-roofing-crew-for-roof-rangers-re-roof-in-hun/2189546575289254/",
+        "domain": "facebook.com",
+        "title": "On time, on budget and another happy roofing crew. For ...",
+        "kind": "directory"
+      },
+      {
+        "position": 88,
+        "url": "https://www.youtube.com/watch?v=dzepG_ZoDO8",
+        "domain": "youtube.com",
+        "title": "Is there a proper roof repair franchise coming to your suburb ...",
+        "kind": "directory"
+      },
+      {
+        "position": 89,
+        "url": "https://www.instagram.com/reel/DUVFmP5gXsC/",
+        "domain": "instagram.com",
+        "title": "Another EPIC transformation!! Check ...",
+        "kind": "directory"
+      },
+      {
+        "position": 90,
+        "url": "https://www.youtube.com/watch?v=huBg5NVgp-A",
+        "domain": "youtube.com",
+        "title": "Leaking roof repairs Sydney -Beware of bad roof restorations",
+        "kind": "directory"
+      },
+      {
+        "position": 91,
+        "url": "https://www.facebook.com/colorbond/posts/in-the-heart-of-sydney-this-woollahra-property-has-found-a-renewed-sense-of-purp/1366197668881913/",
+        "domain": "facebook.com",
+        "title": "In the heart of Sydney, this Woollahra ...",
+        "kind": "directory"
+      },
+      {
+        "position": 92,
+        "url": "https://allaspectsroofing.au/",
+        "domain": "allaspectsroofing.au",
+        "title": "Roof Restoration Services - All Aspects Roofing",
+        "kind": "competitor"
+      },
+      {
+        "position": 93,
+        "url": "https://www.instagram.com/reel/DhSGUnJMkdm/",
+        "domain": "instagram.com",
+        "title": "Nothing better than hearing from our happy clients. Thanks ...",
+        "kind": "directory"
+      },
+      {
+        "position": 94,
+        "url": "https://roofrepairsmarrickville.com.au/about-us/",
+        "domain": "roofrepairsmarrickville.com.au",
+        "title": "About Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 95,
+        "url": "https://www.youtube.com/watch?v=eaTIxnyxdj0",
+        "domain": "youtube.com",
+        "title": "The Roofing Portal approach to tricky roof repairs",
+        "kind": "directory"
+      },
+      {
+        "position": 96,
+        "url": "https://sydneyroofreapirspecialists.com.au/",
+        "domain": "sydneyroofreapirspecialists.com.au",
+        "title": "https://sydneyroofreapirspecialists.com.au/",
+        "kind": "competitor"
+      },
+      {
+        "position": 97,
+        "url": "https://www.youtube.com/watch?v=RGxewFj17L8",
+        "domain": "youtube.com",
+        "title": "BAD roof restoration in Sydney west - failure on terracotta ...",
+        "kind": "directory"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://roofrepairsmarrickville.com.au/",
+    "https://ivyroofing.com.au/roof-repairs-locations/inner-west/roofer-marrickville",
+    "https://spsroofing.com.au/roof-repairs-marrickville/",
+    "https://www.topviewroofing.com.au/roof-repairs-marrickville/",
+    "https://www.innerwestroofrepairs.com.au/areas/marrickville/"
+  ],
+  "chosenAt": "2026-12-28T06:31:28.419Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/suburbs/roof-repairs-marrickville",
+    "ok": true,
+    "title": "Roof Repairs Marrickville | Terraces, Semis and Box Gutters",
+    "meta": "Marrickville roof repairs for terraces, semis and Federation cottages: box gutters, slate and terracotta, valleys and storm leaks. Book a quote.",
+    "h1": "Roof Repairs in Marrickville",
+    "headings": [
+      "H1: Roof Repairs in Marrickville",
+      "H3: Roof Painting",
+      "H3: Roof Repairs and Leaks",
+      "H3: Roof Restoration",
+      "H3: Roof Cleaning and Gutters",
+      "H2: Terraces, Semis and Federation Cottages",
+      "H2: Box Gutters and Party Wall Leaks",
+      "H2: Recent Jobs in Marrickville",
+      "H3: Are your roofers licensed and insured for work in Marrickville?",
+      "H3: Why does my terrace leak along the party wall?",
+      "H3: How soon can you inspect a roof in Marrickville?",
+      "H3: What does roof work typically cost in Marrickville?",
+      "H3: What warranty comes with roof work in Marrickville?",
+      "H3: What happens on the day of a roof job in Marrickville?",
+      "H3: What maintenance keeps a roof in Marrickville in good shape?",
+      "H2: Book a Roof Repair"
+    ],
+    "words": 784,
+    "faqs": 7,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://roofrepairsmarrickville.com.au/",
+      "ok": true,
+      "title": "Roof Repairs Marrickville | Local Roofing Repairs & Restoration Experts",
+      "meta": "Roof Repairs Marrickville connects homeowners and businesses with trusted local roofing contractors for roof repairs, roof restoration, roof replacement, leak detection, Colorbond roofing, tile roofing, metal roofing, roof inspections, and emergency roofing services throughout Marrickville.",
+      "h1": "Roof Repairs Marrickville - #1 Roofing Company in Marrickville",
+      "headings": [
+        "H1: Roof Repairs Marrickville - #1 Roofing Company in Marrickville",
+        "H2: We Take Care Of Your Roof",
+        "H2: Our Roof Repair Services",
+        "H4: We provide a wide range of roofing services, including:",
+        "H2: Colorbond Roofing Marrickville",
+        "H2: Commercial Roofing Contractors Marrickville",
+        "H2: Emergency Roof Repairs Marrickville",
+        "H2: Marrickville Roof and Gutter",
+        "H2: Roof Inspections Marrickville",
+        "H2: Leaking Roof Repairs Marrickville",
+        "H2: Roof Installation Marrickville",
+        "H2: Metal Roofing Marrickville",
+        "H2: Roof Replacement Marrickville",
+        "H2: Marrickville Roof Restoration",
+        "H2: Roofing Marrickville",
+        "H2: Skylights Marrickville",
+        "H2: Roof Tilers Marrickville",
+        "H2: Slate Roof Repairs Marrickville",
+        "H2: Marrickville Discount Roof Repair",
+        "H2: What Are You Waiting For?"
+      ],
+      "words": 1958,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://ivyroofing.com.au/roof-repairs-locations/inner-west/roofer-marrickville",
+      "ok": true,
+      "title": "Roof Repairs Marrickville - Local Roofers & Free Quote - Ivy Roofing",
+      "meta": "Need roof repairs in Marrickville? Ivy Roofing offers expert roof repairs, leak detection, gutter repairs and roof replacements. Get a free inspection and quote today!",
+      "h1": "Roof Repairs Marrickville",
+      "headings": [
+        "H1: Roof Repairs Marrickville",
+        "H2: Free Inspection & Quote",
+        "H2: Get Your Free Quote",
+        "H2: Roofing Services Built for Marrickville Homes and Businesses",
+        "H3: Marrickville at a Glance",
+        "H2: Our Roofing Services in Marrickville",
+        "H3: Roof Repairs",
+        "H3: Roof Replacement",
+        "H3: Gutter Repair & Replacement",
+        "H3: Skylights",
+        "H3: Leak Detection",
+        "H3: Commercial Roofing",
+        "H2: Need a Roofing Service?",
+        "H2: What Marrickville Homeowners and Businesses Say",
+        "H3: Tony V.",
+        "H3: Nina P.",
+        "H3: Ahmed S.",
+        "H2: Why Marrickville Homeowners and Businesses Choose Ivy Roofing",
+        "H2: Marrickville Roofing FAQs",
+        "H3: Do you repair warehouse and factory roofs in Marrickville&#039;s industrial areas?",
+        "H3: Can you replace worn metal roof sheeting without shutting down my business?",
+        "H3: Do you reseal skylights and roof penetrations on industrial buildings?",
+        "H3: How do I know if my Marrickville home&#039;s roof needs repair or replacement?",
+        "H3: Do I need council approval for roof work in Marrickville?",
+        "H3: How quickly can Ivy respond to a leaking roof in Marrickville?",
+        "H3: What happens if my older Marrickville roof might contain asbestos?",
+        "H2: Get a Free Roofing Quote in Marrickville",
+        "H2: Areas We Also Service Near Marrickville",
+        "H3: Nearby Suburbs",
+        "H2: Our trusted Suppliers",
+        "H2: Ivy Roofing 30,0000+ Happy Customers"
+      ],
+      "words": 3025,
+      "faqs": 1,
+      "schemaTypes": [
+        "BreadcrumbList",
+        "ListItem",
+        "RoofingContractor",
+        "Place",
+        "OpeningHoursSpecification",
+        "EducationalOccupationalCredential",
+        "ProgramMembership",
+        "Organization",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://spsroofing.com.au/roof-repairs-marrickville/",
+      "ok": true,
+      "title": "Roof Repairs Marrickville | Same Day Service ⭐️",
+      "meta": "Hire award-winning roofing experts in Marrickville today. Get complete roofing services in Marrickville. Call ☎️ 02 9067 9574 for prompt assistance",
+      "h1": "Roof Repairs Marrickville",
+      "headings": [
+        "H1: Roof Repairs Marrickville",
+        "H5: Same Day Service Guaranteed!",
+        "H5: Lifetime Workmanship Guarantee",
+        "H5: Emergency Roofing Repairs",
+        "H2: Roofing Services in Marrickville",
+        "H2: Why You Need to Hire A Professional",
+        "H2: Secure Roofs for Homes and Business in Marrickville",
+        "H2: Why Choose Us",
+        "H3: Fast & Reliable Service",
+        "H3: Warranty You Can Trust",
+        "H3: Clear & Fair Pricing",
+        "H3: All-in-One Roofing Partner",
+        "H3: Advanced Solutions",
+        "H3: Built on Integrity",
+        "H2: Our Range of Roofing Services",
+        "H2: SPS Sydney have been delivering an unparalleled service for over 15 years",
+        "H4: Box Gutter Replacement",
+        "H4: Gutter Cleaning",
+        "H4: Gutter & Downpipe Replacement",
+        "H4: Leaf Guard",
+        "H4: Roof Cleaning",
+        "H4: Roof Repairs",
+        "H4: Emergency Roof Repairs",
+        "H4: Roof Leak Detection",
+        "H4: Roof Replacements",
+        "H4: Roof Painting",
+        "H4: Roof Restorations",
+        "H4: Metal Roofing",
+        "H4: Gutter Services",
+        "H4: Strata Roofing",
+        "H4: Commercial Roofing",
+        "H2: SPS Roofing: High-Performance Roofing Services in Marrickville",
+        "H2: What Our Clients Say",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan",
+        "H5: Daniel Scavone",
+        "H5: Dominique Rollandi",
+        "H5: Beth Gemmell",
+        "H5: Mia Axalan"
+      ],
+      "words": 1571,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "BreadcrumbList",
+        "ListItem",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://www.topviewroofing.com.au/roof-repairs-marrickville/",
+      "ok": true,
+      "title": "Roof Repairs Marrickville - 24hrs/7days Roof Repair - Top View Roofing",
+      "meta": "Our roof repair expert offers top-notch roof restorations, tile roof repairs, and metal roofing services in Marrickville. Contact us for the best prices on all roof repairs!",
+      "h1": "Roof Repairs Marrickville",
+      "headings": [
+        "H1: Roof Repairs Marrickville",
+        "H4: Professional Roof Repairs",
+        "H2: Roofing Repair Experts in Marrickville, NSW 2204",
+        "H2: What is Our Roof Repair Marrickville Service?",
+        "H2: Our Roof Repair Marrickville Process",
+        "H3: Comprehensive Inspection",
+        "H2: Roof Repair types in Marrickville?",
+        "H3: Roof Repairs",
+        "H3: Cleaning and Prep Work",
+        "H3: Tile Repointing and Replacement",
+        "H3: Gutter Repairs",
+        "H3: Roof Sealing and Waterproofing",
+        "H3: Structural Assessments and Load-Bearing Support:",
+        "H2: Why Choose Our Roof Repair Marrickville Service Providers?",
+        "H2: Contact Us for all your Marrickville Roof Repairs",
+        "H4: Our Roof Repair Service in Marrickville - FAQ’S",
+        "H4: List of Our Service Locations for Roofing services"
+      ],
+      "words": 1591,
+      "faqs": 0,
+      "schemaTypes": [
+        "WebPage",
+        "ReadAction",
+        "ImageObject",
+        "WebSite",
+        "SearchAction",
+        "EntryPoint",
+        "PropertyValueSpecification",
+        "Organization"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://www.innerwestroofrepairs.com.au/areas/marrickville/",
+      "ok": true,
+      "title": "Roof & Gutter Repairs in Marrickville 2204: Tile & Metal | Inner West Roof Repairs",
+      "meta": "Roof and gutter repairs in Marrickville 2204. Federation brick, original Marseille tile, and a lot of sawtooth warehouse. Free quotes on 1300 169 810.",
+      "h1": "Roof & gutter repairs in Marrickville",
+      "headings": [
+        "H1: Roof & gutter repairs in Marrickville",
+        "H2: The roofs of Marrickville",
+        "H3: What’s on the roofs here",
+        "H2: Roof restoration in Marrickville: which roofs are worth it",
+        "H3: Get a free quote in Marrickville",
+        "H2: Common roof repairs in Marrickville",
+        "H3: Roof restorations in Marrickville",
+        "H3: Metal roof replacement in Marrickville",
+        "H3: Gutter and downpipe repairs on Marrickville&#x27;s low ground",
+        "H2: The same answers on every job",
+        "H2: Also nearby",
+        "H2: Common questions",
+        "H2: Roof or gutter trouble in Marrickville?"
+      ],
+      "words": 1150,
+      "faqs": 5,
+      "schemaTypes": [
+        "WebPage",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer",
+        "Service",
+        "Place",
+        "PostalAddress",
+        "OfferCatalog",
+        "Offer"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The Marrickville page has a strong local angle that most competitors lack, covering terraces, semis, Federation cottages, box gutters and party wall leaks, and its 7 FAQs match or beat every competitor (Ivy 7, Inner West Roof Repairs 5, the other three 0). It falls behind on depth (784 words against a competitor average of about 1,860), has no schema, no comparison table and placeholder job proof, and it omits repair topics the ranking pages cover such as ridge repointing, tile replacement, inspections and repair versus replace.",
+    "scoreNow": 52,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 15,
+        "max": 25,
+        "reason": "The page covers 4 services plus box gutters and character roofs, but leaves out ridge capping and repointing (Top View), roof replacement (4 of 5 competitors), inspections (2 of 5) and repair versus replace or heritage guidance (Ivy, Inner West Roof Repairs)."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "Roof repairs marrickville (40/mo) sits in the title, the H1 and the body, but supporting local terms such as repointing, broken tiles, roof replacement and inspection in Marrickville do not appear, while competitors use 10 to 18 Marrickville service H2s."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 8,
+        "max": 10,
+        "reason": "The page has 7 FAQs against 7 for Ivy and 5 for Inner West Roof Repairs, but most answers run 1 to 2 sentences rather than a 40 to 60 word answer first, and none covers repair versus replace or council and heritage rules."
+      },
+      {
+        "area": "Depth and length",
+        "points": 4,
+        "max": 10,
+        "reason": "At 784 words it is the shortest page in the set, against Ivy 3,025, roofrepairsmarrickville.com.au 1,958, Top View 1,591, SPS 1,571 and Inner West Roof Repairs 1,150."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 8,
+        "max": 15,
+        "reason": "There are 0 tables against 1 each for Ivy and SPS, the service H3s sit above the first H2, and there is no process or repair versus replace section like Top View's process H2 or Inner West Roof Repairs' 'which roofs are worth it' section."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "No schema was detected, while Ivy carries RoofingContractor, FAQPage and credentials, and Inner West Roof Repairs carries Service, OfferCatalog and FAQPage."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 5,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews and licence details on quotes, but the Recent Jobs section is 4 empty placeholders, no licence number or 25 years in business is shown, and Ivy shows named reviews and credentials while SPS claims 15 years."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Local housing stock and like for like repairs",
+        "evidence": "H2: Terraces, Semis and Federation Cottages, 'We source matching slates and tiles where we can'"
+      },
+      {
+        "topic": "Box gutter and party wall leaks",
+        "evidence": "H2: Box Gutters and Party Wall Leaks"
+      },
+      {
+        "topic": "Leak detection entry price",
+        "evidence": "'Leak detection from $98'"
+      },
+      {
+        "topic": "Service overview",
+        "evidence": "H3s: Roof Painting, Roof Repairs and Leaks, Roof Restoration, Roof Cleaning and Gutters"
+      },
+      {
+        "topic": "Slate, terracotta and valley repairs",
+        "evidence": "Hero: 'box gutters, slate and terracotta, valleys and storm leaks'"
+      },
+      {
+        "topic": "Licence and insurance in writing",
+        "evidence": "FAQ: Are your roofers licensed and insured for work in Marrickville?"
+      },
+      {
+        "topic": "Google review rating",
+        "evidence": "'Rated 5.0 from 17 Google reviews'"
+      },
+      {
+        "topic": "Job day process and cleanup",
+        "evidence": "FAQ: What happens on the day of a roof job in Marrickville?"
+      },
+      {
+        "topic": "Link up to the Inner West hub",
+        "evidence": "'Marrickville is part of our roofing in the Inner West coverage'"
+      },
+      {
+        "topic": "Photo and written quote process",
+        "evidence": "'inspect the roof, photograph what we find and send a written quote'"
+      }
+    ],
+    "missing": [
+      {
+        "topic": "Ridge capping rebedding and repointing",
+        "why": "Top View has a Tile Repointing and Replacement H3, and ridge work is a core tile roof repair this page never names",
+        "keywords": [
+          "roof repointing marrickville",
+          "ridge capping repairs marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Broken and cracked tile replacement",
+        "why": "Top View and roofrepairsmarrickville.com.au (Roof Tilers Marrickville H2) cover tile replacement, which is the most common tile roof repair",
+        "keywords": [
+          "roof tile replacement marrickville",
+          "roof tilers marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Repair or replace decision table",
+        "why": "Ivy answers 'repair or replacement' and Inner West Roof Repairs has 'which roofs are worth it'; no competitor has a table, so this is an information gain opportunity",
+        "keywords": [
+          "roof repair or replace marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Real local job proof",
+        "why": "All 4 Recent Jobs slots are placeholders, while Ivy and SPS show named local reviews",
+        "keywords": [
+          "best roof repairs marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Roof inspections and condition reports",
+        "why": "roofrepairsmarrickville.com.au has a Roof Inspections H2 and Top View has Comprehensive Inspection; the target audience includes detailed structural roof reporting",
+        "keywords": [
+          "roof inspection marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Roof replacement on older homes",
+        "why": "4 of 5 competitors have a roof replacement section and the quote form already offers roof replacement",
+        "keywords": [
+          "roof replacement marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 4,
+        "priority": "medium"
+      },
+      {
+        "topic": "Our repair process step by step",
+        "why": "Top View has 'Our Roof Repair Marrickville Process' and Inner West Roof Repairs has 'The same answers on every job'",
+        "keywords": [
+          "roof repairs marrickville"
+        ],
+        "volume": 40,
+        "intent": "commercial",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Council approval and heritage roofs",
+        "why": "Ivy answers 'Do I need council approval for roof work in Marrickville?', which matters for character terraces",
+        "keywords": [
+          "heritage roof repairs marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "medium"
+      },
+      {
+        "topic": "Older roofs that may contain asbestos",
+        "why": "Ivy covers asbestos on older Marrickville roofs and the target audience includes compliance driven asbestos removal (confirm scope with client)",
+        "keywords": [
+          "asbestos roof marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 1,
+        "priority": "low"
+      },
+      {
+        "topic": "Gutter and downpipe repairs",
+        "why": "Inner West Roof Repairs, SPS and roofrepairsmarrickville.com.au cover gutters and downpipes beyond box gutters",
+        "keywords": [
+          "gutter repairs marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      },
+      {
+        "topic": "Why choose us with experience",
+        "why": "SPS and Ivy have Why Choose Us sections; the page does not show 25 years in business",
+        "keywords": [
+          "roofers marrickville"
+        ],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 3,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "roof repairs marrickville",
+        "volume": 40,
+        "intent": "commercial",
+        "inPage": true,
+        "where": "title, H1, opening sentence"
+      },
+      {
+        "keyword": "best roof repairs marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Recent Jobs and reviews section"
+      },
+      {
+        "keyword": "roof repairs near me",
+        "volume": 5400,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage and the map, never written as near me"
+      },
+      {
+        "keyword": "best roof repairs near me",
+        "volume": 110,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage and reviews, never written as near me"
+      },
+      {
+        "keyword": "roof repairs near me prices",
+        "volume": 70,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "served by area coverage plus the cost FAQ"
+      },
+      {
+        "keyword": "roof repointing marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under the repairs section"
+      },
+      {
+        "keyword": "roof tile replacement marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "new H3 under the repairs section"
+      },
+      {
+        "keyword": "roofers marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Why Marrickville homeowners choose us section"
+      },
+      {
+        "keyword": "roof inspection marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "process section and FAQ"
+      },
+      {
+        "keyword": "roof replacement marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "repair or replace table"
+      },
+      {
+        "keyword": "slate roof repairs marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Terraces, Semis and Federation Cottages section"
+      },
+      {
+        "keyword": "terrace roof repairs marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Terraces section H2 or opening paragraph"
+      },
+      {
+        "keyword": "box gutter repairs marrickville",
+        "volume": null,
+        "intent": "commercial",
+        "inPage": false,
+        "where": "Box Gutters and Party Wall Leaks section"
+      }
+    ],
+    "recommended": {
+      "title": "Roof Repairs Marrickville | Sydney Tile Roof Painting",
+      "meta": "Roof repairs in Marrickville for terraces, semis and Federation cottages: box gutters, slate, terracotta, ridge caps and leaks. Leak detection from $98.",
+      "h1": "Roof Repairs in Marrickville"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Roof Repairs in Marrickville (opening)",
+        "what": "Open with a 40 to 60 word answer first paragraph that leads with roof repairs in Marrickville, names the tile, slate and box gutter repairs offered and the photo plus written quote process. Wrap the service cards under a proper H2 so no H3 sits above the first H2."
+      },
+      {
+        "action": "add",
+        "section": "Ridge Caps, Repointing and Broken Tiles",
+        "what": "Add H3s on ridge capping rebedding and repointing and on broken or cracked tile replacement on Marrickville terracotta and concrete tile roofs, explained as decision support, not DIY. For a how to angle, link once to /how-to-repair-broken-roof-tiles."
+      },
+      {
+        "action": "add",
+        "section": "Repair, Restore or Replace Your Marrickville Roof?",
+        "what": "Build a real table under this question heading: roof condition, what we recommend (repair, restoration or replacement), and what the inspection checks, with no invented prices. Link briefly to /what-are-the-signs-you-need-to-hire-a-roof-replacement-service for the wider signs."
+      },
+      {
+        "action": "improve",
+        "section": "Recent Jobs in Marrickville",
+        "what": "Replace the 4 placeholders with real client jobs (suburb, roof type, problem found, fix, photo). If none are supplied yet, hold the section and list it as a client input rather than publishing empty cards."
+      },
+      {
+        "action": "add",
+        "section": "How We Handle a Marrickville Roof Repair",
+        "what": "Add numbered steps: booking, inspection with photos, written quote with licence, insurance and warranty terms, protection of plants and paths, the repair, cleanup and result photos. Use only facts already on the page."
+      },
+      {
+        "action": "improve",
+        "section": "Terraces, Semis and Federation Cottages",
+        "what": "Expand with slate and terracotta like for like repairs, parapets and valleys, and a client confirmed note on heritage or council considerations. Link briefly to /is-slate-roof-leak-repair-worth-it-for-older-homes for the slate guide."
+      },
+      {
+        "action": "improve",
+        "section": "Box Gutters and Party Wall Leaks",
+        "what": "Add an answer first lead on why party wall leaks happen and how we clear, reseal or replace box gutters. Mention flashing briefly and link to /roof-flashing-repairs, and link to /what-is-a-box-gutter for the explainer."
+      },
+      {
+        "action": "add",
+        "section": "Why Marrickville Homeowners Choose Us",
+        "what": "Show 25 years in business, the licence number once supplied, the 5.0 rating from 17 Google reviews and the written warranty terms. Mention metal roofs briefly and link to /colorbond-roof-repair, and storm leaks briefly to /emergency-roof-repairs, without targeting either term here."
+      },
+      {
+        "action": "improve",
+        "section": "Marrickville Roof Repair Questions",
+        "what": "Rewrite every answer answer first at 40 to 60 words, add a repair versus replace question and a council approval question once the client confirms the facts, and mirror them verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema",
+        "what": "Add RoofingContractor or LocalBusiness schema with areaServed Marrickville and no street address, plus Service, BreadcrumbList and FAQPage that match the visible content. Keep the Inner West link pointing up to /inner-west-roofing-repairs and add a sideways link to /suburbs/roof-repairs-newtown."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are your roofers licensed and insured for roof repairs in Marrickville?",
+        "a": "Yes. We provide our licence and insurance details in writing with every quote, so you can check them before any work starts. Sydney Tile Roof Painting is rated 5.0 from 17 Google reviews, and you can read every review on our Google Business Profile before you book a free inspection."
+      },
+      {
+        "q": "Why does my terrace leak along the party wall?",
+        "a": "Usually a blocked or rusted box gutter, or a failed flashing where the two roofs meet at the wall. Terraces and semis often drain into box gutters behind parapets or along the party wall, and when they block or rust, water comes straight through the ceiling. We clear, reseal or replace them."
+      },
+      {
+        "q": "How much do roof repairs in Marrickville cost?",
+        "a": "It depends on the roof. Leak detection starts from $98 and roof painting from $999, with terms and conditions applying. For any other repair we inspect the roof, photograph what we find and send a written quote before work starts, so you see the problem and the price first."
+      },
+      {
+        "q": "How soon can you inspect a roof in Marrickville?",
+        "a": "We book Marrickville inspections at the earliest time we have, and urgent leaks get priority, so mention it when you call 0492 000 020. We inspect the roof, photograph what we find and send a written quote, so you can see the problem before deciding on any repair."
+      },
+      {
+        "q": "Can you match slate and terracotta on older Marrickville roofs?",
+        "a": "Where we can, yes. Marrickville terraces, semis and Federation cottages often carry slate, original terracotta or old corrugated iron, and these roofs are best repaired like for like to keep their character. We source matching slates and tiles where possible and show you them before they go on."
+      },
+      {
+        "q": "What happens on the day of a roof repair in Marrickville?",
+        "a": "Access and safety gear go up first, plants and paths are protected, the work is done and the site is cleaned, and you get photos of the result. The warranty terms for your job are set out in writing on the quote before we start, so nothing is left unclear."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "ivyroofing.com.au",
+        "note": "At 3,025 words it is the deepest page, with a Marrickville at a Glance section, named reviews, 7 FAQs covering council approval, asbestos and repair versus replace, plus RoofingContractor, credential and FAQPage schema."
+      },
+      {
+        "domain": "innerwestroofrepairs.com.au",
+        "note": "It writes truly local content about what is on Marrickville roofs and which roofs are worth restoring, backed by Service, OfferCatalog and FAQPage schema."
+      },
+      {
+        "domain": "topviewroofing.com.au",
+        "note": "It sets out a step by step repair process and names specific repair types such as tile repointing, sealing and structural assessments."
+      },
+      {
+        "domain": "spsroofing.com.au",
+        "note": "It leads with strong trust claims (15 years, workmanship guarantee), a table and seven named client reviews."
+      },
+      {
+        "domain": "roofrepairsmarrickville.com.au",
+        "note": "An exact match domain with 18 Marrickville service H2s, including slate repairs, roof tilers and inspections, giving wide keyword coverage."
+      }
+    ]
+  },
+  "aiUsd": 0.2425,
+  "reportAt": "2026-12-28T06:32:56.960Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
