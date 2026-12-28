@@ -1,0 +1,1534 @@
+{
+  "pageId": "pg-23",
+  "path": "/contact",
+  "keyword": "contact us",
+  "createdAt": "2026-12-28T04:27:55.741Z",
+  "by": "Autopilot",
+  "serpTaskId": "se:249594754",
+  "serpDone": true,
+  "location": {
+    "code": 1000286,
+    "name": "Sydney, NSW"
+  },
+  "competitors": [
+    {
+      "url": "https://contactus.com/login",
+      "domain": "contactus.com",
+      "title": "Login to your ContactUs.com Account",
+      "position": 2
+    },
+    {
+      "url": "https://www.contact.com.au/",
+      "domain": "contact.com.au",
+      "title": "Contact Internet Solutions",
+      "position": 4
+    },
+    {
+      "url": "https://www.zendesk.com/au/blog/customer-experience/engagement/contact-us-page/",
+      "domain": "zendesk.com",
+      "title": "40 best Contact Us page design examples to inspire",
+      "position": 6
+    },
+    {
+      "url": "https://1800respect.org.au/contact-us",
+      "domain": "1800respect.org.au",
+      "title": "Contact Us",
+      "position": 9
+    },
+    {
+      "url": "https://www.lawinsider.com/dictionary/contact-us",
+      "domain": "lawinsider.com",
+      "title": "Contact Us Definition",
+      "position": 10
+    }
+  ],
+  "keywords": [
+    {
+      "keyword": "mygov",
+      "volume": 3350000,
+      "difficulty": 28,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "services australia",
+      "volume": 368000,
+      "difficulty": 27,
+      "intent": "commercial",
+      "source": "related"
+    },
+    {
+      "keyword": "medicare",
+      "volume": 201000,
+      "difficulty": 57,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink phone number",
+      "volume": 110000,
+      "difficulty": 9,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink contact phone number",
+      "volume": 110000,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "usi login",
+      "volume": 49500,
+      "difficulty": 24,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink near me",
+      "volume": 40500,
+      "difficulty": 17,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "service nsw near me",
+      "volume": 27100,
+      "difficulty": 22,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "services australia phone number",
+      "volume": 9900,
+      "difficulty": 34,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink jobseeker phone number",
+      "volume": 6600,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "find my usi number",
+      "volume": 6600,
+      "difficulty": 20,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink phone numbers list",
+      "volume": 5400,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact number",
+      "volume": 5400,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "centrelink phone number nsw",
+      "volume": 4400,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "create usi",
+      "volume": 4400,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink contact 24/7",
+      "volume": 3600,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink phone hours",
+      "volume": 3600,
+      "difficulty": 18,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "service nsw phone number",
+      "volume": 3600,
+      "difficulty": 45,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink pension phone number",
+      "volume": 2900,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "services australia centrelink",
+      "volume": 2900,
+      "difficulty": 40,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact us",
+      "volume": 1600,
+      "difficulty": 41,
+      "intent": "navigational",
+      "source": "seed"
+    },
+    {
+      "keyword": "services australia contact number",
+      "volume": 1600,
+      "difficulty": 40,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "find my usi number australia",
+      "volume": 1600,
+      "difficulty": 33,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink self service",
+      "volume": 1600,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "contactus",
+      "volume": 1600,
+      "difficulty": 10,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us and",
+      "volume": 1600,
+      "difficulty": 37,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "online contact",
+      "volume": 1600,
+      "difficulty": 32,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact info",
+      "volume": 1300,
+      "difficulty": 46,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "free centrelink number",
+      "volume": 1000,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink phone number vic",
+      "volume": 1000,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "services australia phone number centrelink",
+      "volume": 720,
+      "difficulty": 19,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "websites address",
+      "volume": 590,
+      "difficulty": 25,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "pension centrelink phone number",
+      "volume": 480,
+      "difficulty": 18,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "services australia phone number 1800",
+      "volume": 480,
+      "difficulty": 21,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact emails",
+      "volume": 480,
+      "difficulty": 68,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contacting",
+      "volume": 480,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "service nsw contact 24 7",
+      "volume": 390,
+      "difficulty": 49,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact usi",
+      "volume": 320,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "self service phone number centrelink",
+      "volume": 320,
+      "difficulty": 5,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "email contact",
+      "volume": 320,
+      "difficulty": 35,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "services australia phone number nsw",
+      "volume": 260,
+      "difficulty": 40,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact no",
+      "volume": 210,
+      "difficulty": 44,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact support",
+      "volume": 210,
+      "difficulty": 42,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us page",
+      "volume": 210,
+      "difficulty": 18,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us page website",
+      "volume": 210,
+      "difficulty": 4,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us web page",
+      "volume": 210,
+      "difficulty": 7,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "centrelink phone number near melbourne vic",
+      "volume": 170,
+      "difficulty": 17,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "service nsw phone hours",
+      "volume": 140,
+      "difficulty": 34,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact us support",
+      "volume": 140,
+      "difficulty": 53,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact page",
+      "volume": 140,
+      "difficulty": 14,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact page website",
+      "volume": 140,
+      "difficulty": 10,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "services australia hornsby",
+      "volume": 110,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink phone number near sydney nsw",
+      "volume": 90,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "social worker phone number centrelink",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "australian email address",
+      "volume": 90,
+      "difficulty": 2,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "usi contact number australia",
+      "volume": 70,
+      "difficulty": 20,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "usi help",
+      "volume": 70,
+      "difficulty": 19,
+      "intent": "informational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact email address",
+      "volume": 70,
+      "difficulty": 13,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us format",
+      "volume": 70,
+      "difficulty": 5,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us forms",
+      "volume": 70,
+      "difficulty": 14,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us page design",
+      "volume": 70,
+      "difficulty": 8,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "servicesaustralia gov au contact us",
+      "volume": 50,
+      "difficulty": 44,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "service nsw contact live chat",
+      "volume": 50,
+      "difficulty": 35,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact space login",
+      "volume": 50,
+      "difficulty": 0,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "contact us page examples",
+      "volume": 50,
+      "difficulty": 6,
+      "intent": "navigational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "centrelink hornsby phone number",
+      "volume": 30,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "web enquiries",
+      "volume": 30,
+      "difficulty": 11,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "website enquiries",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "website enquiry",
+      "volume": 30,
+      "difficulty": 0,
+      "intent": "informational",
+      "source": "competitor"
+    },
+    {
+      "keyword": "usi contact email",
+      "volume": 20,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "centrelink hornsby parking",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "service nsw contact weekend",
+      "volume": 10,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    },
+    {
+      "keyword": "contact usi australia",
+      "volume": null,
+      "difficulty": null,
+      "intent": "navigational",
+      "source": "related"
+    }
+  ],
+  "costUsd": 0.0571,
+  "engine": "seranking",
+  "market": "au",
+  "language": "en",
+  "device": "desktop",
+  "seTaskId": "249594754",
+  "seDone": false,
+  "seCityUsed": true,
+  "seCredits": 10,
+  "serp": {
+    "at": "2026-12-28T04:32:36.652Z",
+    "rows": [
+      {
+        "position": 1,
+        "url": "https://www.servicesaustralia.gov.au/contact-us?context=64107",
+        "domain": "servicesaustralia.gov.au",
+        "title": "Contact us - Accessing our services",
+        "kind": "directory"
+      },
+      {
+        "position": 2,
+        "url": "https://contactus.com/login",
+        "domain": "contactus.com",
+        "title": "Login to your ContactUs.com Account",
+        "kind": "competitor"
+      },
+      {
+        "position": 3,
+        "url": "https://business.gov.au/contact-us",
+        "domain": "business.gov.au",
+        "title": "Contact us",
+        "kind": "directory"
+      },
+      {
+        "position": 4,
+        "url": "https://www.contact.com.au/",
+        "domain": "contact.com.au",
+        "title": "Contact Internet Solutions",
+        "kind": "competitor"
+      },
+      {
+        "position": 5,
+        "url": "https://immi.homeaffairs.gov.au/help-support/contact-us/overview",
+        "domain": "immi.homeaffairs.gov.au",
+        "title": "Contact us - Overview - Immigration and citizenship",
+        "kind": "directory"
+      },
+      {
+        "position": 6,
+        "url": "https://www.zendesk.com/au/blog/customer-experience/engagement/contact-us-page/",
+        "domain": "zendesk.com",
+        "title": "40 best Contact Us page design examples to inspire",
+        "kind": "competitor"
+      },
+      {
+        "position": 7,
+        "url": "https://www.qld.gov.au/contact-us",
+        "domain": "qld.gov.au",
+        "title": "Contact us - qld.gov.au",
+        "kind": "directory"
+      },
+      {
+        "position": 8,
+        "url": "https://play.google.com/store/apps/details?id=com.ekd.christopherj.contactus&hl=en_AU",
+        "domain": "play.google.com",
+        "title": "Contact Us – Apps on Google Play",
+        "kind": "directory"
+      },
+      {
+        "position": 9,
+        "url": "https://1800respect.org.au/contact-us",
+        "domain": "1800respect.org.au",
+        "title": "Contact Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 10,
+        "url": "https://www.lawinsider.com/dictionary/contact-us",
+        "domain": "lawinsider.com",
+        "title": "Contact Us Definition",
+        "kind": "competitor"
+      },
+      {
+        "position": 11,
+        "url": "https://www.youtube.com/watch?v=5FZIcrW-Fhg",
+        "domain": "youtube.com",
+        "title": "How to Create a Great Contact Us Page",
+        "kind": "directory"
+      },
+      {
+        "position": 12,
+        "url": "https://www.workforceaustralia.gov.au/individuals/contact-us",
+        "domain": "workforceaustralia.gov.au",
+        "title": "Contact Us - Workforce Australia for individuals",
+        "kind": "directory"
+      },
+      {
+        "position": 13,
+        "url": "https://www.sydney.edu.au/contact-us.html",
+        "domain": "sydney.edu.au",
+        "title": "Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 14,
+        "url": "https://contactus.com/",
+        "domain": "contactus.com",
+        "title": "ContactUs: Small Business Marketing Automation Software",
+        "kind": "competitor"
+      },
+      {
+        "position": 15,
+        "url": "https://www.optus.com.au/support/contact-us",
+        "domain": "optus.com.au",
+        "title": "Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 16,
+        "url": "https://www.energyaustralia.com.au/home/help-and-support/contact-us",
+        "domain": "energyaustralia.com.au",
+        "title": "Contact us | EnergyAustralia",
+        "kind": "competitor"
+      },
+      {
+        "position": 17,
+        "url": "https://www.accc.gov.au/about-us/contact-us-or-report-an-issue",
+        "domain": "accc.gov.au",
+        "title": "Contact us or report an issue",
+        "kind": "directory"
+      },
+      {
+        "position": 18,
+        "url": "https://www.youtube.com/watch?v=gEB_tK8HWDs",
+        "domain": "youtube.com",
+        "title": "How to Write a Contact Us Page [Website Copywriting Tips]",
+        "kind": "directory"
+      },
+      {
+        "position": 19,
+        "url": "https://www.australiansuper.com/help-and-support",
+        "domain": "australiansuper.com",
+        "title": "Help & Support",
+        "kind": "competitor"
+      },
+      {
+        "position": 20,
+        "url": "https://au.reachout.com/about/contact-us",
+        "domain": "au.reachout.com",
+        "title": "Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 21,
+        "url": "https://www.servicesaustralia.gov.au/phone-us?context=64107",
+        "domain": "servicesaustralia.gov.au",
+        "title": "Phone us - Accessing our services",
+        "kind": "directory"
+      },
+      {
+        "position": 22,
+        "url": "https://www.uts.edu.au/contact-us",
+        "domain": "uts.edu.au",
+        "title": "Contact us | University of Technology Sydney",
+        "kind": "competitor"
+      },
+      {
+        "position": 23,
+        "url": "https://my.gov.au/en/about/help/contact",
+        "domain": "my.gov.au",
+        "title": "contact myGov or your services",
+        "kind": "directory"
+      },
+      {
+        "position": 24,
+        "url": "https://auscontact.com.au/Web/web/about/about.aspx",
+        "domain": "auscontact.com.au",
+        "title": "The Australian Contact Centre Association",
+        "kind": "competitor"
+      },
+      {
+        "position": 25,
+        "url": "https://www.pm.gov.au/contact",
+        "domain": "pm.gov.au",
+        "title": "Contact the PM",
+        "kind": "directory"
+      },
+      {
+        "position": 26,
+        "url": "https://www.dewr.gov.au/skills-education-and-employment/see-contact-us",
+        "domain": "dewr.gov.au",
+        "title": "SEE Contact us",
+        "kind": "directory"
+      },
+      {
+        "position": 27,
+        "url": "https://www.homeaffairs.gov.au/help-and-support/contact-us?utm_source=chatgpt.com",
+        "domain": "homeaffairs.gov.au",
+        "title": "Contact us",
+        "kind": "directory"
+      },
+      {
+        "position": 28,
+        "url": "https://au.usembassy.gov/contact/",
+        "domain": "au.usembassy.gov",
+        "title": "Contact us - U.S. Embassy & Consulates in Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 29,
+        "url": "https://www.consumer.vic.gov.au/contact-us",
+        "domain": "consumer.vic.gov.au",
+        "title": "Contact us",
+        "kind": "directory"
+      },
+      {
+        "position": 30,
+        "url": "https://www.acma.gov.au/contact-us",
+        "domain": "acma.gov.au",
+        "title": "Contact us",
+        "kind": "directory"
+      },
+      {
+        "position": 31,
+        "url": "https://www.contact.com.au/contactus.asp",
+        "domain": "contact.com.au",
+        "title": "Affordable Web Designing | SEO Services Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 32,
+        "url": "https://www.ups.com/au/en/support/contact-us",
+        "domain": "ups.com",
+        "title": "Contact Us | UPS - Australia",
+        "kind": "competitor"
+      },
+      {
+        "position": 33,
+        "url": "https://themessaging.co/contact-us/",
+        "domain": "themessaging.co",
+        "title": "Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 34,
+        "url": "https://www.nsw.gov.au/departments-and-agencies/customer-service",
+        "domain": "nsw.gov.au",
+        "title": "Department of Customer Service",
+        "kind": "directory"
+      },
+      {
+        "position": 35,
+        "url": "https://cbs.sa.gov.au/contact-cbs",
+        "domain": "cbs.sa.gov.au",
+        "title": "Contact CBS",
+        "kind": "directory"
+      },
+      {
+        "position": 36,
+        "url": "https://www.more.com.au/contact",
+        "domain": "more.com.au",
+        "title": "Contact Us",
+        "kind": "competitor"
+      },
+      {
+        "position": 37,
+        "url": "https://www.tio.com.au/make-a-complaint",
+        "domain": "tio.com.au",
+        "title": "Make a complaint - TIO",
+        "kind": "competitor"
+      },
+      {
+        "position": 38,
+        "url": "https://www.contactme.net.au/",
+        "domain": "contactme.net.au",
+        "title": "Buy Contact Lenses I Big Brands. Cheap Prices. Fast Delivery ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 39,
+        "url": "https://email.goemail.com.au/ch/3271/2d38t2b/1632858/urEAkLO5zlGT2T73Y5Cbq.l._cIlLYi0pfVjoSyG.html",
+        "domain": "email.goemail.com.au",
+        "title": "https://email.goemail.com.au/ch/3271/2d38t2b/16328...",
+        "kind": "competitor"
+      },
+      {
+        "position": 40,
+        "url": "https://www.seeuhealthinsurance.com.au/help-centre/contact-us/",
+        "domain": "seeuhealthinsurance.com.au",
+        "title": "Contact us",
+        "kind": "competitor"
+      },
+      {
+        "position": 41,
+        "url": "https://www.workforceaustralia.gov.au/individuals/contact-us/details%2F2355518912",
+        "domain": "workforceaustralia.gov.au",
+        "title": "Contact Us",
+        "kind": "directory"
+      },
+      {
+        "position": 42,
+        "url": "https://www.instagram.com/contactmeau/?hl=en",
+        "domain": "instagram.com",
+        "title": "Contact Me (@contactmeau) • Instagram photos and videos",
+        "kind": "directory"
+      },
+      {
+        "position": 43,
+        "url": "https://www.auscontact.com.au/",
+        "domain": "auscontact.com.au",
+        "title": "Auscontact",
+        "kind": "competitor"
+      },
+      {
+        "position": 44,
+        "url": "https://info.mla.com.au/c/AQjrtA0Q5dspGOWToC8g_sb4DSiT56YTGjcsGITPKjUIkJALtmTsXYBf9FqAIkmKeHVKh-SH5fE",
+        "domain": "info.mla.com.au",
+        "title": "https://info.mla.com.au/c/AQjrtA0Q5dspGOWToC8g_sb4...",
+        "kind": "competitor"
+      },
+      {
+        "position": 45,
+        "url": "https://www.oaic.gov.au/about-us/contact-us?feature=messages",
+        "domain": "oaic.gov.au",
+        "title": "https://www.oaic.gov.au/about-us/contact-us?featur...",
+        "kind": "directory"
+      },
+      {
+        "position": 46,
+        "url": "https://form.jotform.com/260678981529070",
+        "domain": "form.jotform.com",
+        "title": "Contact Us AU",
+        "kind": "competitor"
+      },
+      {
+        "position": 47,
+        "url": "https://immi.homeaffairs.gov.au/help-support/contact-us/telephone?utm_source=chatgpt.com",
+        "domain": "immi.homeaffairs.gov.au",
+        "title": "Contact us - Telephone - Immigration and citizenship",
+        "kind": "directory"
+      },
+      {
+        "position": 48,
+        "url": "https://www.customerreminder.com.au/heard-from-us",
+        "domain": "customerreminder.com.au",
+        "title": "Heard from Customer Reminder Services?",
+        "kind": "competitor"
+      },
+      {
+        "position": 49,
+        "url": "https://www.facebook.com/ausgov/posts/are-you-on-whatsappmessage-61-400-253-787-or-go-to-ausgovauwhatsapp-in-your-web-/119493186349283/",
+        "domain": "facebook.com",
+        "title": "Are you on WhatsApp? Message +61 400 253 787 or go to aus. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 50,
+        "url": "https://au.reachout.com/",
+        "domain": "au.reachout.com",
+        "title": "ReachOut Australia: A Safe Place to Chat Anonymously, Get ...",
+        "kind": "competitor"
+      },
+      {
+        "position": 51,
+        "url": "https://www.nsw.gov.au/departments-and-agencies/customer-service/contact-us",
+        "domain": "nsw.gov.au",
+        "title": "Contact the Department of Customer Service",
+        "kind": "directory"
+      },
+      {
+        "position": 52,
+        "url": "https://www.servicesaustralia.gov.au/write-to-us?context=64107",
+        "domain": "servicesaustralia.gov.au",
+        "title": "Write to us - Accessing our services",
+        "kind": "directory"
+      },
+      {
+        "position": 53,
+        "url": "https://www.facebook.com/whoshouldicall/",
+        "domain": "facebook.com",
+        "title": "Who Should I Call? (@whoshouldicall)",
+        "kind": "directory"
+      },
+      {
+        "position": 54,
+        "url": "https://www.youtube.com/watch?v=z9z6dzJJJxI",
+        "domain": "youtube.com",
+        "title": "How to Contact Service NSW Support Step by Step",
+        "kind": "directory"
+      },
+      {
+        "position": 55,
+        "url": "https://comms.yourcommunity.com.au/ch/99457/199kb/28/Oy5FNiwNBULnaCn4PM47sa9RZ1R4VBNWEOOBgfWT.html",
+        "domain": "comms.yourcommunity.com.au",
+        "title": "https://comms.yourcommunity.com.au/ch/99457/199kb/...",
+        "kind": "competitor"
+      },
+      {
+        "position": 56,
+        "url": "https://www.facebook.com/ausgov/posts/are-you-on-whatsapp-message-61-400-253-787-or-go-to-ausgovauwhatsapp-in-your-web/120159416282660/",
+        "domain": "facebook.com",
+        "title": "Are you on WhatsApp? Message +61 400 253 787 or go to aus. ...",
+        "kind": "directory"
+      },
+      {
+        "position": 57,
+        "url": "https://www.workforceaustralia.gov.au/individuals/coaching/how-to/how-we-communicate",
+        "domain": "workforceaustralia.gov.au",
+        "title": "How we communicate with you",
+        "kind": "directory"
+      },
+      {
+        "position": 58,
+        "url": "https://auscontact.com.au/Web/web/about/who-we-are.aspx",
+        "domain": "auscontact.com.au",
+        "title": "Who We Are",
+        "kind": "competitor"
+      },
+      {
+        "position": 59,
+        "url": "https://ncc.abcb.gov.au/sites/default/files/webform/contact_us/_sid_/orb_itz-customer-service-tm-usa-contact-number-all-in-one-guide.pdf",
+        "domain": "ncc.abcb.gov.au",
+        "title": "orb_itz-customer-service-tm-usa-contact-number-all-in-one ...",
+        "kind": "directory"
+      },
+      {
+        "position": 60,
+        "url": "http://csaonline.gov.au/individuals/contact-us/phone-us",
+        "domain": "csaonline.gov.au",
+        "title": "http://csaonline.gov.au/individuals/contact-us/pho...",
+        "kind": "directory"
+      },
+      {
+        "position": 61,
+        "url": "https://canvas.dash.com.au/sites/c88d5466-22ab-4b0a-8be3-b0dec3aa1ec2/preview/Contact%20us",
+        "domain": "canvas.dash.com.au",
+        "title": "https://canvas.dash.com.au/sites/c88d5466-22ab-4b0...",
+        "kind": "competitor"
+      },
+      {
+        "position": 62,
+        "url": "https://www.servicesaustralia.gov.au/connect-with-us-social-media?context=64107",
+        "domain": "servicesaustralia.gov.au",
+        "title": "Connect with us on social media - Accessing our services",
+        "kind": "directory"
+      },
+      {
+        "position": 63,
+        "url": "https://contactsupportservices.com.au/about-us/",
+        "domain": "contactsupportservices.com.au",
+        "title": "【新品未開封】AirPods Pro 3 MFHP4J/A | ヤマダウェブコム",
+        "kind": "competitor"
+      },
+      {
+        "position": 64,
+        "url": "https://bcdisability.com.au/contact/",
+        "domain": "bcdisability.com.au",
+        "title": "Toto Macau Trik Bonus Situs Slot Gacor Langkah Praktis ...",
+        "kind": "competitor"
+      }
+    ],
+    "ownPosition": null
+  },
+  "chosen": [
+    "https://contactus.com/login",
+    "https://www.contact.com.au/",
+    "https://www.zendesk.com/au/blog/customer-experience/engagement/contact-us-page/",
+    "https://1800respect.org.au/contact-us",
+    "https://www.lawinsider.com/dictionary/contact-us"
+  ],
+  "chosenAt": "2026-12-28T04:32:37.990Z",
+  "chosenBy": "Autopilot",
+  "ours": {
+    "url": "/contact",
+    "ok": true,
+    "title": "Contact Us | Free Quote From Sydney Roofers",
+    "meta": "Contact Sydney Tile Roof Painting on 0492 000 020 or send your details for a free roof inspection and quote anywhere in Sydney. Book a time that suits you.",
+    "h1": "Contact Sydney Tile Roof Painting",
+    "headings": [
+      "H1: Contact Sydney Tile Roof Painting",
+      "H2: Book a Free Roof Inspection and Quote",
+      "H2: Call or Email Us",
+      "H2: Areas We Cover",
+      "H2: What Happens After You Enquire"
+    ],
+    "words": 383,
+    "faqs": 0,
+    "schemaTypes": [],
+    "tables": 0
+  },
+  "outlines": [
+    {
+      "url": "https://contactus.com/login",
+      "ok": true,
+      "title": "Login to your ContactUs.com Account",
+      "meta": "",
+      "h1": "",
+      "headings": [
+        "H3: New customers are hitting your website every day. Turn your visitors into leads.",
+        "H2: Welcome Back!",
+        "H3: Admin Panel Login",
+        "H2: Forgotten Password?"
+      ],
+      "words": 115,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 0
+    },
+    {
+      "url": "https://www.contact.com.au/",
+      "ok": true,
+      "title": "Web Hosting Australia | Affordable Web Designing | SEO Services Australia",
+      "meta": "Contact Internet Solutions produce web sites designing, search engine optimisation and hosting for all businesses, based in Australia and New Zealand.",
+      "h1": "",
+      "headings": [
+        "H2: Close: MONDAY 20 DECEMBER 2021 Open: MONDAY 10 JANUARY 2022",
+        "H2: DOMAIN NAME SHOP",
+        "H2: HOSTING SERVICES",
+        "H2: WEBSITE DESIGN",
+        "H2: EMAIL SERVICES"
+      ],
+      "words": 308,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 1
+    },
+    {
+      "url": "https://www.zendesk.com/au/blog/customer-experience/engagement/contact-us-page/",
+      "ok": true,
+      "title": "40 best Contact Us page design examples to inspire - Zendesk",
+      "meta": "Looking to upgrade your Contact Us page? Check out the best Contact Us page design examples for more inspiration.",
+      "h1": "40 best Contact Us page design examples and best practices",
+      "headings": [
+        "H5: Platform",
+        "H5: Products",
+        "H5: Solutions",
+        "H5: Resources",
+        "H2: CX Trends 2027 digital event",
+        "H5: Pricing",
+        "H5: Sign in",
+        "H5: Language",
+        "H1: 40 best Contact Us page design examples and best practices",
+        "H2: Contact Us page best practices",
+        "H3: Ensure it’s easy to access",
+        "H3: Make it unique",
+        "H3: Include the right information",
+        "H3: Offer multiple “Contact Us” options",
+        "H3: Don’t ask for too much information",
+        "H2: 40 best Contact Us page design examples",
+        "H3: 1. Zendesk",
+        "H3: 2. Podia",
+        "H3: 3. Privy",
+        "H3: 4. Notion",
+        "H3: 5. Union Bank & Trust",
+        "H3: 6. Plesk",
+        "H3: 7. Fortnight",
+        "H3: 8. Sezzle",
+        "H3: 9. Greenhouse",
+        "H3: 10. Frida",
+        "H3: 11. Dollar Shave Club",
+        "H3: 12. Tile",
+        "H3: 13. Honeylove",
+        "H3: 14. Basecamp",
+        "H3: 15. Grammarly",
+        "H3: 16. Chupi",
+        "H3: 17. Moz",
+        "H3: 18. Yeti",
+        "H3: 19. Lush",
+        "H3: 20. Moon Pie",
+        "H3: 21. Adobe",
+        "H3: 22. Mailchimp",
+        "H3: 23. BoxyCharm",
+        "H3: 24. Mizzen+Main"
+      ],
+      "words": 4818,
+      "faqs": 0,
+      "schemaTypes": [
+        "Corporation",
+        "ImageObject",
+        "PostalAddress",
+        "ContactPoint",
+        "Organization",
+        "SoftwareApplication",
+        "Offer",
+        "WebSite",
+        "WebPage",
+        "RegisterAction",
+        "EntryPoint",
+        "Thing"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://1800respect.org.au/contact-us",
+      "ok": true,
+      "title": "Contact Us | 1800RESPECT",
+      "meta": "The 1800RESPECT administration team can be contacted for specific enquiries and feedback, including complaints. Counselling services cannot be accessed via this page.",
+      "h1": "Contact Us",
+      "headings": [
+        "H1: Contact Us",
+        "H2: 1800RESPECT counsellors are not available by email or via this contact form.",
+        "H2: Call 000 if you are in danger now.",
+        "H2: You can contact 1800RESPECT in many ways.",
+        "H2: Other requests and information",
+        "H2: Students requesting information",
+        "H2: Service Directory",
+        "H2: Donations",
+        "H2: Promotional materials",
+        "H2: Subscribe to our newsletter",
+        "H2: Please note:",
+        "H2: Related information",
+        "H3: Contacting 1800RESPECT Frequently Asked Questions",
+        "H3: Careers",
+        "H3: News and media"
+      ],
+      "words": 1040,
+      "faqs": 0,
+      "schemaTypes": [],
+      "tables": 2
+    },
+    {
+      "url": "https://www.lawinsider.com/dictionary/contact-us",
+      "ok": true,
+      "title": "Contact Us Definition | Law Insider",
+      "meta": "Define Contact Us. Section - to be updated as such information changes and is received from Retailer.",
+      "h1": "Contact Us definition",
+      "headings": [
+        "H1: Contact Us definition",
+        "H2: Examples of Contact Us in a sentence",
+        "H2: More Definitions of Contact Us",
+        "H2: Filter & Search"
+      ],
+      "words": 1899,
+      "faqs": 0,
+      "schemaTypes": [
+        "Article",
+        "Organization",
+        "WebPage",
+        "ImageObject"
+      ],
+      "tables": 0
+    }
+  ],
+  "report": {
+    "summary": "The /contact page is a solid lead page with a form, phone, email, Google rating, service area and a four-step process. The SERP for \"contact us\" is generic, made up of a form vendor, a web host, a design blog, a support charity and a legal dictionary, so this page cannot realistically win that term. Its gains will come from schema, FAQs, trust detail and brand-plus-contact phrasing.",
+    "scoreNow": 56,
+    "scoreBreakdown": [
+      {
+        "area": "Topics and services covered",
+        "points": 20,
+        "max": 25,
+        "reason": "The page covers a form, phone, email, service area and a 4-step process, which is more relevant than any of the 5 competitors. It does not list business hours, a licence number, years in business or the services it links to."
+      },
+      {
+        "area": "Keywords used",
+        "points": 12,
+        "max": 20,
+        "reason": "\"contact us\" (1,600) appears only in the title, not in the H1 or body. Related terms such as \"contact number\" (5,400), \"contact info\" (1,300) and \"email contact\" (320) are not used as phrases."
+      },
+      {
+        "area": "Questions answered (FAQs)",
+        "points": 3,
+        "max": 10,
+        "reason": "The page has 0 FAQs. 1800RESPECT runs a contact FAQ section. Questions about quotes, areas and urgent leaks are answered only in scattered copy."
+      },
+      {
+        "area": "Depth and length",
+        "points": 5,
+        "max": 10,
+        "reason": "The page has 383 words. Competitors run from 115 to 4,818 words, with a middle value of 1,040, so there is room to add useful content without padding."
+      },
+      {
+        "area": "Structure (headings, tables, comparison)",
+        "points": 10,
+        "max": 15,
+        "reason": "The page has a clear H1, 4 H2s and numbered next steps, but 0 tables. contact.com.au has 1 table and 1800RESPECT has 2."
+      },
+      {
+        "area": "Structured data (schema)",
+        "points": 0,
+        "max": 10,
+        "reason": "The page has no schema. Zendesk uses 12 types, including Organization and ContactPoint, and Law Insider uses 4."
+      },
+      {
+        "area": "Trust signals (licences, reviews, experience)",
+        "points": 6,
+        "max": 10,
+        "reason": "The page shows a 5.0 rating from 17 Google reviews. It shows no licence number and does not mention the 25 years in business recorded by the team."
+      }
+    ],
+    "have": [
+      {
+        "topic": "Primary contact phone",
+        "evidence": "Call us on 0492 000 020 or send your details below."
+      },
+      {
+        "topic": "Enquiry form with roof type and service fields",
+        "evidence": "H2: Book a Free Roof Inspection and Quote (Roof type: Concrete Tiles, Terracotta Tiles, Metal or Colorbond, Not Sure)"
+      },
+      {
+        "topic": "Email contact",
+        "evidence": "H2: Call or Email Us, info@sydneytileroofpainting.com.au, Email us your details and photos"
+      },
+      {
+        "topic": "What to include in an enquiry",
+        "evidence": "Your suburb and the type of roof, if you know it. What you are seeing: leaks, stains, faded tiles, rust"
+      },
+      {
+        "topic": "Google rating",
+        "evidence": "Rated 5.0 on Google, See our 17 Google reviews"
+      },
+      {
+        "topic": "Urgent leak guidance",
+        "evidence": "Water coming through the ceiling right now? Call rather than email"
+      },
+      {
+        "topic": "Service area",
+        "evidence": "H2: Areas We Cover, We work across Sydney, from the coast to the mountains."
+      },
+      {
+        "topic": "Post-enquiry process",
+        "evidence": "H2: What Happens After You Enquire, 1 We call you back, 2 We inspect the roof, 3 You get a written quote, 4 You decide"
+      },
+      {
+        "topic": "Free quote, no obligation",
+        "evidence": "No pressure and no obligation. Book in when you are ready."
+      }
+    ],
+    "missing": [
+      {
+        "topic": "ContactPage and LocalBusiness schema with ContactPoint and areaServed",
+        "why": "2 of 5 competitors use schema (Zendesk: Organization and ContactPoint). Our page has none, and it is the clearest place to state phone, email and service area for a service-area business.",
+        "keywords": [
+          "contact us"
+        ],
+        "volume": 1600,
+        "intent": "navigational",
+        "competitorsHaving": 2,
+        "priority": "high"
+      },
+      {
+        "topic": "Contact FAQ section",
+        "why": "1800RESPECT carries a contact FAQ. Our page has 0 FAQs, and quote, area and urgent-leak questions are left unanswered in a liftable form.",
+        "keywords": [
+          "contact us page"
+        ],
+        "volume": 210,
+        "intent": "navigational",
+        "competitorsHaving": 1,
+        "priority": "high"
+      },
+      {
+        "topic": "Contact details summary table (phone, email, area, best use)",
+        "why": "2 of 5 competitors use tables. A compact contact-methods table gives readers and answer engines one clear block.",
+        "keywords": [
+          "contact number",
+          "contact info",
+          "email contact"
+        ],
+        "volume": 5400,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Trust block: licence number and years in business",
+        "why": "The audience wants a licensed specialist. The team notes 25 years in business, but the page shows neither that nor a licence number. The licence number is a client input.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "high"
+      },
+      {
+        "topic": "Business hours and callback times",
+        "why": "1800RESPECT and Zendesk both stress when and how to reach them. Our hours are unknown and must come from the client, not be invented.",
+        "keywords": [
+          "contact info"
+        ],
+        "volume": 1300,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Multiple contact options explained (call, text, email, form)",
+        "why": "Zendesk's best-practice H3 \"Offer multiple Contact Us options\" and 1800RESPECT's \"You can contact 1800RESPECT in many ways\" both cover this. Our options are present but not explained side by side.",
+        "keywords": [
+          "online contact",
+          "email contact"
+        ],
+        "volume": 1600,
+        "intent": "informational",
+        "competitorsHaving": 2,
+        "priority": "medium"
+      },
+      {
+        "topic": "Brief links to services from the enquiry options",
+        "why": "The form lists 8 services but the page links to none of the money pages. This should be a brief mention with links only, never a service section.",
+        "keywords": [],
+        "volume": null,
+        "intent": "commercial",
+        "competitorsHaving": 0,
+        "priority": "low"
+      }
+    ],
+    "keywordsToTarget": [
+      {
+        "keyword": "contact us",
+        "volume": 1600,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "Title, H1 and the opening sentence"
+      },
+      {
+        "keyword": "contact number",
+        "volume": 5400,
+        "intent": "informational",
+        "inPage": false,
+        "where": "H2: Call or Email Us, rewritten as a sentence with the phone number"
+      },
+      {
+        "keyword": "contact info",
+        "volume": 1300,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Contact details table heading"
+      },
+      {
+        "keyword": "online contact",
+        "volume": 1600,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Form section intro sentence"
+      },
+      {
+        "keyword": "email contact",
+        "volume": 320,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Call or Email Us section"
+      },
+      {
+        "keyword": "contact email address",
+        "volume": 70,
+        "intent": "informational",
+        "inPage": false,
+        "where": "Call or Email Us section, beside the email address"
+      },
+      {
+        "keyword": "contact page",
+        "volume": 140,
+        "intent": "navigational",
+        "inPage": false,
+        "where": "One natural mention in the intro, not forced"
+      },
+      {
+        "keyword": "website enquiry",
+        "volume": 30,
+        "intent": "informational",
+        "inPage": false,
+        "where": "What Happens After You Enquire intro"
+      }
+    ],
+    "recommended": {
+      "title": "Contact Us for a Free Quote | Sydney Tile Roof Painting",
+      "meta": "Contact Sydney Tile Roof Painting on 0492 000 020 or email info@sydneytileroofpainting.com.au to book a free roof inspection and written quote in Sydney.",
+      "h1": "Contact Us for a Free Roof Inspection in Sydney"
+    },
+    "contentPlan": [
+      {
+        "action": "improve",
+        "section": "Contact Sydney Tile Roof Painting (H1 and intro)",
+        "what": "Change the H1 to the recommended one and open with an answer-first line: contact us on 0492 000 020, by text, by email or with the form, and we book a free inspection and written quote. Add the 25 years in business and the licence number once the client supplies it."
+      },
+      {
+        "action": "add",
+        "section": "Contact Details at a Glance",
+        "what": "Add a real table with columns for method, details and best for: call or text 0492 000 020 for urgent leaks, email for photos, form for a callback, and service area Sydney wide. Add hours only once the client confirms them."
+      },
+      {
+        "action": "improve",
+        "section": "Call or Email Us",
+        "what": "Write a short sentence that uses \"contact number\" and \"contact email address\" naturally with 0492 000 020 and info@sydneytileroofpainting.com.au. Explain that sending photos taken safely from the ground helps us prepare the quote."
+      },
+      {
+        "action": "improve",
+        "section": "Book a Free Roof Inspection and Quote",
+        "what": "Keep the checklist, and add one sentence noting that an online contact form enquiry gets a callback to book a time. Briefly mention the services people ask about and link to /our-services/roof-painting-sydney, /our-services/roof-repair and /our-services/roof-leak-detection, without adding service content here."
+      },
+      {
+        "action": "improve",
+        "section": "Water coming through the ceiling right now?",
+        "what": "Keep this as a short scenario: call rather than email so we can help make the room safe. Mention briefly and link to /emergency-roof-repairs."
+      },
+      {
+        "action": "improve",
+        "section": "Areas We Cover",
+        "what": "Keep this as a summary only and link to the suburb pages already on the site (for example /suburbs/roofing-penrith and /suburbs/roofing-northern-beaches) in a sentence. Do not add street address detail."
+      },
+      {
+        "action": "add",
+        "section": "Why Homeowners Choose Us",
+        "what": "Add a short trust block with the 5.0 rating from 17 Google reviews linked to /reviews, the years in business, and the licence number as a client input. Include no claims beyond the confirmed facts."
+      },
+      {
+        "action": "add",
+        "section": "Questions About Getting in Touch",
+        "what": "Add 6 answer-first FAQs based on the page facts (see faq) and mirror them verbatim in FAQPage schema."
+      },
+      {
+        "action": "add",
+        "section": "Schema (no visible heading)",
+        "what": "Add ContactPage plus LocalBusiness (RoofingContractor) with telephone, email, areaServed Sydney NSW, an aggregateRating only if it matches the live Google Business Profile, a ContactPoint, and BreadcrumbList. Include no streetAddress."
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I get a free roof quote?",
+        "a": "Call or text 0492 000 020, email info@sydneytileroofpainting.com.au or fill in the form on this page. We call you back to ask a few questions and book a time to inspect the roof. After the inspection you get a written quote covering the work, the materials and the price, with photos."
+      },
+      {
+        "q": "What should I include when I contact you?",
+        "a": "Tell us your suburb and the type of roof, if you know it, and what you are seeing, such as leaks, stains, faded tiles or rust. Let us know whether the house is one or two storeys, and send photos if you can take them safely from the ground. The more detail you give, the better we can prepare."
+      },
+      {
+        "q": "What happens after I send an enquiry?",
+        "a": "We call you back to ask a few questions and book a time. Then we inspect the roof, checking every plane and photographing every fault. You get a written quote with the work, the materials and the price, plus photos. Then you decide, with no pressure and no obligation."
+      },
+      {
+        "q": "Do you cover my suburb?",
+        "a": "We work across Sydney, from the coast to the mountains. Include your suburb in the form or mention it when you call 0492 000 020, and we will confirm and book a time to inspect your roof. The areas we cover page lists the regions and suburbs we visit most."
+      },
+      {
+        "q": "Water is coming through my ceiling. Should I email or call?",
+        "a": "Call rather than email. Phone 0492 000 020 so we can help you make the room safe and book the roof in. Email and the form work well for quotes and photos, but an active leak needs a conversation straight away so we can talk through the next steps with you."
+      },
+      {
+        "q": "Is there any obligation after the inspection?",
+        "a": "No. The inspection and quote are free, and you decide with no pressure and no obligation. You receive a written quote listing the work, the materials and the price, with photos of what we found, and you book in only when you are ready."
+      }
+    ],
+    "competitorNotes": [
+      {
+        "domain": "contactus.com",
+        "note": "This is a login page for a form vendor and ranks on its brand name, not on content, which shows the term is navigational and not winnable."
+      },
+      {
+        "domain": "contact.com.au",
+        "note": "It uses a table and clear dated holiday open and close notices, a reminder to show real business hours."
+      },
+      {
+        "domain": "zendesk.com",
+        "note": "It carries 12 schema types including Organization and ContactPoint, and lists best practices such as offering multiple contact options and not asking for too much information."
+      },
+      {
+        "domain": "1800respect.org.au",
+        "note": "It explains each contact channel and when to use it, puts an urgent safety instruction in a heading, and includes a contact FAQ and 2 tables."
+      },
+      {
+        "domain": "lawinsider.com",
+        "note": "It defines the term with Article and Organization schema, which serves informational intent rather than a local service business."
+      }
+    ],
+    "ownedElsewhere": [
+      {
+        "keyword": "recommended H1: Contact Us for a Free Roof Inspection in Sydney",
+        "path": "/our-services/roof-condition-reports",
+        "owner": "roof inspection sydney"
+      }
+    ]
+  },
+  "aiUsd": 0.165,
+  "reportAt": "2026-12-28T04:33:45.600Z",
+  "model": "claude-opus-5-5",
+  "brainVersion": "v4.29"
+}
